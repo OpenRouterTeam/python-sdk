@@ -3893,6 +3893,13 @@ if TYPE_CHECKING:
         OutputItemReasoningTypedDict,
     )
     from .outputitems import OutputItems, OutputItemsTypedDict, UnknownOutputItems
+    from .outputitemtoolsearchcall import (
+        OutputItemToolSearchCall,
+        OutputItemToolSearchCallExecution,
+        OutputItemToolSearchCallStatus,
+        OutputItemToolSearchCallType,
+        OutputItemToolSearchCallTypedDict,
+    )
     from .outputitemwebsearchcall import (
         OutputItemWebSearchCall,
         OutputItemWebSearchCallActionFindInPage,
@@ -7922,6 +7929,11 @@ __all__ = [
     "OutputItemReasoningStatusUnionTypedDict",
     "OutputItemReasoningType",
     "OutputItemReasoningTypedDict",
+    "OutputItemToolSearchCall",
+    "OutputItemToolSearchCallExecution",
+    "OutputItemToolSearchCallStatus",
+    "OutputItemToolSearchCallType",
+    "OutputItemToolSearchCallTypedDict",
     "OutputItemWebSearchCall",
     "OutputItemWebSearchCallActionFindInPage",
     "OutputItemWebSearchCallActionFindInPageTypedDict",
@@ -11899,6 +11911,11 @@ _dynamic_imports: dict[str, str] = {
     "OutputItems": ".outputitems",
     "OutputItemsTypedDict": ".outputitems",
     "UnknownOutputItems": ".outputitems",
+    "OutputItemToolSearchCall": ".outputitemtoolsearchcall",
+    "OutputItemToolSearchCallExecution": ".outputitemtoolsearchcall",
+    "OutputItemToolSearchCallStatus": ".outputitemtoolsearchcall",
+    "OutputItemToolSearchCallType": ".outputitemtoolsearchcall",
+    "OutputItemToolSearchCallTypedDict": ".outputitemtoolsearchcall",
     "OutputItemWebSearchCall": ".outputitemwebsearchcall",
     "OutputItemWebSearchCallActionFindInPage": ".outputitemwebsearchcall",
     "OutputItemWebSearchCallActionFindInPageTypedDict": ".outputitemwebsearchcall",

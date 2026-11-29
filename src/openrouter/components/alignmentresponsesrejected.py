@@ -36,6 +36,10 @@ from .outputitemmcplisttools import (
     OutputItemMcpListToolsTypedDict,
 )
 from .outputitemreasoning import OutputItemReasoning, OutputItemReasoningTypedDict
+from .outputitemtoolsearchcall import (
+    OutputItemToolSearchCall,
+    OutputItemToolSearchCallTypedDict,
+)
 from .outputitemwebsearchcall import (
     OutputItemWebSearchCall,
     OutputItemWebSearchCallTypedDict,
@@ -56,15 +60,16 @@ AlignmentResponsesRejectedTypedDict = TypeAliasType(
         OutputItemCompactionTypedDict,
         OutputItemFileSearchCallTypedDict,
         OutputItemImageGenerationCallTypedDict,
+        OutputItemMcpApprovalRequestTypedDict,
         OutputItemWebSearchCallTypedDict,
         OutputItemMcpListToolsTypedDict,
-        OutputItemMcpApprovalRequestTypedDict,
         OutputItemReasoningTypedDict,
-        OutputItemApplyPatchCallTypedDict,
         OutputMessageTypedDict,
+        OutputItemApplyPatchCallTypedDict,
+        OutputItemToolSearchCallTypedDict,
         OutputItemCodeInterpreterCallTypedDict,
-        OutputItemFunctionCallTypedDict,
         OutputItemCustomToolCallTypedDict,
+        OutputItemFunctionCallTypedDict,
         OutputItemMcpCallTypedDict,
     ],
 )
@@ -93,6 +98,7 @@ _ALIGNMENT_RESPONSES_REJECTED_VARIANTS: dict[str, Any] = {
     "mcp_list_tools": OutputItemMcpListTools,
     "message": OutputMessage,
     "reasoning": OutputItemReasoning,
+    "tool_search_call": OutputItemToolSearchCall,
     "web_search_call": OutputItemWebSearchCall,
 }
 
@@ -111,6 +117,7 @@ AlignmentResponsesRejected = Annotated[
         OutputItemMcpListTools,
         OutputMessage,
         OutputItemReasoning,
+        OutputItemToolSearchCall,
         OutputItemWebSearchCall,
         UnknownAlignmentResponsesRejected,
     ],
