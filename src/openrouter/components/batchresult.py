@@ -31,6 +31,10 @@ from .anthropicusageiteration import (
 )
 from .apierrortype import APIErrorType
 from .armorsafeguardresult import ArmorSafeguardResult, ArmorSafeguardResultTypedDict
+from .batchimagegenerationresponse import (
+    BatchImageGenerationResponse,
+    BatchImageGenerationResponseTypedDict,
+)
 from .chatannotation import ChatAnnotation, ChatAnnotationTypedDict
 from .costdetails import CostDetails, CostDetailsTypedDict
 from .finishreason import FinishReason
@@ -1413,6 +1417,7 @@ BodyTypedDict = TypeAliasType(
     "BodyTypedDict",
     Union[
         BodyAudioSpeechTypedDict,
+        BatchImageGenerationResponseTypedDict,
         BodyListTypedDict,
         BodyMessageTypedDict,
         BodyChatCompletionTypedDict,
@@ -1424,7 +1429,12 @@ BodyTypedDict = TypeAliasType(
 Body = TypeAliasType(
     "Body",
     Union[
-        BodyAudioSpeech, BodyList, BodyMessage, BodyChatCompletion, OpenResponsesResult
+        BodyAudioSpeech,
+        BatchImageGenerationResponse,
+        BodyList,
+        BodyMessage,
+        BodyChatCompletion,
+        OpenResponsesResult,
     ],
 )
 

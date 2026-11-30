@@ -29,6 +29,7 @@ Endpoint = Union[
         "/v1/messages",
         "/v1/embeddings",
         "/v1/audio/speech",
+        "/v1/images/generations",
     ],
     UnrecognizedStr,
 ]
