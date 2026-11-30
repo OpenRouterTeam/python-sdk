@@ -155,11 +155,11 @@ class GetKeyDataTypedDict(TypedDict):
     r"""The API key information"""
 
     byok_usage: float
-    r"""Total external BYOK usage (in USD) for the API key"""
+    r"""Total external BYOK usage (in USD) for the API key. This is the inference cost OpenRouter records for requests served through your own provider keys, computed from token counts and configured prices, not the amount your provider invoices you. It is not included in the `usage*` fields."""
     byok_usage_daily: float
     r"""External BYOK usage (in USD) for the current UTC day"""
     byok_usage_monthly: float
-    r"""External BYOK usage (in USD) for current UTC month"""
+    r"""External BYOK usage (in USD) for the current UTC calendar month, resetting at 00:00 UTC on the 1st."""
     byok_usage_weekly: float
     r"""External BYOK usage (in USD) for the current UTC week (Monday-Sunday)"""
     created_at: str
@@ -173,7 +173,7 @@ class GetKeyDataTypedDict(TypedDict):
     hash: str
     r"""Unique hash identifier for the API key"""
     include_byok_in_limit: bool
-    r"""Whether to include external BYOK usage in the credit limit"""
+    r"""Whether external BYOK usage counts toward this key's limit. When false, only credit usage is checked against `limit`."""
     label: str
     r"""Human-readable label for the API key"""
     last_used_at: Nullable[datetime]
@@ -181,7 +181,7 @@ class GetKeyDataTypedDict(TypedDict):
     limit: Nullable[float]
     r"""Spending limit for the API key in USD"""
     limit_remaining: Nullable[float]
-    r"""Remaining spending limit in USD"""
+    r"""Remaining spending limit in USD. Credit usage always counts toward `limit`; BYOK usage counts only when `include_byok_in_limit` is true."""
     limit_reset: Nullable[str]
     r"""Type of limit reset for the API key"""
     name: str
@@ -189,13 +189,13 @@ class GetKeyDataTypedDict(TypedDict):
     updated_at: Nullable[str]
     r"""ISO 8601 timestamp of when the API key was last updated"""
     usage: float
-    r"""Total OpenRouter credit usage (in USD) for the API key"""
+    r"""Total OpenRouter credit usage (in USD) for the API key: the spend allocated to this key, including requests funded from a credit pool. It is not a debit total for the account balance. It excludes external BYOK inference cost, which is reported separately in `byok_usage`, but a BYOK platform fee, where charged, is credit spend and is included here."""
     usage_daily: float
-    r"""OpenRouter credit usage (in USD) for the current UTC day"""
+    r"""OpenRouter credit usage (in USD) for the current UTC day. Excludes external BYOK inference cost."""
     usage_monthly: float
-    r"""OpenRouter credit usage (in USD) for the current UTC month"""
+    r"""OpenRouter credit usage (in USD) for the current UTC calendar month, resetting at 00:00 UTC on the 1st. Excludes external BYOK inference cost."""
     usage_weekly: float
-    r"""OpenRouter credit usage (in USD) for the current UTC week (Monday-Sunday)"""
+    r"""OpenRouter credit usage (in USD) for the current UTC week (Monday-Sunday). Excludes external BYOK inference cost."""
     workspace_id: str
     r"""The workspace ID this API key belongs to."""
     expires_at: NotRequired[Nullable[datetime]]
@@ -206,13 +206,13 @@ class GetKeyData(BaseModel):
     r"""The API key information"""
 
     byok_usage: float
-    r"""Total external BYOK usage (in USD) for the API key"""
+    r"""Total external BYOK usage (in USD) for the API key. This is the inference cost OpenRouter records for requests served through your own provider keys, computed from token counts and configured prices, not the amount your provider invoices you. It is not included in the `usage*` fields."""
 
     byok_usage_daily: float
     r"""External BYOK usage (in USD) for the current UTC day"""
 
     byok_usage_monthly: float
-    r"""External BYOK usage (in USD) for current UTC month"""
+    r"""External BYOK usage (in USD) for the current UTC calendar month, resetting at 00:00 UTC on the 1st."""
 
     byok_usage_weekly: float
     r"""External BYOK usage (in USD) for the current UTC week (Monday-Sunday)"""
@@ -233,7 +233,7 @@ class GetKeyData(BaseModel):
     r"""Unique hash identifier for the API key"""
 
     include_byok_in_limit: bool
-    r"""Whether to include external BYOK usage in the credit limit"""
+    r"""Whether external BYOK usage counts toward this key's limit. When false, only credit usage is checked against `limit`."""
 
     label: str
     r"""Human-readable label for the API key"""
@@ -245,7 +245,7 @@ class GetKeyData(BaseModel):
     r"""Spending limit for the API key in USD"""
 
     limit_remaining: Nullable[float]
-    r"""Remaining spending limit in USD"""
+    r"""Remaining spending limit in USD. Credit usage always counts toward `limit`; BYOK usage counts only when `include_byok_in_limit` is true."""
 
     limit_reset: Nullable[str]
     r"""Type of limit reset for the API key"""
@@ -257,16 +257,16 @@ class GetKeyData(BaseModel):
     r"""ISO 8601 timestamp of when the API key was last updated"""
 
     usage: float
-    r"""Total OpenRouter credit usage (in USD) for the API key"""
+    r"""Total OpenRouter credit usage (in USD) for the API key: the spend allocated to this key, including requests funded from a credit pool. It is not a debit total for the account balance. It excludes external BYOK inference cost, which is reported separately in `byok_usage`, but a BYOK platform fee, where charged, is credit spend and is included here."""
 
     usage_daily: float
-    r"""OpenRouter credit usage (in USD) for the current UTC day"""
+    r"""OpenRouter credit usage (in USD) for the current UTC day. Excludes external BYOK inference cost."""
 
     usage_monthly: float
-    r"""OpenRouter credit usage (in USD) for the current UTC month"""
+    r"""OpenRouter credit usage (in USD) for the current UTC calendar month, resetting at 00:00 UTC on the 1st. Excludes external BYOK inference cost."""
 
     usage_weekly: float
-    r"""OpenRouter credit usage (in USD) for the current UTC week (Monday-Sunday)"""
+    r"""OpenRouter credit usage (in USD) for the current UTC week (Monday-Sunday). Excludes external BYOK inference cost."""
 
     workspace_id: str
     r"""The workspace ID this API key belongs to."""
