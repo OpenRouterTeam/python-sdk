@@ -5,9 +5,10 @@ from .speechsupportedparameters import (
     SpeechSupportedParameters,
     SpeechSupportedParametersTypedDict,
 )
-from openrouter.types import BaseModel
-from typing import Literal
-from typing_extensions import TypedDict
+from openrouter.types import BaseModel, UNSET_SENTINEL
+from pydantic import model_serializer
+from typing import List, Literal, Optional
+from typing_extensions import NotRequired, TypedDict
 
 
 SpeechOutputModalityType = Literal["speech",]
@@ -16,9 +17,30 @@ SpeechOutputModalityType = Literal["speech",]
 class SpeechOutputModalityTypedDict(TypedDict):
     supported_parameters: SpeechSupportedParametersTypedDict
     type: SpeechOutputModalityType
+    languages: NotRequired[List[str]]
+    r"""BCP 47 tags of the languages the provider documents for this output, for example `en`, `hi` or `pt-BR`. How the language is chosen (from the text, the voice, or a provider option) varies by provider. Absent: not described."""
 
 
 class SpeechOutputModality(BaseModel):
     supported_parameters: SpeechSupportedParameters
 
     type: SpeechOutputModalityType
+
+    languages: Optional[List[str]] = None
+    r"""BCP 47 tags of the languages the provider documents for this output, for example `en`, `hi` or `pt-BR`. How the language is chosen (from the text, the voice, or a provider option) varies by provider. Absent: not described."""
+
+    @model_serializer(mode="wrap")
+    def serialize_model(self, handler):
+        optional_fields = set(["languages"])
+        serialized = handler(self)
+        m = {}
+
+        for n, f in type(self).model_fields.items():
+            k = f.alias or n
+            val = serialized.get(k, serialized.get(n))
+
+            if val != UNSET_SENTINEL:
+                if val is not None or k not in optional_fields:
+                    m[k] = val
+
+        return m
