@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: 7b6446f8c6e2e79ebb1bc7007ef04652
+  docChecksum: 341e83b810f2326f376c9d8be4b692f8
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.216
-  configChecksum: 090f2266475ce885760e5a5843003ffa
+  releaseVersion: 1.3.217
+  configChecksum: 791fd0a9a929c71eec67f11ff0a3c823
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: 56477e00-aff2-4711-b532-50caf993c3eb
-  pristine_commit_hash: 94fc42bb62f87e6a19355767b2660bf0adaf6835
-  pristine_tree_hash: 077cf055bd772ffd088153edb993ff5a00da3502
+  generation_id: 363d3d79-759a-499b-8bf4-a9b83bed2662
+  pristine_commit_hash: 0a29d63bf29fc79ccef6a0ed9f868c03c5a68c0b
+  pristine_tree_hash: 26b6179f3945d68ea20a24cb543a62af431c2ba6
 features:
   python:
     acceptHeaders: 3.0.0
@@ -7368,8 +7368,8 @@ trackedFiles:
     pristine_git_object: ccd8dc6bc983f75070daea91335d647dad6b3e0c
   docs/components/pricing.mdx:
     id: 6816d700f8b1
-    last_write_checksum: sha1:14e0757819a171c2a41fee462ce4f098dbcbabd8
-    pristine_git_object: 3fbee4c339681a96d542e9d63a1ef2c8f2385500
+    last_write_checksum: sha1:7a906fdda9a562826d32cc271043e09d0da4c157
+    pristine_git_object: 2e2df024569895487fe35c4e00bebf848ab7eaa0
   docs/components/pricingoverride.mdx:
     id: 74675f38c1c6
     last_write_checksum: sha1:52ae52e79a817f45081bd0ff109024acdd81d936
@@ -7564,8 +7564,8 @@ trackedFiles:
     pristine_git_object: 3def9b31d08d74324be28111b183ac748108b07e
   docs/components/publicpricing.mdx:
     id: 61fb18b7ff94
-    last_write_checksum: sha1:981ee8d2b9e82542e458482083430337cc679f13
-    pristine_git_object: 0d0fcc3cbc70fbb61061696ae98f35ffb9275a9b
+    last_write_checksum: sha1:7fefc281ef21a2f61424bdbd638b85165de6de6c
+    pristine_git_object: ae37e67844449236eb381d438dd893ba01df4a70
   docs/components/publicservicetier.mdx:
     id: ffd85d9fcc2c
     last_write_checksum: sha1:78e406250f9bb607250b74952d4ac7c816bbf7ac
@@ -11920,8 +11920,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:26019a4c5aecf7f59fd22e0a2fa1f281719460bc
-    pristine_git_object: 8a0f7d923a1cc0de01aab7e6fc85b2e4efd298d0
+    last_write_checksum: sha1:db38399e66c0e1f0a937f59a4f9a3f566f304dfe
+    pristine_git_object: ca7e818a808ceed18e3c3c46a9cf82eeabe6a440
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -11948,8 +11948,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:6a457dcd12041059a4922514b57a11a3748bb891
-    pristine_git_object: e33123b1d16c259eeb0677fcb21c46f6e0864744
+    last_write_checksum: sha1:2264790faa5e023c47e1b56a3929e21286bac2c3
+    pristine_git_object: 565d4744de28c42036cd981bd325cabe9cf5f1c6
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:80cc0f39649445431cc2247ed0e0765438467766
@@ -14920,8 +14920,8 @@ trackedFiles:
     pristine_git_object: 90bdb267893360608210843a5da0d5d68e80d41e
   src/openrouter/components/pricing.py:
     id: 33122e4b4dda
-    last_write_checksum: sha1:0f5b42e8b080ee41e906f4d920958ea5c498f2b7
-    pristine_git_object: de6dc2a054ce1e1cb41c32a17c390e6999eee242
+    last_write_checksum: sha1:a6133892eeeadf19550285dc5d52709ed404dcc7
+    pristine_git_object: ba964a0d415104b64a749d3e4c13735677779315
   src/openrouter/components/pricingoverride.py:
     id: 8984e4cc7422
     last_write_checksum: sha1:e12629320e02396a2aa1dfcbacd6873fba0d4aba
@@ -15048,8 +15048,8 @@ trackedFiles:
     pristine_git_object: 62afd71386c722b497155417e4985441273c5c1c
   src/openrouter/components/publicpricing.py:
     id: 96d115d83cc5
-    last_write_checksum: sha1:fd8c320ac83b282eaf2405045329b55076d4311a
-    pristine_git_object: 34b9d18bf50bcce3c150fffff684f41e8e79a2bd
+    last_write_checksum: sha1:173128fd40d46435351cc807ab13f5142473032a
+    pristine_git_object: a572b56bc7401f96e211c90bb0b44d863e9ddf0e
   src/openrouter/components/publicservicetier.py:
     id: fc0a585024d6
     last_write_checksum: sha1:a9d1074d4ce5c1fcb4cd2fb1ba593458d9174e5e
@@ -22133,4 +22133,3 @@ examples:
         "500":
           application/json: {"error": {"code": 400, "message": "custom_id is required on requests[0]."}}
 examplesVersion: 1.0.2
-releaseNotes: "## Python SDK Changes:\n* `open_router.batch.create_batches()`: \n  *  `request.endpoint.enum(/v1/images/generations)` **Added**\n  *  `response.results[].response.body.union(BatchImageGenerationResponse)` **Added** (Breaking ⚠️)\n* `open_router.batch.get_batches()`:  `response.results[].response.body.union(BatchImageGenerationResponse)` **Added** (Breaking ⚠️)\n* `open_router.batch.get_results()`:  `response.data[].response.body.union(BatchImageGenerationResponse)` **Added** (Breaking ⚠️)\n"

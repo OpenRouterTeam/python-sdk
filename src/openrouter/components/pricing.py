@@ -38,7 +38,7 @@ class PricingTypedDict(TypedDict):
     overrides: NotRequired[List[PricingOverrideTypedDict]]
     r"""Conditional overrides of the base pricing (e.g. long-context or time-based pricing). An entry applies when all of its condition fields (e.g. min_prompt_tokens, or the utc_start/utc_end time window) match the request; among applicable entries, later entries win per key; price keys absent from an entry inherit the base price. The top-level pricing keys always reflect the price that applies under default conditions."""
     request: NotRequired[str]
-    r"""Price in USD per request"""
+    r"""Price in USD per request. For rerank models, price in USD per search unit: one query over up to 100 documents, so a call with more documents costs a multiple of this rate"""
     web_search: NotRequired[str]
     r"""Price in USD per web search"""
 
@@ -87,7 +87,7 @@ class Pricing(BaseModel):
     r"""Conditional overrides of the base pricing (e.g. long-context or time-based pricing). An entry applies when all of its condition fields (e.g. min_prompt_tokens, or the utc_start/utc_end time window) match the request; among applicable entries, later entries win per key; price keys absent from an entry inherit the base price. The top-level pricing keys always reflect the price that applies under default conditions."""
 
     request: Optional[str] = None
-    r"""Price in USD per request"""
+    r"""Price in USD per request. For rerank models, price in USD per search unit: one query over up to 100 documents, so a call with more documents costs a multiple of this rate"""
 
     web_search: Optional[str] = None
     r"""Price in USD per web search"""
