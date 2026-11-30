@@ -621,7 +621,7 @@ class APIKeys(BaseSDK):
         :param creator_user_id: Optional user ID of the key creator. Only meaningful for organization-owned keys where a specific member is creating the key. A workspace-scoped management key may only name a member of its own workspace.
         :param expires_at: Optional ISO 8601 UTC expiration timestamp. Must include seconds (YYYY-MM-DDTHH:MM:SSZ; fractional seconds allowed); minute-precision timestamps are rejected.
         :param external: Optional partner-defined identity associated with the created API key.
-        :param include_byok_in_limit: Whether to include BYOK usage in the limit
+        :param include_byok_in_limit: Whether external BYOK usage counts toward this key's limit. When false, only credit usage is checked against `limit`.
         :param limit: Optional spending limit for the API key in USD
         :param limit_reset: Type of limit reset for the API key (daily, weekly, monthly, or null for no reset). Resets happen automatically at midnight UTC, and weeks are Monday through Sunday.
         :param workspace_id: The workspace to create the API key in. Defaults to the default workspace for an organization-scoped management key, or to the management key's own workspace for a workspace-scoped one, which cannot create keys elsewhere.
@@ -793,7 +793,7 @@ class APIKeys(BaseSDK):
         :param creator_user_id: Optional user ID of the key creator. Only meaningful for organization-owned keys where a specific member is creating the key. A workspace-scoped management key may only name a member of its own workspace.
         :param expires_at: Optional ISO 8601 UTC expiration timestamp. Must include seconds (YYYY-MM-DDTHH:MM:SSZ; fractional seconds allowed); minute-precision timestamps are rejected.
         :param external: Optional partner-defined identity associated with the created API key.
-        :param include_byok_in_limit: Whether to include BYOK usage in the limit
+        :param include_byok_in_limit: Whether external BYOK usage counts toward this key's limit. When false, only credit usage is checked against `limit`.
         :param limit: Optional spending limit for the API key in USD
         :param limit_reset: Type of limit reset for the API key (daily, weekly, monthly, or null for no reset). Resets happen automatically at midnight UTC, and weeks are Monday through Sunday.
         :param workspace_id: The workspace to create the API key in. Defaults to the default workspace for an organization-scoped management key, or to the management key's own workspace for a workspace-scoped one, which cannot create keys elsewhere.
@@ -1518,7 +1518,7 @@ class APIKeys(BaseSDK):
         :param x_open_router_categories: Comma-separated list of app categories (e.g. \"cli-agent,cloud-agent\"). Used for marketplace rankings.
 
         :param disabled: Whether to disable the API key
-        :param include_byok_in_limit: Whether to include BYOK usage in the limit
+        :param include_byok_in_limit: Whether external BYOK usage counts toward this key's limit. When false, only credit usage is checked against `limit`.
         :param limit: New spending limit for the API key in USD
         :param limit_reset: New limit reset type for the API key (daily, weekly, monthly, or null for no reset). Resets happen automatically at midnight UTC, and weeks are Monday through Sunday.
         :param name: New name for the API key
@@ -1699,7 +1699,7 @@ class APIKeys(BaseSDK):
         :param x_open_router_categories: Comma-separated list of app categories (e.g. \"cli-agent,cloud-agent\"). Used for marketplace rankings.
 
         :param disabled: Whether to disable the API key
-        :param include_byok_in_limit: Whether to include BYOK usage in the limit
+        :param include_byok_in_limit: Whether external BYOK usage counts toward this key's limit. When false, only credit usage is checked against `limit`.
         :param limit: New spending limit for the API key in USD
         :param limit_reset: New limit reset type for the API key (daily, weekly, monthly, or null for no reset). Resets happen automatically at midnight UTC, and weeks are Monday through Sunday.
         :param name: New name for the API key
