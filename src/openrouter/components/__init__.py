@@ -822,6 +822,14 @@ if TYPE_CHECKING:
         BatchErrorResponseError,
         BatchErrorResponseErrorTypedDict,
     )
+    from .batchimagegenerationimage import (
+        BatchImageGenerationImage,
+        BatchImageGenerationImageTypedDict,
+    )
+    from .batchimagegenerationresponse import (
+        BatchImageGenerationResponse,
+        BatchImageGenerationResponseTypedDict,
+    )
     from .batchinputreference import BatchInputReference, BatchInputReferenceTypedDict
     from .batchlistitem import (
         BatchListItem,
@@ -5786,6 +5794,10 @@ __all__ = [
     "BatchDeletionTargetsTypedDict",
     "BatchErrorResponseError",
     "BatchErrorResponseErrorTypedDict",
+    "BatchImageGenerationImage",
+    "BatchImageGenerationImageTypedDict",
+    "BatchImageGenerationResponse",
+    "BatchImageGenerationResponseTypedDict",
     "BatchInputReference",
     "BatchInputReferenceTypedDict",
     "BatchListItem",
@@ -9639,6 +9651,10 @@ _dynamic_imports: dict[str, str] = {
     "UpstreamTypedDict": ".batchdeletiontargets",
     "BatchErrorResponseError": ".batcherrorresponse",
     "BatchErrorResponseErrorTypedDict": ".batcherrorresponse",
+    "BatchImageGenerationImage": ".batchimagegenerationimage",
+    "BatchImageGenerationImageTypedDict": ".batchimagegenerationimage",
+    "BatchImageGenerationResponse": ".batchimagegenerationresponse",
+    "BatchImageGenerationResponseTypedDict": ".batchimagegenerationresponse",
     "BatchInputReference": ".batchinputreference",
     "BatchInputReferenceTypedDict": ".batchinputreference",
     "BatchListItem": ".batchlistitem",
