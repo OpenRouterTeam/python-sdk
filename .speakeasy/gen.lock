@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: 52e6fdf4210e93487c3774e6ec33dbcf
+  docChecksum: 94f7f50821324b3ac69922ce4af6ab21
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.213
-  configChecksum: 2e6d1442dfccfbbcb558ac1f94c48d3f
+  releaseVersion: 1.3.214
+  configChecksum: cc04b65c73201a982f0923c2e13e9b73
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: f10649c5-fc8b-4a72-a0ed-b412b3c29290
-  pristine_commit_hash: 4ab74749d9b83c6ae1502007c7cf8a93ff0d6e36
-  pristine_tree_hash: 0ab90787bd4ee9eeeeadd9e5f50574115663e863
+  generation_id: 4fd095ce-8400-4b40-816a-44b9e1d0cd44
+  pristine_commit_hash: 702894ff28e722dcfebcd7e6d07f69b9d5d89e53
+  pristine_tree_hash: 9717e3e8a0dc4ec7f959fd5044fcddf8f858b818
 features:
   python:
     acceptHeaders: 3.0.0
@@ -8272,8 +8272,8 @@ trackedFiles:
     pristine_git_object: f1efb6365d56d846e102d1b665590f58a6899211
   docs/components/speechoutputmodality.mdx:
     id: a3a222faacda
-    last_write_checksum: sha1:911465c8337674c171ca63ddb45289a60e560cd0
-    pristine_git_object: e4cd60f7e5bfee0ce852d4c7c2bebb1b61e7e9cc
+    last_write_checksum: sha1:50b09597521fe00a0cee30215f067afceb147db1
+    pristine_git_object: 9f3cff040a0c6508592bf542e3b73877506abf06
   docs/components/speechoutputmodalitytype.mdx:
     id: bc216dcb8091
     last_write_checksum: sha1:201cce4f72878e6efd47edf139626c1e02eab816
@@ -11912,8 +11912,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:3c16fd3e8fd333e1ebddb9a194c303bea6183979
-    pristine_git_object: b45fa349cb5830faf062951e48ffa239051bb235
+    last_write_checksum: sha1:d57054d460fc9f85987dd24e0f3a4d55a58da926
+    pristine_git_object: 8220da23d66529fbeb98bbaa2d2f8b082484e434
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -11940,8 +11940,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:8b0a5753f5cdf224362aa738e73a60a18b890c19
-    pristine_git_object: 6521f450b2867a860e0837785970a1b1e3050eb6
+    last_write_checksum: sha1:5756e41a8aaebec6963428fa44d19c1a0e6275f8
+    pristine_git_object: 99201b0e4f6b244050da1c7bc1f069c6a30a1c77
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:80cc0f39649445431cc2247ed0e0765438467766
@@ -15388,8 +15388,8 @@ trackedFiles:
     pristine_git_object: e25941ae3887aa19695261e2d3e3e512363a3503
   src/openrouter/components/speechoutputmodality.py:
     id: 3c5e674ca4df
-    last_write_checksum: sha1:10d6d66d75ebb5d03d334d7d0c256c3f3c9343d7
-    pristine_git_object: 40509b5004357d4359679a94cfff7a4272a4b3a2
+    last_write_checksum: sha1:e9a3e0911c1b6fedbcd885f1d22e2f301b5d06cb
+    pristine_git_object: 214b48d9188dec40058533040e252865b4d76e96
   src/openrouter/components/speechrangeparameter.py:
     id: 304a657ec76c
     last_write_checksum: sha1:41173c24c432ae65c0db63825b601468e2edbe3a
@@ -22119,6 +22119,5 @@ examples:
 examplesVersion: 1.0.2
 releaseNotes: |
   ## Python SDK Changes:
-  * `open_router.batch.create_batches()`:  `response.results[].response.body.union(OpenResponsesResult).error.metadata.alignment.rejected.union(Array<AlignmentResponsesRejected>)[].union(tool_search_call)` **Added**
-  * `open_router.batch.get_batches()`:  `response.results[].response.body.union(OpenResponsesResult).error.metadata.alignment.rejected.union(Array<AlignmentResponsesRejected>)[].union(tool_search_call)` **Added**
-  * `open_router.batch.get_results()`:  `response.data[].response.body.union(OpenResponsesResult).error.metadata.alignment.rejected.union(Array<AlignmentResponsesRejected>)[].union(tool_search_call)` **Added**
+  * `open_router.tts.list_models()`:  `response.data[].endpoints[].output_modalities[].languages` **Added**
+  * `open_router.tts.get_model()`:  `response.endpoints[].output_modalities[].languages` **Added**
