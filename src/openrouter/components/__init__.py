@@ -1672,6 +1672,15 @@ if TYPE_CHECKING:
         CreateScimGroupMappingResponse,
         CreateScimGroupMappingResponseTypedDict,
     )
+    from .createscimorganizationrolemappingrequest import (
+        CreateScimOrganizationRoleMappingRequest,
+        CreateScimOrganizationRoleMappingRequestRole,
+        CreateScimOrganizationRoleMappingRequestTypedDict,
+    )
+    from .createscimorganizationrolemappingresponse import (
+        CreateScimOrganizationRoleMappingResponse,
+        CreateScimOrganizationRoleMappingResponseTypedDict,
+    )
     from .createscimsyncjobresponse import (
         CreateScimSyncJobResponse,
         CreateScimSyncJobResponseTypedDict,
@@ -1909,6 +1918,10 @@ if TYPE_CHECKING:
     from .deletescimgroupmappingresponse import (
         DeleteScimGroupMappingResponse,
         DeleteScimGroupMappingResponseTypedDict,
+    )
+    from .deletescimorganizationrolemappingresponse import (
+        DeleteScimOrganizationRoleMappingResponse,
+        DeleteScimOrganizationRoleMappingResponseTypedDict,
     )
     from .deleteworkspacebudgetresponse import (
         DeleteWorkspaceBudgetResponse,
@@ -2812,6 +2825,10 @@ if TYPE_CHECKING:
     from .listscimgroupsresponse import (
         ListScimGroupsResponse,
         ListScimGroupsResponseTypedDict,
+    )
+    from .listscimorganizationrolemappingsresponse import (
+        ListScimOrganizationRoleMappingsResponse,
+        ListScimOrganizationRoleMappingsResponseTypedDict,
     )
     from .listtoolsresponse import (
         ListToolsResponse,
@@ -4595,6 +4612,11 @@ if TYPE_CHECKING:
         ScimGroupMapping,
         ScimGroupMappingRole,
         ScimGroupMappingTypedDict,
+    )
+    from .scimorganizationrolemapping import (
+        ScimOrganizationRoleMapping,
+        ScimOrganizationRoleMappingRole,
+        ScimOrganizationRoleMappingTypedDict,
     )
     from .scimsyncjob import ScimSyncJob, ScimSyncJobStatus, ScimSyncJobTypedDict
     from .searchcontextsizeenum import SearchContextSizeEnum
@@ -6557,6 +6579,11 @@ __all__ = [
     "CreateScimGroupMappingRequestTypedDict",
     "CreateScimGroupMappingResponse",
     "CreateScimGroupMappingResponseTypedDict",
+    "CreateScimOrganizationRoleMappingRequest",
+    "CreateScimOrganizationRoleMappingRequestRole",
+    "CreateScimOrganizationRoleMappingRequestTypedDict",
+    "CreateScimOrganizationRoleMappingResponse",
+    "CreateScimOrganizationRoleMappingResponseTypedDict",
     "CreateScimSyncJobResponse",
     "CreateScimSyncJobResponseTypedDict",
     "CreateWorkspaceRequest",
@@ -6706,6 +6733,8 @@ __all__ = [
     "DeletePrivateEndpointResponseTypedDict",
     "DeleteScimGroupMappingResponse",
     "DeleteScimGroupMappingResponseTypedDict",
+    "DeleteScimOrganizationRoleMappingResponse",
+    "DeleteScimOrganizationRoleMappingResponseTypedDict",
     "DeleteWorkspaceBudgetResponse",
     "DeleteWorkspaceBudgetResponseTypedDict",
     "DeleteWorkspaceResponse",
@@ -7405,6 +7434,8 @@ __all__ = [
     "ListScimGroupMappingsResponseTypedDict",
     "ListScimGroupsResponse",
     "ListScimGroupsResponseTypedDict",
+    "ListScimOrganizationRoleMappingsResponse",
+    "ListScimOrganizationRoleMappingsResponseTypedDict",
     "ListToolsResponse",
     "ListToolsResponseLinks",
     "ListToolsResponseLinksTypedDict",
@@ -8687,6 +8718,9 @@ __all__ = [
     "ScimGroupMappingRole",
     "ScimGroupMappingTypedDict",
     "ScimGroupTypedDict",
+    "ScimOrganizationRoleMapping",
+    "ScimOrganizationRoleMappingRole",
+    "ScimOrganizationRoleMappingTypedDict",
     "ScimSyncJob",
     "ScimSyncJobStatus",
     "ScimSyncJobTypedDict",
@@ -10577,6 +10611,11 @@ _dynamic_imports: dict[str, str] = {
     "CreateScimGroupMappingRequestTypedDict": ".createscimgroupmappingrequest",
     "CreateScimGroupMappingResponse": ".createscimgroupmappingresponse",
     "CreateScimGroupMappingResponseTypedDict": ".createscimgroupmappingresponse",
+    "CreateScimOrganizationRoleMappingRequest": ".createscimorganizationrolemappingrequest",
+    "CreateScimOrganizationRoleMappingRequestRole": ".createscimorganizationrolemappingrequest",
+    "CreateScimOrganizationRoleMappingRequestTypedDict": ".createscimorganizationrolemappingrequest",
+    "CreateScimOrganizationRoleMappingResponse": ".createscimorganizationrolemappingresponse",
+    "CreateScimOrganizationRoleMappingResponseTypedDict": ".createscimorganizationrolemappingresponse",
     "CreateScimSyncJobResponse": ".createscimsyncjobresponse",
     "CreateScimSyncJobResponseTypedDict": ".createscimsyncjobresponse",
     "CreateWorkspaceRequest": ".createworkspacerequest",
@@ -10744,6 +10783,8 @@ _dynamic_imports: dict[str, str] = {
     "DeletePrivateEndpointResponseTypedDict": ".deleteprivateendpointresponse",
     "DeleteScimGroupMappingResponse": ".deletescimgroupmappingresponse",
     "DeleteScimGroupMappingResponseTypedDict": ".deletescimgroupmappingresponse",
+    "DeleteScimOrganizationRoleMappingResponse": ".deletescimorganizationrolemappingresponse",
+    "DeleteScimOrganizationRoleMappingResponseTypedDict": ".deletescimorganizationrolemappingresponse",
     "DeleteWorkspaceBudgetResponse": ".deleteworkspacebudgetresponse",
     "DeleteWorkspaceBudgetResponseTypedDict": ".deleteworkspacebudgetresponse",
     "DeleteWorkspaceResponse": ".deleteworkspaceresponse",
@@ -11417,6 +11458,8 @@ _dynamic_imports: dict[str, str] = {
     "ListScimGroupMappingsResponseTypedDict": ".listscimgroupmappingsresponse",
     "ListScimGroupsResponse": ".listscimgroupsresponse",
     "ListScimGroupsResponseTypedDict": ".listscimgroupsresponse",
+    "ListScimOrganizationRoleMappingsResponse": ".listscimorganizationrolemappingsresponse",
+    "ListScimOrganizationRoleMappingsResponseTypedDict": ".listscimorganizationrolemappingsresponse",
     "ListToolsResponse": ".listtoolsresponse",
     "ListToolsResponseLinks": ".listtoolsresponse",
     "ListToolsResponseLinksTypedDict": ".listtoolsresponse",
@@ -12793,6 +12836,9 @@ _dynamic_imports: dict[str, str] = {
     "ScimGroupMapping": ".scimgroupmapping",
     "ScimGroupMappingRole": ".scimgroupmapping",
     "ScimGroupMappingTypedDict": ".scimgroupmapping",
+    "ScimOrganizationRoleMapping": ".scimorganizationrolemapping",
+    "ScimOrganizationRoleMappingRole": ".scimorganizationrolemapping",
+    "ScimOrganizationRoleMappingTypedDict": ".scimorganizationrolemapping",
     "ScimSyncJob": ".scimsyncjob",
     "ScimSyncJobStatus": ".scimsyncjob",
     "ScimSyncJobTypedDict": ".scimsyncjob",
