@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: 9e92da774887908fa842069197550069
+  docChecksum: fc5a1f7403ef9532e605cc0f6251c308
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.224
-  configChecksum: a85b04bba7f7ac6e968b2cf7233da674
+  releaseVersion: 1.3.225
+  configChecksum: 7551bf9f7f03c35bc42d6a2c4ea3a800
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: 0b7bf2cf-999a-4f8e-a80c-f2cc15a17ae2
-  pristine_commit_hash: 840c28e705a7d19d4cdef33fe0c1cdf1164baaa7
-  pristine_tree_hash: 1ae8eef552d49da9de4a22b15fcf8ee0244fa2ff
+  generation_id: 4f596bff-694f-4d13-800a-b794f508bfd4
+  pristine_commit_hash: d1f885a37b58693a05a2b3d76bcfb5a8a65ec060
+  pristine_tree_hash: b1321830edb542133c698444e6c99e8459f500a8
 features:
   python:
     acceptHeaders: 3.0.0
@@ -2922,6 +2922,18 @@ trackedFiles:
     id: 1343f81fb7f9
     last_write_checksum: sha1:2d7d8d53a81739d44e64ee95fe74a45ed1f2a9ab
     pristine_git_object: 44c09a6f9c4ab97e8d851a565bb6654a81cb1528
+  docs/components/createscimorganizationrolemappingrequest.mdx:
+    id: a0980edf9647
+    last_write_checksum: sha1:8039c972d5a6aacf93a64f85c493f130617c03e3
+    pristine_git_object: b45fc6a01d1a8e284dfb4619ac182a287deb72c8
+  docs/components/createscimorganizationrolemappingrequestrole.mdx:
+    id: 8f843c2a9bb6
+    last_write_checksum: sha1:93a870bbe4d6e02ab7820edd703b4429503d8ec8
+    pristine_git_object: 6000239ec37fe545ad98cb48a7df889fbdb105c0
+  docs/components/createscimorganizationrolemappingresponse.mdx:
+    id: b40634dfd482
+    last_write_checksum: sha1:bec1af7a11f923343fd05844f7981b19c9c41ced
+    pristine_git_object: 3561f89077bf8af6f8847ab953db68e7ab309e30
   docs/components/createscimsyncjobresponse.mdx:
     id: 1845762e5b3a
     last_write_checksum: sha1:9b0d0a33536dd94795426293ba9944a9c86d90f3
@@ -3282,6 +3294,10 @@ trackedFiles:
     id: 3cd77320d674
     last_write_checksum: sha1:b6b82e0aa08aa4fc76b79ddd5ffe4e3741707c81
     pristine_git_object: 05324ebbc26e0a170d54d939fab938d582327614
+  docs/components/deletescimorganizationrolemappingresponse.mdx:
+    id: 59cf6895ca6e
+    last_write_checksum: sha1:b7be0cd69d0c9e70bd86771a9a877f5f9cdabe33
+    pristine_git_object: 2130a12205287adf1938b8ed4e3add549fd5e7c9
   docs/components/deleteworkspacebudgetresponse.mdx:
     id: 438cab4d21cf
     last_write_checksum: sha1:6691731218680ca9247965dfe64f8c77ab22c128
@@ -5022,6 +5038,10 @@ trackedFiles:
     id: b7b20d46cf95
     last_write_checksum: sha1:c746607d8b439f345a4d92401cc2f13ab77b5c79
     pristine_git_object: 0e495364e16999479738c66ed0a849fb8ef37e6e
+  docs/components/listscimorganizationrolemappingsresponse.mdx:
+    id: 5cc1137cb802
+    last_write_checksum: sha1:16c95b8c3c5b6bb2a7a29f721e922751dfa73710
+    pristine_git_object: a67adcd91658ca410abe2d355e0178dd9a549e1a
   docs/components/listtoolsresponse.mdx:
     id: 51bafdfebe6d
     last_write_checksum: sha1:9379079a8a3798a41f385960c80994dddd0a25bd
@@ -8230,6 +8250,14 @@ trackedFiles:
     id: 0306b7b3cf78
     last_write_checksum: sha1:93f2d7d1dc60a2b1635202d83ae9f00cc314e2e6
     pristine_git_object: 94331ee57f8ebf2b21903d5ebda22e0faf23044a
+  docs/components/scimorganizationrolemapping.mdx:
+    id: a75fc1832d1c
+    last_write_checksum: sha1:a0dec5843ccfd9cf9de34e764283b4bb5edc4c25
+    pristine_git_object: 8cb787f8f3e6c69384084c2294cffa0970d1d4e4
+  docs/components/scimorganizationrolemappingrole.mdx:
+    id: 39541d9b9b50
+    last_write_checksum: sha1:c386c2de39701f8c75d5fafd1d494d4eb6d9e522
+    pristine_git_object: abb4677331c975c3c5e03bef005635d6eb2a3f2d
   docs/components/scimsyncjob.mdx:
     id: 4016ff89381c
     last_write_checksum: sha1:f08503db0547d5139dfd1b0bc95a5a5ffa97baa8
@@ -10554,6 +10582,14 @@ trackedFiles:
     id: 0cf573a9a3b4
     last_write_checksum: sha1:25513fa0a3df5c8d2839ef67b24fcd4380e5ed14
     pristine_git_object: ea32432ba02845a1a1a7174c7f8d0fd64531750e
+  docs/operations/createscimorganizationrolemappingglobals.mdx:
+    id: 96832ff919b5
+    last_write_checksum: sha1:5c39c40049291a3ed75fa995d4928ec097eec4cd
+    pristine_git_object: 6ac1d01f4cfbe014fe4c171346553209ef1c2431
+  docs/operations/createscimorganizationrolemappingrequest.mdx:
+    id: c1ec37fbe809
+    last_write_checksum: sha1:2482bc548d50496f2407b8c765607c19d2475bb9
+    pristine_git_object: 95c87f3092c8ccdc8da2e08e95f3222921f09fe2
   docs/operations/createscimsyncjobglobals.mdx:
     id: 81b32708351d
     last_write_checksum: sha1:b6b1fb93dd08357d9cb0a0d96c2af51f01975a0b
@@ -10734,6 +10770,14 @@ trackedFiles:
     id: 429d1931c37a
     last_write_checksum: sha1:e042b66678a8497bcccb187a80db8d289aa39d80
     pristine_git_object: ee532715449a0b834956844e4857b9381402a07f
+  docs/operations/deletescimorganizationrolemappingglobals.mdx:
+    id: 1175e98b2a55
+    last_write_checksum: sha1:3b6be24fe5ff8870d1b1594226a10dc73587b0dd
+    pristine_git_object: a7bae6271c9cf50868a731fc16f883740672793c
+  docs/operations/deletescimorganizationrolemappingrequest.mdx:
+    id: 8960d6fe1bcf
+    last_write_checksum: sha1:abd9867ea24a080af8daf49e37b9888fca1814f6
+    pristine_git_object: 1642ce63d67fbcc0d8ac0bc1a106bb246fd820e4
   docs/operations/deletevaultsecretglobals.mdx:
     id: 445d5e528646
     last_write_checksum: sha1:41edb6f0eb6391a4ba48c584132b2bbc5537732d
@@ -11734,6 +11778,14 @@ trackedFiles:
     id: b763a3eaa70b
     last_write_checksum: sha1:246b6d9bb45198398a6fc3840164c2e70bfaf2e6
     pristine_git_object: 7d77c461db62d65a8ede454c9b3322b01a52c4be
+  docs/operations/listscimorganizationrolemappingsglobals.mdx:
+    id: 647b95ed2afe
+    last_write_checksum: sha1:1d610a51033698e13a2d23b6071be94e3add5620
+    pristine_git_object: d77066a806bcdf61cc15b872b476d3b0fc2d1844
+  docs/operations/listscimorganizationrolemappingsrequest.mdx:
+    id: 3bf3c1c8e52f
+    last_write_checksum: sha1:bec7c2cc58dff31bc02fca957061a48a32ec54ef
+    pristine_git_object: 8a217b31248d19e0a02149f7d139ea28f8cab659
   docs/operations/listspeechmodelsglobals.mdx:
     id: c02b33cf5aa4
     last_write_checksum: sha1:43394566d6cd00506e365b341210d677b7e76292
@@ -12300,8 +12352,8 @@ trackedFiles:
     pristine_git_object: 2713692f889d5d3fb5450060a18cdb28334ff745
   docs/sdks/scim/README.mdx:
     id: fd6d8a91a053
-    last_write_checksum: sha1:d912e224557d116afeeeb1245dc79d5623975e30
-    pristine_git_object: 50d5c20cd6676067aa42953625109ec69c777f42
+    last_write_checksum: sha1:41764afeeddbf2aee02623dd7a449d0bb98c25ce
+    pristine_git_object: 429d980619e325e2a2f86b9cafc2fc74343f7d9d
   docs/sdks/stt/README.mdx:
     id: 190b0dc9a5d1
     last_write_checksum: sha1:855bbe02b8316c063023eaa71ff87bdae037f684
@@ -12336,8 +12388,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:58f9061ac9d1b35f8c867743d1ea245109ede516
-    pristine_git_object: ae837959edc1cef8295d1a1ab74ff96697c6c699
+    last_write_checksum: sha1:4a4f316516168b9dbbfc6f2f08dd6316da0a9f04
+    pristine_git_object: a3f11da90f8c1133f0c81fd73229f45392072876
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -12364,8 +12416,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:a79f5a9f64b4986a7f4bbef31cd92137207ffe8f
-    pristine_git_object: 221c1bdb2b3a4226afa5e8995be316bd3dd39887
+    last_write_checksum: sha1:55d67b3465b122737a2126b61d5c78eaaedb347c
+    pristine_git_object: 38d93a7b16629138f0ca59189a9401b757039774
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:80cc0f39649445431cc2247ed0e0765438467766
@@ -12412,8 +12464,8 @@ trackedFiles:
     pristine_git_object: ad3d247954547814054c01989a2dff3d12b3e4e1
   src/openrouter/components/__init__.py:
     id: 81754e97b3f4
-    last_write_checksum: sha1:e64a338525b068f90a7dbb5055715a3a38090b8d
-    pristine_git_object: 619d9b1bc51148bac7c2272fab958f9f79295042
+    last_write_checksum: sha1:c5f3c4d53e39e61178888e16b406c60050eee712
+    pristine_git_object: 99a867e982f676e5f36c86b982cbc35957119f1a
   src/openrouter/components/aabenchmarkentry.py:
     id: e2e0f0b48c82
     last_write_checksum: sha1:08125e1d60df82793e11e8aed6e3c9fdb7512ebb
@@ -13674,6 +13726,14 @@ trackedFiles:
     id: f8798c422360
     last_write_checksum: sha1:fe554fba7ee3924661b789491b1cc31e4517119d
     pristine_git_object: 7fde9784d1da97bbd4a70b5a64d72ea8ffa7fe64
+  src/openrouter/components/createscimorganizationrolemappingrequest.py:
+    id: 7e4279f2aa05
+    last_write_checksum: sha1:a9b984b8529afdba57fc1f121ff4083c8e84ef2f
+    pristine_git_object: 19a2e5f073654070b7577bfe68223bdb9ece42dc
+  src/openrouter/components/createscimorganizationrolemappingresponse.py:
+    id: c5e131cbe2f0
+    last_write_checksum: sha1:d3b27c56c9abb8e37493bbba113f427aefabf446
+    pristine_git_object: ab86659ccfa09c06233c2a18639f1daa931d67bf
   src/openrouter/components/createscimsyncjobresponse.py:
     id: 5dada6452185
     last_write_checksum: sha1:f3533b148f303fb26ac595a97269f66405faf416
@@ -13834,6 +13894,10 @@ trackedFiles:
     id: aef026b5e627
     last_write_checksum: sha1:ccf8a4261d6c889d320fcce82bd8f73ae13cb07f
     pristine_git_object: 08a2289ff162c8758168d8da8414dd2f0ec3cc6e
+  src/openrouter/components/deletescimorganizationrolemappingresponse.py:
+    id: f2aed926989f
+    last_write_checksum: sha1:6c2e5fd638a763dccec050ccfdfcc234e85e5531
+    pristine_git_object: 2d79f7929a493e465b1996f1f41ea9d91ff4c285
   src/openrouter/components/deleteworkspacebudgetresponse.py:
     id: f9b733ad07c1
     last_write_checksum: sha1:9bbbb1e27113d3ccebf7adf47b6554acf6139cb2
@@ -14514,6 +14578,10 @@ trackedFiles:
     id: 7c20d71efb80
     last_write_checksum: sha1:1a8318984c6789d39fcfb26950003decd43e8671
     pristine_git_object: 8eedc46ae432ebaf1dcf40a15a918456c801f836
+  src/openrouter/components/listscimorganizationrolemappingsresponse.py:
+    id: 6050509c75e4
+    last_write_checksum: sha1:681d6df6358471583ab2e6131a6f1a950a0036f9
+    pristine_git_object: b2868c8ffdf8614005ca441d8a707eacd3e1d6fd
   src/openrouter/components/listtoolsresponse.py:
     id: 55d1f4305b3a
     last_write_checksum: sha1:688d9f42382bb250f0e49449bd1437deca731ada
@@ -15674,6 +15742,10 @@ trackedFiles:
     id: c4d7a895a0bc
     last_write_checksum: sha1:426befccd88107766691cff08a93741c6f388471
     pristine_git_object: b2e0acc56568f3c0ff542ec141c761ad62ddad80
+  src/openrouter/components/scimorganizationrolemapping.py:
+    id: 81f2e9224676
+    last_write_checksum: sha1:5d34c36872358cff24c87fddc6c4d7e2bdb429a2
+    pristine_git_object: dc6e39a281c065366923c9ec30c701f5539ac4b1
   src/openrouter/components/scimsyncjob.py:
     id: a3d7fd291eb2
     last_write_checksum: sha1:f845f10ad866dce1f3189da457a255d7ede41eab
@@ -16608,8 +16680,8 @@ trackedFiles:
     pristine_git_object: 039fd484b407d7ca13177a892db5939b312ee50d
   src/openrouter/operations/__init__.py:
     id: 9afcea1e7161
-    last_write_checksum: sha1:05800705114143944a7d184dfd0839b55b61fc20
-    pristine_git_object: 6d6f4d5c3f081ea99f828325d056c35f4cbc2ba7
+    last_write_checksum: sha1:4bd14f64e187e92c36bbfbfb10c4d5ca8041199b
+    pristine_git_object: b5a6b1701ce79c3ee1aebb2511b779038eb048d1
   src/openrouter/operations/activateprivateendpoint.py:
     id: 3b39eec5d66f
     last_write_checksum: sha1:9406e6b3d38c82895fd795f637702ef579cc6d36
@@ -16758,6 +16830,10 @@ trackedFiles:
     id: 48a7da108d46
     last_write_checksum: sha1:7d510d57cce56c508847565be44dfe0f2d2812e3
     pristine_git_object: 5e9dc6fb071c8087c7edbd766dded2fc19e00c9f
+  src/openrouter/operations/createscimorganizationrolemapping.py:
+    id: fb50bfbc0cf2
+    last_write_checksum: sha1:a1716c916095539f5c1ce8f10d75645fdbc7310f
+    pristine_git_object: f03904035c860e3343bb34e507d9a0612ad04af8
   src/openrouter/operations/createscimsyncjob.py:
     id: 6e34c289d71d
     last_write_checksum: sha1:3395583f3df63ed55df668d1172a9fbe507a47f0
@@ -16838,6 +16914,10 @@ trackedFiles:
     id: 5006e36e243e
     last_write_checksum: sha1:5d80b78c9223f946aeb6e17aae26af33948b6b65
     pristine_git_object: bada4a4344b1af53386a83a9ddedd28513d04127
+  src/openrouter/operations/deletescimorganizationrolemapping.py:
+    id: e621cae89d21
+    last_write_checksum: sha1:887a1f34d14f39a82c520d20c037536a481145af
+    pristine_git_object: a115d277d8e01a33dfb9ba7a2fab1c7ad2ab508f
   src/openrouter/operations/deletevaultsecret.py:
     id: 1a7a4e95df3d
     last_write_checksum: sha1:5e63aac783c783de8171d4d4b35d11a77867f151
@@ -17174,6 +17254,10 @@ trackedFiles:
     id: 9f32309bb157
     last_write_checksum: sha1:2319b023e5e8bd308df04a66e535edc2ffaa289d
     pristine_git_object: ac0de5426e797ff26d835fd88c0a4d7cb86844d3
+  src/openrouter/operations/listscimorganizationrolemappings.py:
+    id: 6cdaed4d22b4
+    last_write_checksum: sha1:496b0d10bdd36dffe74b65c99386d05bad423e9b
+    pristine_git_object: 686972a89aed1cdb71542d189d10fc946464acbd
   src/openrouter/operations/listspeechmodels.py:
     id: bf5b66c7f12a
     last_write_checksum: sha1:8c47519eff2a15a328928ab86f2f831b32754dbd
@@ -17340,8 +17424,8 @@ trackedFiles:
     pristine_git_object: 9657171612cd81ca38c0dcdec14b49eb9adbb5f9
   src/openrouter/scim.py:
     id: 351afd6b616e
-    last_write_checksum: sha1:d7ee3432ea7a5a5e6aee18671a4335b7fbe96f9c
-    pristine_git_object: da36fb6c787c5d7abde82cef765620a3a88b874c
+    last_write_checksum: sha1:789e68d0ec063fea0b8eb0afd6582918b8b909e7
+    pristine_git_object: c06eab04cb453a67f98177d6f1f28aa1578e9c02
   src/openrouter/sdk.py:
     id: ee9846c4c9c5
     last_write_checksum: sha1:e2ac234f50cf2fa57417f0be1c9222dc8cfcf947
@@ -22641,9 +22725,61 @@ examples:
           application/json: {"error": {"code": 400, "message": "Invalid request parameters"}}
         "500":
           application/json: {"error": {"code": 500, "message": "Internal Server Error"}}
+  listScimOrganizationRoleMappings:
+    speakeasy-default-list-scim-organization-role-mappings:
+      responses:
+        "200":
+          application/json: {"data": [{"created_at": "2025-08-24T10:30:00.000Z", "id": "scimgrm_2abc123", "precedence": 1, "role": "member", "scim_group_display_name": "Engineering", "scim_group_id": "550e8400-e29b-41d4-a716-446655440000", "updated_at": "2025-08-24T10:30:00.000Z"}], "role_mapping_enabled": true, "total_count": 604343}
+        "401":
+          application/json: {"error": {"code": 401, "message": "Missing Authentication header"}}
+        "403":
+          application/json: {"error": {"code": 403, "message": "Only management keys can perform this operation"}}
+        "404":
+          application/json: {"error": {"code": 404, "message": "Resource not found"}}
+        "500":
+          application/json: {"error": {"code": 500, "message": "Internal Server Error"}}
+  createScimOrganizationRoleMapping:
+    speakeasy-default-create-scim-organization-role-mapping:
+      requestBody:
+        application/json: {"role": "member", "scim_group_id": "d8ef171b-bf4a-489e-9ae2-36debb7b72b2"}
+      responses:
+        "201":
+          application/json: {"data": {"created_at": "2025-08-24T10:30:00.000Z", "id": "scimgrm_2abc123", "precedence": 1, "role": "member", "scim_group_display_name": "Engineering", "scim_group_id": "550e8400-e29b-41d4-a716-446655440000", "updated_at": "2025-08-24T10:30:00.000Z"}}
+        "400":
+          application/json: {"error": {"code": 400, "message": "Invalid request parameters"}}
+        "401":
+          application/json: {"error": {"code": 401, "message": "Missing Authentication header"}}
+        "403":
+          application/json: {"error": {"code": 403, "message": "Only management keys can perform this operation"}}
+        "404":
+          application/json: {"error": {"code": 404, "message": "Resource not found"}}
+        "409":
+          application/json: {"error": {"code": 409, "message": "Resource conflict. Please try again later."}}
+        "500":
+          application/json: {"error": {"code": 500, "message": "Internal Server Error"}}
+  deleteScimOrganizationRoleMapping:
+    speakeasy-default-delete-scim-organization-role-mapping:
+      parameters:
+        path:
+          id: "<id>"
+      responses:
+        "200":
+          application/json: {"deleted": true}
+        "400":
+          application/json: {"error": {"code": 400, "message": "Invalid request parameters"}}
+        "401":
+          application/json: {"error": {"code": 401, "message": "Missing Authentication header"}}
+        "403":
+          application/json: {"error": {"code": 403, "message": "Only management keys can perform this operation"}}
+        "404":
+          application/json: {"error": {"code": 404, "message": "Resource not found"}}
+        "409":
+          application/json: {"error": {"code": 409, "message": "Resource conflict. Please try again later."}}
+        "500":
+          application/json: {"error": {"code": 500, "message": "Internal Server Error"}}
 examplesVersion: 1.0.2
 releaseNotes: |
   ## Python SDK Changes:
-  * `open_router.batch.create_batches()`:  `response.results[].response.body.union(BatchImageGenerationResponse).id` **Added**
-  * `open_router.batch.get_batches()`:  `response.results[].response.body.union(BatchImageGenerationResponse).id` **Added**
-  * `open_router.batch.get_results()`:  `response.data[].response.body.union(BatchImageGenerationResponse).id` **Added**
+  * `open_router.scim.list_organization_role_mappings()`: **Added**
+  * `open_router.scim.create_organization_role_mapping()`: **Added**
+  * `open_router.scim.delete_organization_role_mapping()`: **Added**

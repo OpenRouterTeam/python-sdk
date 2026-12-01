@@ -305,6 +305,12 @@ if TYPE_CHECKING:
         CreateScimGroupMappingRequest,
         CreateScimGroupMappingRequestTypedDict,
     )
+    from .createscimorganizationrolemapping import (
+        CreateScimOrganizationRoleMappingGlobals,
+        CreateScimOrganizationRoleMappingGlobalsTypedDict,
+        CreateScimOrganizationRoleMappingRequest,
+        CreateScimOrganizationRoleMappingRequestTypedDict,
+    )
     from .createscimsyncjob import (
         CreateScimSyncJobGlobals,
         CreateScimSyncJobGlobalsTypedDict,
@@ -436,6 +442,12 @@ if TYPE_CHECKING:
         KeepMembers,
         KeepMembersEnum,
         KeepMembersTypedDict,
+    )
+    from .deletescimorganizationrolemapping import (
+        DeleteScimOrganizationRoleMappingGlobals,
+        DeleteScimOrganizationRoleMappingGlobalsTypedDict,
+        DeleteScimOrganizationRoleMappingRequest,
+        DeleteScimOrganizationRoleMappingRequestTypedDict,
     )
     from .deletevaultsecret import (
         DeleteVaultSecretGlobals,
@@ -1089,6 +1101,12 @@ if TYPE_CHECKING:
         ListScimGroupsResponse,
         ListScimGroupsResponseTypedDict,
     )
+    from .listscimorganizationrolemappings import (
+        ListScimOrganizationRoleMappingsGlobals,
+        ListScimOrganizationRoleMappingsGlobalsTypedDict,
+        ListScimOrganizationRoleMappingsRequest,
+        ListScimOrganizationRoleMappingsRequestTypedDict,
+    )
     from .listspeechmodels import (
         ListSpeechModelsGlobals,
         ListSpeechModelsGlobalsTypedDict,
@@ -1540,6 +1558,10 @@ __all__ = [
     "CreateScimGroupMappingGlobalsTypedDict",
     "CreateScimGroupMappingRequest",
     "CreateScimGroupMappingRequestTypedDict",
+    "CreateScimOrganizationRoleMappingGlobals",
+    "CreateScimOrganizationRoleMappingGlobalsTypedDict",
+    "CreateScimOrganizationRoleMappingRequest",
+    "CreateScimOrganizationRoleMappingRequestTypedDict",
     "CreateScimSyncJobGlobals",
     "CreateScimSyncJobGlobalsTypedDict",
     "CreateScimSyncJobRequest",
@@ -1629,6 +1651,10 @@ __all__ = [
     "DeleteScimGroupMappingGlobalsTypedDict",
     "DeleteScimGroupMappingRequest",
     "DeleteScimGroupMappingRequestTypedDict",
+    "DeleteScimOrganizationRoleMappingGlobals",
+    "DeleteScimOrganizationRoleMappingGlobalsTypedDict",
+    "DeleteScimOrganizationRoleMappingRequest",
+    "DeleteScimOrganizationRoleMappingRequestTypedDict",
     "DeleteVaultSecretGlobals",
     "DeleteVaultSecretGlobalsTypedDict",
     "DeleteVaultSecretRequest",
@@ -2111,6 +2137,10 @@ __all__ = [
     "ListScimGroupsRequestTypedDict",
     "ListScimGroupsResponse",
     "ListScimGroupsResponseTypedDict",
+    "ListScimOrganizationRoleMappingsGlobals",
+    "ListScimOrganizationRoleMappingsGlobalsTypedDict",
+    "ListScimOrganizationRoleMappingsRequest",
+    "ListScimOrganizationRoleMappingsRequestTypedDict",
     "ListSpeechModelsGlobals",
     "ListSpeechModelsGlobalsTypedDict",
     "ListSpeechModelsRequest",
@@ -2538,6 +2568,10 @@ _dynamic_imports: dict[str, str] = {
     "CreateScimGroupMappingGlobalsTypedDict": ".createscimgroupmapping",
     "CreateScimGroupMappingRequest": ".createscimgroupmapping",
     "CreateScimGroupMappingRequestTypedDict": ".createscimgroupmapping",
+    "CreateScimOrganizationRoleMappingGlobals": ".createscimorganizationrolemapping",
+    "CreateScimOrganizationRoleMappingGlobalsTypedDict": ".createscimorganizationrolemapping",
+    "CreateScimOrganizationRoleMappingRequest": ".createscimorganizationrolemapping",
+    "CreateScimOrganizationRoleMappingRequestTypedDict": ".createscimorganizationrolemapping",
     "CreateScimSyncJobGlobals": ".createscimsyncjob",
     "CreateScimSyncJobGlobalsTypedDict": ".createscimsyncjob",
     "CreateScimSyncJobRequest": ".createscimsyncjob",
@@ -2630,6 +2664,10 @@ _dynamic_imports: dict[str, str] = {
     "KeepMembers": ".deletescimgroupmapping",
     "KeepMembersEnum": ".deletescimgroupmapping",
     "KeepMembersTypedDict": ".deletescimgroupmapping",
+    "DeleteScimOrganizationRoleMappingGlobals": ".deletescimorganizationrolemapping",
+    "DeleteScimOrganizationRoleMappingGlobalsTypedDict": ".deletescimorganizationrolemapping",
+    "DeleteScimOrganizationRoleMappingRequest": ".deletescimorganizationrolemapping",
+    "DeleteScimOrganizationRoleMappingRequestTypedDict": ".deletescimorganizationrolemapping",
     "DeleteVaultSecretGlobals": ".deletevaultsecret",
     "DeleteVaultSecretGlobalsTypedDict": ".deletevaultsecret",
     "DeleteVaultSecretRequest": ".deletevaultsecret",
@@ -3114,6 +3152,10 @@ _dynamic_imports: dict[str, str] = {
     "ListScimGroupsRequestTypedDict": ".listscimgroups",
     "ListScimGroupsResponse": ".listscimgroups",
     "ListScimGroupsResponseTypedDict": ".listscimgroups",
+    "ListScimOrganizationRoleMappingsGlobals": ".listscimorganizationrolemappings",
+    "ListScimOrganizationRoleMappingsGlobalsTypedDict": ".listscimorganizationrolemappings",
+    "ListScimOrganizationRoleMappingsRequest": ".listscimorganizationrolemappings",
+    "ListScimOrganizationRoleMappingsRequestTypedDict": ".listscimorganizationrolemappings",
     "ListSpeechModelsGlobals": ".listspeechmodels",
     "ListSpeechModelsGlobalsTypedDict": ".listspeechmodels",
     "ListSpeechModelsRequest": ".listspeechmodels",
