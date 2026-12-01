@@ -2,7 +2,7 @@
 
 from pydantic import ConfigDict, model_serializer
 from pydantic import BaseModel as PydanticBaseModel
-from pydantic_core import core_schema
+from pydantic_core import PydanticSerializationUnexpectedValue, core_schema
 from typing import TYPE_CHECKING, Any, Literal, Optional, TypeVar, Union
 from typing_extensions import TypeAliasType, TypeAlias
 
@@ -16,6 +16,10 @@ class BaseModel(PydanticBaseModel):
 class Unset(BaseModel):
     @model_serializer(mode="plain")
     def serialize_model(self):
+        if not isinstance(self, Unset):
+            raise PydanticSerializationUnexpectedValue(
+                f"Expected Unset, got {type(self).__name__}"
+            )
         return UNSET_SENTINEL
 
     def __bool__(self) -> Literal[False]:
