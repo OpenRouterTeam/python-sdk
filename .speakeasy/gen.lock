@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: 341e83b810f2326f376c9d8be4b692f8
+  docChecksum: 051c57dde52610a9756f0c3fe7ec663f
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.217
-  configChecksum: 791fd0a9a929c71eec67f11ff0a3c823
+  releaseVersion: 1.3.218
+  configChecksum: e4fba92a99a76b2b94152a1450447044
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: 363d3d79-759a-499b-8bf4-a9b83bed2662
-  pristine_commit_hash: 0a29d63bf29fc79ccef6a0ed9f868c03c5a68c0b
-  pristine_tree_hash: 26b6179f3945d68ea20a24cb543a62af431c2ba6
+  generation_id: 43c8de89-fba2-41b5-8e37-1dc0f3135480
+  pristine_commit_hash: 6b14dcb950b624aac3f317e29ce8597b59205db7
+  pristine_tree_hash: a616bc0410733b48ee3664da02058bbb8ef8ef67
 features:
   python:
     acceptHeaders: 3.0.0
@@ -11920,8 +11920,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:db38399e66c0e1f0a937f59a4f9a3f566f304dfe
-    pristine_git_object: ca7e818a808ceed18e3c3c46a9cf82eeabe6a440
+    last_write_checksum: sha1:01c3a72b2a3ec3e2a78a07b90f8e0b638bf717e6
+    pristine_git_object: e1f02c07a7d1004a7705b576c9790e431efe1968
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -11948,8 +11948,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:2264790faa5e023c47e1b56a3929e21286bac2c3
-    pristine_git_object: 565d4744de28c42036cd981bd325cabe9cf5f1c6
+    last_write_checksum: sha1:274af5502fcfc4d933cc925c5f329047346be23b
+    pristine_git_object: 320dd603d9467a3c1316da26a1ab0a285ef21873
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:80cc0f39649445431cc2247ed0e0765438467766
