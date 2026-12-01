@@ -6,9 +6,12 @@ from .imagemodelarchitecture import (
     ImageModelArchitecture,
     ImageModelArchitectureTypedDict,
 )
-from openrouter.types import BaseModel
-from typing import Dict
-from typing_extensions import TypedDict
+from .modelinputmodalityv2 import ModelInputModalityV2, ModelInputModalityV2TypedDict
+from .modeloutputmodalityv2 import ModelOutputModalityV2, ModelOutputModalityV2TypedDict
+from openrouter.types import BaseModel, UNSET_SENTINEL
+from pydantic import model_serializer
+from typing import Dict, List, Optional
+from typing_extensions import NotRequired, TypedDict
 
 
 class ImageModelListItemTypedDict(TypedDict):
@@ -28,6 +31,10 @@ class ImageModelListItemTypedDict(TypedDict):
     r"""Union of supported parameters across every endpoint of this model. Coarse discovery aid; the definitive per-endpoint set is behind the endpoints URL."""
     supports_streaming: bool
     r"""Whether any endpoint of this model supports native SSE streaming on the dedicated Image API (i.e. `stream: true` in the request). OR across endpoints."""
+    input_modalities: NotRequired[List[ModelInputModalityV2TypedDict]]
+    r"""Typed inputs the model accepts, following the Models API V2 document."""
+    output_modalities: NotRequired[List[ModelOutputModalityV2TypedDict]]
+    r"""Typed outputs with the request fields each accepts, following the Models API V2 document."""
 
 
 class ImageModelListItem(BaseModel):
@@ -54,3 +61,25 @@ class ImageModelListItem(BaseModel):
 
     supports_streaming: bool
     r"""Whether any endpoint of this model supports native SSE streaming on the dedicated Image API (i.e. `stream: true` in the request). OR across endpoints."""
+
+    input_modalities: Optional[List[ModelInputModalityV2]] = None
+    r"""Typed inputs the model accepts, following the Models API V2 document."""
+
+    output_modalities: Optional[List[ModelOutputModalityV2]] = None
+    r"""Typed outputs with the request fields each accepts, following the Models API V2 document."""
+
+    @model_serializer(mode="wrap")
+    def serialize_model(self, handler):
+        optional_fields = set(["input_modalities", "output_modalities"])
+        serialized = handler(self)
+        m = {}
+
+        for n, f in type(self).model_fields.items():
+            k = f.alias or n
+            val = serialized.get(k, serialized.get(n))
+
+            if val != UNSET_SENTINEL:
+                if val is not None or k not in optional_fields:
+                    m[k] = val
+
+        return m

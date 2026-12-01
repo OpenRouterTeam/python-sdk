@@ -1,14 +1,14 @@
 ---
-title: "Unit"
+title: "MaxContextLengthUnit"
 ---
 
 ## Example Usage
 
 ```python
-from openrouter.components import Unit
+from openrouter.components import MaxContextLengthUnit
 
 # Open enum: unrecognized values are captured as UnrecognizedStr
-value: Unit = "request"
+value: MaxContextLengthUnit = "second"
 ```
 
 
@@ -16,7 +16,8 @@ value: Unit = "request"
 
 This is an open enum. Unrecognized values will not fail type checks.
 
-- `"request"`
-- `"image"`
-- `"megapixel"`
+- `"second"`
+- `"pixel"`
+- `"byte"`
 - `"token"`
+- `"character"`
