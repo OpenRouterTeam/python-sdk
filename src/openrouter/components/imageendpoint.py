@@ -3,10 +3,12 @@
 from __future__ import annotations
 from .capabilitydescriptor import CapabilityDescriptor, CapabilityDescriptorTypedDict
 from .imagepricingentry import ImagePricingEntry, ImagePricingEntryTypedDict
+from .modelinputmodalityv2 import ModelInputModalityV2, ModelInputModalityV2TypedDict
+from .modeloutputmodalityv2 import ModelOutputModalityV2, ModelOutputModalityV2TypedDict
 from openrouter.types import BaseModel, Nullable, UNSET_SENTINEL
 from pydantic import model_serializer
-from typing import Dict, List
-from typing_extensions import TypedDict
+from typing import Dict, List, Optional
+from typing_extensions import NotRequired, TypedDict
 
 
 class ImageEndpointTypedDict(TypedDict):
@@ -25,6 +27,10 @@ class ImageEndpointTypedDict(TypedDict):
     supported_parameters: Dict[str, CapabilityDescriptorTypedDict]
     supports_streaming: bool
     r"""Whether this endpoint supports native SSE streaming (`stream: true` in the request)."""
+    input_modalities: NotRequired[List[ModelInputModalityV2TypedDict]]
+    r"""Typed inputs the model accepts, following the Models API V2 document."""
+    output_modalities: NotRequired[List[ModelOutputModalityV2TypedDict]]
+    r"""Typed outputs with the request fields each accepts, following the Models API V2 document."""
 
 
 class ImageEndpoint(BaseModel):
@@ -50,16 +56,33 @@ class ImageEndpoint(BaseModel):
     supports_streaming: bool
     r"""Whether this endpoint supports native SSE streaming (`stream: true` in the request)."""
 
+    input_modalities: Optional[List[ModelInputModalityV2]] = None
+    r"""Typed inputs the model accepts, following the Models API V2 document."""
+
+    output_modalities: Optional[List[ModelOutputModalityV2]] = None
+    r"""Typed outputs with the request fields each accepts, following the Models API V2 document."""
+
     @model_serializer(mode="wrap")
     def serialize_model(self, handler):
+        optional_fields = set(["input_modalities", "output_modalities"])
+        nullable_fields = set(["provider_tag"])
         serialized = handler(self)
         m = {}
 
         for n, f in type(self).model_fields.items():
             k = f.alias or n
             val = serialized.get(k, serialized.get(n))
+            is_nullable_and_explicitly_set = (
+                k in nullable_fields
+                and (self.__pydantic_fields_set__.intersection({n}))  # pylint: disable=no-member
+            )
 
             if val != UNSET_SENTINEL:
-                m[k] = val
+                if (
+                    val is not None
+                    or k not in optional_fields
+                    or is_nullable_and_explicitly_set
+                ):
+                    m[k] = val
 
         return m

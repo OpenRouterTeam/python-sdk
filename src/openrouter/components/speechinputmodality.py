@@ -21,13 +21,13 @@ AudioEnum = Union[
 r"""`required`: an image reference is accepted only together with an audio reference. `excluded`: only without one. Absent: either."""
 
 
-class SupportedInputs2TypedDict(TypedDict):
+class SpeechInputModalitySupportedInputs2TypedDict(TypedDict):
     references: SpeechReferenceCountTypedDict
     audio: NotRequired[AudioEnum]
     r"""`required`: an image reference is accepted only together with an audio reference. `excluded`: only without one. Absent: either."""
 
 
-class SupportedInputs2(BaseModel):
+class SpeechInputModalitySupportedInputs2(BaseModel):
     references: SpeechReferenceCount
 
     audio: Optional[AudioEnum] = None
@@ -54,42 +54,42 @@ SpeechInputModalityTypeImage = Literal["image",]
 
 
 class SpeechInputModalityImageTypedDict(TypedDict):
-    supported_inputs: SupportedInputs2TypedDict
+    supported_inputs: SpeechInputModalitySupportedInputs2TypedDict
     type: SpeechInputModalityTypeImage
 
 
 class SpeechInputModalityImage(BaseModel):
-    supported_inputs: SupportedInputs2
+    supported_inputs: SpeechInputModalitySupportedInputs2
 
     type: SpeechInputModalityTypeImage
 
 
-class SupportedInputs1TypedDict(TypedDict):
+class SpeechInputModalitySupportedInputs1TypedDict(TypedDict):
     r"""`references` is how many audio clips a request may send. With more than one, some providers require the text to address every clip with an `@AudioN` placeholder."""
 
     references: SpeechReferenceCountTypedDict
 
 
-class SupportedInputs1(BaseModel):
+class SpeechInputModalitySupportedInputs1(BaseModel):
     r"""`references` is how many audio clips a request may send. With more than one, some providers require the text to address every clip with an `@AudioN` placeholder."""
 
     references: SpeechReferenceCount
 
 
-TypeAudio = Literal["audio",]
+SpeechInputModalityTypeAudio = Literal["audio",]
 
 
 class SpeechInputModalityAudioTypedDict(TypedDict):
-    supported_inputs: SupportedInputs1TypedDict
+    supported_inputs: SpeechInputModalitySupportedInputs1TypedDict
     r"""`references` is how many audio clips a request may send. With more than one, some providers require the text to address every clip with an `@AudioN` placeholder."""
-    type: TypeAudio
+    type: SpeechInputModalityTypeAudio
 
 
 class SpeechInputModalityAudio(BaseModel):
-    supported_inputs: SupportedInputs1
+    supported_inputs: SpeechInputModalitySupportedInputs1
     r"""`references` is how many audio clips a request may send. With more than one, some providers require the text to address every clip with an `@AudioN` placeholder."""
 
-    type: TypeAudio
+    type: SpeechInputModalityTypeAudio
 
 
 Turns = Union[

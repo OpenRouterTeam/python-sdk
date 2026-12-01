@@ -1,0 +1,25 @@
+---
+title: "ParameterDescriptorType"
+---
+
+## Example Usage
+
+```python
+from openrouter.components import ParameterDescriptorType
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
+value: ParameterDescriptorType = "range"
+```
+
+
+## Values
+
+This is an open enum. Unrecognized values will not fail type checks.
+
+- `"range"`
+- `"integer"`
+- `"boolean"`
+- `"enum"`
+- `"array"`
+- `"object"`
+- `"unknown"`

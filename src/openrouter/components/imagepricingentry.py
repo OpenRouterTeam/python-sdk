@@ -19,7 +19,7 @@ Billable = Union[
 ]
 
 
-Unit = Union[
+ImagePricingEntryUnit = Union[
     Literal[
         "request",
         "image",
@@ -35,7 +35,7 @@ class ImagePricingEntryTypedDict(TypedDict):
 
     billable: Billable
     cost_usd: float
-    unit: Unit
+    unit: ImagePricingEntryUnit
     variant: NotRequired[str]
 
 
@@ -46,7 +46,7 @@ class ImagePricingEntry(BaseModel):
 
     cost_usd: float
 
-    unit: Unit
+    unit: ImagePricingEntryUnit
 
     variant: Optional[str] = None
 

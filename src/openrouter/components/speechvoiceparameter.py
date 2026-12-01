@@ -7,7 +7,7 @@ from typing import List, Literal, Optional, Union
 from typing_extensions import NotRequired, TypedDict
 
 
-References = Literal["excluded",]
+ReferencesEnum = Literal["excluded",]
 r"""`excluded`: `voice` is rejected when the request also sends a nonempty `input_references`. Absent: they can be combined."""
 
 
@@ -24,7 +24,7 @@ class SpeechVoiceParameterTypedDict(TypedDict):
     r"""`enum` lists the documented voices in `values`; some providers also accept voice IDs not listed there (custom or cloned voices). `unknown` means the field is accepted but no voices are listed."""
 
     type: SpeechVoiceParameterType
-    references: NotRequired[References]
+    references: NotRequired[ReferencesEnum]
     r"""`excluded`: `voice` is rejected when the request also sends a nonempty `input_references`. Absent: they can be combined."""
     values: NotRequired[List[str]]
 
@@ -34,7 +34,7 @@ class SpeechVoiceParameter(BaseModel):
 
     type: SpeechVoiceParameterType
 
-    references: Optional[References] = None
+    references: Optional[ReferencesEnum] = None
     r"""`excluded`: `voice` is rejected when the request also sends a nonempty `input_references`. Absent: they can be combined."""
 
     values: Optional[List[str]] = None
