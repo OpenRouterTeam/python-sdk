@@ -20,6 +20,8 @@ class BatchImageGenerationResponseTypedDict(TypedDict):
     data: List[BatchImageGenerationImageTypedDict]
     expires_at: int
     r"""Unix timestamp (seconds) when the image URLs in `data` stop working. Download the images before then."""
+    id: NotRequired[str]
+    r"""Generation ID of this request. Look up its cost and details with `GET /api/v1/generation?id=<id>`."""
     usage: NotRequired[ImageGenerationUsageTypedDict]
     r"""Token and cost usage for the image generation request, when available"""
 
@@ -35,12 +37,15 @@ class BatchImageGenerationResponse(BaseModel):
     expires_at: int
     r"""Unix timestamp (seconds) when the image URLs in `data` stop working. Download the images before then."""
 
+    id: Optional[str] = None
+    r"""Generation ID of this request. Look up its cost and details with `GET /api/v1/generation?id=<id>`."""
+
     usage: Optional[ImageGenerationUsage] = None
     r"""Token and cost usage for the image generation request, when available"""
 
     @model_serializer(mode="wrap")
     def serialize_model(self, handler):
-        optional_fields = set(["usage"])
+        optional_fields = set(["id", "usage"])
         serialized = handler(self)
         m = {}
 
