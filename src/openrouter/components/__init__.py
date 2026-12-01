@@ -4520,6 +4520,13 @@ if TYPE_CHECKING:
         RequestTimeoutResponseErrorDataTypedDict,
     )
     from .rerank import Rerank, RerankTypedDict
+    from .rerankmodel import RerankModel, RerankModelTypedDict
+    from .rerankmodelslistresponse import (
+        RerankModelsListResponse,
+        RerankModelsListResponseLinks,
+        RerankModelsListResponseLinksTypedDict,
+        RerankModelsListResponseTypedDict,
+    )
     from .responsehealingplugin import (
         ResponseHealingPlugin,
         ResponseHealingPluginID,
@@ -5033,6 +5040,15 @@ if TYPE_CHECKING:
     )
     from .topproviderinfo import TopProviderInfo, TopProviderInfoTypedDict
     from .traceconfig import TraceConfig, TraceConfigTypedDict
+    from .transcriptionmodel import TranscriptionModel, TranscriptionModelTypedDict
+    from .transcriptionmodelendpoint import (
+        TranscriptionModelEndpoint,
+        TranscriptionModelEndpointTypedDict,
+    )
+    from .transcriptionmodelslistresponse import (
+        TranscriptionModelsListResponse,
+        TranscriptionModelsListResponseTypedDict,
+    )
     from .truncation import Truncation
     from .tts import TTS, TTSTypedDict
     from .unauthorizedresponseerrordata import (
@@ -8576,6 +8592,12 @@ __all__ = [
     "RequestTypedDict",
     "RequestedTokenType",
     "Rerank",
+    "RerankModel",
+    "RerankModelTypedDict",
+    "RerankModelsListResponse",
+    "RerankModelsListResponseLinks",
+    "RerankModelsListResponseLinksTypedDict",
+    "RerankModelsListResponseTypedDict",
     "RerankTypedDict",
     "ResponseFormat",
     "ResponseFormatTypedDict",
@@ -9043,6 +9065,12 @@ __all__ = [
     "TournamentStatsTypedDict",
     "TraceConfig",
     "TraceConfigTypedDict",
+    "TranscriptionModel",
+    "TranscriptionModelEndpoint",
+    "TranscriptionModelEndpointTypedDict",
+    "TranscriptionModelTypedDict",
+    "TranscriptionModelsListResponse",
+    "TranscriptionModelsListResponseTypedDict",
     "Trigger",
     "TriggerInputTokens",
     "TriggerInputTokensTypedDict",
@@ -12705,6 +12733,12 @@ _dynamic_imports: dict[str, str] = {
     "RequestTimeoutResponseErrorDataTypedDict": ".requesttimeoutresponseerrordata",
     "Rerank": ".rerank",
     "RerankTypedDict": ".rerank",
+    "RerankModel": ".rerankmodel",
+    "RerankModelTypedDict": ".rerankmodel",
+    "RerankModelsListResponse": ".rerankmodelslistresponse",
+    "RerankModelsListResponseLinks": ".rerankmodelslistresponse",
+    "RerankModelsListResponseLinksTypedDict": ".rerankmodelslistresponse",
+    "RerankModelsListResponseTypedDict": ".rerankmodelslistresponse",
     "ResponseHealingPlugin": ".responsehealingplugin",
     "ResponseHealingPluginID": ".responsehealingplugin",
     "ResponseHealingPluginTypedDict": ".responsehealingplugin",
@@ -13096,6 +13130,12 @@ _dynamic_imports: dict[str, str] = {
     "TopProviderInfoTypedDict": ".topproviderinfo",
     "TraceConfig": ".traceconfig",
     "TraceConfigTypedDict": ".traceconfig",
+    "TranscriptionModel": ".transcriptionmodel",
+    "TranscriptionModelTypedDict": ".transcriptionmodel",
+    "TranscriptionModelEndpoint": ".transcriptionmodelendpoint",
+    "TranscriptionModelEndpointTypedDict": ".transcriptionmodelendpoint",
+    "TranscriptionModelsListResponse": ".transcriptionmodelslistresponse",
+    "TranscriptionModelsListResponseTypedDict": ".transcriptionmodelslistresponse",
     "Truncation": ".truncation",
     "TTS": ".tts",
     "TTSTypedDict": ".tts",
