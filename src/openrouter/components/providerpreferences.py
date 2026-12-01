@@ -167,6 +167,8 @@ class ProviderPreferencesTypedDict(TypedDict):
     r"""Whether to filter providers to only those that support the parameters you've provided. If this setting is omitted or set to false, then providers will receive only the parameters they support, and ignore the rest."""
     sort: NotRequired[Nullable[ProviderPreferencesSortTypedDict]]
     r"""The sorting strategy to use for this request, if \"order\" is not specified. When set, no load balancing is performed."""
+    tee: NotRequired[Nullable[bool]]
+    r"""Whether to restrict routing to TEE endpoints, where the request is encrypted to a key held inside the provider enclave. When true, only TEE endpoints will be used."""
     zdr: NotRequired[Nullable[bool]]
     r"""Whether to restrict routing to only ZDR (Zero Data Retention) endpoints. When true, only endpoints that do not retain prompts will be used."""
 
@@ -221,6 +223,9 @@ class ProviderPreferences(BaseModel):
     sort: OptionalNullable[ProviderPreferencesSort] = UNSET
     r"""The sorting strategy to use for this request, if \"order\" is not specified. When set, no load balancing is performed."""
 
+    tee: OptionalNullable[bool] = UNSET
+    r"""Whether to restrict routing to TEE endpoints, where the request is encrypted to a key held inside the provider enclave. When true, only TEE endpoints will be used."""
+
     zdr: OptionalNullable[bool] = UNSET
     r"""Whether to restrict routing to only ZDR (Zero Data Retention) endpoints. When true, only endpoints that do not retain prompts will be used."""
 
@@ -241,6 +246,7 @@ class ProviderPreferences(BaseModel):
                 "quantizations",
                 "require_parameters",
                 "sort",
+                "tee",
                 "zdr",
             ]
         )
@@ -257,6 +263,7 @@ class ProviderPreferences(BaseModel):
                 "quantizations",
                 "require_parameters",
                 "sort",
+                "tee",
                 "zdr",
             ]
         )

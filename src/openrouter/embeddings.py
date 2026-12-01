@@ -623,7 +623,9 @@ class Embeddings(BaseSDK):
         response_data: Any = None
         if utils.match_response(http_res, "200", "application/json"):
             return operations.ListEmbeddingsModelsResponse(
-                result=unmarshal_json_response(components.ModelsListResponse, http_res),
+                result=unmarshal_json_response(
+                    components.EmbeddingsModelsListResponse, http_res
+                ),
                 next=next_func,
             )
         if utils.match_response(http_res, "400", "application/json"):
@@ -782,7 +784,9 @@ class Embeddings(BaseSDK):
         response_data: Any = None
         if utils.match_response(http_res, "200", "application/json"):
             return operations.ListEmbeddingsModelsResponse(
-                result=unmarshal_json_response(components.ModelsListResponse, http_res),
+                result=unmarshal_json_response(
+                    components.EmbeddingsModelsListResponse, http_res
+                ),
                 next=next_func,
             )
         if utils.match_response(http_res, "400", "application/json"):

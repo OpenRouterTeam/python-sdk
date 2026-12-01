@@ -1946,6 +1946,13 @@ if TYPE_CHECKING:
         EdgeNetworkTimeoutResponseErrorDataTypedDict,
     )
     from .embeddings import Embeddings, EmbeddingsTypedDict
+    from .embeddingsmodel import EmbeddingsModel, EmbeddingsModelTypedDict
+    from .embeddingsmodelslistresponse import (
+        EmbeddingsModelsListResponse,
+        EmbeddingsModelsListResponseLinks,
+        EmbeddingsModelsListResponseLinksTypedDict,
+        EmbeddingsModelsListResponseTypedDict,
+    )
     from .endpointinfo import EndpointInfo, EndpointInfoTypedDict
     from .endpointsmetadata import EndpointsMetadata, EndpointsMetadataTypedDict
     from .endpointstatus import EndpointStatus
@@ -6724,6 +6731,12 @@ __all__ = [
     "Embedding",
     "EmbeddingTypedDict",
     "Embeddings",
+    "EmbeddingsModel",
+    "EmbeddingsModelTypedDict",
+    "EmbeddingsModelsListResponse",
+    "EmbeddingsModelsListResponseLinks",
+    "EmbeddingsModelsListResponseLinksTypedDict",
+    "EmbeddingsModelsListResponseTypedDict",
     "EmbeddingsTypedDict",
     "Endpoint",
     "EndpointInfo",
@@ -10732,6 +10745,12 @@ _dynamic_imports: dict[str, str] = {
     "EdgeNetworkTimeoutResponseErrorDataTypedDict": ".edgenetworktimeoutresponseerrordata",
     "Embeddings": ".embeddings",
     "EmbeddingsTypedDict": ".embeddings",
+    "EmbeddingsModel": ".embeddingsmodel",
+    "EmbeddingsModelTypedDict": ".embeddingsmodel",
+    "EmbeddingsModelsListResponse": ".embeddingsmodelslistresponse",
+    "EmbeddingsModelsListResponseLinks": ".embeddingsmodelslistresponse",
+    "EmbeddingsModelsListResponseLinksTypedDict": ".embeddingsmodelslistresponse",
+    "EmbeddingsModelsListResponseTypedDict": ".embeddingsmodelslistresponse",
     "EndpointInfo": ".endpointinfo",
     "EndpointInfoTypedDict": ".endpointinfo",
     "EndpointsMetadata": ".endpointsmetadata",
