@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: e595ec329cbb42b8a7ec2bbb83f22d93
+  docChecksum: 9e92da774887908fa842069197550069
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.223
-  configChecksum: 2b103dd930f97c9a66c11cab9fb857b9
+  releaseVersion: 1.3.224
+  configChecksum: a85b04bba7f7ac6e968b2cf7233da674
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: 5de0a3b6-15d9-4924-a13d-345a5bde0c4f
-  pristine_commit_hash: fcedc05c41b319620fe01557d5710498daf438c1
-  pristine_tree_hash: 5f93a307a91cfb3c70d2e7baa84efe833ef76226
+  generation_id: 0b7bf2cf-999a-4f8e-a80c-f2cc15a17ae2
+  pristine_commit_hash: 840c28e705a7d19d4cdef33fe0c1cdf1164baaa7
+  pristine_tree_hash: 1ae8eef552d49da9de4a22b15fcf8ee0244fa2ff
 features:
   python:
     acceptHeaders: 3.0.0
@@ -1476,8 +1476,8 @@ trackedFiles:
     pristine_git_object: d7cd749451dea7b5545eae5f039e368cfc825d7d
   docs/components/batchimagegenerationresponse.mdx:
     id: 0dec69d57d65
-    last_write_checksum: sha1:6bc8e08bb727c0b4fdd0f514b423170be422134d
-    pristine_git_object: 3d527fb1cefb71789ee3fe0d42442feda3b7a3db
+    last_write_checksum: sha1:e88330dd820b527bb97b4eea181c15147bc0a9c3
+    pristine_git_object: d3e3896eab193c37e9012cd70609bdc89e9b8f79
   docs/components/batchinputreference.mdx:
     id: 5720c0dc0b92
     last_write_checksum: sha1:5be09cf46a022cd7f3074189b096d486b271fac9
@@ -10732,8 +10732,8 @@ trackedFiles:
     pristine_git_object: ad2a66e44c88df66127d11c39c39056b9398e3b5
   docs/operations/deletescimgroupmappingrequest.mdx:
     id: 429d1931c37a
-    last_write_checksum: sha1:40a709cc60bcb4ecdb776a4a2cf8304cf1ef535d
-    pristine_git_object: 3d608ed570a288017dbdf820f3e045ca936860e6
+    last_write_checksum: sha1:e042b66678a8497bcccb187a80db8d289aa39d80
+    pristine_git_object: ee532715449a0b834956844e4857b9381402a07f
   docs/operations/deletevaultsecretglobals.mdx:
     id: 445d5e528646
     last_write_checksum: sha1:41edb6f0eb6391a4ba48c584132b2bbc5537732d
@@ -11284,8 +11284,8 @@ trackedFiles:
     pristine_git_object: dace01413ab3778f0612d9a5651b5455454661ba
   docs/operations/keepmembers.mdx:
     id: 2794baf69c28
-    last_write_checksum: sha1:2858843fad79330a9c50fb0c9761c46898dd890f
-    pristine_git_object: e4e023ff446ddc2ef9a3123e4ae374cb232e5cf3
+    last_write_checksum: sha1:0a761d2057b8f9eb65a8a88eb0396c6e1cd3af18
+    pristine_git_object: 9b49faaf8ead873c34d57919aa0ec654f1bd1324
   docs/operations/keepmembersenum.mdx:
     id: 6ee61c9ccd20
     last_write_checksum: sha1:29e22c0b38d77f4920d0f8e3704cb3ed0ce01ace
@@ -12300,8 +12300,8 @@ trackedFiles:
     pristine_git_object: 2713692f889d5d3fb5450060a18cdb28334ff745
   docs/sdks/scim/README.mdx:
     id: fd6d8a91a053
-    last_write_checksum: sha1:b8fa2f34e39af30ae7fe4c4fc497d943bf57cae9
-    pristine_git_object: 3f0a3e567b411bd360fd2603d9b9e6b6e40d4787
+    last_write_checksum: sha1:d912e224557d116afeeeb1245dc79d5623975e30
+    pristine_git_object: 50d5c20cd6676067aa42953625109ec69c777f42
   docs/sdks/stt/README.mdx:
     id: 190b0dc9a5d1
     last_write_checksum: sha1:855bbe02b8316c063023eaa71ff87bdae037f684
@@ -12336,8 +12336,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:ad85746c51ac6fc90082fe523d6245f82f3e39ba
-    pristine_git_object: 13cf95391fbd8ae712012d64906099dad19725be
+    last_write_checksum: sha1:58f9061ac9d1b35f8c867743d1ea245109ede516
+    pristine_git_object: ae837959edc1cef8295d1a1ab74ff96697c6c699
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -12364,8 +12364,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:e122ae6d8e49740373b91b6ab04a2ad6c9a4b134
-    pristine_git_object: 6bd5fda0bdea5610e132f6c58a9e6c4648bdde33
+    last_write_checksum: sha1:a79f5a9f64b4986a7f4bbef31cd92137207ffe8f
+    pristine_git_object: 221c1bdb2b3a4226afa5e8995be316bd3dd39887
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:80cc0f39649445431cc2247ed0e0765438467766
@@ -13076,8 +13076,8 @@ trackedFiles:
     pristine_git_object: 4791493c1ca478484b7e16a95344debb37c0253d
   src/openrouter/components/batchimagegenerationresponse.py:
     id: 29fdb428112a
-    last_write_checksum: sha1:b3c7ec9edc2a01159b00bb14466fe1384cf93e42
-    pristine_git_object: 65abbf7dfcd1e89864a07ddb457b849600aecd66
+    last_write_checksum: sha1:8334ac7d3e04e820bc56a8b9daaffd01b0193ca3
+    pristine_git_object: 09c559ba3042b0e19706d0f3d2490bb94d1a0801
   src/openrouter/components/batchinputreference.py:
     id: 95f4d52590ef
     last_write_checksum: sha1:f0a971cd8e47bab2190e7a5abe235f443b6faf0b
@@ -13112,8 +13112,8 @@ trackedFiles:
     pristine_git_object: b2bbac635f94d6fe9f4eba2eded41b1990a9d5da
   src/openrouter/components/batchresult.py:
     id: 8a496db31329
-    last_write_checksum: sha1:36a094eb53ab7a72fdbf57c0bb3896211289d3dc
-    pristine_git_object: 737b0c426e7befdd31db6e100467f0241a2c92d5
+    last_write_checksum: sha1:27b8a8d313a493a3dd7f8239bf06c592fe6db423
+    pristine_git_object: c108a9cf7e0b9feef49fa30d7ca8fb8500b14f3d
   src/openrouter/components/batchresultspageresponse.py:
     id: 9a03420787ed
     last_write_checksum: sha1:580bf4a6ff3f1df739c880358abc0d6172b5fd9e
@@ -16836,8 +16836,8 @@ trackedFiles:
     pristine_git_object: 9f8ac142c2b6d3cde88d0bbc420bf5aa65054d79
   src/openrouter/operations/deletescimgroupmapping.py:
     id: 5006e36e243e
-    last_write_checksum: sha1:587cfc64dccf4aa8dd470d78d2f5e878fe32e617
-    pristine_git_object: aa0124d872c4b181f6cb77dfe4772cc528339822
+    last_write_checksum: sha1:5d80b78c9223f946aeb6e17aae26af33948b6b65
+    pristine_git_object: bada4a4344b1af53386a83a9ddedd28513d04127
   src/openrouter/operations/deletevaultsecret.py:
     id: 1a7a4e95df3d
     last_write_checksum: sha1:5e63aac783c783de8171d4d4b35d11a77867f151
@@ -17340,8 +17340,8 @@ trackedFiles:
     pristine_git_object: 9657171612cd81ca38c0dcdec14b49eb9adbb5f9
   src/openrouter/scim.py:
     id: 351afd6b616e
-    last_write_checksum: sha1:8d1dfe362ca7c5ab91c3a46e7cdf1ac16f4207fb
-    pristine_git_object: 56788ad9f6329b1f8c1b5f4832af6484b4021e16
+    last_write_checksum: sha1:d7ee3432ea7a5a5e6aee18671a4335b7fbe96f9c
+    pristine_git_object: da36fb6c787c5d7abde82cef765620a3a88b874c
   src/openrouter/sdk.py:
     id: ee9846c4c9c5
     last_write_checksum: sha1:e2ac234f50cf2fa57417f0be1c9222dc8cfcf947
@@ -22644,6 +22644,6 @@ examples:
 examplesVersion: 1.0.2
 releaseNotes: |
   ## Python SDK Changes:
-  * `open_router.stt.list_models()`: **Added**
-  * `open_router.stt.get_model()`: **Added**
-  * `open_router.rerank.list_models()`: **Added**
+  * `open_router.batch.create_batches()`:  `response.results[].response.body.union(BatchImageGenerationResponse).id` **Added**
+  * `open_router.batch.get_batches()`:  `response.results[].response.body.union(BatchImageGenerationResponse).id` **Added**
+  * `open_router.batch.get_results()`:  `response.data[].response.body.union(BatchImageGenerationResponse).id` **Added**

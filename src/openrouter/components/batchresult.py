@@ -1417,8 +1417,8 @@ BodyTypedDict = TypeAliasType(
     "BodyTypedDict",
     Union[
         BodyAudioSpeechTypedDict,
-        BatchImageGenerationResponseTypedDict,
         BodyListTypedDict,
+        BatchImageGenerationResponseTypedDict,
         BodyMessageTypedDict,
         BodyChatCompletionTypedDict,
         OpenResponsesResultTypedDict,
@@ -1430,8 +1430,8 @@ Body = TypeAliasType(
     "Body",
     Union[
         BodyAudioSpeech,
-        BatchImageGenerationResponse,
         BodyList,
+        BatchImageGenerationResponse,
         BodyMessage,
         BodyChatCompletion,
         OpenResponsesResult,
