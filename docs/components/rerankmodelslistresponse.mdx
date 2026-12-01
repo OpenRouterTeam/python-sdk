@@ -1,0 +1,14 @@
+---
+title: "RerankModelsListResponse"
+---
+
+List of available rerank models
+
+
+## Fields
+
+| Field                                                                                      | Type                                                                                       | Required                                                                                   | Description                                                                                | Example                                                                                    |
+| ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ |
+| `data`                                                                                     | List[[components.RerankModel](../components/rerankmodel.mdx)]                               | ✔️                                                                         | List of available rerank models                                                            |                                                                                            |
+| `links`                                                                                    | [components.RerankModelsListResponseLinks](../components/rerankmodelslistresponselinks.mdx) | ✔️                                                                         | Pagination links                                                                           |                                                                                            |
+| `total_count`                                                                              | *int*                                                                                      | ✔️                                                                         | Total number of models matching the query                                                  | 150                                                                                        |
