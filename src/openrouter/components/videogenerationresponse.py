@@ -37,6 +37,7 @@ class VideoGenerationResponseTypedDict(TypedDict):
     id: str
     r"""The video job ID, in the `gen-vid-<timestamp>-<20 alphanumerics>` generation ID format. Pass it as `previous_job_id` to continue the generation."""
     polling_url: str
+    r"""Absolute URL on the job’s OpenRouter regional host. Use it as returned to poll the job with your API key."""
     status: VideoGenerationResponseStatus
     error: NotRequired[str]
     expires_at: NotRequired[int]
@@ -48,7 +49,7 @@ class VideoGenerationResponseTypedDict(TypedDict):
     status_detail: NotRequired[StatusDetail]
     r"""The step within `status` for a job that is not finished: `submitting` and `queued_at_provider` under `pending`, `generating` and `finalizing` under `in_progress`. When present, it only moves forward, and steps may be skipped between polls. It is absent once the job is finished and can also be absent mid-job when the step is unknown, so use `status` to tell whether the job is finished."""
     unsigned_urls: NotRequired[List[str]]
-    r"""OpenRouter content URLs for each output. They need your API key in the `Authorization` header and keep working for as long as the output is available."""
+    r"""Absolute URLs on the job’s OpenRouter regional host, one per output. Use the selected URL as returned with your API key in the `Authorization` header. It works while the output is available."""
     urls: NotRequired[List[str]]
     r"""Signed download URLs for OpenRouter's stored copy of each output, usable without an API key until `expires_at`. Anyone holding a URL can download that output until it expires, so treat it like a secret. Present only when the stored copy exists."""
     usage: NotRequired[VideoGenerationUsageTypedDict]
@@ -60,6 +61,7 @@ class VideoGenerationResponse(BaseModel):
     r"""The video job ID, in the `gen-vid-<timestamp>-<20 alphanumerics>` generation ID format. Pass it as `previous_job_id` to continue the generation."""
 
     polling_url: str
+    r"""Absolute URL on the job’s OpenRouter regional host. Use it as returned to poll the job with your API key."""
 
     status: VideoGenerationResponseStatus
 
@@ -78,7 +80,7 @@ class VideoGenerationResponse(BaseModel):
     r"""The step within `status` for a job that is not finished: `submitting` and `queued_at_provider` under `pending`, `generating` and `finalizing` under `in_progress`. When present, it only moves forward, and steps may be skipped between polls. It is absent once the job is finished and can also be absent mid-job when the step is unknown, so use `status` to tell whether the job is finished."""
 
     unsigned_urls: Optional[List[str]] = None
-    r"""OpenRouter content URLs for each output. They need your API key in the `Authorization` header and keep working for as long as the output is available."""
+    r"""Absolute URLs on the job’s OpenRouter regional host, one per output. Use the selected URL as returned with your API key in the `Authorization` header. It works while the output is available."""
 
     urls: Optional[List[str]] = None
     r"""Signed download URLs for OpenRouter's stored copy of each output, usable without an API key until `expires_at`. Anyone holding a URL can download that output until it expires, so treat it like a secret. Present only when the stored copy exists."""
