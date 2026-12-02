@@ -27,6 +27,7 @@ APIType = Union[
         "stt",
         "image",
         "tools_invoke",
+        "realtime",
     ],
     UnrecognizedStr,
 ]
