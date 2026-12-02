@@ -71,7 +71,7 @@ class OpenRouter(BaseSDK):
     o_auth: "OAuth"
     r"""OAuth authentication endpoints"""
     batch: "Batch"
-    r"""Submit, list, poll, and delete asynchronous batches of inference requests. See https://openrouter.ai/docs/batch-quickstart."""
+    r"""Submit, list, poll, cancel, and delete asynchronous batches of inference requests. See https://openrouter.ai/docs/batch-quickstart."""
     benchmarks: "Benchmarks"
     r"""Benchmarks endpoints"""
     byok: "BYOK"

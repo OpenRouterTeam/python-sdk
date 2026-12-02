@@ -47,6 +47,12 @@ if TYPE_CHECKING:
         BulkUnassignMembersFromGuardrailRequest,
         BulkUnassignMembersFromGuardrailRequestTypedDict,
     )
+    from .cancelbatch import (
+        CancelBatchGlobals,
+        CancelBatchGlobalsTypedDict,
+        CancelBatchRequest,
+        CancelBatchRequestTypedDict,
+    )
     from .changeapikeypolicyassignment import (
         ChangeAPIKeyPolicyAssignmentGlobals,
         ChangeAPIKeyPolicyAssignmentGlobalsTypedDict,
@@ -1384,6 +1390,10 @@ __all__ = [
     "BulkUnassignMembersFromGuardrailRequestTypedDict",
     "CREATE_API_ALPHA_DECISIONS_SERVERS",
     "CREATE_API_ALPHA_EXTRACTIONS_SERVERS",
+    "CancelBatchGlobals",
+    "CancelBatchGlobalsTypedDict",
+    "CancelBatchRequest",
+    "CancelBatchRequestTypedDict",
     "ChangeAPIKeyPolicyAssignmentGlobals",
     "ChangeAPIKeyPolicyAssignmentGlobalsTypedDict",
     "ChangeAPIKeyPolicyAssignmentRequest",
@@ -2370,6 +2380,10 @@ _dynamic_imports: dict[str, str] = {
     "BulkUnassignMembersFromGuardrailGlobalsTypedDict": ".bulkunassignmembersfromguardrail",
     "BulkUnassignMembersFromGuardrailRequest": ".bulkunassignmembersfromguardrail",
     "BulkUnassignMembersFromGuardrailRequestTypedDict": ".bulkunassignmembersfromguardrail",
+    "CancelBatchGlobals": ".cancelbatch",
+    "CancelBatchGlobalsTypedDict": ".cancelbatch",
+    "CancelBatchRequest": ".cancelbatch",
+    "CancelBatchRequestTypedDict": ".cancelbatch",
     "ChangeAPIKeyPolicyAssignmentGlobals": ".changeapikeypolicyassignment",
     "ChangeAPIKeyPolicyAssignmentGlobalsTypedDict": ".changeapikeypolicyassignment",
     "ChangeAPIKeyPolicyAssignmentRequest": ".changeapikeypolicyassignment",
