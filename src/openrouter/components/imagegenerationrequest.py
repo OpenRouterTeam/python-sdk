@@ -120,6 +120,8 @@ ImageGenerationRequestResolution = Union[
         "1K",
         "1.5K",
         "2K",
+        "2.5K",
+        "3.5K",
         "4K",
         "8K",
     ],
