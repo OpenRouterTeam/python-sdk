@@ -26,6 +26,7 @@ ProviderName = Union[
         "BaseTen",
         "BytePlus",
         "Black Forest Labs",
+        "Celeris",
         "Cerebras",
         "Chutes",
         "Cirrascale",
