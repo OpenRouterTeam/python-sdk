@@ -129,6 +129,7 @@ class ImageGenerationProviderPreferencesOptionsTypedDict(TypedDict):
     krea: NotRequired[Dict[str, Any]]
     kt: NotRequired[Dict[str, Any]]
     lambda_: NotRequired[Dict[str, Any]]
+    langchain: NotRequired[Dict[str, Any]]
     lepton: NotRequired[Dict[str, Any]]
     liquid: NotRequired[Dict[str, Any]]
     lynn: NotRequired[Dict[str, Any]]
@@ -397,6 +398,8 @@ class ImageGenerationProviderPreferencesOptions(BaseModel):
     kt: Optional[Dict[str, Any]] = None
 
     lambda_: Annotated[Optional[Dict[str, Any]], pydantic.Field(alias="lambda")] = None
+
+    langchain: Optional[Dict[str, Any]] = None
 
     lepton: Optional[Dict[str, Any]] = None
 
@@ -670,6 +673,7 @@ class ImageGenerationProviderPreferencesOptions(BaseModel):
                 "krea",
                 "kt",
                 "lambda",
+                "langchain",
                 "lepton",
                 "liquid",
                 "lynn",

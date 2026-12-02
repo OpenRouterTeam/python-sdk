@@ -66,6 +66,7 @@ BYOKProviderSlug = Union[
         "ionstream",
         "krea",
         "kt",
+        "langchain",
         "liquid",
         "makora",
         "mancer",
