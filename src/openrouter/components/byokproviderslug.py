@@ -27,6 +27,7 @@ BYOKProviderSlug = Union[
         "baseten",
         "black-forest-labs",
         "byteplus",
+        "celeris",
         "cerebras",
         "chutes",
         "cirrascale",

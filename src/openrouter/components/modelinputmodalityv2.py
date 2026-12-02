@@ -217,6 +217,9 @@ ValueEnum7 = Union[
     Literal[
         "audio/wav",
         "audio/mpeg",
+        "audio/pcm",
+        "audio/pcmu",
+        "audio/pcma",
     ],
     UnrecognizedStr,
 ]

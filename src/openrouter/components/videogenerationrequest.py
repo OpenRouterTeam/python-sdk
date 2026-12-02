@@ -98,6 +98,7 @@ class VideoGenerationRequestOptionsTypedDict(TypedDict):
     baseten: NotRequired[Dict[str, Any]]
     black_forest_labs: NotRequired[Dict[str, Any]]
     byteplus: NotRequired[Dict[str, Any]]
+    celeris: NotRequired[Dict[str, Any]]
     centml: NotRequired[Dict[str, Any]]
     cerebras: NotRequired[Dict[str, Any]]
     chutes: NotRequired[Dict[str, Any]]
@@ -300,6 +301,8 @@ class VideoGenerationRequestOptions(BaseModel):
     ] = None
 
     byteplus: Optional[Dict[str, Any]] = None
+
+    celeris: Optional[Dict[str, Any]] = None
 
     centml: Optional[Dict[str, Any]] = None
 
@@ -642,6 +645,7 @@ class VideoGenerationRequestOptions(BaseModel):
                 "baseten",
                 "black-forest-labs",
                 "byteplus",
+                "celeris",
                 "centml",
                 "cerebras",
                 "chutes",
