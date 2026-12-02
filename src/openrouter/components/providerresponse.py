@@ -95,6 +95,7 @@ ProviderResponseProviderName = Union[
         "Inferact vLLM",
         "Inflection",
         "KT",
+        "LangChain",
         "Liquid",
         "Makora",
         "Mara",

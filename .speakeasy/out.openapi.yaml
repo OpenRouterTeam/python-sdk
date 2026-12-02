@@ -7676,6 +7676,7 @@ components:
         - 'ionstream'
         - 'krea'
         - 'kt'
+        - 'langchain'
         - 'liquid'
         - 'makora'
         - 'mancer'
@@ -21915,6 +21916,7 @@ components:
                 - 'Inferact vLLM'
                 - 'Inflection'
                 - 'KT'
+                - 'LangChain'
                 - 'Liquid'
                 - 'Makora'
                 - 'Mara'
@@ -32308,6 +32310,7 @@ components:
         - 'Inferact vLLM'
         - 'Inflection'
         - 'KT'
+        - 'LangChain'
         - 'Liquid'
         - 'Makora'
         - 'Mara'
@@ -32605,6 +32608,9 @@ components:
           additionalProperties: {}
           type: 'object'
         lambda:
+          additionalProperties: {}
+          type: 'object'
+        langchain:
           additionalProperties: {}
           type: 'object'
         lepton:
@@ -33144,6 +33150,7 @@ components:
             - 'Inferact vLLM'
             - 'Inflection'
             - 'KT'
+            - 'LangChain'
             - 'Liquid'
             - 'Makora'
             - 'Mara'
@@ -45356,6 +45363,7 @@ paths:
               - 'ionstream'
               - 'krea'
               - 'kt'
+              - 'langchain'
               - 'liquid'
               - 'makora'
               - 'mancer'
