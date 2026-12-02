@@ -39,7 +39,7 @@ class KeyBudgetTypedDict(TypedDict):
     budget_id: Nullable[str]
     r"""ID of the workspace budget for the `workspace` scope; null for other scopes."""
     guardrail_id: Nullable[str]
-    r"""ID of the guardrail that carries this budget; null for other scopes."""
+    r"""ID of the budget that applies at this layer: a guardrail policy ID (look it up with `GET /api/v1/guardrails/policies`) or, for accounts still on v1 guardrails, a guardrail ID. Null for the `workspace` and `key_limit` scopes."""
     include_byok: bool
     r"""Whether external BYOK inference spend counts toward this budget."""
     limit_usd: float
@@ -63,7 +63,7 @@ class KeyBudget(BaseModel):
     r"""ID of the workspace budget for the `workspace` scope; null for other scopes."""
 
     guardrail_id: Nullable[str]
-    r"""ID of the guardrail that carries this budget; null for other scopes."""
+    r"""ID of the budget that applies at this layer: a guardrail policy ID (look it up with `GET /api/v1/guardrails/policies`) or, for accounts still on v1 guardrails, a guardrail ID. Null for the `workspace` and `key_limit` scopes."""
 
     include_byok: bool
     r"""Whether external BYOK inference spend counts toward this budget."""
