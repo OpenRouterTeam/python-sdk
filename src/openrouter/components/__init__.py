@@ -4900,6 +4900,7 @@ if TYPE_CHECKING:
         SpeechRequestProviderTypedDict,
         SpeechRequestResponseFormat,
         SpeechRequestTypedDict,
+        TimestampGranularity,
     )
     from .speechsupportedparameters import (
         SpeechSupportedParameters,
@@ -9129,6 +9130,7 @@ __all__ = [
     "ThinkingEnabledTypedDict",
     "ThinkingTypeDisabled",
     "ThinkingTypedDict",
+    "TimestampGranularity",
     "Token",
     "TokenExchangeRequest",
     "TokenExchangeRequestScope",
@@ -13158,6 +13160,7 @@ _dynamic_imports: dict[str, str] = {
     "SpeechRequestProviderTypedDict": ".speechrequest",
     "SpeechRequestResponseFormat": ".speechrequest",
     "SpeechRequestTypedDict": ".speechrequest",
+    "TimestampGranularity": ".speechrequest",
     "SpeechSupportedParameters": ".speechsupportedparameters",
     "SpeechSupportedParametersTypedDict": ".speechsupportedparameters",
     "SpeechTurn": ".speechturn",

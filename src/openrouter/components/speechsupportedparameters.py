@@ -19,6 +19,7 @@ class SpeechSupportedParametersTypedDict(TypedDict):
     response_format: NotRequired[SpeechEnumParameterTypedDict]
     speed: NotRequired[SpeechRangeParameterTypedDict]
     r"""The accepted `speed` range. Absent: the provider documents no range; some providers still forward `speed`."""
+    timestamp_granularities: NotRequired[SpeechEnumParameterTypedDict]
     voice: NotRequired[SpeechVoiceParameterTypedDict]
     r"""`enum` lists the documented voices in `values`; some providers also accept voice IDs not listed there (custom or cloned voices). `unknown` means the field is accepted but no voices are listed."""
 
@@ -31,12 +32,22 @@ class SpeechSupportedParameters(BaseModel):
     speed: Optional[SpeechRangeParameter] = None
     r"""The accepted `speed` range. Absent: the provider documents no range; some providers still forward `speed`."""
 
+    timestamp_granularities: Optional[SpeechEnumParameter] = None
+
     voice: Optional[SpeechVoiceParameter] = None
     r"""`enum` lists the documented voices in `values`; some providers also accept voice IDs not listed there (custom or cloned voices). `unknown` means the field is accepted but no voices are listed."""
 
     @model_serializer(mode="wrap")
     def serialize_model(self, handler):
-        optional_fields = set(["instructions", "response_format", "speed", "voice"])
+        optional_fields = set(
+            [
+                "instructions",
+                "response_format",
+                "speed",
+                "timestamp_granularities",
+                "voice",
+            ]
+        )
         serialized = handler(self)
         m = {}
 
