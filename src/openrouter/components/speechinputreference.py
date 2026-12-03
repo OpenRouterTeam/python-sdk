@@ -13,6 +13,10 @@ from .speechinputreferencetext import (
     SpeechInputReferenceText,
     SpeechInputReferenceTextTypedDict,
 )
+from .speechinputreferencevideo import (
+    SpeechInputReferenceVideo,
+    SpeechInputReferenceVideoTypedDict,
+)
 from openrouter.utils import get_discriminator
 from pydantic import Discriminator, Tag
 from typing import Union
@@ -25,6 +29,7 @@ SpeechInputReferenceTypedDict = TypeAliasType(
         SpeechInputReferenceAudioTypedDict,
         SpeechInputReferenceTextTypedDict,
         SpeechInputReferenceImageTypedDict,
+        SpeechInputReferenceVideoTypedDict,
     ],
 )
 r"""Reference content part for stateless voice cloning or voice design"""
@@ -35,6 +40,7 @@ SpeechInputReference = Annotated[
         Annotated[SpeechInputReferenceImage, Tag("image_url")],
         Annotated[SpeechInputReferenceAudio, Tag("input_audio")],
         Annotated[SpeechInputReferenceText, Tag("text")],
+        Annotated[SpeechInputReferenceVideo, Tag("video_url")],
     ],
     Discriminator(lambda m: get_discriminator(m, "type", "type")),
 ]

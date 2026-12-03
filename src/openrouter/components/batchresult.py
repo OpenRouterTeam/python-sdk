@@ -19,11 +19,10 @@ from .anthropicrefusalstopdetails import (
     AnthropicRefusalStopDetails,
     AnthropicRefusalStopDetailsTypedDict,
 )
-from .anthropicservertoolusage import (
-    AnthropicServerToolUsage,
-    AnthropicServerToolUsageTypedDict,
+from .anthropicsafeguardresult import (
+    AnthropicSafeguardResult,
+    AnthropicSafeguardResultTypedDict,
 )
-from .anthropicservicetier import AnthropicServiceTier
 from .anthropicspeed import AnthropicSpeed
 from .anthropicusageiteration import (
     AnthropicUsageIteration,
@@ -43,6 +42,10 @@ from .openroutermetadata import OpenRouterMetadata, OpenRouterMetadataTypedDict
 from .oranthropiccontentblock import (
     ORAnthropicContentBlock,
     ORAnthropicContentBlockTypedDict,
+)
+from .oranthropicservertoolusage import (
+    ORAnthropicServerToolUsage,
+    ORAnthropicServerToolUsageTypedDict,
 )
 from .oranthropicstopreason import ORAnthropicStopReason
 from .reasoningdetailencrypted import (
@@ -441,10 +444,64 @@ class BodyList(BaseModel):
         return m
 
 
+class AppliedEditTypedDict(TypedDict):
+    type: str
+
+
+class AppliedEdit(BaseModel):
+    model_config = ConfigDict(
+        populate_by_name=True, arbitrary_types_allowed=True, extra="allow"
+    )
+    __pydantic_extra__: Dict[str, Any] = pydantic.Field(init=False)
+
+    type: str
+
+    @property
+    def additional_properties(self):
+        return self.__pydantic_extra__
+
+    @additional_properties.setter
+    def additional_properties(self, value):
+        self.__pydantic_extra__ = value  # pyright: ignore[reportIncompatibleVariableOverride]
+
+
+class BatchResultContextManagementTypedDict(TypedDict):
+    applied_edits: List[AppliedEditTypedDict]
+
+
+class BatchResultContextManagement(BaseModel):
+    applied_edits: List[AppliedEdit]
+
+
 BatchResultRole = Literal["assistant",]
 
 
 BatchResultTypeMessage = Literal["message",]
+
+
+class BatchResultDeferredToolsDetailsTypedDict(TypedDict):
+    completion_tokens: int
+    r"""Completion tokens summed over every upstream call"""
+    prompt_tokens: int
+    r"""Prompt tokens summed over every upstream call"""
+    total_tokens: int
+    r"""Sum of the above two fields"""
+    turns: int
+    r"""Upstream model calls the run made"""
+
+
+class BatchResultDeferredToolsDetails(BaseModel):
+    completion_tokens: int
+    r"""Completion tokens summed over every upstream call"""
+
+    prompt_tokens: int
+    r"""Prompt tokens summed over every upstream call"""
+
+    total_tokens: int
+    r"""Sum of the above two fields"""
+
+    turns: int
+    r"""Upstream model calls the run made"""
 
 
 class BatchResultUsage2TypedDict(TypedDict):
@@ -455,8 +512,13 @@ class BatchResultUsage2TypedDict(TypedDict):
     input_tokens: int
     output_tokens: int
     output_tokens_details: Nullable[AnthropicOutputTokensDetailsTypedDict]
-    server_tool_use: Nullable[AnthropicServerToolUsageTypedDict]
-    service_tier: Nullable[AnthropicServiceTier]
+    server_tool_use: Nullable[ORAnthropicServerToolUsageTypedDict]
+    service_tier: Nullable[str]
+    cost: NotRequired[Nullable[float]]
+    cost_details: NotRequired[Nullable[CostDetailsTypedDict]]
+    r"""Breakdown of upstream inference costs"""
+    deferred_tools_details: NotRequired[BatchResultDeferredToolsDetailsTypedDict]
+    is_byok: NotRequired[bool]
     iterations: NotRequired[List[AnthropicUsageIterationTypedDict]]
     speed: NotRequired[Nullable[AnthropicSpeed]]
 
@@ -476,9 +538,18 @@ class BatchResultUsage2(BaseModel):
 
     output_tokens_details: Nullable[AnthropicOutputTokensDetails]
 
-    server_tool_use: Nullable[AnthropicServerToolUsage]
+    server_tool_use: Nullable[ORAnthropicServerToolUsage]
 
-    service_tier: Nullable[AnthropicServiceTier]
+    service_tier: Nullable[str]
+
+    cost: OptionalNullable[float] = UNSET
+
+    cost_details: OptionalNullable[CostDetails] = UNSET
+    r"""Breakdown of upstream inference costs"""
+
+    deferred_tools_details: Optional[BatchResultDeferredToolsDetails] = None
+
+    is_byok: Optional[bool] = None
 
     iterations: Optional[List[AnthropicUsageIteration]] = None
 
@@ -486,12 +557,23 @@ class BatchResultUsage2(BaseModel):
 
     @model_serializer(mode="wrap")
     def serialize_model(self, handler):
-        optional_fields = set(["iterations", "speed"])
+        optional_fields = set(
+            [
+                "cost",
+                "cost_details",
+                "deferred_tools_details",
+                "is_byok",
+                "iterations",
+                "speed",
+            ]
+        )
         nullable_fields = set(
             [
                 "cache_creation",
                 "cache_creation_input_tokens",
                 "cache_read_input_tokens",
+                "cost",
+                "cost_details",
                 "inference_geo",
                 "output_tokens_details",
                 "server_tool_use",
@@ -533,9 +615,13 @@ class BodyMessageTypedDict(TypedDict):
     stop_sequence: Nullable[str]
     type: BatchResultTypeMessage
     usage: BatchResultUsage2TypedDict
+    context_management: NotRequired[Nullable[BatchResultContextManagementTypedDict]]
     input_transformations: NotRequired[
         Nullable[List[AnthropicInputTransformationTypedDict]]
     ]
+    openrouter_metadata: NotRequired[OpenRouterMetadataTypedDict]
+    provider: NotRequired[str]
+    safeguard_results: NotRequired[Nullable[List[AnthropicSafeguardResultTypedDict]]]
 
 
 class BodyMessage(BaseModel):
@@ -560,15 +646,33 @@ class BodyMessage(BaseModel):
 
     usage: BatchResultUsage2
 
+    context_management: OptionalNullable[BatchResultContextManagement] = UNSET
+
     input_transformations: OptionalNullable[List[AnthropicInputTransformation]] = UNSET
+
+    openrouter_metadata: Optional[OpenRouterMetadata] = None
+
+    provider: Optional[str] = None
+
+    safeguard_results: OptionalNullable[List[AnthropicSafeguardResult]] = UNSET
 
     @model_serializer(mode="wrap")
     def serialize_model(self, handler):
-        optional_fields = set(["input_transformations"])
+        optional_fields = set(
+            [
+                "context_management",
+                "input_transformations",
+                "openrouter_metadata",
+                "provider",
+                "safeguard_results",
+            ]
+        )
         nullable_fields = set(
             [
                 "container",
+                "context_management",
                 "input_transformations",
+                "safeguard_results",
                 "stop_details",
                 "stop_reason",
                 "stop_sequence",
@@ -1419,8 +1523,8 @@ BodyTypedDict = TypeAliasType(
         BodyAudioSpeechTypedDict,
         BodyListTypedDict,
         BatchImageGenerationResponseTypedDict,
-        BodyMessageTypedDict,
         BodyChatCompletionTypedDict,
+        BodyMessageTypedDict,
         OpenResponsesResultTypedDict,
     ],
 )
@@ -1432,8 +1536,8 @@ Body = TypeAliasType(
         BodyAudioSpeech,
         BodyList,
         BatchImageGenerationResponse,
-        BodyMessage,
         BodyChatCompletion,
+        BodyMessage,
         OpenResponsesResult,
     ],
 )

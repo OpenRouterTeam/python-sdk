@@ -1,0 +1,13 @@
+---
+title: "BatchImageGenerationMissingImage"
+---
+
+An image the provider returned that OpenRouter could not store. It is not billed.
+
+
+## Fields
+
+| Field                                                                    | Type                                                                     | Required                                                                 | Description                                                              | Example                                                                  |
+| ------------------------------------------------------------------------ | ------------------------------------------------------------------------ | ------------------------------------------------------------------------ | ------------------------------------------------------------------------ | ------------------------------------------------------------------------ |
+| `index`                                                                  | *int*                                                                    | ✔️                                                       | Position of the image among the images returned for this request, from 0 | 1                                                                        |
+| `message`                                                                | *str*                                                                    | ✔️                                                       | Why the image is missing                                                 | The provider returned this image without readable image data.            |
