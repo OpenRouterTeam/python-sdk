@@ -1764,7 +1764,10 @@ class Presets(BaseSDK):
             ]
         ] = None,
         context_management: OptionalNullable[
-            Union[components.ContextManagement, components.ContextManagementTypedDict]
+            Union[
+                components.MessagesRequestContextManagement,
+                components.MessagesRequestContextManagementTypedDict,
+            ]
         ] = UNSET,
         deferred_tools: Optional[
             Union[
@@ -1914,7 +1917,8 @@ class Presets(BaseSDK):
                     cache_control, Optional[components.AnthropicCacheControlDirective]
                 ),
                 context_management=utils.get_pydantic_model(
-                    context_management, OptionalNullable[components.ContextManagement]
+                    context_management,
+                    OptionalNullable[components.MessagesRequestContextManagement],
                 ),
                 deferred_tools=utils.get_pydantic_model(
                     deferred_tools, Optional[components.DeferredToolsControl]
@@ -2099,7 +2103,10 @@ class Presets(BaseSDK):
             ]
         ] = None,
         context_management: OptionalNullable[
-            Union[components.ContextManagement, components.ContextManagementTypedDict]
+            Union[
+                components.MessagesRequestContextManagement,
+                components.MessagesRequestContextManagementTypedDict,
+            ]
         ] = UNSET,
         deferred_tools: Optional[
             Union[
@@ -2249,7 +2256,8 @@ class Presets(BaseSDK):
                     cache_control, Optional[components.AnthropicCacheControlDirective]
                 ),
                 context_management=utils.get_pydantic_model(
-                    context_management, OptionalNullable[components.ContextManagement]
+                    context_management,
+                    OptionalNullable[components.MessagesRequestContextManagement],
                 ),
                 deferred_tools=utils.get_pydantic_model(
                     deferred_tools, Optional[components.DeferredToolsControl]

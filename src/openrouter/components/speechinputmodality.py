@@ -11,6 +11,34 @@ from typing import Any, Literal, Optional, Union
 from typing_extensions import Annotated, NotRequired, TypeAliasType, TypedDict
 
 
+class SpeechInputModalitySupportedInputs3TypedDict(TypedDict):
+    r"""`references` is how many `video_url` parts a request may send. A video reference is the only part of its request and bills at the endpoint's video rate."""
+
+    references: SpeechReferenceCountTypedDict
+
+
+class SpeechInputModalitySupportedInputs3(BaseModel):
+    r"""`references` is how many `video_url` parts a request may send. A video reference is the only part of its request and bills at the endpoint's video rate."""
+
+    references: SpeechReferenceCount
+
+
+SpeechInputModalityTypeVideo = Literal["video",]
+
+
+class SpeechInputModalityVideoTypedDict(TypedDict):
+    supported_inputs: SpeechInputModalitySupportedInputs3TypedDict
+    r"""`references` is how many `video_url` parts a request may send. A video reference is the only part of its request and bills at the endpoint's video rate."""
+    type: SpeechInputModalityTypeVideo
+
+
+class SpeechInputModalityVideo(BaseModel):
+    supported_inputs: SpeechInputModalitySupportedInputs3
+    r"""`references` is how many `video_url` parts a request may send. A video reference is the only part of its request and bills at the endpoint's video rate."""
+
+    type: SpeechInputModalityTypeVideo
+
+
 AudioEnum = Union[
     Literal[
         "required",
@@ -144,9 +172,10 @@ SpeechInputModalityTypedDict = TypeAliasType(
         SpeechInputModalityTextTypedDict,
         SpeechInputModalityAudioTypedDict,
         SpeechInputModalityImageTypedDict,
+        SpeechInputModalityVideoTypedDict,
     ],
 )
-r"""An input the model accepts. `audio` and `image` are `input_references` for voice cloning and voice design."""
+r"""An input the model accepts. `audio` and `image` are `input_references` for voice cloning and voice design; `video` is a reference video the generated audio is made for."""
 
 
 class UnknownSpeechInputModality(BaseModel):
@@ -163,6 +192,7 @@ _SPEECH_INPUT_MODALITY_VARIANTS: dict[str, Any] = {
     "text": SpeechInputModalityText,
     "audio": SpeechInputModalityAudio,
     "image": SpeechInputModalityImage,
+    "video": SpeechInputModalityVideo,
 }
 
 
@@ -171,6 +201,7 @@ SpeechInputModality = Annotated[
         SpeechInputModalityText,
         SpeechInputModalityAudio,
         SpeechInputModalityImage,
+        SpeechInputModalityVideo,
         UnknownSpeechInputModality,
     ],
     BeforeValidator(
@@ -183,4 +214,4 @@ SpeechInputModality = Annotated[
         )
     ),
 ]
-r"""An input the model accepts. `audio` and `image` are `input_references` for voice cloning and voice design."""
+r"""An input the model accepts. `audio` and `image` are `input_references` for voice cloning and voice design; `video` is a reference video the generated audio is made for."""

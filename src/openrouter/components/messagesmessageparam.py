@@ -38,6 +38,14 @@ from .messagesbashtoolresultblock import (
     MessagesBashToolResultBlock,
     MessagesBashToolResultBlockTypedDict,
 )
+from .messagesmcptoolresultblock import (
+    MessagesMcpToolResultBlock,
+    MessagesMcpToolResultBlockTypedDict,
+)
+from .messagesmcptooluseblock import (
+    MessagesMcpToolUseBlock,
+    MessagesMcpToolUseBlockTypedDict,
+)
 from .messagesshelltoolresultblock import (
     MessagesShellToolResultBlock,
     MessagesShellToolResultBlockTypedDict,
@@ -415,17 +423,19 @@ MessagesMessageParamContentUnion4TypedDict = TypeAliasType(
         MessagesToolRemovalBlockTypedDict,
         MessagesToolAdditionBlockTypedDict,
         ContentThinkingTypedDict,
+        ContentCompactionTypedDict,
         ContentWebSearchToolResultTypedDict,
         AnthropicTextBlockParamTypedDict,
-        ContentCompactionTypedDict,
         MessagesToolSearchToolResultBlockTypedDict,
         ContentServerToolUseTypedDict,
         ContentToolResultTypedDict,
         ContentToolUseTypedDict,
         MessagesShellToolResultBlockTypedDict,
         MessagesBashToolResultBlockTypedDict,
+        MessagesMcpToolResultBlockTypedDict,
         AnthropicSearchResultBlockParamTypedDict,
         AnthropicDocumentBlockParamTypedDict,
+        MessagesMcpToolUseBlockTypedDict,
     ],
 )
 
@@ -452,6 +462,8 @@ MessagesMessageParamContentUnion4 = Annotated[
             ORAnthropicToolSearchResultParam, Tag("openrouter_tool_search_result")
         ],
         Annotated[MessagesToolSearchToolResultBlock, Tag("tool_search_tool_result")],
+        Annotated[MessagesMcpToolUseBlock, Tag("mcp_tool_use")],
+        Annotated[MessagesMcpToolResultBlock, Tag("mcp_tool_result")],
     ],
     Discriminator(lambda m: get_discriminator(m, "type", "type")),
 ]

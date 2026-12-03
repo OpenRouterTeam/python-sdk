@@ -5,6 +5,10 @@ from .batchimagegenerationimage import (
     BatchImageGenerationImage,
     BatchImageGenerationImageTypedDict,
 )
+from .batchimagegenerationmissingimage import (
+    BatchImageGenerationMissingImage,
+    BatchImageGenerationMissingImageTypedDict,
+)
 from .imagegenerationusage import ImageGenerationUsage, ImageGenerationUsageTypedDict
 from openrouter.types import BaseModel, UNSET_SENTINEL
 from pydantic import model_serializer
@@ -22,6 +26,8 @@ class BatchImageGenerationResponseTypedDict(TypedDict):
     r"""Unix timestamp (seconds) when the image URLs in `data` stop working. Download the images before then."""
     id: NotRequired[str]
     r"""Generation ID of this request. Look up its cost and details with `GET /api/v1/generation?id=<id>`."""
+    missing_images: NotRequired[List[BatchImageGenerationMissingImageTypedDict]]
+    r"""Images the provider returned without usable image data. Present only when some images of the request are missing; `data` lists the rest."""
     usage: NotRequired[ImageGenerationUsageTypedDict]
     r"""Token and cost usage for the image generation request, when available"""
 
@@ -40,12 +46,15 @@ class BatchImageGenerationResponse(BaseModel):
     id: Optional[str] = None
     r"""Generation ID of this request. Look up its cost and details with `GET /api/v1/generation?id=<id>`."""
 
+    missing_images: Optional[List[BatchImageGenerationMissingImage]] = None
+    r"""Images the provider returned without usable image data. Present only when some images of the request are missing; `data` lists the rest."""
+
     usage: Optional[ImageGenerationUsage] = None
     r"""Token and cost usage for the image generation request, when available"""
 
     @model_serializer(mode="wrap")
     def serialize_model(self, handler):
-        optional_fields = set(["id", "usage"])
+        optional_fields = set(["id", "missing_images", "usage"])
         serialized = handler(self)
         m = {}
 
