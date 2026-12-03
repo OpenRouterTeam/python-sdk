@@ -140,7 +140,6 @@ from .outputwebsearchservertoolitem import (
     OutputWebSearchServerToolItem,
     OutputWebSearchServerToolItemTypedDict,
 )
-from .reasoningformat import ReasoningFormat
 from .reasoningitem import ReasoningItem, ReasoningItemTypedDict
 from .reasoningsummarytext import ReasoningSummaryText, ReasoningSummaryTextTypedDict
 from .reasoningtextcontent import ReasoningTextContent, ReasoningTextContentTypedDict
@@ -196,9 +195,9 @@ class InputsReasoningTypedDict(TypedDict):
     content: NotRequired[Nullable[List[ReasoningTextContentTypedDict]]]
     encrypted_content: NotRequired[Nullable[str]]
     status: NotRequired[InputsStatusUnion2TypedDict]
-    format_: NotRequired[Nullable[ReasoningFormat]]
     signature: NotRequired[Nullable[str]]
     r"""A signature for the reasoning content, used for verification"""
+    format_: NotRequired[Nullable[str]]
 
 
 class InputsReasoning(BaseModel):
@@ -216,20 +215,24 @@ class InputsReasoning(BaseModel):
 
     status: Optional[InputsStatusUnion2] = None
 
-    format_: Annotated[
-        OptionalNullable[ReasoningFormat], pydantic.Field(alias="format")
-    ] = UNSET
-
     signature: OptionalNullable[str] = UNSET
     r"""A signature for the reasoning content, used for verification"""
+
+    format_: Annotated[
+        OptionalNullable[str],
+        pydantic.Field(
+            deprecated="warning: ** DEPRECATED ** - This will be removed in a future release, please migrate away from it as soon as possible.",
+            alias="format",
+        ),
+    ] = UNSET
 
     @model_serializer(mode="wrap")
     def serialize_model(self, handler):
         optional_fields = set(
-            ["content", "encrypted_content", "status", "format", "signature"]
+            ["content", "encrypted_content", "status", "signature", "format"]
         )
         nullable_fields = set(
-            ["content", "encrypted_content", "summary", "format", "signature"]
+            ["content", "encrypted_content", "summary", "signature", "format"]
         )
         serialized = handler(self)
         m = {}

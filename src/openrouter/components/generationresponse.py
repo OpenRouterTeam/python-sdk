@@ -132,6 +132,8 @@ class GenerationResponseDataTypedDict(TypedDict):
     r"""The resolved web search engine used for this generation (e.g. exa, firecrawl, parallel)"""
     workspace_id: Nullable[str]
     r"""ID of the workspace this generation is attributed to. Null for accounts without workspaces. Generations created before workspace resolution existed are attributed to the account default workspace."""
+    billed_duration_ms: NotRequired[Nullable[int]]
+    r"""Billed duration in milliseconds for duration-metered generations, or null if not applicable"""
     request_id: NotRequired[Nullable[str]]
     r"""Unique identifier grouping all generations from a single API request"""
     response_cache_source_id: NotRequired[Nullable[str]]
@@ -269,6 +271,9 @@ class GenerationResponseData(BaseModel):
     workspace_id: Nullable[str]
     r"""ID of the workspace this generation is attributed to. Null for accounts without workspaces. Generations created before workspace resolution existed are attributed to the account default workspace."""
 
+    billed_duration_ms: OptionalNullable[int] = UNSET
+    r"""Billed duration in milliseconds for duration-metered generations, or null if not applicable"""
+
     request_id: OptionalNullable[str] = UNSET
     r"""Unique identifier grouping all generations from a single API request"""
 
@@ -280,11 +285,19 @@ class GenerationResponseData(BaseModel):
 
     @model_serializer(mode="wrap")
     def serialize_model(self, handler):
-        optional_fields = set(["request_id", "response_cache_source_id", "session_id"])
+        optional_fields = set(
+            [
+                "billed_duration_ms",
+                "request_id",
+                "response_cache_source_id",
+                "session_id",
+            ]
+        )
         nullable_fields = set(
             [
                 "api_type",
                 "app_id",
+                "billed_duration_ms",
                 "cache_discount",
                 "cancelled",
                 "external_user",
