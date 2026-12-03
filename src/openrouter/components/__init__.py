@@ -1919,6 +1919,10 @@ if TYPE_CHECKING:
         DeleteScimGroupMappingResponse,
         DeleteScimGroupMappingResponseTypedDict,
     )
+    from .deletescimgroupoptoutresponse import (
+        DeleteScimGroupOptOutResponse,
+        DeleteScimGroupOptOutResponseTypedDict,
+    )
     from .deletescimorganizationrolemappingresponse import (
         DeleteScimOrganizationRoleMappingResponse,
         DeleteScimOrganizationRoleMappingResponseTypedDict,
@@ -2821,6 +2825,14 @@ if TYPE_CHECKING:
     from .listscimgroupmappingsresponse import (
         ListScimGroupMappingsResponse,
         ListScimGroupMappingsResponseTypedDict,
+    )
+    from .listscimgroupoptoutsresponse import (
+        ListScimGroupOptOutsResponse,
+        ListScimGroupOptOutsResponseTypedDict,
+    )
+    from .listscimgrouppolicyassignmentsresponse import (
+        ListScimGroupPolicyAssignmentsResponse,
+        ListScimGroupPolicyAssignmentsResponseTypedDict,
     )
     from .listscimgroupsresponse import (
         ListScimGroupsResponse,
@@ -4613,6 +4625,19 @@ if TYPE_CHECKING:
         ScimGroupMappingRole,
         ScimGroupMappingTypedDict,
     )
+    from .scimgroupoptout import (
+        ScimGroupOptOut,
+        ScimGroupOptOutPolicyType,
+        ScimGroupOptOutTypedDict,
+    )
+    from .scimgrouppolicyassignment import (
+        ScimGroupPolicyAssignment,
+        ScimGroupPolicyAssignmentTypedDict,
+    )
+    from .scimgrouppolicyassignmentresponse import (
+        ScimGroupPolicyAssignmentResponse,
+        ScimGroupPolicyAssignmentResponseTypedDict,
+    )
     from .scimorganizationrolemapping import (
         ScimOrganizationRoleMapping,
         ScimOrganizationRoleMappingRole,
@@ -5207,6 +5232,10 @@ if TYPE_CHECKING:
     from .updatescimgroupmappingresponse import (
         UpdateScimGroupMappingResponse,
         UpdateScimGroupMappingResponseTypedDict,
+    )
+    from .updatescimgrouppolicyassignmentrequest import (
+        UpdateScimGroupPolicyAssignmentRequest,
+        UpdateScimGroupPolicyAssignmentRequestTypedDict,
     )
     from .updateworkspacerequest import (
         UpdateWorkspaceRequest,
@@ -6733,6 +6762,8 @@ __all__ = [
     "DeletePrivateEndpointResponseTypedDict",
     "DeleteScimGroupMappingResponse",
     "DeleteScimGroupMappingResponseTypedDict",
+    "DeleteScimGroupOptOutResponse",
+    "DeleteScimGroupOptOutResponseTypedDict",
     "DeleteScimOrganizationRoleMappingResponse",
     "DeleteScimOrganizationRoleMappingResponseTypedDict",
     "DeleteWorkspaceBudgetResponse",
@@ -7432,6 +7463,10 @@ __all__ = [
     "ListPrivateEndpointsResponseTypedDict",
     "ListScimGroupMappingsResponse",
     "ListScimGroupMappingsResponseTypedDict",
+    "ListScimGroupOptOutsResponse",
+    "ListScimGroupOptOutsResponseTypedDict",
+    "ListScimGroupPolicyAssignmentsResponse",
+    "ListScimGroupPolicyAssignmentsResponseTypedDict",
     "ListScimGroupsResponse",
     "ListScimGroupsResponseTypedDict",
     "ListScimOrganizationRoleMappingsResponse",
@@ -8717,6 +8752,13 @@ __all__ = [
     "ScimGroupMapping",
     "ScimGroupMappingRole",
     "ScimGroupMappingTypedDict",
+    "ScimGroupOptOut",
+    "ScimGroupOptOutPolicyType",
+    "ScimGroupOptOutTypedDict",
+    "ScimGroupPolicyAssignment",
+    "ScimGroupPolicyAssignmentResponse",
+    "ScimGroupPolicyAssignmentResponseTypedDict",
+    "ScimGroupPolicyAssignmentTypedDict",
     "ScimGroupTypedDict",
     "ScimOrganizationRoleMapping",
     "ScimOrganizationRoleMappingRole",
@@ -9289,6 +9331,8 @@ __all__ = [
     "UpdateScimGroupMappingRequestTypedDict",
     "UpdateScimGroupMappingResponse",
     "UpdateScimGroupMappingResponseTypedDict",
+    "UpdateScimGroupPolicyAssignmentRequest",
+    "UpdateScimGroupPolicyAssignmentRequestTypedDict",
     "UpdateWorkspaceRequest",
     "UpdateWorkspaceRequestDisabledServerTool",
     "UpdateWorkspaceRequestTypedDict",
@@ -10783,6 +10827,8 @@ _dynamic_imports: dict[str, str] = {
     "DeletePrivateEndpointResponseTypedDict": ".deleteprivateendpointresponse",
     "DeleteScimGroupMappingResponse": ".deletescimgroupmappingresponse",
     "DeleteScimGroupMappingResponseTypedDict": ".deletescimgroupmappingresponse",
+    "DeleteScimGroupOptOutResponse": ".deletescimgroupoptoutresponse",
+    "DeleteScimGroupOptOutResponseTypedDict": ".deletescimgroupoptoutresponse",
     "DeleteScimOrganizationRoleMappingResponse": ".deletescimorganizationrolemappingresponse",
     "DeleteScimOrganizationRoleMappingResponseTypedDict": ".deletescimorganizationrolemappingresponse",
     "DeleteWorkspaceBudgetResponse": ".deleteworkspacebudgetresponse",
@@ -11456,6 +11502,10 @@ _dynamic_imports: dict[str, str] = {
     "ListPrivateEndpointsResponseTypedDict": ".listprivateendpointsresponse",
     "ListScimGroupMappingsResponse": ".listscimgroupmappingsresponse",
     "ListScimGroupMappingsResponseTypedDict": ".listscimgroupmappingsresponse",
+    "ListScimGroupOptOutsResponse": ".listscimgroupoptoutsresponse",
+    "ListScimGroupOptOutsResponseTypedDict": ".listscimgroupoptoutsresponse",
+    "ListScimGroupPolicyAssignmentsResponse": ".listscimgrouppolicyassignmentsresponse",
+    "ListScimGroupPolicyAssignmentsResponseTypedDict": ".listscimgrouppolicyassignmentsresponse",
     "ListScimGroupsResponse": ".listscimgroupsresponse",
     "ListScimGroupsResponseTypedDict": ".listscimgroupsresponse",
     "ListScimOrganizationRoleMappingsResponse": ".listscimorganizationrolemappingsresponse",
@@ -12836,6 +12886,13 @@ _dynamic_imports: dict[str, str] = {
     "ScimGroupMapping": ".scimgroupmapping",
     "ScimGroupMappingRole": ".scimgroupmapping",
     "ScimGroupMappingTypedDict": ".scimgroupmapping",
+    "ScimGroupOptOut": ".scimgroupoptout",
+    "ScimGroupOptOutPolicyType": ".scimgroupoptout",
+    "ScimGroupOptOutTypedDict": ".scimgroupoptout",
+    "ScimGroupPolicyAssignment": ".scimgrouppolicyassignment",
+    "ScimGroupPolicyAssignmentTypedDict": ".scimgrouppolicyassignment",
+    "ScimGroupPolicyAssignmentResponse": ".scimgrouppolicyassignmentresponse",
+    "ScimGroupPolicyAssignmentResponseTypedDict": ".scimgrouppolicyassignmentresponse",
     "ScimOrganizationRoleMapping": ".scimorganizationrolemapping",
     "ScimOrganizationRoleMappingRole": ".scimorganizationrolemapping",
     "ScimOrganizationRoleMappingTypedDict": ".scimorganizationrolemapping",
@@ -13267,6 +13324,8 @@ _dynamic_imports: dict[str, str] = {
     "UpdateScimGroupMappingRequestTypedDict": ".updatescimgroupmappingrequest",
     "UpdateScimGroupMappingResponse": ".updatescimgroupmappingresponse",
     "UpdateScimGroupMappingResponseTypedDict": ".updatescimgroupmappingresponse",
+    "UpdateScimGroupPolicyAssignmentRequest": ".updatescimgrouppolicyassignmentrequest",
+    "UpdateScimGroupPolicyAssignmentRequestTypedDict": ".updatescimgrouppolicyassignmentrequest",
     "UpdateWorkspaceRequest": ".updateworkspacerequest",
     "UpdateWorkspaceRequestDisabledServerTool": ".updateworkspacerequest",
     "UpdateWorkspaceRequestTypedDict": ".updateworkspacerequest",
