@@ -1098,6 +1098,30 @@ if TYPE_CHECKING:
         CapabilityDescriptorTypedDict,
         UnknownCapabilityDescriptor,
     )
+    from .capacityguardrailpolicy import (
+        CapacityGuardrailPolicy,
+        CapacityGuardrailPolicyPolicyType,
+        CapacityGuardrailPolicyTypedDict,
+    )
+    from .capacityguardrailpolicydetail import (
+        CapacityGuardrailPolicyDetail,
+        CapacityGuardrailPolicyDetailPolicyType,
+        CapacityGuardrailPolicyDetailReference,
+        CapacityGuardrailPolicyDetailTypedDict,
+    )
+    from .capacityguardrailpolicydetailresponse import (
+        CapacityGuardrailPolicyDetailResponse,
+        CapacityGuardrailPolicyDetailResponseTypedDict,
+    )
+    from .capacityguardrailpolicyresponse import (
+        CapacityGuardrailPolicyResponse,
+        CapacityGuardrailPolicyResponseTypedDict,
+    )
+    from .capacityguardrailpolicysummary import (
+        CapacityGuardrailPolicySummary,
+        CapacityGuardrailPolicySummaryPolicyType,
+        CapacityGuardrailPolicySummaryTypedDict,
+    )
     from .changeguardrailpolicyassignmentrequest import (
         ChangeGuardrailPolicyAssignmentRequest,
         ChangeGuardrailPolicyAssignmentRequestPolicyType,
@@ -1612,6 +1636,11 @@ if TYPE_CHECKING:
     from .createbyokkeyresponse import (
         CreateBYOKKeyResponse,
         CreateBYOKKeyResponseTypedDict,
+    )
+    from .createcapacityguardrailpolicyrequest import (
+        CreateCapacityGuardrailPolicyRequest,
+        CreateCapacityGuardrailPolicyRequestPolicyType,
+        CreateCapacityGuardrailPolicyRequestTypedDict,
     )
     from .createexternaluserrequest import (
         CreateExternalUserRequest,
@@ -2447,6 +2476,19 @@ if TYPE_CHECKING:
         GuardrailBudgetPolicyConfig,
         GuardrailBudgetPolicyConfigTypedDict,
     )
+    from .guardrailcapacitylimit import (
+        GuardrailCapacityLimit,
+        GuardrailCapacityLimitTypedDict,
+        GuardrailCapacityLimitUnit,
+        Models,
+        ModelsEnum,
+        ModelsTypedDict,
+    )
+    from .guardrailcapacitypolicyconfig import (
+        BucketBy,
+        GuardrailCapacityPolicyConfig,
+        GuardrailCapacityPolicyConfigTypedDict,
+    )
     from .guardraildataregion import GuardrailDataRegion
     from .guardrailinterval import GuardrailInterval
     from .guardrailmodelavailabilitypolicyauthoringconfig import (
@@ -2778,6 +2820,10 @@ if TYPE_CHECKING:
     from .listbyokkeysresponse import (
         ListBYOKKeysResponse,
         ListBYOKKeysResponseTypedDict,
+    )
+    from .listcapacityguardrailpoliciesresponse import (
+        ListCapacityGuardrailPoliciesResponse,
+        ListCapacityGuardrailPoliciesResponseTypedDict,
     )
     from .listendpointsresponse import (
         Architecture,
@@ -5166,6 +5212,10 @@ if TYPE_CHECKING:
         UpdateBYOKKeyResponse,
         UpdateBYOKKeyResponseTypedDict,
     )
+    from .updatecapacityguardrailpolicyrequest import (
+        UpdateCapacityGuardrailPolicyRequest,
+        UpdateCapacityGuardrailPolicyRequestTypedDict,
+    )
     from .updateexternaluserrequest import (
         UpdateExternalUserRequest,
         UpdateExternalUserRequestTypedDict,
@@ -6139,6 +6189,7 @@ __all__ = [
     "BooleanCapabilityTypedDict",
     "Box",
     "BoxTypedDict",
+    "BucketBy",
     "BudgetAccountGuardrailPolicy",
     "BudgetAccountGuardrailPolicyPolicyType",
     "BudgetAccountGuardrailPolicyRequest",
@@ -6188,6 +6239,20 @@ __all__ = [
     "By",
     "CapabilityDescriptor",
     "CapabilityDescriptorTypedDict",
+    "CapacityGuardrailPolicy",
+    "CapacityGuardrailPolicyDetail",
+    "CapacityGuardrailPolicyDetailPolicyType",
+    "CapacityGuardrailPolicyDetailReference",
+    "CapacityGuardrailPolicyDetailResponse",
+    "CapacityGuardrailPolicyDetailResponseTypedDict",
+    "CapacityGuardrailPolicyDetailTypedDict",
+    "CapacityGuardrailPolicyPolicyType",
+    "CapacityGuardrailPolicyResponse",
+    "CapacityGuardrailPolicyResponseTypedDict",
+    "CapacityGuardrailPolicySummary",
+    "CapacityGuardrailPolicySummaryPolicyType",
+    "CapacityGuardrailPolicySummaryTypedDict",
+    "CapacityGuardrailPolicyTypedDict",
     "CascadeMode",
     "ChangeGuardrailPolicyAssignmentRequest",
     "ChangeGuardrailPolicyAssignmentRequestPolicyType",
@@ -6575,6 +6640,9 @@ __all__ = [
     "CreateBudgetGuardrailPolicyRequest",
     "CreateBudgetGuardrailPolicyRequestPolicyType",
     "CreateBudgetGuardrailPolicyRequestTypedDict",
+    "CreateCapacityGuardrailPolicyRequest",
+    "CreateCapacityGuardrailPolicyRequestPolicyType",
+    "CreateCapacityGuardrailPolicyRequestTypedDict",
     "CreateExternalUserRequest",
     "CreateExternalUserRequestTypedDict",
     "CreateGuardrailRequest",
@@ -7177,6 +7245,11 @@ __all__ = [
     "GuardrailBudgetPolicyAuthoringConfigTypedDict",
     "GuardrailBudgetPolicyConfig",
     "GuardrailBudgetPolicyConfigTypedDict",
+    "GuardrailCapacityLimit",
+    "GuardrailCapacityLimitTypedDict",
+    "GuardrailCapacityLimitUnit",
+    "GuardrailCapacityPolicyConfig",
+    "GuardrailCapacityPolicyConfigTypedDict",
     "GuardrailDataRegion",
     "GuardrailInterval",
     "GuardrailModelAvailabilityPolicyAuthoringConfig",
@@ -7439,6 +7512,8 @@ __all__ = [
     "ListBYOKKeysResponseTypedDict",
     "ListBudgetGuardrailPoliciesResponse",
     "ListBudgetGuardrailPoliciesResponseTypedDict",
+    "ListCapacityGuardrailPoliciesResponse",
+    "ListCapacityGuardrailPoliciesResponseTypedDict",
     "ListEndpointsResponse",
     "ListEndpointsResponseTypedDict",
     "ListExternalUsersResponse",
@@ -7843,14 +7918,17 @@ __all__ = [
     "ModelResponse",
     "ModelResponseTypedDict",
     "ModelTypedDict",
+    "Models",
     "ModelsCountResponse",
     "ModelsCountResponseData",
     "ModelsCountResponseDataTypedDict",
     "ModelsCountResponseTypedDict",
+    "ModelsEnum",
     "ModelsListResponse",
     "ModelsListResponseLinks",
     "ModelsListResponseLinksTypedDict",
     "ModelsListResponseTypedDict",
+    "ModelsTypedDict",
     "Moderation",
     "ModerationAccountGuardrailPolicy",
     "ModerationAccountGuardrailPolicyPolicyType",
@@ -9292,6 +9370,8 @@ __all__ = [
     "UpdateBYOKKeyResponseTypedDict",
     "UpdateBudgetGuardrailPolicyRequest",
     "UpdateBudgetGuardrailPolicyRequestTypedDict",
+    "UpdateCapacityGuardrailPolicyRequest",
+    "UpdateCapacityGuardrailPolicyRequestTypedDict",
     "UpdateExternalUserRequest",
     "UpdateExternalUserRequestTypedDict",
     "UpdateGuardrailRequest",
@@ -10261,6 +10341,20 @@ _dynamic_imports: dict[str, str] = {
     "CapabilityDescriptor": ".capabilitydescriptor",
     "CapabilityDescriptorTypedDict": ".capabilitydescriptor",
     "UnknownCapabilityDescriptor": ".capabilitydescriptor",
+    "CapacityGuardrailPolicy": ".capacityguardrailpolicy",
+    "CapacityGuardrailPolicyPolicyType": ".capacityguardrailpolicy",
+    "CapacityGuardrailPolicyTypedDict": ".capacityguardrailpolicy",
+    "CapacityGuardrailPolicyDetail": ".capacityguardrailpolicydetail",
+    "CapacityGuardrailPolicyDetailPolicyType": ".capacityguardrailpolicydetail",
+    "CapacityGuardrailPolicyDetailReference": ".capacityguardrailpolicydetail",
+    "CapacityGuardrailPolicyDetailTypedDict": ".capacityguardrailpolicydetail",
+    "CapacityGuardrailPolicyDetailResponse": ".capacityguardrailpolicydetailresponse",
+    "CapacityGuardrailPolicyDetailResponseTypedDict": ".capacityguardrailpolicydetailresponse",
+    "CapacityGuardrailPolicyResponse": ".capacityguardrailpolicyresponse",
+    "CapacityGuardrailPolicyResponseTypedDict": ".capacityguardrailpolicyresponse",
+    "CapacityGuardrailPolicySummary": ".capacityguardrailpolicysummary",
+    "CapacityGuardrailPolicySummaryPolicyType": ".capacityguardrailpolicysummary",
+    "CapacityGuardrailPolicySummaryTypedDict": ".capacityguardrailpolicysummary",
     "ChangeGuardrailPolicyAssignmentRequest": ".changeguardrailpolicyassignmentrequest",
     "ChangeGuardrailPolicyAssignmentRequestPolicyType": ".changeguardrailpolicyassignmentrequest",
     "ChangeGuardrailPolicyAssignmentRequestTypedDict": ".changeguardrailpolicyassignmentrequest",
@@ -10622,6 +10716,9 @@ _dynamic_imports: dict[str, str] = {
     "CreateBYOKKeyRequestTypedDict": ".createbyokkeyrequest",
     "CreateBYOKKeyResponse": ".createbyokkeyresponse",
     "CreateBYOKKeyResponseTypedDict": ".createbyokkeyresponse",
+    "CreateCapacityGuardrailPolicyRequest": ".createcapacityguardrailpolicyrequest",
+    "CreateCapacityGuardrailPolicyRequestPolicyType": ".createcapacityguardrailpolicyrequest",
+    "CreateCapacityGuardrailPolicyRequestTypedDict": ".createcapacityguardrailpolicyrequest",
     "CreateExternalUserRequest": ".createexternaluserrequest",
     "CreateExternalUserRequestTypedDict": ".createexternaluserrequest",
     "CreateGuardrailRequest": ".createguardrailrequest",
@@ -11226,6 +11323,15 @@ _dynamic_imports: dict[str, str] = {
     "GuardrailBudgetPolicyAuthoringConfigTypedDict": ".guardrailbudgetpolicyauthoringconfig",
     "GuardrailBudgetPolicyConfig": ".guardrailbudgetpolicyconfig",
     "GuardrailBudgetPolicyConfigTypedDict": ".guardrailbudgetpolicyconfig",
+    "GuardrailCapacityLimit": ".guardrailcapacitylimit",
+    "GuardrailCapacityLimitTypedDict": ".guardrailcapacitylimit",
+    "GuardrailCapacityLimitUnit": ".guardrailcapacitylimit",
+    "Models": ".guardrailcapacitylimit",
+    "ModelsEnum": ".guardrailcapacitylimit",
+    "ModelsTypedDict": ".guardrailcapacitylimit",
+    "BucketBy": ".guardrailcapacitypolicyconfig",
+    "GuardrailCapacityPolicyConfig": ".guardrailcapacitypolicyconfig",
+    "GuardrailCapacityPolicyConfigTypedDict": ".guardrailcapacitypolicyconfig",
     "GuardrailDataRegion": ".guardraildataregion",
     "GuardrailInterval": ".guardrailinterval",
     "GuardrailModelAvailabilityPolicyAuthoringConfig": ".guardrailmodelavailabilitypolicyauthoringconfig",
@@ -11476,6 +11582,8 @@ _dynamic_imports: dict[str, str] = {
     "ListBudgetGuardrailPoliciesResponseTypedDict": ".listbudgetguardrailpoliciesresponse",
     "ListBYOKKeysResponse": ".listbyokkeysresponse",
     "ListBYOKKeysResponseTypedDict": ".listbyokkeysresponse",
+    "ListCapacityGuardrailPoliciesResponse": ".listcapacityguardrailpoliciesresponse",
+    "ListCapacityGuardrailPoliciesResponseTypedDict": ".listcapacityguardrailpoliciesresponse",
     "Architecture": ".listendpointsresponse",
     "ArchitectureTypedDict": ".listendpointsresponse",
     "ListEndpointsResponse": ".listendpointsresponse",
@@ -13285,6 +13393,8 @@ _dynamic_imports: dict[str, str] = {
     "UpdateBYOKKeyRequestTypedDict": ".updatebyokkeyrequest",
     "UpdateBYOKKeyResponse": ".updatebyokkeyresponse",
     "UpdateBYOKKeyResponseTypedDict": ".updatebyokkeyresponse",
+    "UpdateCapacityGuardrailPolicyRequest": ".updatecapacityguardrailpolicyrequest",
+    "UpdateCapacityGuardrailPolicyRequestTypedDict": ".updatecapacityguardrailpolicyrequest",
     "UpdateExternalUserRequest": ".updateexternaluserrequest",
     "UpdateExternalUserRequestTypedDict": ".updateexternaluserrequest",
     "UpdateGuardrailRequest": ".updateguardrailrequest",

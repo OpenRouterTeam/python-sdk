@@ -20,7 +20,7 @@ ChangeGuardrailPolicyAssignmentRequestPolicyType = Union[
     ],
     UnrecognizedStr,
 ]
-r"""Policy type the assignment is read or changed for"""
+r"""Policy type the assignment is read or changed for. `rate_limit` is an Enterprise private beta feature and requires an organization-scoped management key and an explicit `workspace_id`."""
 
 
 class ChangeGuardrailPolicyAssignmentRequestTypedDict(TypedDict):
@@ -30,7 +30,7 @@ class ChangeGuardrailPolicyAssignmentRequestTypedDict(TypedDict):
     policy_id: str
     r"""Policy ID"""
     policy_type: ChangeGuardrailPolicyAssignmentRequestPolicyType
-    r"""Policy type the assignment is read or changed for"""
+    r"""Policy type the assignment is read or changed for. `rate_limit` is an Enterprise private beta feature and requires an organization-scoped management key and an explicit `workspace_id`."""
     workspace_id: NotRequired[str]
     r"""Workspace the policy belongs to. Required for an organization management key; a workspace-scoped key defaults to its own workspace and gets 403 for any other."""
 
@@ -45,7 +45,7 @@ class ChangeGuardrailPolicyAssignmentRequest(BaseModel):
     r"""Policy ID"""
 
     policy_type: ChangeGuardrailPolicyAssignmentRequestPolicyType
-    r"""Policy type the assignment is read or changed for"""
+    r"""Policy type the assignment is read or changed for. `rate_limit` is an Enterprise private beta feature and requires an organization-scoped management key and an explicit `workspace_id`."""
 
     workspace_id: Optional[str] = None
     r"""Workspace the policy belongs to. Required for an organization management key; a workspace-scoped key defaults to its own workspace and gets 403 for any other."""

@@ -25,6 +25,8 @@ class CreateBudgetGuardrailPolicyRequestTypedDict(TypedDict):
     r"""Make this the workspace default for its policy type. Defaults to `false`."""
     member_ids: NotRequired[List[str]]
     r"""Organization member user IDs"""
+    move_existing_assignments: NotRequired[bool]
+    r"""When creating a new workspace default, also move the replaced default policy's explicit member and API key assignments onto this policy. Defaults to `false`."""
     opted_out_api_key_hashes: NotRequired[List[str]]
     r"""API keys that should not inherit the policy when it is the workspace default"""
     opted_out_member_ids: NotRequired[List[str]]
@@ -50,6 +52,9 @@ class CreateBudgetGuardrailPolicyRequest(BaseModel):
     member_ids: Optional[List[str]] = None
     r"""Organization member user IDs"""
 
+    move_existing_assignments: Optional[bool] = None
+    r"""When creating a new workspace default, also move the replaced default policy's explicit member and API key assignments onto this policy. Defaults to `false`."""
+
     opted_out_api_key_hashes: Optional[List[str]] = None
     r"""API keys that should not inherit the policy when it is the workspace default"""
 
@@ -66,6 +71,7 @@ class CreateBudgetGuardrailPolicyRequest(BaseModel):
                 "api_key_hashes",
                 "is_workspace_default",
                 "member_ids",
+                "move_existing_assignments",
                 "opted_out_api_key_hashes",
                 "opted_out_member_ids",
                 "workspace_id",
