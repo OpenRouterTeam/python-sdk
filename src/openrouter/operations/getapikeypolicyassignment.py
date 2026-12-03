@@ -87,14 +87,14 @@ GetAPIKeyPolicyAssignmentPolicyType = Union[
     ],
     UnrecognizedStr,
 ]
-r"""Policy type the assignment is read or changed for"""
+r"""Policy type the assignment is read or changed for. `rate_limit` is an Enterprise private beta feature and requires an organization-scoped management key and an explicit `workspace_id`."""
 
 
 class GetAPIKeyPolicyAssignmentRequestTypedDict(TypedDict):
     hash: str
     r"""API key hash"""
     policy_type: GetAPIKeyPolicyAssignmentPolicyType
-    r"""Policy type the assignment is read or changed for"""
+    r"""Policy type the assignment is read or changed for. `rate_limit` is an Enterprise private beta feature and requires an organization-scoped management key and an explicit `workspace_id`."""
     http_referer: NotRequired[str]
     r"""The app identifier should be your app's URL and is used as the primary identifier for rankings.
     This is used to track API usage per application.
@@ -122,7 +122,7 @@ class GetAPIKeyPolicyAssignmentRequest(BaseModel):
         GetAPIKeyPolicyAssignmentPolicyType,
         FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
     ]
-    r"""Policy type the assignment is read or changed for"""
+    r"""Policy type the assignment is read or changed for. `rate_limit` is an Enterprise private beta feature and requires an organization-scoped management key and an explicit `workspace_id`."""
 
     http_referer: Annotated[
         Optional[str],
