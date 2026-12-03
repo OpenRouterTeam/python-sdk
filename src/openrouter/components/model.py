@@ -64,6 +64,8 @@ class ModelTypedDict(TypedDict):
     r"""The date after which the model may be removed. ISO 8601 date string (YYYY-MM-DD) or null if no expiration."""
     hugging_face_id: NotRequired[Nullable[str]]
     r"""Hugging Face model identifier, if applicable"""
+    is_open_weight: NotRequired[bool]
+    r"""Whether the model has publicly released weights. A preset reports true only when every listed model is known to be open-weight; routing presets report false."""
     knowledge_cutoff: NotRequired[Nullable[str]]
     r"""The date up to which the model was trained on data. ISO 8601 date string (YYYY-MM-DD) or null if unknown."""
     reasoning: NotRequired[ModelReasoningTypedDict]
@@ -130,6 +132,9 @@ class Model(BaseModel):
     hugging_face_id: OptionalNullable[str] = UNSET
     r"""Hugging Face model identifier, if applicable"""
 
+    is_open_weight: Optional[bool] = None
+    r"""Whether the model has publicly released weights. A preset reports true only when every listed model is known to be open-weight; routing presets report false."""
+
     knowledge_cutoff: OptionalNullable[str] = UNSET
     r"""The date up to which the model was trained on data. ISO 8601 date string (YYYY-MM-DD) or null if unknown."""
 
@@ -145,6 +150,7 @@ class Model(BaseModel):
                 "description",
                 "expiration_date",
                 "hugging_face_id",
+                "is_open_weight",
                 "knowledge_cutoff",
                 "reasoning",
             ]
