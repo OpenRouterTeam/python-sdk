@@ -19,6 +19,7 @@ class SpeechSupportedParametersTypedDict(TypedDict):
     response_format: NotRequired[SpeechEnumParameterTypedDict]
     speed: NotRequired[SpeechRangeParameterTypedDict]
     r"""The accepted `speed` range. Absent: the provider documents no range; some providers still forward `speed`."""
+    stream_format: NotRequired[SpeechEnumParameterTypedDict]
     timestamp_granularities: NotRequired[SpeechEnumParameterTypedDict]
     voice: NotRequired[SpeechVoiceParameterTypedDict]
     r"""`enum` lists the documented voices in `values`; some providers also accept voice IDs not listed there (custom or cloned voices). `unknown` means the field is accepted but no voices are listed."""
@@ -32,6 +33,8 @@ class SpeechSupportedParameters(BaseModel):
     speed: Optional[SpeechRangeParameter] = None
     r"""The accepted `speed` range. Absent: the provider documents no range; some providers still forward `speed`."""
 
+    stream_format: Optional[SpeechEnumParameter] = None
+
     timestamp_granularities: Optional[SpeechEnumParameter] = None
 
     voice: Optional[SpeechVoiceParameter] = None
@@ -44,6 +47,7 @@ class SpeechSupportedParameters(BaseModel):
                 "instructions",
                 "response_format",
                 "speed",
+                "stream_format",
                 "timestamp_granularities",
                 "voice",
             ]

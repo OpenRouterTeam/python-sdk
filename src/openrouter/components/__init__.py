@@ -4941,6 +4941,7 @@ if TYPE_CHECKING:
         SpeechRequestProviderTypedDict,
         SpeechRequestResponseFormat,
         SpeechRequestTypedDict,
+        StreamFormat,
         TimestampGranularity,
     )
     from .speechsupportedparameters import (
@@ -9126,6 +9127,7 @@ __all__ = [
     "StreamEventsResponseOutputItemDoneType",
     "StreamEventsResponseOutputItemDoneTypedDict",
     "StreamEventsTypedDict",
+    "StreamFormat",
     "StreamLogprob",
     "StreamLogprobTopLogprob",
     "StreamLogprobTopLogprobTypedDict",
@@ -13261,6 +13263,7 @@ _dynamic_imports: dict[str, str] = {
     "SpeechRequestProviderTypedDict": ".speechrequest",
     "SpeechRequestResponseFormat": ".speechrequest",
     "SpeechRequestTypedDict": ".speechrequest",
+    "StreamFormat": ".speechrequest",
     "TimestampGranularity": ".speechrequest",
     "SpeechSupportedParameters": ".speechsupportedparameters",
     "SpeechSupportedParametersTypedDict": ".speechsupportedparameters",
