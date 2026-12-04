@@ -13,7 +13,7 @@ from openrouter.types import (
 from openrouter.utils import FieldMetadata, HeaderMetadata, RequestMetadata
 import pydantic
 from pydantic import model_serializer
-from typing import Literal, Optional, Union
+from typing import List, Literal, Optional, Union
 from typing_extensions import Annotated, NotRequired, TypedDict
 
 
@@ -127,6 +127,42 @@ CreateKeysLimitReset = Union[
 r"""Type of limit reset for the API key (daily, weekly, monthly, or null for no reset). Resets happen automatically at midnight UTC, and weeks are Monday through Sunday."""
 
 
+class CreateKeysTagRequestTypedDict(TypedDict):
+    key: str
+    value: NotRequired[Nullable[str]]
+
+
+class CreateKeysTagRequest(BaseModel):
+    key: str
+
+    value: OptionalNullable[str] = UNSET
+
+    @model_serializer(mode="wrap")
+    def serialize_model(self, handler):
+        optional_fields = set(["value"])
+        nullable_fields = set(["value"])
+        serialized = handler(self)
+        m = {}
+
+        for n, f in type(self).model_fields.items():
+            k = f.alias or n
+            val = serialized.get(k, serialized.get(n))
+            is_nullable_and_explicitly_set = (
+                k in nullable_fields
+                and (self.__pydantic_fields_set__.intersection({n}))  # pylint: disable=no-member
+            )
+
+            if val != UNSET_SENTINEL:
+                if (
+                    val is not None
+                    or k not in optional_fields
+                    or is_nullable_and_explicitly_set
+                ):
+                    m[k] = val
+
+        return m
+
+
 class CreateKeysRequestBodyTypedDict(TypedDict):
     name: str
     r"""Name for the new API key"""
@@ -142,6 +178,8 @@ class CreateKeysRequestBodyTypedDict(TypedDict):
     r"""Optional spending limit for the API key in USD"""
     limit_reset: NotRequired[Nullable[CreateKeysLimitReset]]
     r"""Type of limit reset for the API key (daily, weekly, monthly, or null for no reset). Resets happen automatically at midnight UTC, and weeks are Monday through Sunday."""
+    tags: NotRequired[List[CreateKeysTagRequestTypedDict]]
+    r"""Custom key-value tags for the API key (at most 5, each tag key at most once). Keys are 1-32 characters of letters, numbers, spaces and - _ . /; the optional value is 1-64 characters and may also contain ':'. Matching is case-insensitive. Your plan limits how many distinct tag keys your account uses and how many distinct values each key has."""
     workspace_id: NotRequired[str]
     r"""The workspace to create the API key in. Defaults to the default workspace for an organization-scoped management key, or to the management key's own workspace for a workspace-scoped one, which cannot create keys elsewhere."""
 
@@ -168,6 +206,9 @@ class CreateKeysRequestBody(BaseModel):
     limit_reset: OptionalNullable[CreateKeysLimitReset] = UNSET
     r"""Type of limit reset for the API key (daily, weekly, monthly, or null for no reset). Resets happen automatically at midnight UTC, and weeks are Monday through Sunday."""
 
+    tags: Optional[List[CreateKeysTagRequest]] = None
+    r"""Custom key-value tags for the API key (at most 5, each tag key at most once). Keys are 1-32 characters of letters, numbers, spaces and - _ . /; the optional value is 1-64 characters and may also contain ':'. Matching is case-insensitive. Your plan limits how many distinct tag keys your account uses and how many distinct values each key has."""
+
     workspace_id: Optional[str] = None
     r"""The workspace to create the API key in. Defaults to the default workspace for an organization-scoped management key, or to the management key's own workspace for a workspace-scoped one, which cannot create keys elsewhere."""
 
@@ -181,6 +222,7 @@ class CreateKeysRequestBody(BaseModel):
                 "include_byok_in_limit",
                 "limit",
                 "limit_reset",
+                "tags",
                 "workspace_id",
             ]
         )
@@ -277,6 +319,35 @@ class CreateKeysRequest(BaseModel):
         return m
 
 
+class CreateKeysTagResponseTypedDict(TypedDict):
+    key: str
+    r"""Tag key, as it was entered."""
+    value: Nullable[str]
+    r"""Tag value, as it was entered, or null when the tag is just a key."""
+
+
+class CreateKeysTagResponse(BaseModel):
+    key: str
+    r"""Tag key, as it was entered."""
+
+    value: Nullable[str]
+    r"""Tag value, as it was entered, or null when the tag is just a key."""
+
+    @model_serializer(mode="wrap")
+    def serialize_model(self, handler):
+        serialized = handler(self)
+        m = {}
+
+        for n, f in type(self).model_fields.items():
+            k = f.alias or n
+            val = serialized.get(k, serialized.get(n))
+
+            if val != UNSET_SENTINEL:
+                m[k] = val
+
+        return m
+
+
 class CreateKeysDataTypedDict(TypedDict):
     r"""The created API key information"""
 
@@ -312,6 +383,8 @@ class CreateKeysDataTypedDict(TypedDict):
     r"""Type of limit reset for the API key"""
     name: str
     r"""Name of the API key"""
+    tags: List[CreateKeysTagResponseTypedDict]
+    r"""Custom key-value tags attached to this API key."""
     updated_at: Nullable[str]
     r"""ISO 8601 timestamp of when the API key was last updated"""
     usage: float
@@ -378,6 +451,9 @@ class CreateKeysData(BaseModel):
 
     name: str
     r"""Name of the API key"""
+
+    tags: List[CreateKeysTagResponse]
+    r"""Custom key-value tags attached to this API key."""
 
     updated_at: Nullable[str]
     r"""ISO 8601 timestamp of when the API key was last updated"""

@@ -102,6 +102,8 @@ class ListRequestTypedDict(TypedDict):
     r"""Number of API keys to skip for pagination"""
     workspace_id: NotRequired[str]
     r"""Filter API keys by workspace ID. By default an organization-scoped management key gets the default workspace; a workspace-scoped management key always gets its own workspace and cannot list another."""
+    tag: NotRequired[str]
+    r"""Only return API keys with this tag: `team` matches the tag key with any value, `team:billing` that exact value (case-insensitive)."""
     creator_user_id: NotRequired[str]
     r"""Only return API keys created by this user ID (the `creator_user_id` on each key). Requires a management key that can view key creators."""
 
@@ -159,6 +161,12 @@ class ListRequest(BaseModel):
     ] = None
     r"""Filter API keys by workspace ID. By default an organization-scoped management key gets the default workspace; a workspace-scoped management key always gets its own workspace and cannot list another."""
 
+    tag: Annotated[
+        Optional[str],
+        FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
+    ] = None
+    r"""Only return API keys with this tag: `team` matches the tag key with any value, `team:billing` that exact value (case-insensitive)."""
+
     creator_user_id: Annotated[
         Optional[str],
         FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
@@ -176,6 +184,7 @@ class ListRequest(BaseModel):
                 "include_expired",
                 "offset",
                 "workspace_id",
+                "tag",
                 "creator_user_id",
             ]
         )
@@ -198,6 +207,35 @@ class ListRequest(BaseModel):
                     or is_nullable_and_explicitly_set
                 ):
                     m[k] = val
+
+        return m
+
+
+class ListTagTypedDict(TypedDict):
+    key: str
+    r"""Tag key, as it was entered."""
+    value: Nullable[str]
+    r"""Tag value, as it was entered, or null when the tag is just a key."""
+
+
+class ListTag(BaseModel):
+    key: str
+    r"""Tag key, as it was entered."""
+
+    value: Nullable[str]
+    r"""Tag value, as it was entered, or null when the tag is just a key."""
+
+    @model_serializer(mode="wrap")
+    def serialize_model(self, handler):
+        serialized = handler(self)
+        m = {}
+
+        for n, f in type(self).model_fields.items():
+            k = f.alias or n
+            val = serialized.get(k, serialized.get(n))
+
+            if val != UNSET_SENTINEL:
+                m[k] = val
 
         return m
 
@@ -235,6 +273,8 @@ class ListDataTypedDict(TypedDict):
     r"""Type of limit reset for the API key"""
     name: str
     r"""Name of the API key"""
+    tags: List[ListTagTypedDict]
+    r"""Custom key-value tags attached to this API key."""
     updated_at: Nullable[str]
     r"""ISO 8601 timestamp of when the API key was last updated"""
     usage: float
@@ -299,6 +339,9 @@ class ListData(BaseModel):
 
     name: str
     r"""Name of the API key"""
+
+    tags: List[ListTag]
+    r"""Custom key-value tags attached to this API key."""
 
     updated_at: Nullable[str]
     r"""ISO 8601 timestamp of when the API key was last updated"""

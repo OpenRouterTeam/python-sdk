@@ -18,7 +18,7 @@ from openrouter.utils import (
 )
 import pydantic
 from pydantic import model_serializer
-from typing import Literal, Optional, Union
+from typing import List, Literal, Optional, Union
 from typing_extensions import Annotated, NotRequired, TypedDict
 
 
@@ -97,6 +97,42 @@ UpdateKeysLimitReset = Union[
 r"""New limit reset type for the API key (daily, weekly, monthly, or null for no reset). Resets happen automatically at midnight UTC, and weeks are Monday through Sunday."""
 
 
+class UpdateKeysTagRequestTypedDict(TypedDict):
+    key: str
+    value: NotRequired[Nullable[str]]
+
+
+class UpdateKeysTagRequest(BaseModel):
+    key: str
+
+    value: OptionalNullable[str] = UNSET
+
+    @model_serializer(mode="wrap")
+    def serialize_model(self, handler):
+        optional_fields = set(["value"])
+        nullable_fields = set(["value"])
+        serialized = handler(self)
+        m = {}
+
+        for n, f in type(self).model_fields.items():
+            k = f.alias or n
+            val = serialized.get(k, serialized.get(n))
+            is_nullable_and_explicitly_set = (
+                k in nullable_fields
+                and (self.__pydantic_fields_set__.intersection({n}))  # pylint: disable=no-member
+            )
+
+            if val != UNSET_SENTINEL:
+                if (
+                    val is not None
+                    or k not in optional_fields
+                    or is_nullable_and_explicitly_set
+                ):
+                    m[k] = val
+
+        return m
+
+
 class UpdateKeysRequestBodyTypedDict(TypedDict):
     disabled: NotRequired[bool]
     r"""Whether to disable the API key"""
@@ -108,6 +144,8 @@ class UpdateKeysRequestBodyTypedDict(TypedDict):
     r"""New limit reset type for the API key (daily, weekly, monthly, or null for no reset). Resets happen automatically at midnight UTC, and weeks are Monday through Sunday."""
     name: NotRequired[str]
     r"""New name for the API key"""
+    tags: NotRequired[List[UpdateKeysTagRequestTypedDict]]
+    r"""Replace the API key's tags with this set (at most 5). Send an empty array to remove all tags."""
     workspace_id: NotRequired[str]
     r"""Move the API key to this workspace. The key keeps its value; guardrail selections move with it, except direct guardrail assignments owned by the key's current workspace, which are removed along with the selections derived from them, while other workspace-scoped settings (presets, BYOK keys, broadcast destinations, routing rules) do not. Sending the key's current workspace is a no-op."""
 
@@ -128,6 +166,9 @@ class UpdateKeysRequestBody(BaseModel):
     name: Optional[str] = None
     r"""New name for the API key"""
 
+    tags: Optional[List[UpdateKeysTagRequest]] = None
+    r"""Replace the API key's tags with this set (at most 5). Send an empty array to remove all tags."""
+
     workspace_id: Optional[str] = None
     r"""Move the API key to this workspace. The key keeps its value; guardrail selections move with it, except direct guardrail assignments owned by the key's current workspace, which are removed along with the selections derived from them, while other workspace-scoped settings (presets, BYOK keys, broadcast destinations, routing rules) do not. Sending the key's current workspace is a no-op."""
 
@@ -140,6 +181,7 @@ class UpdateKeysRequestBody(BaseModel):
                 "limit",
                 "limit_reset",
                 "name",
+                "tags",
                 "workspace_id",
             ]
         )
@@ -243,6 +285,35 @@ class UpdateKeysRequest(BaseModel):
         return m
 
 
+class UpdateKeysTagResponseTypedDict(TypedDict):
+    key: str
+    r"""Tag key, as it was entered."""
+    value: Nullable[str]
+    r"""Tag value, as it was entered, or null when the tag is just a key."""
+
+
+class UpdateKeysTagResponse(BaseModel):
+    key: str
+    r"""Tag key, as it was entered."""
+
+    value: Nullable[str]
+    r"""Tag value, as it was entered, or null when the tag is just a key."""
+
+    @model_serializer(mode="wrap")
+    def serialize_model(self, handler):
+        serialized = handler(self)
+        m = {}
+
+        for n, f in type(self).model_fields.items():
+            k = f.alias or n
+            val = serialized.get(k, serialized.get(n))
+
+            if val != UNSET_SENTINEL:
+                m[k] = val
+
+        return m
+
+
 class UpdateKeysDataTypedDict(TypedDict):
     r"""The updated API key information"""
 
@@ -278,6 +349,8 @@ class UpdateKeysDataTypedDict(TypedDict):
     r"""Type of limit reset for the API key"""
     name: str
     r"""Name of the API key"""
+    tags: List[UpdateKeysTagResponseTypedDict]
+    r"""Custom key-value tags attached to this API key."""
     updated_at: Nullable[str]
     r"""ISO 8601 timestamp of when the API key was last updated"""
     usage: float
@@ -344,6 +417,9 @@ class UpdateKeysData(BaseModel):
 
     name: str
     r"""Name of the API key"""
+
+    tags: List[UpdateKeysTagResponse]
+    r"""Custom key-value tags attached to this API key."""
 
     updated_at: Nullable[str]
     r"""ISO 8601 timestamp of when the API key was last updated"""

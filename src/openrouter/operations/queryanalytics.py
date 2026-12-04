@@ -172,6 +172,8 @@ class TimeRange(BaseModel):
 
 class QueryAnalyticsRequestBodyTypedDict(TypedDict):
     metrics: List[str]
+    api_key_tag_key: NotRequired[str]
+    r"""Tag key to group by when `dimensions` includes `api_key_tag`, e.g. `team`. Each API key has at most one value per tag key, so groups do not overlap: keys with the tag group under its value, and keys with the tag but no value under the key name. Keys without the tag are left out of the results. Without this field, each `key:value` tag is its own group and a key with several tags counts toward each."""
     classifier_dimensions: NotRequired[ClassifierDimensionsTypedDict]
     r"""Group results by custom classifier tags, breaking down metrics by the specified dimension values. Requires an active classifier on the workspace."""
     classifier_filters: NotRequired[ClassifierFiltersTypedDict]
@@ -190,6 +192,9 @@ class QueryAnalyticsRequestBodyTypedDict(TypedDict):
 
 class QueryAnalyticsRequestBody(BaseModel):
     metrics: List[str]
+
+    api_key_tag_key: Optional[str] = None
+    r"""Tag key to group by when `dimensions` includes `api_key_tag`, e.g. `team`. Each API key has at most one value per tag key, so groups do not overlap: keys with the tag group under its value, and keys with the tag but no value under the key name. Keys without the tag are left out of the results. Without this field, each `key:value` tag is its own group and a key with several tags counts toward each."""
 
     classifier_dimensions: Optional[ClassifierDimensions] = None
     r"""Group results by custom classifier tags, breaking down metrics by the specified dimension values. Requires an active classifier on the workspace."""
@@ -218,6 +223,7 @@ class QueryAnalyticsRequestBody(BaseModel):
     def serialize_model(self, handler):
         optional_fields = set(
             [
+                "api_key_tag_key",
                 "classifier_dimensions",
                 "classifier_filters",
                 "dimensions",
