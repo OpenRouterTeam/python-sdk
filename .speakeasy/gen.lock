@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: 64e7b923ccc491202799aba529f33eca
+  docChecksum: 564504dc148e4a96d8e4b7a96ec05de4
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.241
-  configChecksum: 733df664ae737d2162cb634fbc9338c0
+  releaseVersion: 1.3.242
+  configChecksum: f1ff7a2e429e073c3eff0e0a11c6fa82
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: 20d27faa-55db-4f93-9708-fb179c4a5942
-  pristine_commit_hash: 2381b4072d2e03c024a6a9753b6a41d6da36e0b9
-  pristine_tree_hash: 071fd4b08db4cc8a3dde2ed11d87e386dea75762
+  generation_id: 3c15b8df-70f6-44b9-87ac-a60e2dd44e26
+  pristine_commit_hash: e992b6ac99481811165bb393291db57b92dba96e
+  pristine_tree_hash: 2c80519385d1bda4fecae021ccd18045c0ab97b7
 features:
   python:
     acceptHeaders: 3.0.0
@@ -4540,8 +4540,8 @@ trackedFiles:
     pristine_git_object: bccd158982dba4b4ed810b98b5f7d4a6c04afaa7
   docs/components/imagegenerationrequest.mdx:
     id: b093cb0f5e81
-    last_write_checksum: sha1:6f1b494ecaaff1c30a2be246ca4959b93c9f3b3a
-    pristine_git_object: d03ddede6b3362ef24106176c5556851a537fab0
+    last_write_checksum: sha1:62a2aa144b97d1da63b350c336bcbdf648180310
+    pristine_git_object: 59515f18d5c24909d47d52936101d41db31efaca
   docs/components/imagegenerationrequestaspectratio.mdx:
     id: bda89377f32d
     last_write_checksum: sha1:291771c6756771aabfadcee9b78e2aca504e7697
@@ -12576,8 +12576,8 @@ trackedFiles:
     pristine_git_object: d20f08df58953fa2580431fcfb9daa50ada0bb10
   docs/sdks/images/README.mdx:
     id: 534a6c102c4f
-    last_write_checksum: sha1:7d425634484b9e3150e3cdc11b2c9e8b8bd52d76
-    pristine_git_object: a330c3f121d866703e37cd7274051b1caa6023eb
+    last_write_checksum: sha1:9033cc73b2fab3fe0838325f0c0ffea7dfb20935
+    pristine_git_object: 3ddc3b9ea090138d09220e4b1915edff418b0a87
   docs/sdks/models/README.mdx:
     id: 58f1ca464e0b
     last_write_checksum: sha1:f9c8722391e2a7aa6a7234f57e3ee57bd862dccb
@@ -12656,8 +12656,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:a6edd047dbf95c88285116f5b1cb44088c9105b3
-    pristine_git_object: ab4270953f477a9df0259b496171ace44dc03324
+    last_write_checksum: sha1:4d01bae473472bd886468c34d07280273b672caa
+    pristine_git_object: 16a010e28a81ba732b4ccf61526f146a603dd397
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -12684,8 +12684,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:36793cac21bd57fa89d3bead4576c38cf4a2d309
-    pristine_git_object: 5e3770576718d990d4f714713ad2c40241a2e9aa
+    last_write_checksum: sha1:d13eca9afa6b4129c0043c39c68023b5962e44c5
+    pristine_git_object: 5540ddaefaf29c0aacd70b7d52630aa897322500
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:80cc0f39649445431cc2247ed0e0765438467766
@@ -14668,8 +14668,8 @@ trackedFiles:
     pristine_git_object: b99140b4e7e8a7cddfad8ea4c22dcf83f90fec36
   src/openrouter/components/imagegenerationrequest.py:
     id: f8291a7be9a0
-    last_write_checksum: sha1:9ef9e86cbbaa8a54a2fa1c99696b0279a0b6200c
-    pristine_git_object: 11844c4b8ed656b0042d62b1a6ebbc22550896b7
+    last_write_checksum: sha1:e7a94a8800548e00ec5c3007d8c3d770ccfdd98f
+    pristine_git_object: 24d20db963eb6b7b6da9fd581e3de39823db238c
   src/openrouter/components/imagegenerationresponse.py:
     id: 53354cd0cbfc
     last_write_checksum: sha1:3fa255f2a2c362b63d45a017a2909b4d3b6c4b7f
@@ -17004,8 +17004,8 @@ trackedFiles:
     pristine_git_object: 89560b566073785535643e694c112bedbd3db13d
   src/openrouter/images.py:
     id: c4d7adf63ae0
-    last_write_checksum: sha1:edcdb20be2cc46c3134eb31e6c4056d8bb4a054f
-    pristine_git_object: a5056565f1d5f054fc29b08864ad0975e4d3e4c4
+    last_write_checksum: sha1:d5e6197af83ae8efc13c2e3cfca9b770fd9024d9
+    pristine_git_object: 48c93cd6a1d927df67f06c5f1c7e8b7ec5b4e280
   src/openrouter/models/__init__.py:
     id: ed73b93abb3f
     last_write_checksum: sha1:932a790ae66ccd7d7022b39c659bcf72a664ebea
@@ -19680,7 +19680,7 @@ examples:
   createImages:
     speakeasy-default-create-images:
       requestBody:
-        application/json: {"model": "bytedance-seed/seedream-4.5", "prompt": "a red panda astronaut floating in space, studio lighting"}
+        application/json: {"model": "bytedance-seed/seedream-4.5"}
       responses:
         "200":
           application/json: {"created": 1748372400, "data": [{}]}
