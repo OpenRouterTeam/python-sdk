@@ -236,7 +236,7 @@ class SpeechRequest(BaseModel):
     provider: Optional[SpeechRequestProvider] = None
     r"""Provider configuration: provider routing preferences (`order`, `only`, `ignore`, `allow_fallbacks`), data policy routing preferences (`zdr`, `data_collection`) and provider-specific passthrough options"""
 
-    response_format: Optional[SpeechRequestResponseFormat] = "pcm"
+    response_format: Optional[SpeechRequestResponseFormat] = None
     r"""Audio output format. Defaults to `pcm`, or to `mp3` when `timestamp_granularities` is nonempty."""
 
     session_id: Optional[str] = None

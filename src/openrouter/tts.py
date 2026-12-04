@@ -35,7 +35,7 @@ class TTS(BaseSDK):
                 components.SpeechRequestProviderTypedDict,
             ]
         ] = None,
-        response_format: Optional[components.SpeechRequestResponseFormat] = "pcm",
+        response_format: Optional[components.SpeechRequestResponseFormat] = None,
         session_id: Optional[str] = None,
         speed: Optional[float] = None,
         timestamp_granularities: Optional[
@@ -310,7 +310,7 @@ class TTS(BaseSDK):
                 components.SpeechRequestProviderTypedDict,
             ]
         ] = None,
-        response_format: Optional[components.SpeechRequestResponseFormat] = "pcm",
+        response_format: Optional[components.SpeechRequestResponseFormat] = None,
         session_id: Optional[str] = None,
         speed: Optional[float] = None,
         timestamp_granularities: Optional[
