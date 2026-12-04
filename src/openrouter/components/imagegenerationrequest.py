@@ -145,8 +145,6 @@ class ImageGenerationRequestTypedDict(TypedDict):
 
     model: str
     r"""The image generation model to use"""
-    prompt: str
-    r"""Text description of the desired image"""
     aspect_ratio: NotRequired[ImageGenerationRequestAspectRatio]
     r"""Normalized aspect ratio of the generated image. Providers clamp to their supported subset."""
     background: NotRequired[ImageGenerationRequestBackground]
@@ -165,6 +163,8 @@ class ImageGenerationRequestTypedDict(TypedDict):
     r"""Compression level (0-100) for jpeg/webp output. Ignored by providers without a compression knob; providers that honor it may reject it with other output formats (e.g. OpenAI requires output_format \"jpeg\" or \"webp\")."""
     output_format: NotRequired[ImageGenerationRequestOutputFormat]
     r"""Encoding of the returned image bytes. Most models produce raster formats (png, jpeg, webp). SVG is supported by vectorization models (e.g. Quiver) — the SVG markup is UTF-8 base64-encoded in `b64_json`. GIF produces an animation on models that support it (OpenAI gpt-image-2.6; see `frame_count`)."""
+    prompt: NotRequired[str]
+    r"""Text description of the desired image. Required by every model except image-only tools such as background removal, which reject requests without an input image instead."""
     provider: NotRequired[ImageGenerationProviderPreferencesTypedDict]
     r"""Provider routing preferences and provider-specific passthrough configuration."""
     quality: NotRequired[ImageGenerationRequestQuality]
@@ -193,9 +193,6 @@ class ImageGenerationRequest(BaseModel):
     model: str
     r"""The image generation model to use"""
 
-    prompt: str
-    r"""Text description of the desired image"""
-
     aspect_ratio: Optional[ImageGenerationRequestAspectRatio] = None
     r"""Normalized aspect ratio of the generated image. Providers clamp to their supported subset."""
 
@@ -222,6 +219,9 @@ class ImageGenerationRequest(BaseModel):
 
     output_format: Optional[ImageGenerationRequestOutputFormat] = None
     r"""Encoding of the returned image bytes. Most models produce raster formats (png, jpeg, webp). SVG is supported by vectorization models (e.g. Quiver) — the SVG markup is UTF-8 base64-encoded in `b64_json`. GIF produces an animation on models that support it (OpenAI gpt-image-2.6; see `frame_count`)."""
+
+    prompt: Optional[str] = None
+    r"""Text description of the desired image. Required by every model except image-only tools such as background removal, which reject requests without an input image instead."""
 
     provider: Optional[ImageGenerationProviderPreferences] = None
     r"""Provider routing preferences and provider-specific passthrough configuration."""
@@ -266,6 +266,7 @@ class ImageGenerationRequest(BaseModel):
                 "n",
                 "output_compression",
                 "output_format",
+                "prompt",
                 "provider",
                 "quality",
                 "resolution",

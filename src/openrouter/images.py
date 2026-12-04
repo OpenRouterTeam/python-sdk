@@ -17,7 +17,6 @@ class Images(BaseSDK):
         self,
         *,
         model: str,
-        prompt: str,
         http_referer: Optional[str] = None,
         x_open_router_title: Optional[str] = None,
         x_open_router_categories: Optional[str] = None,
@@ -35,6 +34,7 @@ class Images(BaseSDK):
         n: Optional[int] = None,
         output_compression: Optional[int] = None,
         output_format: Optional[components.ImageGenerationRequestOutputFormat] = None,
+        prompt: Optional[str] = None,
         provider: Optional[
             Union[
                 components.ImageGenerationProviderPreferences,
@@ -64,7 +64,6 @@ class Images(BaseSDK):
         Generates an image from a text prompt via the image generation router
 
         :param model: The image generation model to use
-        :param prompt: Text description of the desired image
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
             This is used to track API usage per application.
 
@@ -81,6 +80,7 @@ class Images(BaseSDK):
         :param n: Upper bound on the number of images to generate (1-10). Providers may return fewer images, and providers that only support single-image generation reject n > 1.
         :param output_compression: Compression level (0-100) for jpeg/webp output. Ignored by providers without a compression knob; providers that honor it may reject it with other output formats (e.g. OpenAI requires output_format \"jpeg\" or \"webp\").
         :param output_format: Encoding of the returned image bytes. Most models produce raster formats (png, jpeg, webp). SVG is supported by vectorization models (e.g. Quiver) — the SVG markup is UTF-8 base64-encoded in `b64_json`. GIF produces an animation on models that support it (OpenAI gpt-image-2.6; see `frame_count`).
+        :param prompt: Text description of the desired image. Required by every model except image-only tools such as background removal, which reject requests without an input image instead.
         :param provider: Provider routing preferences and provider-specific passthrough configuration.
         :param quality: Rendering quality. Providers without a quality knob ignore this.
         :param resolution: Normalized resolution tier of the generated image. Concrete pixel dimensions are derived per-provider.
@@ -102,7 +102,6 @@ class Images(BaseSDK):
         self,
         *,
         model: str,
-        prompt: str,
         http_referer: Optional[str] = None,
         x_open_router_title: Optional[str] = None,
         x_open_router_categories: Optional[str] = None,
@@ -120,6 +119,7 @@ class Images(BaseSDK):
         n: Optional[int] = None,
         output_compression: Optional[int] = None,
         output_format: Optional[components.ImageGenerationRequestOutputFormat] = None,
+        prompt: Optional[str] = None,
         provider: Optional[
             Union[
                 components.ImageGenerationProviderPreferences,
@@ -149,7 +149,6 @@ class Images(BaseSDK):
         Generates an image from a text prompt via the image generation router
 
         :param model: The image generation model to use
-        :param prompt: Text description of the desired image
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
             This is used to track API usage per application.
 
@@ -166,6 +165,7 @@ class Images(BaseSDK):
         :param n: Upper bound on the number of images to generate (1-10). Providers may return fewer images, and providers that only support single-image generation reject n > 1.
         :param output_compression: Compression level (0-100) for jpeg/webp output. Ignored by providers without a compression knob; providers that honor it may reject it with other output formats (e.g. OpenAI requires output_format \"jpeg\" or \"webp\").
         :param output_format: Encoding of the returned image bytes. Most models produce raster formats (png, jpeg, webp). SVG is supported by vectorization models (e.g. Quiver) — the SVG markup is UTF-8 base64-encoded in `b64_json`. GIF produces an animation on models that support it (OpenAI gpt-image-2.6; see `frame_count`).
+        :param prompt: Text description of the desired image. Required by every model except image-only tools such as background removal, which reject requests without an input image instead.
         :param provider: Provider routing preferences and provider-specific passthrough configuration.
         :param quality: Rendering quality. Providers without a quality knob ignore this.
         :param resolution: Normalized resolution tier of the generated image. Concrete pixel dimensions are derived per-provider.
@@ -187,7 +187,6 @@ class Images(BaseSDK):
         self,
         *,
         model: str,
-        prompt: str,
         http_referer: Optional[str] = None,
         x_open_router_title: Optional[str] = None,
         x_open_router_categories: Optional[str] = None,
@@ -205,6 +204,7 @@ class Images(BaseSDK):
         n: Optional[int] = None,
         output_compression: Optional[int] = None,
         output_format: Optional[components.ImageGenerationRequestOutputFormat] = None,
+        prompt: Optional[str] = None,
         provider: Optional[
             Union[
                 components.ImageGenerationProviderPreferences,
@@ -237,7 +237,6 @@ class Images(BaseSDK):
         Generates an image from a text prompt via the image generation router
 
         :param model: The image generation model to use
-        :param prompt: Text description of the desired image
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
             This is used to track API usage per application.
 
@@ -254,6 +253,7 @@ class Images(BaseSDK):
         :param n: Upper bound on the number of images to generate (1-10). Providers may return fewer images, and providers that only support single-image generation reject n > 1.
         :param output_compression: Compression level (0-100) for jpeg/webp output. Ignored by providers without a compression knob; providers that honor it may reject it with other output formats (e.g. OpenAI requires output_format \"jpeg\" or \"webp\").
         :param output_format: Encoding of the returned image bytes. Most models produce raster formats (png, jpeg, webp). SVG is supported by vectorization models (e.g. Quiver) — the SVG markup is UTF-8 base64-encoded in `b64_json`. GIF produces an animation on models that support it (OpenAI gpt-image-2.6; see `frame_count`).
+        :param prompt: Text description of the desired image. Required by every model except image-only tools such as background removal, which reject requests without an input image instead.
         :param provider: Provider routing preferences and provider-specific passthrough configuration.
         :param quality: Rendering quality. Providers without a quality knob ignore this.
         :param resolution: Normalized resolution tier of the generated image. Concrete pixel dimensions are derived per-provider.
@@ -274,7 +274,6 @@ class Images(BaseSDK):
         self,
         *,
         model: str,
-        prompt: str,
         http_referer: Optional[str] = None,
         x_open_router_title: Optional[str] = None,
         x_open_router_categories: Optional[str] = None,
@@ -292,6 +291,7 @@ class Images(BaseSDK):
         n: Optional[int] = None,
         output_compression: Optional[int] = None,
         output_format: Optional[components.ImageGenerationRequestOutputFormat] = None,
+        prompt: Optional[str] = None,
         provider: Optional[
             Union[
                 components.ImageGenerationProviderPreferences,
@@ -324,7 +324,6 @@ class Images(BaseSDK):
         Generates an image from a text prompt via the image generation router
 
         :param model: The image generation model to use
-        :param prompt: Text description of the desired image
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
             This is used to track API usage per application.
 
@@ -341,6 +340,7 @@ class Images(BaseSDK):
         :param n: Upper bound on the number of images to generate (1-10). Providers may return fewer images, and providers that only support single-image generation reject n > 1.
         :param output_compression: Compression level (0-100) for jpeg/webp output. Ignored by providers without a compression knob; providers that honor it may reject it with other output formats (e.g. OpenAI requires output_format \"jpeg\" or \"webp\").
         :param output_format: Encoding of the returned image bytes. Most models produce raster formats (png, jpeg, webp). SVG is supported by vectorization models (e.g. Quiver) — the SVG markup is UTF-8 base64-encoded in `b64_json`. GIF produces an animation on models that support it (OpenAI gpt-image-2.6; see `frame_count`).
+        :param prompt: Text description of the desired image. Required by every model except image-only tools such as background removal, which reject requests without an input image instead.
         :param provider: Provider routing preferences and provider-specific passthrough configuration.
         :param quality: Rendering quality. Providers without a quality knob ignore this.
         :param resolution: Normalized resolution tier of the generated image. Concrete pixel dimensions are derived per-provider.
@@ -576,7 +576,6 @@ class Images(BaseSDK):
         self,
         *,
         model: str,
-        prompt: str,
         http_referer: Optional[str] = None,
         x_open_router_title: Optional[str] = None,
         x_open_router_categories: Optional[str] = None,
@@ -594,6 +593,7 @@ class Images(BaseSDK):
         n: Optional[int] = None,
         output_compression: Optional[int] = None,
         output_format: Optional[components.ImageGenerationRequestOutputFormat] = None,
+        prompt: Optional[str] = None,
         provider: Optional[
             Union[
                 components.ImageGenerationProviderPreferences,
@@ -623,7 +623,6 @@ class Images(BaseSDK):
         Generates an image from a text prompt via the image generation router
 
         :param model: The image generation model to use
-        :param prompt: Text description of the desired image
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
             This is used to track API usage per application.
 
@@ -640,6 +639,7 @@ class Images(BaseSDK):
         :param n: Upper bound on the number of images to generate (1-10). Providers may return fewer images, and providers that only support single-image generation reject n > 1.
         :param output_compression: Compression level (0-100) for jpeg/webp output. Ignored by providers without a compression knob; providers that honor it may reject it with other output formats (e.g. OpenAI requires output_format \"jpeg\" or \"webp\").
         :param output_format: Encoding of the returned image bytes. Most models produce raster formats (png, jpeg, webp). SVG is supported by vectorization models (e.g. Quiver) — the SVG markup is UTF-8 base64-encoded in `b64_json`. GIF produces an animation on models that support it (OpenAI gpt-image-2.6; see `frame_count`).
+        :param prompt: Text description of the desired image. Required by every model except image-only tools such as background removal, which reject requests without an input image instead.
         :param provider: Provider routing preferences and provider-specific passthrough configuration.
         :param quality: Rendering quality. Providers without a quality knob ignore this.
         :param resolution: Normalized resolution tier of the generated image. Concrete pixel dimensions are derived per-provider.
@@ -661,7 +661,6 @@ class Images(BaseSDK):
         self,
         *,
         model: str,
-        prompt: str,
         http_referer: Optional[str] = None,
         x_open_router_title: Optional[str] = None,
         x_open_router_categories: Optional[str] = None,
@@ -679,6 +678,7 @@ class Images(BaseSDK):
         n: Optional[int] = None,
         output_compression: Optional[int] = None,
         output_format: Optional[components.ImageGenerationRequestOutputFormat] = None,
+        prompt: Optional[str] = None,
         provider: Optional[
             Union[
                 components.ImageGenerationProviderPreferences,
@@ -708,7 +708,6 @@ class Images(BaseSDK):
         Generates an image from a text prompt via the image generation router
 
         :param model: The image generation model to use
-        :param prompt: Text description of the desired image
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
             This is used to track API usage per application.
 
@@ -725,6 +724,7 @@ class Images(BaseSDK):
         :param n: Upper bound on the number of images to generate (1-10). Providers may return fewer images, and providers that only support single-image generation reject n > 1.
         :param output_compression: Compression level (0-100) for jpeg/webp output. Ignored by providers without a compression knob; providers that honor it may reject it with other output formats (e.g. OpenAI requires output_format \"jpeg\" or \"webp\").
         :param output_format: Encoding of the returned image bytes. Most models produce raster formats (png, jpeg, webp). SVG is supported by vectorization models (e.g. Quiver) — the SVG markup is UTF-8 base64-encoded in `b64_json`. GIF produces an animation on models that support it (OpenAI gpt-image-2.6; see `frame_count`).
+        :param prompt: Text description of the desired image. Required by every model except image-only tools such as background removal, which reject requests without an input image instead.
         :param provider: Provider routing preferences and provider-specific passthrough configuration.
         :param quality: Rendering quality. Providers without a quality knob ignore this.
         :param resolution: Normalized resolution tier of the generated image. Concrete pixel dimensions are derived per-provider.
@@ -746,7 +746,6 @@ class Images(BaseSDK):
         self,
         *,
         model: str,
-        prompt: str,
         http_referer: Optional[str] = None,
         x_open_router_title: Optional[str] = None,
         x_open_router_categories: Optional[str] = None,
@@ -764,6 +763,7 @@ class Images(BaseSDK):
         n: Optional[int] = None,
         output_compression: Optional[int] = None,
         output_format: Optional[components.ImageGenerationRequestOutputFormat] = None,
+        prompt: Optional[str] = None,
         provider: Optional[
             Union[
                 components.ImageGenerationProviderPreferences,
@@ -796,7 +796,6 @@ class Images(BaseSDK):
         Generates an image from a text prompt via the image generation router
 
         :param model: The image generation model to use
-        :param prompt: Text description of the desired image
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
             This is used to track API usage per application.
 
@@ -813,6 +812,7 @@ class Images(BaseSDK):
         :param n: Upper bound on the number of images to generate (1-10). Providers may return fewer images, and providers that only support single-image generation reject n > 1.
         :param output_compression: Compression level (0-100) for jpeg/webp output. Ignored by providers without a compression knob; providers that honor it may reject it with other output formats (e.g. OpenAI requires output_format \"jpeg\" or \"webp\").
         :param output_format: Encoding of the returned image bytes. Most models produce raster formats (png, jpeg, webp). SVG is supported by vectorization models (e.g. Quiver) — the SVG markup is UTF-8 base64-encoded in `b64_json`. GIF produces an animation on models that support it (OpenAI gpt-image-2.6; see `frame_count`).
+        :param prompt: Text description of the desired image. Required by every model except image-only tools such as background removal, which reject requests without an input image instead.
         :param provider: Provider routing preferences and provider-specific passthrough configuration.
         :param quality: Rendering quality. Providers without a quality knob ignore this.
         :param resolution: Normalized resolution tier of the generated image. Concrete pixel dimensions are derived per-provider.
@@ -833,7 +833,6 @@ class Images(BaseSDK):
         self,
         *,
         model: str,
-        prompt: str,
         http_referer: Optional[str] = None,
         x_open_router_title: Optional[str] = None,
         x_open_router_categories: Optional[str] = None,
@@ -851,6 +850,7 @@ class Images(BaseSDK):
         n: Optional[int] = None,
         output_compression: Optional[int] = None,
         output_format: Optional[components.ImageGenerationRequestOutputFormat] = None,
+        prompt: Optional[str] = None,
         provider: Optional[
             Union[
                 components.ImageGenerationProviderPreferences,
@@ -883,7 +883,6 @@ class Images(BaseSDK):
         Generates an image from a text prompt via the image generation router
 
         :param model: The image generation model to use
-        :param prompt: Text description of the desired image
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
             This is used to track API usage per application.
 
@@ -900,6 +899,7 @@ class Images(BaseSDK):
         :param n: Upper bound on the number of images to generate (1-10). Providers may return fewer images, and providers that only support single-image generation reject n > 1.
         :param output_compression: Compression level (0-100) for jpeg/webp output. Ignored by providers without a compression knob; providers that honor it may reject it with other output formats (e.g. OpenAI requires output_format \"jpeg\" or \"webp\").
         :param output_format: Encoding of the returned image bytes. Most models produce raster formats (png, jpeg, webp). SVG is supported by vectorization models (e.g. Quiver) — the SVG markup is UTF-8 base64-encoded in `b64_json`. GIF produces an animation on models that support it (OpenAI gpt-image-2.6; see `frame_count`).
+        :param prompt: Text description of the desired image. Required by every model except image-only tools such as background removal, which reject requests without an input image instead.
         :param provider: Provider routing preferences and provider-specific passthrough configuration.
         :param quality: Rendering quality. Providers without a quality knob ignore this.
         :param resolution: Normalized resolution tier of the generated image. Concrete pixel dimensions are derived per-provider.
