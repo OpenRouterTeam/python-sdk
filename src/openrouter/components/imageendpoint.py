@@ -5,10 +5,20 @@ from .capabilitydescriptor import CapabilityDescriptor, CapabilityDescriptorType
 from .imagepricingentry import ImagePricingEntry, ImagePricingEntryTypedDict
 from .modelinputmodalityv2 import ModelInputModalityV2, ModelInputModalityV2TypedDict
 from .modeloutputmodalityv2 import ModelOutputModalityV2, ModelOutputModalityV2TypedDict
-from openrouter.types import BaseModel, Nullable, UNSET_SENTINEL
+from openrouter.types import BaseModel, Nullable, UNSET_SENTINEL, UnrecognizedStr
 from pydantic import model_serializer
-from typing import Dict, List, Optional
+from typing import Dict, List, Literal, Optional, Union
 from typing_extensions import NotRequired, TypedDict
+
+
+InputImageRole = Union[
+    Literal[
+        "edit",
+        "reference",
+    ],
+    UnrecognizedStr,
+]
+r"""How this endpoint uses input_references: edit transforms the input image; reference guides a new generation."""
 
 
 class ImageEndpointTypedDict(TypedDict):
@@ -27,6 +37,8 @@ class ImageEndpointTypedDict(TypedDict):
     supported_parameters: Dict[str, CapabilityDescriptorTypedDict]
     supports_streaming: bool
     r"""Whether this endpoint supports native SSE streaming (`stream: true` in the request)."""
+    input_image_role: NotRequired[InputImageRole]
+    r"""How this endpoint uses input_references: edit transforms the input image; reference guides a new generation."""
     input_modalities: NotRequired[List[ModelInputModalityV2TypedDict]]
     r"""Typed inputs the model accepts, following the Models API V2 document."""
     output_modalities: NotRequired[List[ModelOutputModalityV2TypedDict]]
@@ -56,6 +68,9 @@ class ImageEndpoint(BaseModel):
     supports_streaming: bool
     r"""Whether this endpoint supports native SSE streaming (`stream: true` in the request)."""
 
+    input_image_role: Optional[InputImageRole] = None
+    r"""How this endpoint uses input_references: edit transforms the input image; reference guides a new generation."""
+
     input_modalities: Optional[List[ModelInputModalityV2]] = None
     r"""Typed inputs the model accepts, following the Models API V2 document."""
 
@@ -64,7 +79,9 @@ class ImageEndpoint(BaseModel):
 
     @model_serializer(mode="wrap")
     def serialize_model(self, handler):
-        optional_fields = set(["input_modalities", "output_modalities"])
+        optional_fields = set(
+            ["input_image_role", "input_modalities", "output_modalities"]
+        )
         nullable_fields = set(["provider_tag"])
         serialized = handler(self)
         m = {}

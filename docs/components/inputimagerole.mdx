@@ -1,0 +1,22 @@
+---
+title: "InputImageRole"
+---
+
+How this endpoint uses input_references: edit transforms the input image; reference guides a new generation.
+
+## Example Usage
+
+```python
+from openrouter.components import InputImageRole
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
+value: InputImageRole = "edit"
+```
+
+
+## Values
+
+This is an open enum. Unrecognized values will not fail type checks.
+
+- `"edit"`
+- `"reference"`
