@@ -12,13 +12,13 @@ from typing_extensions import Annotated, NotRequired, TypeAliasType, TypedDict
 
 
 class SpeechInputModalitySupportedInputs3TypedDict(TypedDict):
-    r"""`references` is how many `video_url` parts a request may send. A video reference is the only part of its request and bills at the endpoint's video rate."""
+    r"""`references` is how many `video_url` parts a request may send. A video may come with `input_audio` clips, never with an image, but only on an endpoint that accepts both itself: the model lists each modality from any endpoint, so check the endpoint's own `audio` modality for its clip limit; and the request bills at the endpoint's video rate."""
 
     references: SpeechReferenceCountTypedDict
 
 
 class SpeechInputModalitySupportedInputs3(BaseModel):
-    r"""`references` is how many `video_url` parts a request may send. A video reference is the only part of its request and bills at the endpoint's video rate."""
+    r"""`references` is how many `video_url` parts a request may send. A video may come with `input_audio` clips, never with an image, but only on an endpoint that accepts both itself: the model lists each modality from any endpoint, so check the endpoint's own `audio` modality for its clip limit; and the request bills at the endpoint's video rate."""
 
     references: SpeechReferenceCount
 
@@ -28,13 +28,13 @@ SpeechInputModalityTypeVideo = Literal["video",]
 
 class SpeechInputModalityVideoTypedDict(TypedDict):
     supported_inputs: SpeechInputModalitySupportedInputs3TypedDict
-    r"""`references` is how many `video_url` parts a request may send. A video reference is the only part of its request and bills at the endpoint's video rate."""
+    r"""`references` is how many `video_url` parts a request may send. A video may come with `input_audio` clips, never with an image, but only on an endpoint that accepts both itself: the model lists each modality from any endpoint, so check the endpoint's own `audio` modality for its clip limit; and the request bills at the endpoint's video rate."""
     type: SpeechInputModalityTypeVideo
 
 
 class SpeechInputModalityVideo(BaseModel):
     supported_inputs: SpeechInputModalitySupportedInputs3
-    r"""`references` is how many `video_url` parts a request may send. A video reference is the only part of its request and bills at the endpoint's video rate."""
+    r"""`references` is how many `video_url` parts a request may send. A video may come with `input_audio` clips, never with an image, but only on an endpoint that accepts both itself: the model lists each modality from any endpoint, so check the endpoint's own `audio` modality for its clip limit; and the request bills at the endpoint's video rate."""
 
     type: SpeechInputModalityTypeVideo
 
