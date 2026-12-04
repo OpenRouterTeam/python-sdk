@@ -8,7 +8,7 @@ from openrouter._hooks import HookContext
 from openrouter.types import BaseModel, OptionalNullable, UNSET
 from openrouter.utils import get_security_from_env
 from openrouter.utils.unmarshal_json_response import unmarshal_json_response
-from typing import Any, Awaitable, Dict, List, Mapping, Optional, Union, cast
+from typing import Any, Awaitable, Dict, Iterable, List, Mapping, Optional, Union, cast
 
 
 class APIKeys(BaseSDK):
@@ -361,6 +361,7 @@ class APIKeys(BaseSDK):
                     include_expired=request.include_expired,
                     offset=next_offset,
                     workspace_id=request.workspace_id,
+                    tag=request.tag,
                     creator_user_id=request.creator_user_id,
                 ),
                 retries=retries,
@@ -528,6 +529,7 @@ class APIKeys(BaseSDK):
                     include_expired=request.include_expired,
                     offset=next_offset,
                     workspace_id=request.workspace_id,
+                    tag=request.tag,
                     creator_user_id=request.creator_user_id,
                 ),
                 retries=retries,
@@ -600,6 +602,12 @@ class APIKeys(BaseSDK):
         include_byok_in_limit: Optional[bool] = None,
         limit: OptionalNullable[float] = UNSET,
         limit_reset: OptionalNullable[operations.CreateKeysLimitReset] = UNSET,
+        tags: Optional[
+            Union[
+                Iterable[operations.CreateKeysTagRequest],
+                Iterable[operations.CreateKeysTagRequestTypedDict],
+            ]
+        ] = None,
         workspace_id: Optional[str] = None,
         retries: OptionalNullable[utils.RetryConfig] = UNSET,
         server_url: Optional[str] = None,
@@ -624,6 +632,7 @@ class APIKeys(BaseSDK):
         :param include_byok_in_limit: Whether external BYOK usage counts toward this key's limit. When false, only credit usage is checked against `limit`.
         :param limit: Optional spending limit for the API key in USD
         :param limit_reset: Type of limit reset for the API key (daily, weekly, monthly, or null for no reset). Resets happen automatically at midnight UTC, and weeks are Monday through Sunday.
+        :param tags: Custom key-value tags for the API key (at most 5, each tag key at most once). Keys are 1-32 characters of letters, numbers, spaces and - _ . /; the optional value is 1-64 characters and may also contain ':'. Matching is case-insensitive. Your plan limits how many distinct tag keys your account uses and how many distinct values each key has.
         :param workspace_id: The workspace to create the API key in. Defaults to the default workspace for an organization-scoped management key, or to the management key's own workspace for a workspace-scoped one, which cannot create keys elsewhere.
         :param retries: Override the default retry configuration for this method
         :param server_url: Override the default server URL for this method
@@ -654,6 +663,9 @@ class APIKeys(BaseSDK):
                 limit=limit,
                 limit_reset=limit_reset,
                 name=name,
+                tags=utils.get_pydantic_model(
+                    tags, Optional[List[operations.CreateKeysTagRequest]]
+                ),
                 workspace_id=workspace_id,
             ),
         )
@@ -772,6 +784,12 @@ class APIKeys(BaseSDK):
         include_byok_in_limit: Optional[bool] = None,
         limit: OptionalNullable[float] = UNSET,
         limit_reset: OptionalNullable[operations.CreateKeysLimitReset] = UNSET,
+        tags: Optional[
+            Union[
+                Iterable[operations.CreateKeysTagRequest],
+                Iterable[operations.CreateKeysTagRequestTypedDict],
+            ]
+        ] = None,
         workspace_id: Optional[str] = None,
         retries: OptionalNullable[utils.RetryConfig] = UNSET,
         server_url: Optional[str] = None,
@@ -796,6 +814,7 @@ class APIKeys(BaseSDK):
         :param include_byok_in_limit: Whether external BYOK usage counts toward this key's limit. When false, only credit usage is checked against `limit`.
         :param limit: Optional spending limit for the API key in USD
         :param limit_reset: Type of limit reset for the API key (daily, weekly, monthly, or null for no reset). Resets happen automatically at midnight UTC, and weeks are Monday through Sunday.
+        :param tags: Custom key-value tags for the API key (at most 5, each tag key at most once). Keys are 1-32 characters of letters, numbers, spaces and - _ . /; the optional value is 1-64 characters and may also contain ':'. Matching is case-insensitive. Your plan limits how many distinct tag keys your account uses and how many distinct values each key has.
         :param workspace_id: The workspace to create the API key in. Defaults to the default workspace for an organization-scoped management key, or to the management key's own workspace for a workspace-scoped one, which cannot create keys elsewhere.
         :param retries: Override the default retry configuration for this method
         :param server_url: Override the default server URL for this method
@@ -826,6 +845,9 @@ class APIKeys(BaseSDK):
                 limit=limit,
                 limit_reset=limit_reset,
                 name=name,
+                tags=utils.get_pydantic_model(
+                    tags, Optional[List[operations.CreateKeysTagRequest]]
+                ),
                 workspace_id=workspace_id,
             ),
         )
@@ -1493,6 +1515,12 @@ class APIKeys(BaseSDK):
         limit: OptionalNullable[float] = UNSET,
         limit_reset: OptionalNullable[operations.UpdateKeysLimitReset] = UNSET,
         name: Optional[str] = None,
+        tags: Optional[
+            Union[
+                Iterable[operations.UpdateKeysTagRequest],
+                Iterable[operations.UpdateKeysTagRequestTypedDict],
+            ]
+        ] = None,
         workspace_id: Optional[str] = None,
         retries: OptionalNullable[utils.RetryConfig] = UNSET,
         server_url: Optional[str] = None,
@@ -1522,6 +1550,7 @@ class APIKeys(BaseSDK):
         :param limit: New spending limit for the API key in USD
         :param limit_reset: New limit reset type for the API key (daily, weekly, monthly, or null for no reset). Resets happen automatically at midnight UTC, and weeks are Monday through Sunday.
         :param name: New name for the API key
+        :param tags: Replace the API key's tags with this set (at most 5). Send an empty array to remove all tags.
         :param workspace_id: Move the API key to this workspace. The key keeps its value; guardrail selections move with it, except direct guardrail assignments owned by the key's current workspace, which are removed along with the selections derived from them, while other workspace-scoped settings (presets, BYOK keys, broadcast destinations, routing rules) do not. Sending the key's current workspace is a no-op.
         :param retries: Override the default retry configuration for this method
         :param server_url: Override the default server URL for this method
@@ -1549,6 +1578,9 @@ class APIKeys(BaseSDK):
                 limit=limit,
                 limit_reset=limit_reset,
                 name=name,
+                tags=utils.get_pydantic_model(
+                    tags, Optional[List[operations.UpdateKeysTagRequest]]
+                ),
                 workspace_id=workspace_id,
             ),
         )
@@ -1674,6 +1706,12 @@ class APIKeys(BaseSDK):
         limit: OptionalNullable[float] = UNSET,
         limit_reset: OptionalNullable[operations.UpdateKeysLimitReset] = UNSET,
         name: Optional[str] = None,
+        tags: Optional[
+            Union[
+                Iterable[operations.UpdateKeysTagRequest],
+                Iterable[operations.UpdateKeysTagRequestTypedDict],
+            ]
+        ] = None,
         workspace_id: Optional[str] = None,
         retries: OptionalNullable[utils.RetryConfig] = UNSET,
         server_url: Optional[str] = None,
@@ -1703,6 +1741,7 @@ class APIKeys(BaseSDK):
         :param limit: New spending limit for the API key in USD
         :param limit_reset: New limit reset type for the API key (daily, weekly, monthly, or null for no reset). Resets happen automatically at midnight UTC, and weeks are Monday through Sunday.
         :param name: New name for the API key
+        :param tags: Replace the API key's tags with this set (at most 5). Send an empty array to remove all tags.
         :param workspace_id: Move the API key to this workspace. The key keeps its value; guardrail selections move with it, except direct guardrail assignments owned by the key's current workspace, which are removed along with the selections derived from them, while other workspace-scoped settings (presets, BYOK keys, broadcast destinations, routing rules) do not. Sending the key's current workspace is a no-op.
         :param retries: Override the default retry configuration for this method
         :param server_url: Override the default server URL for this method
@@ -1730,6 +1769,9 @@ class APIKeys(BaseSDK):
                 limit=limit,
                 limit_reset=limit_reset,
                 name=name,
+                tags=utils.get_pydantic_model(
+                    tags, Optional[List[operations.UpdateKeysTagRequest]]
+                ),
                 workspace_id=workspace_id,
             ),
         )

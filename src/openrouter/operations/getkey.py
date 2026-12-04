@@ -12,7 +12,7 @@ from openrouter.types import (
 from openrouter.utils import FieldMetadata, HeaderMetadata, PathParamMetadata
 import pydantic
 from pydantic import model_serializer
-from typing import Optional
+from typing import List, Optional
 from typing_extensions import Annotated, NotRequired, TypedDict
 
 
@@ -151,6 +151,35 @@ class GetKeyRequest(BaseModel):
         return m
 
 
+class GetKeyTagTypedDict(TypedDict):
+    key: str
+    r"""Tag key, as it was entered."""
+    value: Nullable[str]
+    r"""Tag value, as it was entered, or null when the tag is just a key."""
+
+
+class GetKeyTag(BaseModel):
+    key: str
+    r"""Tag key, as it was entered."""
+
+    value: Nullable[str]
+    r"""Tag value, as it was entered, or null when the tag is just a key."""
+
+    @model_serializer(mode="wrap")
+    def serialize_model(self, handler):
+        serialized = handler(self)
+        m = {}
+
+        for n, f in type(self).model_fields.items():
+            k = f.alias or n
+            val = serialized.get(k, serialized.get(n))
+
+            if val != UNSET_SENTINEL:
+                m[k] = val
+
+        return m
+
+
 class GetKeyDataTypedDict(TypedDict):
     r"""The API key information"""
 
@@ -186,6 +215,8 @@ class GetKeyDataTypedDict(TypedDict):
     r"""Type of limit reset for the API key"""
     name: str
     r"""Name of the API key"""
+    tags: List[GetKeyTagTypedDict]
+    r"""Custom key-value tags attached to this API key."""
     updated_at: Nullable[str]
     r"""ISO 8601 timestamp of when the API key was last updated"""
     usage: float
@@ -252,6 +283,9 @@ class GetKeyData(BaseModel):
 
     name: str
     r"""Name of the API key"""
+
+    tags: List[GetKeyTag]
+    r"""Custom key-value tags attached to this API key."""
 
     updated_at: Nullable[str]
     r"""ISO 8601 timestamp of when the API key was last updated"""

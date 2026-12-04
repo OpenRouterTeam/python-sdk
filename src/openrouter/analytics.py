@@ -529,6 +529,7 @@ class Analytics(BaseSDK):
         http_referer: Optional[str] = None,
         x_open_router_title: Optional[str] = None,
         x_open_router_categories: Optional[str] = None,
+        api_key_tag_key: Optional[str] = None,
         classifier_dimensions: Optional[
             Union[
                 operations.ClassifierDimensions,
@@ -568,6 +569,7 @@ class Analytics(BaseSDK):
 
         :param x_open_router_categories: Comma-separated list of app categories (e.g. \"cli-agent,cloud-agent\"). Used for marketplace rankings.
 
+        :param api_key_tag_key: Tag key to group by when `dimensions` includes `api_key_tag`, e.g. `team`. Each API key has at most one value per tag key, so groups do not overlap: keys with the tag group under its value, and keys with the tag but no value under the key name. Keys without the tag are left out of the results. Without this field, each `key:value` tag is its own group and a key with several tags counts toward each.
         :param classifier_dimensions: Group results by custom classifier tags, breaking down metrics by the specified dimension values. Requires an active classifier on the workspace.
         :param classifier_filters: Filter results to generations with specific classifier tag values. Can be combined with classifier_dimensions (must use the same classifier_id) or used independently with standard dimensions.
         :param dimensions:
@@ -597,6 +599,7 @@ class Analytics(BaseSDK):
             x_open_router_title=x_open_router_title,
             x_open_router_categories=x_open_router_categories,
             request_body=operations.QueryAnalyticsRequestBody(
+                api_key_tag_key=api_key_tag_key,
                 classifier_dimensions=utils.get_pydantic_model(
                     classifier_dimensions, Optional[operations.ClassifierDimensions]
                 ),
@@ -726,6 +729,7 @@ class Analytics(BaseSDK):
         http_referer: Optional[str] = None,
         x_open_router_title: Optional[str] = None,
         x_open_router_categories: Optional[str] = None,
+        api_key_tag_key: Optional[str] = None,
         classifier_dimensions: Optional[
             Union[
                 operations.ClassifierDimensions,
@@ -765,6 +769,7 @@ class Analytics(BaseSDK):
 
         :param x_open_router_categories: Comma-separated list of app categories (e.g. \"cli-agent,cloud-agent\"). Used for marketplace rankings.
 
+        :param api_key_tag_key: Tag key to group by when `dimensions` includes `api_key_tag`, e.g. `team`. Each API key has at most one value per tag key, so groups do not overlap: keys with the tag group under its value, and keys with the tag but no value under the key name. Keys without the tag are left out of the results. Without this field, each `key:value` tag is its own group and a key with several tags counts toward each.
         :param classifier_dimensions: Group results by custom classifier tags, breaking down metrics by the specified dimension values. Requires an active classifier on the workspace.
         :param classifier_filters: Filter results to generations with specific classifier tag values. Can be combined with classifier_dimensions (must use the same classifier_id) or used independently with standard dimensions.
         :param dimensions:
@@ -794,6 +799,7 @@ class Analytics(BaseSDK):
             x_open_router_title=x_open_router_title,
             x_open_router_categories=x_open_router_categories,
             request_body=operations.QueryAnalyticsRequestBody(
+                api_key_tag_key=api_key_tag_key,
                 classifier_dimensions=utils.get_pydantic_model(
                     classifier_dimensions, Optional[operations.ClassifierDimensions]
                 ),
