@@ -5777,7 +5777,7 @@ class GuardrailPolicies(BaseSDK):
     ) -> Optional[operations.ListCapacityPoliciesResponse]:
         r"""List capacity policies
 
-        List the capacity policies in a workspace. Enterprise private beta feature. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        List the capacity policies in a workspace. Enterprise private beta feature: organizations without access receive 403. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param workspace_id: Workspace the capacity policy belongs to. Capacity policies require an organization-scoped management key.
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
@@ -5954,7 +5954,7 @@ class GuardrailPolicies(BaseSDK):
     ) -> Optional[operations.ListCapacityPoliciesResponse]:
         r"""List capacity policies
 
-        List the capacity policies in a workspace. Enterprise private beta feature. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        List the capacity policies in a workspace. Enterprise private beta feature: organizations without access receive 403. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param workspace_id: Workspace the capacity policy belongs to. Capacity policies require an organization-scoped management key.
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
@@ -6144,7 +6144,7 @@ class GuardrailPolicies(BaseSDK):
     ) -> components.CapacityGuardrailPolicyResponse:
         r"""Create a capacity policy
 
-        Create a capacity policy in a workspace. Enterprise private beta feature. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        Create a capacity policy in a workspace. Enterprise private beta feature: organizations without access receive 403. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param config:
         :param name: Policy name
@@ -6334,7 +6334,7 @@ class GuardrailPolicies(BaseSDK):
     ) -> components.CapacityGuardrailPolicyResponse:
         r"""Create a capacity policy
 
-        Create a capacity policy in a workspace. Enterprise private beta feature. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        Create a capacity policy in a workspace. Enterprise private beta feature: organizations without access receive 403. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param config:
         :param name: Policy name
@@ -6513,7 +6513,7 @@ class GuardrailPolicies(BaseSDK):
     ) -> components.DeleteGuardrailPolicyResponse:
         r"""Delete a capacity policy
 
-        Delete a capacity policy. Enterprise private beta feature. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        Delete a capacity policy. Enterprise private beta feature: organizations without access receive 403. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param id: Policy ID
         :param workspace_id: Workspace the capacity policy belongs to. Capacity policies require an organization-scoped management key.
@@ -6661,7 +6661,7 @@ class GuardrailPolicies(BaseSDK):
     ) -> components.DeleteGuardrailPolicyResponse:
         r"""Delete a capacity policy
 
-        Delete a capacity policy. Enterprise private beta feature. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        Delete a capacity policy. Enterprise private beta feature: organizations without access receive 403. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param id: Policy ID
         :param workspace_id: Workspace the capacity policy belongs to. Capacity policies require an organization-scoped management key.
@@ -6809,7 +6809,7 @@ class GuardrailPolicies(BaseSDK):
     ) -> components.CapacityGuardrailPolicyDetailResponse:
         r"""Get a capacity policy
 
-        Get a capacity policy with its member and API key assignments. Enterprise private beta feature. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        Get a capacity policy with its member and API key assignments. Enterprise private beta feature: organizations without access receive 403. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param id: Policy ID
         :param workspace_id: Workspace the capacity policy belongs to. Capacity policies require an organization-scoped management key.
@@ -6952,7 +6952,7 @@ class GuardrailPolicies(BaseSDK):
     ) -> components.CapacityGuardrailPolicyDetailResponse:
         r"""Get a capacity policy
 
-        Get a capacity policy with its member and API key assignments. Enterprise private beta feature. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        Get a capacity policy with its member and API key assignments. Enterprise private beta feature: organizations without access receive 403. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param id: Policy ID
         :param workspace_id: Workspace the capacity policy belongs to. Capacity policies require an organization-scoped management key.
@@ -7105,7 +7105,7 @@ class GuardrailPolicies(BaseSDK):
     ) -> components.CapacityGuardrailPolicyResponse:
         r"""Update a capacity policy
 
-        Replace a capacity policy's name and config, and optionally its assignments. Enterprise private beta feature. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        Replace a capacity policy's name and config, and optionally its assignments. Enterprise private beta feature: organizations without access receive 403. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param id: Policy ID
         :param config:
@@ -7292,7 +7292,7 @@ class GuardrailPolicies(BaseSDK):
     ) -> components.CapacityGuardrailPolicyResponse:
         r"""Update a capacity policy
 
-        Replace a capacity policy's name and config, and optionally its assignments. Enterprise private beta feature. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        Replace a capacity policy's name and config, and optionally its assignments. Enterprise private beta feature: organizations without access receive 403. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param id: Policy ID
         :param config:
