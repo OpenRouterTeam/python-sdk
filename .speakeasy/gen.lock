@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: 44e816121f7386c21e0c62d08d159a7f
+  docChecksum: 3534d2fc1b56a60cfb5155d193ebbbae
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.248
-  configChecksum: 3b85946ca2851499a18603a125e13ee7
+  releaseVersion: 1.3.249
+  configChecksum: 9c96a31f744f8d97ae49afb34c00f652
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: 2dce75bd-d14c-435f-9fb6-d0b6378f1073
-  pristine_commit_hash: 1ed625264b0ece58a2e21c7aea790df8b1678689
-  pristine_tree_hash: c928982858c19ce36478eb05df4806864c5511c2
+  generation_id: 53118a64-20f8-4d36-b99a-bc3184324885
+  pristine_commit_hash: 6a8793a6eb7a14a4d0f2837127b8b3557d4672a4
+  pristine_tree_hash: 3800d01506b9490b5afb3b3a16a2bd3be9290ec2
 features:
   python:
     acceptHeaders: 3.0.0
@@ -12600,8 +12600,8 @@ trackedFiles:
     pristine_git_object: 7ec17f429d4a03eb91f993e592edd019caeeb451
   docs/sdks/guardrailpolicies/README.mdx:
     id: 0e5ed6ce5965
-    last_write_checksum: sha1:1b84e58562930a8c90da470ca374e706a85a6aa6
-    pristine_git_object: 0487a345570c6825ff5f920a6e81a3f6e8a20f8a
+    last_write_checksum: sha1:b904187d544cc7777bd60d680bada694d657c8ec
+    pristine_git_object: b6ff17f72f594b40aa22e3fc0df732c776ebe768
   docs/sdks/guardrails/README.mdx:
     id: a0cd4218b8fa
     last_write_checksum: sha1:d5af5863ad27cfa25e66f238d58c53422282e73a
@@ -12688,8 +12688,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:fd7fe0384911d4eb15199a8261b1db34b4a20af0
-    pristine_git_object: 13352aa96fb0d98ff097db96d3d810ebab7b7e08
+    last_write_checksum: sha1:99912460d4173130845589c3161201af31dd33ab
+    pristine_git_object: ec4076d23f45b1a0290e2fdfdf483fa4974533d7
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -12716,8 +12716,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:a69a3e89c74fdf99e249c8784bf55b4ac1be3ac9
-    pristine_git_object: 1f21bad301f60965eb2c4828b5298e417eb7c43f
+    last_write_checksum: sha1:652aea765469397ebfde8093c3195ab4bc5edef3
+    pristine_git_object: 4c3aa128edd8f808bcd0193bc76509b425db3cea
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:80cc0f39649445431cc2247ed0e0765438467766
@@ -17024,8 +17024,8 @@ trackedFiles:
     pristine_git_object: 67c135fcabfa563a3f7e2721d2618041ef8d7650
   src/openrouter/guardrail_policies.py:
     id: 0505548eb66e
-    last_write_checksum: sha1:16f5f8055ac33690f85d15ada1ca2b3619c39bc7
-    pristine_git_object: 724c517913837ea635fe2c33d68c00a4e371e14e
+    last_write_checksum: sha1:cc2844ab420956f2c625fe72ffbd1d3ae5ecb004
+    pristine_git_object: 682e02dded6ae838155af717788529bb5a37fdbe
   src/openrouter/guardrails.py:
     id: 705839f34e66
     last_write_checksum: sha1:69bf7403b0ab33a52b621377a3ee404f47f8983b
@@ -23427,4 +23427,3 @@ examples:
         "500":
           application/json: {"error": {"code": 500, "message": "Internal Server Error"}}
 examplesVersion: 1.0.2
-releaseNotes: "## Python SDK Changes:\n* `open_router.analytics.query_analytics()`:  `request.api_key_tag_key` **Added**\n* `open_router.api_keys.list()`: \n  *  `request.tag` **Added**\n  *  `response.data[].tags` **Added**\n* `open_router.api_keys.create()`: \n  *  `request.tags` **Added**\n  *  `response.data.tags` **Added**\n* `open_router.api_keys.get()`:  `response.data.tags` **Added**\n* `open_router.api_keys.update()`: \n  *  `request.tags` **Added**\n  *  `response.data.tags` **Added**\n"
