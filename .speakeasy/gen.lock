@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: 3534d2fc1b56a60cfb5155d193ebbbae
+  docChecksum: 9336ad6491bbe7153e9b0296bb029533
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.249
-  configChecksum: 9c96a31f744f8d97ae49afb34c00f652
+  releaseVersion: 1.3.250
+  configChecksum: d65ff46c2fa1652f0b0e7bd7a6df6b9b
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: 53118a64-20f8-4d36-b99a-bc3184324885
-  pristine_commit_hash: 6a8793a6eb7a14a4d0f2837127b8b3557d4672a4
-  pristine_tree_hash: 3800d01506b9490b5afb3b3a16a2bd3be9290ec2
+  generation_id: af7b3db1-d80c-40df-a390-c59a78529c72
+  pristine_commit_hash: 2112637041bda9baeefb4e0b6d5a9c1af66fffea
+  pristine_tree_hash: a06ecda61df45545891d9b51cc1804ab0efc2e92
 features:
   python:
     acceptHeaders: 3.0.0
@@ -12536,8 +12536,8 @@ trackedFiles:
     pristine_git_object: d4304854d226e88da980c5c4743bc592289d8143
   docs/sdks/batch/README.mdx:
     id: e367aa4f4295
-    last_write_checksum: sha1:1a1160bdde124e4f3f4d8c4c14448ab3df7f2c77
-    pristine_git_object: e7b9850d5994a638ef7ba44c8356fdd4e434b365
+    last_write_checksum: sha1:ba3e7c341d29112c7c364b384c4b2e667f5fb3cf
+    pristine_git_object: 6712cbe5db5ae01afeb4206cd9f0b3cfbbb41014
   docs/sdks/benchmarks/README.mdx:
     id: 5b483a6770ba
     last_write_checksum: sha1:10a8edbf3bc300bab53ce72c3a37c974971b74bd
@@ -12688,8 +12688,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:99912460d4173130845589c3161201af31dd33ab
-    pristine_git_object: ec4076d23f45b1a0290e2fdfdf483fa4974533d7
+    last_write_checksum: sha1:cbce0619784254562f7fda9f37bb004d7e0a51ca
+    pristine_git_object: 54c562ba8b880e61fc7e7e5de14c6266794ab8b0
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -12716,8 +12716,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:652aea765469397ebfde8093c3195ab4bc5edef3
-    pristine_git_object: 4c3aa128edd8f808bcd0193bc76509b425db3cea
+    last_write_checksum: sha1:8a34e57a9a7dcdb15b5c9821e84e3372b6177ffb
+    pristine_git_object: 36a5891bb87271b53c1efce413ce9482471328f8
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:80cc0f39649445431cc2247ed0e0765438467766
@@ -12736,8 +12736,8 @@ trackedFiles:
     pristine_git_object: 7a562e21c7e66c9db666ead83748b73adefe4278
   src/openrouter/batch.py:
     id: 148f61e34d5b
-    last_write_checksum: sha1:387696eb4007cb5fc7f5899d3affc5a0e0f3e667
-    pristine_git_object: 48894aa220b0f6019f003d8e42eb94890a25dc73
+    last_write_checksum: sha1:655489800d4a892f0bf369094d62a0ae2478b456
+    pristine_git_object: 5079e6d254336521fb48e3a15b55c493de712b68
   src/openrouter/benchmarks.py:
     id: 178d2ad8d706
     last_write_checksum: sha1:be86f24d07ba86e9585f7d2bc2c384dba5185727
