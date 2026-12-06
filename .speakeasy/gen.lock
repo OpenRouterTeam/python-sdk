@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: a25eeaf131ce93148f585b5cc1ad44af
+  docChecksum: 3b25b7d33f1b7ac36e7cc1240ed32725
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.251
-  configChecksum: f1e077ea7f90cd6ca18890152b1f8dfa
+  releaseVersion: 1.3.252
+  configChecksum: cbd54ed159435aca24b3b4e9a831e817
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: 919548fe-527d-4e84-8c02-e45d0065ba4d
-  pristine_commit_hash: 71cd618c24004be1ddf796b4622414c6cd93ef48
-  pristine_tree_hash: 4b72469eb91b4063283b268bd967e39559eb1d79
+  generation_id: 1f3743cf-fa6b-4008-8ec4-dd88e8217800
+  pristine_commit_hash: cf08d552293367b350e4439bb98815891edf47d1
+  pristine_tree_hash: eb7bc2e5d3a1ad59023a7fcad11af97987dbffa2
 features:
   python:
     acceptHeaders: 3.0.0
@@ -12688,8 +12688,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:fc298feab0b26a9657e5329af1f8fa778fbc9a0e
-    pristine_git_object: e75e56159f4bd9a3d54bb88116e37e987c80f5db
+    last_write_checksum: sha1:4a62f088e3d730936ebf87d6c3eb456774935c27
+    pristine_git_object: c5f9c20108914088c604b03d634cbbab4473008a
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -12716,8 +12716,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:0b1419a49605f528b9f6c1da870648faaa983c7c
-    pristine_git_object: b22513c10f68759c4205c55155421a35bfa8e40d
+    last_write_checksum: sha1:c710e2c32271eab9185c1637d63aec9ad0c0112f
+    pristine_git_object: 199b47dd80a8c917e53363820351d106e0d154eb
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:80cc0f39649445431cc2247ed0e0765438467766
@@ -23427,4 +23427,3 @@ examples:
         "500":
           application/json: {"error": {"code": 500, "message": "Internal Server Error"}}
 examplesVersion: 1.0.2
-releaseNotes: "## Python SDK Changes:\n* `open_router.api_keys.create()`: \n  *  `request.external.api_key` **Removed** (Breaking ⚠️)\n"
