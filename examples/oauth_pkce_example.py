@@ -8,6 +8,8 @@ This example demonstrates how to:
 
 from openrouter import OpenRouter
 from openrouter.utils import (
+import utils.transport
+import utils.session
     oauth_create_sha256_code_challenge,
     oauth_create_authorization_url,
     CreateSHA256CodeChallengeRequest,

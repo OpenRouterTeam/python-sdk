@@ -22,6 +22,9 @@ def get_body_content(req: httpx.Request) -> str:
 
 def get_default_logger() -> Logger:
     if os.getenv("OPENROUTER_DEBUG"):
-        logging.basicConfig(level=logging.DEBUG)
-        return logging.getLogger("openrouter")
+        logger = logging.getLogger("openrouter")
+        if not logger.handlers:
+            logger.addHandler(logging.StreamHandler())
+        logger.setLevel(logging.DEBUG)
+        return logger
     return NoOpLogger()
