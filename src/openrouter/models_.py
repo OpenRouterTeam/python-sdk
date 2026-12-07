@@ -391,8 +391,8 @@ class Models(BaseSDK):
         :param max_cyber_index: Maximum Artificial Analysis Cyber Index score (0-100); unscored models are excluded.
         :param min_openness_index: Minimum Artificial Analysis Openness Index score (0-100); unscored models are excluded.
         :param max_openness_index: Maximum Artificial Analysis Openness Index score (0-100); unscored models are excluded.
-        :param min_multilingual_index: Minimum Artificial Analysis Multilingual Index score (0-1); unscored models are excluded.
-        :param max_multilingual_index: Maximum Artificial Analysis Multilingual Index score (0-1); unscored models are excluded.
+        :param min_multilingual_index: Minimum Artificial Analysis Multilingual Index score (0-100); unscored models are excluded.
+        :param max_multilingual_index: Maximum Artificial Analysis Multilingual Index score (0-100); unscored models are excluded.
         :param min_decision_index: Minimum Artificial Analysis Decision Index score (0-100); unscored models are excluded.
         :param max_decision_index: Maximum Artificial Analysis Decision Index score (0-100); unscored models are excluded.
         :param min_tool_success_rate: Minimum tool-calling success rate, as a fraction in [0, 1] (e.g. 0.9 = 90% of requests finishing with a tool_calls finish reason).
@@ -774,8 +774,8 @@ class Models(BaseSDK):
         :param max_cyber_index: Maximum Artificial Analysis Cyber Index score (0-100); unscored models are excluded.
         :param min_openness_index: Minimum Artificial Analysis Openness Index score (0-100); unscored models are excluded.
         :param max_openness_index: Maximum Artificial Analysis Openness Index score (0-100); unscored models are excluded.
-        :param min_multilingual_index: Minimum Artificial Analysis Multilingual Index score (0-1); unscored models are excluded.
-        :param max_multilingual_index: Maximum Artificial Analysis Multilingual Index score (0-1); unscored models are excluded.
+        :param min_multilingual_index: Minimum Artificial Analysis Multilingual Index score (0-100); unscored models are excluded.
+        :param max_multilingual_index: Maximum Artificial Analysis Multilingual Index score (0-100); unscored models are excluded.
         :param min_decision_index: Minimum Artificial Analysis Decision Index score (0-100); unscored models are excluded.
         :param max_decision_index: Maximum Artificial Analysis Decision Index score (0-100); unscored models are excluded.
         :param min_tool_success_rate: Minimum tool-calling success rate, as a fraction in [0, 1] (e.g. 0.9 = 90% of requests finishing with a tool_calls finish reason).
