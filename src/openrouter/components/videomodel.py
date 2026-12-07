@@ -16,6 +16,17 @@ from typing import Dict, List, Literal, Optional, Union
 from typing_extensions import NotRequired, TypedDict
 
 
+RequiredInputModality = Union[
+    Literal[
+        "text",
+        "image",
+        "audio",
+        "video",
+    ],
+    UnrecognizedStr,
+]
+
+
 SupportedAspectRatio = Union[
     Literal[
         "16:9",
@@ -207,6 +218,8 @@ class VideoModelTypedDict(TypedDict):
     r"""Unique identifier for the model"""
     name: str
     r"""Display name of the model"""
+    required_input_modalities: List[RequiredInputModality]
+    r"""Baseline input modalities required for requests to the model (union of model-declared and adapter-enforced requirements). Empty when none are required. Some models allow a provider passthrough option to substitute for a required modality at request time (for example, HeyGen Avatar IV accepts an allowed provider.options.heygen.voice_id in place of an audio reference)."""
     seed: Nullable[bool]
     r"""Whether the model supports deterministic generation via seed parameter"""
     supported_aspect_ratios: Nullable[List[SupportedAspectRatio]]
@@ -254,6 +267,9 @@ class VideoModel(BaseModel):
 
     name: str
     r"""Display name of the model"""
+
+    required_input_modalities: List[RequiredInputModality]
+    r"""Baseline input modalities required for requests to the model (union of model-declared and adapter-enforced requirements). Empty when none are required. Some models allow a provider passthrough option to substitute for a required modality at request time (for example, HeyGen Avatar IV accepts an allowed provider.options.heygen.voice_id in place of an audio reference)."""
 
     seed: Nullable[bool]
     r"""Whether the model supports deterministic generation via seed parameter"""
