@@ -258,9 +258,9 @@ class GetModelsRequestTypedDict(TypedDict):
     max_openness_index: NotRequired[Nullable[float]]
     r"""Maximum Artificial Analysis Openness Index score (0-100); unscored models are excluded."""
     min_multilingual_index: NotRequired[Nullable[float]]
-    r"""Minimum Artificial Analysis Multilingual Index score (0-1); unscored models are excluded."""
+    r"""Minimum Artificial Analysis Multilingual Index score (0-100); unscored models are excluded."""
     max_multilingual_index: NotRequired[Nullable[float]]
-    r"""Maximum Artificial Analysis Multilingual Index score (0-1); unscored models are excluded."""
+    r"""Maximum Artificial Analysis Multilingual Index score (0-100); unscored models are excluded."""
     min_decision_index: NotRequired[Nullable[float]]
     r"""Minimum Artificial Analysis Decision Index score (0-100); unscored models are excluded."""
     max_decision_index: NotRequired[Nullable[float]]
@@ -580,13 +580,13 @@ class GetModelsRequest(BaseModel):
         OptionalNullable[float],
         FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
     ] = UNSET
-    r"""Minimum Artificial Analysis Multilingual Index score (0-1); unscored models are excluded."""
+    r"""Minimum Artificial Analysis Multilingual Index score (0-100); unscored models are excluded."""
 
     max_multilingual_index: Annotated[
         OptionalNullable[float],
         FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
     ] = UNSET
-    r"""Maximum Artificial Analysis Multilingual Index score (0-1); unscored models are excluded."""
+    r"""Maximum Artificial Analysis Multilingual Index score (0-100); unscored models are excluded."""
 
     min_decision_index: Annotated[
         OptionalNullable[float],
