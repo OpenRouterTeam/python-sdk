@@ -5455,6 +5455,7 @@ if TYPE_CHECKING:
         VideoGenerationUsageTypedDict,
     )
     from .videomodel import (
+        RequiredInputModality,
         SupportedAspectRatio,
         SupportedFrameImage,
         SupportedResolution,
@@ -8796,6 +8797,7 @@ __all__ = [
     "RequestTimeoutResponseErrorDataTypedDict",
     "RequestTypedDict",
     "RequestedTokenType",
+    "RequiredInputModality",
     "Rerank",
     "RerankModel",
     "RerankModelTypedDict",
@@ -13640,6 +13642,7 @@ _dynamic_imports: dict[str, str] = {
     "VideoGenerationResponseTypedDict": ".videogenerationresponse",
     "VideoGenerationUsage": ".videogenerationusage",
     "VideoGenerationUsageTypedDict": ".videogenerationusage",
+    "RequiredInputModality": ".videomodel",
     "SupportedAspectRatio": ".videomodel",
     "SupportedFrameImage": ".videomodel",
     "SupportedResolution": ".videomodel",
