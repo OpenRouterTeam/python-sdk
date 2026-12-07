@@ -226,7 +226,7 @@ class SpeechRequestTypedDict(TypedDict):
     user: NotRequired[str]
     r"""A unique identifier representing your end-user. Forwarded to Broadcast and private logging as the end-user id; never sent to the provider."""
     voice: NotRequired[str]
-    r"""Voice identifier (provider-specific). Required by most providers; only Seed Audio, HeyGen, Fish Audio, AssemblyAI, Speechify accept requests without it."""
+    r"""Voice identifier (provider-specific). Required by most providers; only Seed Audio, HeyGen, Fish Audio, AssemblyAI, Speechify, Qwen-Audio 3.1 TTS Next accept requests without it. Qwen-Audio 3.1 TTS Next ignores it; describe the speaker in `input` instead."""
 
 
 class SpeechRequest(BaseModel):
@@ -275,7 +275,7 @@ class SpeechRequest(BaseModel):
     r"""A unique identifier representing your end-user. Forwarded to Broadcast and private logging as the end-user id; never sent to the provider."""
 
     voice: Optional[str] = None
-    r"""Voice identifier (provider-specific). Required by most providers; only Seed Audio, HeyGen, Fish Audio, AssemblyAI, Speechify accept requests without it."""
+    r"""Voice identifier (provider-specific). Required by most providers; only Seed Audio, HeyGen, Fish Audio, AssemblyAI, Speechify, Qwen-Audio 3.1 TTS Next accept requests without it. Qwen-Audio 3.1 TTS Next ignores it; describe the speaker in `input` instead."""
 
     @model_serializer(mode="wrap")
     def serialize_model(self, handler):
