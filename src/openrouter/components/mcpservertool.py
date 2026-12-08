@@ -233,6 +233,8 @@ class McpServerToolTypedDict(TypedDict):
     type: McpServerToolType
     allowed_tools: NotRequired[Nullable[McpServerToolAllowedToolsUnionTypedDict]]
     authorization: NotRequired[str]
+    connection_id: NotRequired[Nullable[str]]
+    r"""ID (a UUID) of an MCP connection stored in the caller's workspace, used instead of server_url, authorization and headers. OpenRouter reaches the connection's server with its stored credential, which never leaves OpenRouter's vault. Needs deferred_tools. Not yet available: a request naming one is refused until stored connections are enabled."""
     connector_id: NotRequired[str]
     headers: NotRequired[Nullable[Dict[str, str]]]
     require_approval: NotRequired[Nullable[McpServerToolRequireApprovalUnionTypedDict]]
@@ -255,6 +257,9 @@ class McpServerTool(BaseModel):
     allowed_tools: OptionalNullable[McpServerToolAllowedToolsUnion] = UNSET
 
     authorization: Optional[str] = None
+
+    connection_id: OptionalNullable[str] = UNSET
+    r"""ID (a UUID) of an MCP connection stored in the caller's workspace, used instead of server_url, authorization and headers. OpenRouter reaches the connection's server with its stored credential, which never leaves OpenRouter's vault. Needs deferred_tools. Not yet available: a request naming one is refused until stored connections are enabled."""
 
     connector_id: Optional[str] = None
 
@@ -280,6 +285,7 @@ class McpServerTool(BaseModel):
             [
                 "allowed_tools",
                 "authorization",
+                "connection_id",
                 "connector_id",
                 "headers",
                 "require_approval",
@@ -287,7 +293,9 @@ class McpServerTool(BaseModel):
                 "server_url",
             ]
         )
-        nullable_fields = set(["allowed_tools", "headers", "require_approval"])
+        nullable_fields = set(
+            ["allowed_tools", "connection_id", "headers", "require_approval"]
+        )
         serialized = handler(self)
         m = {}
 

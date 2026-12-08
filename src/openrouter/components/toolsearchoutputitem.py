@@ -244,8 +244,8 @@ ToolSearchOutputItemToolUnionTypedDict = TypeAliasType(
         PreviewWebSearchServerToolTypedDict,
         Preview20250311WebSearchServerToolTypedDict,
         LegacyWebSearchServerToolTypedDict,
-        McpServerToolTypedDict,
         ImageGenerationServerToolTypedDict,
+        McpServerToolTypedDict,
     ],
 )
 
@@ -281,8 +281,8 @@ ToolSearchOutputItemToolUnion = TypeAliasType(
         PreviewWebSearchServerTool,
         Preview20250311WebSearchServerTool,
         LegacyWebSearchServerTool,
-        McpServerTool,
         ImageGenerationServerTool,
+        McpServerTool,
     ],
 )
 

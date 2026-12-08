@@ -181,8 +181,8 @@ OpenResponsesResultToolUnionTypedDict = TypeAliasType(
         OpenResponsesResultToolFunctionTypedDict,
         Preview20250311WebSearchServerToolTypedDict,
         PreviewWebSearchServerToolTypedDict,
-        McpServerToolTypedDict,
         ImageGenerationServerToolTypedDict,
+        McpServerToolTypedDict,
     ],
 )
 

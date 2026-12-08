@@ -239,6 +239,8 @@ class McpServerToolParametersTypedDict(TypedDict):
     r"""Restrict the tools exposed to the model to this list or filter."""
     authorization: NotRequired[str]
     r"""OAuth access token sent as the Authorization bearer to the server."""
+    connection_id: NotRequired[Nullable[str]]
+    r"""ID (a UUID) of an MCP connection stored in the caller's workspace, used instead of server_url, authorization and headers. OpenRouter reaches the connection's server with its stored credential, which never leaves OpenRouter's vault. Needs deferred_tools. Not yet available: a request naming one is refused until stored connections are enabled."""
     connector_id: NotRequired[str]
     r"""Provider-defined connector identifier, forwarded as written to providers that run MCP themselves."""
     headers: NotRequired[Nullable[Dict[str, str]]]
@@ -265,6 +267,9 @@ class McpServerToolParameters(BaseModel):
     authorization: Optional[str] = None
     r"""OAuth access token sent as the Authorization bearer to the server."""
 
+    connection_id: OptionalNullable[str] = UNSET
+    r"""ID (a UUID) of an MCP connection stored in the caller's workspace, used instead of server_url, authorization and headers. OpenRouter reaches the connection's server with its stored credential, which never leaves OpenRouter's vault. Needs deferred_tools. Not yet available: a request naming one is refused until stored connections are enabled."""
+
     connector_id: Optional[str] = None
     r"""Provider-defined connector identifier, forwarded as written to providers that run MCP themselves."""
 
@@ -288,6 +293,7 @@ class McpServerToolParameters(BaseModel):
             [
                 "allowed_tools",
                 "authorization",
+                "connection_id",
                 "connector_id",
                 "headers",
                 "require_approval",
@@ -295,7 +301,9 @@ class McpServerToolParameters(BaseModel):
                 "server_url",
             ]
         )
-        nullable_fields = set(["allowed_tools", "headers", "require_approval"])
+        nullable_fields = set(
+            ["allowed_tools", "connection_id", "headers", "require_approval"]
+        )
         serialized = handler(self)
         m = {}
 
