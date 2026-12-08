@@ -2583,7 +2583,7 @@ class GuardrailPolicies(BaseSDK):
     ) -> components.ListScimGroupPolicyAssignmentsResponse:
         r"""List SCIM group policy assignments
 
-        List the guardrail policies attached to each SCIM group mapping in the organization. Requires `scim:view` and `guardrails:view`. Enterprise private beta feature. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        List the guardrail policies attached to each SCIM group mapping in the organization. For Custom keys, requires `scim:read` and `guardrails:read`. Enterprise private beta feature. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
             This is used to track API usage per application.
@@ -2725,7 +2725,7 @@ class GuardrailPolicies(BaseSDK):
     ) -> components.ListScimGroupPolicyAssignmentsResponse:
         r"""List SCIM group policy assignments
 
-        List the guardrail policies attached to each SCIM group mapping in the organization. Requires `scim:view` and `guardrails:view`. Enterprise private beta feature. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        List the guardrail policies attached to each SCIM group mapping in the organization. For Custom keys, requires `scim:read` and `guardrails:read`. Enterprise private beta feature. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
             This is used to track API usage per application.
@@ -2868,7 +2868,7 @@ class GuardrailPolicies(BaseSDK):
     ) -> components.ScimGroupPolicyAssignmentResponse:
         r"""Get a SCIM group policy assignment
 
-        Get the guardrail policies attached to one SCIM group mapping. Requires `scim:view` and `guardrails:view`. Enterprise private beta feature. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        Get the guardrail policies attached to one SCIM group mapping. For Custom keys, requires `scim:read` and `guardrails:read`. Enterprise private beta feature. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param mapping_id:
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
@@ -3013,7 +3013,7 @@ class GuardrailPolicies(BaseSDK):
     ) -> components.ScimGroupPolicyAssignmentResponse:
         r"""Get a SCIM group policy assignment
 
-        Get the guardrail policies attached to one SCIM group mapping. Requires `scim:view` and `guardrails:view`. Enterprise private beta feature. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        Get the guardrail policies attached to one SCIM group mapping. For Custom keys, requires `scim:read` and `guardrails:read`. Enterprise private beta feature. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param mapping_id:
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
@@ -3162,7 +3162,7 @@ class GuardrailPolicies(BaseSDK):
     ) -> components.ScimGroupPolicyAssignmentResponse:
         r"""Update a SCIM group policy assignment
 
-        Attach or remove guardrail policies on one SCIM group mapping, then update its members' policies. Every type in the request is applied, or none is. Requires `scim:view`, `guardrails:view` and `guardrails:update`. Enterprise private beta feature. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        Attach or remove guardrail policies on one SCIM group mapping, then update its members' policies. Every type in the request is applied, or none is. For Custom keys, requires `scim:read` and `guardrails:write`. Enterprise private beta feature. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param mapping_id:
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
@@ -3328,7 +3328,7 @@ class GuardrailPolicies(BaseSDK):
     ) -> components.ScimGroupPolicyAssignmentResponse:
         r"""Update a SCIM group policy assignment
 
-        Attach or remove guardrail policies on one SCIM group mapping, then update its members' policies. Every type in the request is applied, or none is. Requires `scim:view`, `guardrails:view` and `guardrails:update`. Enterprise private beta feature. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        Attach or remove guardrail policies on one SCIM group mapping, then update its members' policies. Every type in the request is applied, or none is. For Custom keys, requires `scim:read` and `guardrails:write`. Enterprise private beta feature. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param mapping_id:
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
@@ -3492,7 +3492,7 @@ class GuardrailPolicies(BaseSDK):
     ) -> components.DeleteScimGroupOptOutResponse:
         r"""Restore a member to a SCIM group policy
 
-        Remove a member's opt-out for one policy type, so the member receives their groups' policy again right away. The member must be in the mapping's group and the mapping must set a policy of that type. Requires `scim:view`, `guardrails:view` and `guardrails:update`. Enterprise private beta feature. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        Remove a member's opt-out for one policy type, so the member receives their groups' policy again right away. The member must be in the mapping's group and the mapping must set a policy of that type. For Custom keys, requires `scim:read` and `guardrails:write`. Enterprise private beta feature. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param mapping_id:
         :param user_id:
@@ -3643,7 +3643,7 @@ class GuardrailPolicies(BaseSDK):
     ) -> components.DeleteScimGroupOptOutResponse:
         r"""Restore a member to a SCIM group policy
 
-        Remove a member's opt-out for one policy type, so the member receives their groups' policy again right away. The member must be in the mapping's group and the mapping must set a policy of that type. Requires `scim:view`, `guardrails:view` and `guardrails:update`. Enterprise private beta feature. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        Remove a member's opt-out for one policy type, so the member receives their groups' policy again right away. The member must be in the mapping's group and the mapping must set a policy of that type. For Custom keys, requires `scim:read` and `guardrails:write`. Enterprise private beta feature. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param mapping_id:
         :param user_id:
@@ -3792,7 +3792,7 @@ class GuardrailPolicies(BaseSDK):
     ) -> components.ListScimGroupOptOutsResponse:
         r"""List opt-outs from a SCIM group policy assignment
 
-        List the group's members who opted out of a guardrail policy this mapping sets, per policy type. Opted-out members keep their own assignment (or none) instead of the group policy. Requires `scim:view` and `guardrails:view`. Enterprise private beta feature. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        List the group's members who opted out of a guardrail policy this mapping sets, per policy type. Opted-out members keep their own assignment (or none) instead of the group policy. For Custom keys, requires `scim:read` and `guardrails:read`. Enterprise private beta feature. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param mapping_id:
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
@@ -3937,7 +3937,7 @@ class GuardrailPolicies(BaseSDK):
     ) -> components.ListScimGroupOptOutsResponse:
         r"""List opt-outs from a SCIM group policy assignment
 
-        List the group's members who opted out of a guardrail policy this mapping sets, per policy type. Opted-out members keep their own assignment (or none) instead of the group policy. Requires `scim:view` and `guardrails:view`. Enterprise private beta feature. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        List the group's members who opted out of a guardrail policy this mapping sets, per policy type. Opted-out members keep their own assignment (or none) instead of the group policy. For Custom keys, requires `scim:read` and `guardrails:read`. Enterprise private beta feature. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param mapping_id:
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
