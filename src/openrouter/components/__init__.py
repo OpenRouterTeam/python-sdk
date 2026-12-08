@@ -5435,6 +5435,7 @@ if TYPE_CHECKING:
     )
     from .videogeneration import VideoGeneration, VideoGenerationTypedDict
     from .videogenerationrequest import (
+        Task,
         VideoGenerationRequest,
         VideoGenerationRequestAspectRatio,
         VideoGenerationRequestDataCollection,
@@ -5467,6 +5468,7 @@ if TYPE_CHECKING:
         SupportedFrameImage,
         SupportedResolution,
         SupportedSize,
+        SupportedTask,
         UpscaleFactor,
         UpscaleFactorTypedDict,
         VideoModel,
@@ -9174,6 +9176,7 @@ __all__ = [
     "SupportedInputsTypeInteger2",
     "SupportedResolution",
     "SupportedSize",
+    "SupportedTask",
     "SwitchyardRouterPlugin",
     "SwitchyardRouterPluginID",
     "SwitchyardRouterPluginTypedDict",
@@ -9182,6 +9185,7 @@ __all__ = [
     "SystemTypedDict",
     "TTS",
     "TTSTypedDict",
+    "Task",
     "TaskBudget",
     "TaskBudgetTypedDict",
     "TaskClassificationItem",
@@ -13638,6 +13642,7 @@ _dynamic_imports: dict[str, str] = {
     "VaultSecretWriteRequestTypedDict": ".vaultsecretwriterequest",
     "VideoGeneration": ".videogeneration",
     "VideoGenerationTypedDict": ".videogeneration",
+    "Task": ".videogenerationrequest",
     "VideoGenerationRequest": ".videogenerationrequest",
     "VideoGenerationRequestAspectRatio": ".videogenerationrequest",
     "VideoGenerationRequestDataCollection": ".videogenerationrequest",
@@ -13664,6 +13669,7 @@ _dynamic_imports: dict[str, str] = {
     "SupportedFrameImage": ".videomodel",
     "SupportedResolution": ".videomodel",
     "SupportedSize": ".videomodel",
+    "SupportedTask": ".videomodel",
     "UpscaleFactor": ".videomodel",
     "UpscaleFactorTypedDict": ".videomodel",
     "VideoModel": ".videomodel",

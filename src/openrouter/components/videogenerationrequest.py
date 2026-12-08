@@ -896,6 +896,17 @@ VideoGenerationRequestResolution = Union[
 r"""Resolution of the generated video"""
 
 
+Task = Union[
+    Literal[
+        "generate",
+        "edit",
+        "extend",
+    ],
+    UnrecognizedStr,
+]
+r"""What to do with the request. `generate` makes a new video, and treats any `video_url` input reference as a reference; omit `task` to keep each model's earlier behavior, where some models (such as Gemini Omni) treat a lone `video_url` as the source to edit; `edit` transforms the source video passed as a `video_url` input reference; `extend` continues it (or the `previous_job_id` video, on models that support continuation), and `duration` sets the length of the added segment. Only models that list the value in supported_tasks accept `edit` or `extend`."""
+
+
 class VideoGenerationRequestTypedDict(TypedDict):
     model: str
     aspect_ratio: NotRequired[VideoGenerationRequestAspectRatio]
@@ -926,6 +937,8 @@ class VideoGenerationRequestTypedDict(TypedDict):
     r"""A unique identifier for grouping related requests (e.g., a conversation or agent workflow). Used for observability grouping in Broadcast and private logging; never sent to the provider. If provided in both the request body and the x-session-id header, the body value takes precedence. Maximum of 256 characters."""
     size: NotRequired[str]
     r"""Exact pixel dimensions of the generated video in \"WIDTHxHEIGHT\" format (e.g. \"1280x720\"). Interchangeable with resolution + aspect_ratio."""
+    task: NotRequired[Task]
+    r"""What to do with the request. `generate` makes a new video, and treats any `video_url` input reference as a reference; omit `task` to keep each model's earlier behavior, where some models (such as Gemini Omni) treat a lone `video_url` as the source to edit; `edit` transforms the source video passed as a `video_url` input reference; `extend` continues it (or the `previous_job_id` video, on models that support continuation), and `duration` sets the length of the added segment. Only models that list the value in supported_tasks accept `edit` or `extend`."""
     trace: NotRequired[TraceConfigTypedDict]
     r"""Metadata for observability and tracing. Known keys (trace_id, trace_name, span_name, generation_name, parent_span_id) have special handling. Additional keys are passed through as custom metadata to configured broadcast destinations."""
     upscale_factor: NotRequired[float]
@@ -979,6 +992,9 @@ class VideoGenerationRequest(BaseModel):
     size: Optional[str] = None
     r"""Exact pixel dimensions of the generated video in \"WIDTHxHEIGHT\" format (e.g. \"1280x720\"). Interchangeable with resolution + aspect_ratio."""
 
+    task: Optional[Task] = None
+    r"""What to do with the request. `generate` makes a new video, and treats any `video_url` input reference as a reference; omit `task` to keep each model's earlier behavior, where some models (such as Gemini Omni) treat a lone `video_url` as the source to edit; `edit` transforms the source video passed as a `video_url` input reference; `extend` continues it (or the `previous_job_id` video, on models that support continuation), and `duration` sets the length of the added segment. Only models that list the value in supported_tasks accept `edit` or `extend`."""
+
     trace: Optional[TraceConfig] = None
     r"""Metadata for observability and tracing. Known keys (trace_id, trace_name, span_name, generation_name, parent_span_id) have special handling. Additional keys are passed through as custom metadata to configured broadcast destinations."""
 
@@ -1006,6 +1022,7 @@ class VideoGenerationRequest(BaseModel):
                 "seed",
                 "session_id",
                 "size",
+                "task",
                 "trace",
                 "upscale_factor",
                 "user",

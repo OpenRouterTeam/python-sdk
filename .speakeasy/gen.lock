@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: e814d9ea472d69b3d8242d8e9191805b
+  docChecksum: a37dc3316afe5433f9339099e30c440f
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.257
-  configChecksum: 65b348a0ee9b28e5fed2a53f936a9085
+  releaseVersion: 1.3.258
+  configChecksum: 71135a98170bf2e0487550ed03379130
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: 313003e6-6082-4082-907d-fe01df551efe
-  pristine_commit_hash: 830ec31a3407a9d1c2da10f89c30753c9d81d119
-  pristine_tree_hash: 5aaeda51c7f56fb56b7d7625946d9f6d037000d5
+  generation_id: 3a71d336-8893-459b-a2ad-eec7d1aa68c5
+  pristine_commit_hash: 12bd03c24ddec3d436e77908cc4e86a8047e2836
+  pristine_tree_hash: ae8fe15179276d1855e4c73b13405b53e9cd0955
 features:
   python:
     acceptHeaders: 3.0.0
@@ -9142,6 +9142,10 @@ trackedFiles:
     id: c38f709222bb
     last_write_checksum: sha1:7b06fcac3bfb185e50f13a038ed10a058d4d20e8
     pristine_git_object: 86454a05ccaca2796eab68eb841d01d2369f5f0a
+  docs/components/supportedtask.mdx:
+    id: e9437b09190d
+    last_write_checksum: sha1:479865d281f60dde8e45c7735385f65cd7603aa8
+    pristine_git_object: b0afc1d1105607dff78b95865140073d37feb7d4
   docs/components/switchyardrouterplugin.mdx:
     id: 86509511f517
     last_write_checksum: sha1:f6dcc06763b81db15d84a687eb905cc27dff5754
@@ -9158,6 +9162,10 @@ trackedFiles:
     id: c12fddb7dc3f
     last_write_checksum: sha1:fe84fa30543a8883abdbcf4fb6ef4d7936264576
     pristine_git_object: dbe433a69894078703441c765cecb0fe9508f44f
+  docs/components/task.mdx:
+    id: c55c4d08ace5
+    last_write_checksum: sha1:b8377d27c2df6a83733d70a53a766f833e8d8d73
+    pristine_git_object: c7cab16c2034864c77a774f8efff56dbf911f8c2
   docs/components/taskbudget.mdx:
     id: d8ef865b7ef8
     last_write_checksum: sha1:df84d802368fe01c8b6e6cdb61cd9e23af4e3ca4
@@ -10008,8 +10016,8 @@ trackedFiles:
     pristine_git_object: 47158d146ef4e92c5f47cb737170922102bfec11
   docs/components/videogenerationrequest.mdx:
     id: b92ddbd15ee4
-    last_write_checksum: sha1:2ff0d41b49b6fdb1d8acee643b82b8457a9deed9
-    pristine_git_object: c7009a325b7c2b028a99ac4aec28d450c4f62295
+    last_write_checksum: sha1:5148a0e501a914e5e0c7281b579567beb458043f
+    pristine_git_object: e83f2295997f7b565c79c19881af716150ddd709
   docs/components/videogenerationrequestaspectratio.mdx:
     id: c14859c0d8c3
     last_write_checksum: sha1:27537e5df9281880ba0ac6cc84d75166ea0f6915
@@ -10056,8 +10064,8 @@ trackedFiles:
     pristine_git_object: cc366e2b197444c825c9fffe84ef851c3173afab
   docs/components/videomodel.mdx:
     id: 7477360941c9
-    last_write_checksum: sha1:25ab340a3e063140e706e390b319252182396957
-    pristine_git_object: 472220f4e4a2c205bf1fec5b234642b815bd75be
+    last_write_checksum: sha1:5c16201c69ff3aedfb3b687cecef100f79541629
+    pristine_git_object: 9847ab8355fc1ffdf0e59dae4a94dbe6749ad49b
   docs/components/videomodelslistresponse.mdx:
     id: da08c4cf70a1
     last_write_checksum: sha1:27832c961bd79cd825823edaf91ff78a621ffaa8
@@ -12692,8 +12700,8 @@ trackedFiles:
     pristine_git_object: 63da02745c8b365676c3a049a527dc6964b1480b
   docs/sdks/videogeneration/README.mdx:
     id: 9a8fa04c3872
-    last_write_checksum: sha1:52b2d9c2b03dce92df1b4355feebdef2870a4f56
-    pristine_git_object: 110f543ea988fbb33a6a6251d01687c403916624
+    last_write_checksum: sha1:d1095df2b4476109496635ab9ada9bf029709364
+    pristine_git_object: 8b9128b07375fdda7e5e4fa147d23666d9d97185
   docs/sdks/workspaces/README.mdx:
     id: 0c75d023ef6b
     last_write_checksum: sha1:de729c7c10c0503de8b658eeca0dda6721893a41
@@ -12704,8 +12712,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:49104b2a31fb0d5db22487490d77b5cee7ed3e80
-    pristine_git_object: bf1f10db9eaf6b9cfbec530978387ec853be5f29
+    last_write_checksum: sha1:5254a61ed035f6975b7a676ed80c90ca5afb206d
+    pristine_git_object: c4c7c68e9feebc0b9528f2f5425a7f94e0bf044a
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -12732,8 +12740,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:750b60bb93260a1539a2936a393b413a700ef3d2
-    pristine_git_object: 5ceefc896c0aea140aa55df6d6d3f5a8b0942184
+    last_write_checksum: sha1:397c46761c78f0a2c8eeea248a8e318db1493933
+    pristine_git_object: fec0da7ce8753c6e77df1d4f3d14a0cae27fc4e4
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:80cc0f39649445431cc2247ed0e0765438467766
@@ -12780,8 +12788,8 @@ trackedFiles:
     pristine_git_object: ad3d247954547814054c01989a2dff3d12b3e4e1
   src/openrouter/components/__init__.py:
     id: 81754e97b3f4
-    last_write_checksum: sha1:f7f8056c301c63a6a0085450c37df127852dd930
-    pristine_git_object: 959469d903ae91d5f7914d37ee78e04801461ee5
+    last_write_checksum: sha1:fb2dbda18b5821c6e706e70583150d5534870768
+    pristine_git_object: ee301b969e7ff2be7ce65532007ac74f55bf834c
   src/openrouter/components/aabenchmarkentry.py:
     id: e2e0f0b48c82
     last_write_checksum: sha1:89b00ca0879ec0b15748164998c2f976cb905df0
@@ -16768,8 +16776,8 @@ trackedFiles:
     pristine_git_object: c2f15eb53f14024dfd1e620c52a564bf4682854f
   src/openrouter/components/videogenerationrequest.py:
     id: 70e3c9ff288c
-    last_write_checksum: sha1:c8c46476cd8c69576783284bf202002d81e8d118
-    pristine_git_object: 6b7a37be6cb7aa249baf2cf4118c2e539ff00b19
+    last_write_checksum: sha1:11cbb4408a7fac39b098d96d444ef60052011228
+    pristine_git_object: dea27f370ac49ac57600e4b441edb7eba39bc336
   src/openrouter/components/videogenerationresponse.py:
     id: 541f1321b072
     last_write_checksum: sha1:ade64d372a44e23b6a0237ba2a5a860d6868e72a
@@ -16780,8 +16788,8 @@ trackedFiles:
     pristine_git_object: c6f80ef4af6effc740beb6e0f1abfee653340717
   src/openrouter/components/videomodel.py:
     id: a544a49f7891
-    last_write_checksum: sha1:057c4d4ac728d05f1d28a5654da60e8ea4190474
-    pristine_git_object: 81d900a482f702eff00e84c08818fa59762e71e4
+    last_write_checksum: sha1:69b7ebc99e6c835cc11b1a46d2268cd72993313f
+    pristine_git_object: 96ef24b858a165626092be1a654fed607bcea08b
   src/openrouter/components/videomodelslistresponse.py:
     id: 2e9d1ce2cf19
     last_write_checksum: sha1:b94977aa6941f7cf15c889f1b7cc69b50cd35856
@@ -17992,8 +18000,8 @@ trackedFiles:
     pristine_git_object: 301f5a486f27e1dcfcb4c9029b47d6df7b683d95
   src/openrouter/video_generation.py:
     id: d0a90c1b8efe
-    last_write_checksum: sha1:f53935f1d4522170633afbad7f251973a06d3cf8
-    pristine_git_object: fd293ba5263b688b8982e43e15a990999b0997ef
+    last_write_checksum: sha1:b1f7b94b8621b3abc0d672a9f9ad3d25817ca62c
+    pristine_git_object: 21426bcb45f4a4a6311fe2c999937170c596919a
   src/openrouter/workspaces.py:
     id: cd6c533b1802
     last_write_checksum: sha1:ca0c91cf94644abcaa005b7d78449c034c3107ef
@@ -18839,7 +18847,7 @@ examples:
     speakeasy-default-list-videos-models:
       responses:
         "200":
-          application/json: {"data": [{"allowed_passthrough_parameters": ["personGeneration", "aspectRatio", "negativePrompt", "conditioningScale", "enhancePrompt"], "canonical_slug": "google/veo-3.1-20260320", "created": 1774277148, "creativity": null, "generate_audio": true, "id": "google/veo-3.1", "name": "Google: Veo 3.1", "required_input_modalities": ["text"], "seed": true, "supported_aspect_ratios": ["16:9", "9:16"], "supported_durations": [4, 6, 8], "supported_frame_images": ["first_frame", "last_frame"], "supported_resolutions": ["720p", "1080p", "4K"], "supported_sizes": ["1280x720", "1080x1920", "1920x1080", "720x1280", "3840x2160", "2160x3840"], "upscale_factor": null}]}
+          application/json: {"data": [{"allowed_passthrough_parameters": ["personGeneration", "aspectRatio", "negativePrompt", "conditioningScale", "enhancePrompt"], "canonical_slug": "google/veo-3.1-20260320", "created": 1774277148, "creativity": null, "generate_audio": true, "id": "google/veo-3.1", "name": "Google: Veo 3.1", "required_input_modalities": ["text"], "seed": true, "supported_aspect_ratios": ["16:9", "9:16"], "supported_durations": [4, 6, 8], "supported_frame_images": ["first_frame", "last_frame"], "supported_resolutions": ["720p", "1080p", "4K"], "supported_sizes": ["1280x720", "1080x1920", "1920x1080", "720x1280", "3840x2160", "2160x3840"], "supported_tasks": null, "upscale_factor": null}]}
         "400":
           application/json: {"error": {"code": 400, "message": "Invalid request parameters"}}
         "500":
@@ -23447,3 +23455,7 @@ examples:
         "500":
           application/json: {"error": {"code": 500, "message": "Internal Server Error"}}
 examplesVersion: 1.0.2
+releaseNotes: |
+  ## Python SDK Changes:
+  * `open_router.video_generation.generate()`:  `request.task` **Added**
+  * `open_router.video_generation.list_videos_models()`:  `response.data[].supported_tasks` **Added**
