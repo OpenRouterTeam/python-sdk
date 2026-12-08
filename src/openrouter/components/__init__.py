@@ -5124,6 +5124,7 @@ if TYPE_CHECKING:
         Verbosity,
     )
     from .textgeneration import TextGeneration, TextGenerationTypedDict
+    from .threedgeneration import ThreeDGeneration, ThreeDGenerationTypedDict
     from .tokenexchangerequest import (
         GrantType,
         RequestedTokenType,
@@ -9230,6 +9231,8 @@ __all__ = [
     "ThinkingEnabledTypedDict",
     "ThinkingTypeDisabled",
     "ThinkingTypedDict",
+    "ThreeDGeneration",
+    "ThreeDGenerationTypedDict",
     "TimestampGranularity",
     "Token",
     "TokenExchangeRequest",
@@ -13431,6 +13434,8 @@ _dynamic_imports: dict[str, str] = {
     "Verbosity": ".textextendedconfig",
     "TextGeneration": ".textgeneration",
     "TextGenerationTypedDict": ".textgeneration",
+    "ThreeDGeneration": ".threedgeneration",
+    "ThreeDGenerationTypedDict": ".threedgeneration",
     "GrantType": ".tokenexchangerequest",
     "RequestedTokenType": ".tokenexchangerequest",
     "SubjectTokenType": ".tokenexchangerequest",
