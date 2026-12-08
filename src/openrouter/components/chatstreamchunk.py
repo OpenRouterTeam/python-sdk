@@ -2,6 +2,10 @@
 
 from __future__ import annotations
 from .alignment import Alignment, AlignmentTypedDict
+from .anthropicsafeguardresult import (
+    AnthropicSafeguardResult,
+    AnthropicSafeguardResultTypedDict,
+)
 from .apierrortype import APIErrorType
 from .armorsafeguardresult import ArmorSafeguardResult, ArmorSafeguardResultTypedDict
 from .chatstreamchoice import ChatStreamChoice, ChatStreamChoiceTypedDict
@@ -15,8 +19,8 @@ from openrouter.types import (
     UNSET_SENTINEL,
 )
 from pydantic import model_serializer
-from typing import List, Literal, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import List, Literal, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 
 
 class ChatStreamChunkMetadataTypedDict(TypedDict):
@@ -97,6 +101,18 @@ class ChatStreamChunkError(BaseModel):
 ChatStreamChunkObject = Literal["chat.completion.chunk",]
 
 
+ChatStreamChunkSafeguardResultTypedDict = TypeAliasType(
+    "ChatStreamChunkSafeguardResultTypedDict",
+    Union[ArmorSafeguardResultTypedDict, AnthropicSafeguardResultTypedDict],
+)
+
+
+ChatStreamChunkSafeguardResult = TypeAliasType(
+    "ChatStreamChunkSafeguardResult",
+    Union[ArmorSafeguardResult, AnthropicSafeguardResult],
+)
+
+
 class ChatStreamChunkTypedDict(TypedDict):
     r"""Streaming chat completion chunk"""
 
@@ -113,8 +129,8 @@ class ChatStreamChunkTypedDict(TypedDict):
     error: NotRequired[ChatStreamChunkErrorTypedDict]
     r"""Error information"""
     openrouter_metadata: NotRequired[OpenRouterMetadataTypedDict]
-    safeguard_results: NotRequired[List[ArmorSafeguardResultTypedDict]]
-    r"""OpenRouter Armor's verdict for each client tool call of this response, present whenever Armor evaluated the response (even when nothing was flagged). Independent of the `openrouter_metadata` opt-in."""
+    safeguard_results: NotRequired[List[ChatStreamChunkSafeguardResultTypedDict]]
+    r"""The safeguard verdict for each client tool call of this response: OpenRouter Armor's, or the provider's own server-side safeguard results when it evaluated them. Present whenever a safeguard evaluated the response (even when nothing was flagged). Independent of the `openrouter_metadata` opt-in."""
     service_tier: NotRequired[Nullable[str]]
     r"""The service tier used by the upstream provider for this request"""
     system_fingerprint: NotRequired[str]
@@ -147,8 +163,8 @@ class ChatStreamChunk(BaseModel):
 
     openrouter_metadata: Optional[OpenRouterMetadata] = None
 
-    safeguard_results: Optional[List[ArmorSafeguardResult]] = None
-    r"""OpenRouter Armor's verdict for each client tool call of this response, present whenever Armor evaluated the response (even when nothing was flagged). Independent of the `openrouter_metadata` opt-in."""
+    safeguard_results: Optional[List[ChatStreamChunkSafeguardResult]] = None
+    r"""The safeguard verdict for each client tool call of this response: OpenRouter Armor's, or the provider's own server-side safeguard results when it evaluated them. Present whenever a safeguard evaluated the response (even when nothing was flagged). Independent of the `openrouter_metadata` opt-in."""
 
     service_tier: OptionalNullable[str] = UNSET
     r"""The service tier used by the upstream provider for this request"""
