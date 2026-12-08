@@ -2,6 +2,10 @@
 
 from __future__ import annotations
 from .alignment import Alignment, AlignmentTypedDict
+from .anthropicsafeguardresult import (
+    AnthropicSafeguardResult,
+    AnthropicSafeguardResultTypedDict,
+)
 from .armorsafeguardresult import ArmorSafeguardResult, ArmorSafeguardResultTypedDict
 from .chatchoice import ChatChoice, ChatChoiceTypedDict
 from .chatusage import ChatUsage, ChatUsageTypedDict
@@ -14,11 +18,22 @@ from openrouter.types import (
     UNSET_SENTINEL,
 )
 from pydantic import model_serializer
-from typing import List, Literal, Optional
-from typing_extensions import NotRequired, TypedDict
+from typing import List, Literal, Optional, Union
+from typing_extensions import NotRequired, TypeAliasType, TypedDict
 
 
 ChatResultObject = Literal["chat.completion",]
+
+
+ChatResultSafeguardResultTypedDict = TypeAliasType(
+    "ChatResultSafeguardResultTypedDict",
+    Union[ArmorSafeguardResultTypedDict, AnthropicSafeguardResultTypedDict],
+)
+
+
+ChatResultSafeguardResult = TypeAliasType(
+    "ChatResultSafeguardResult", Union[ArmorSafeguardResult, AnthropicSafeguardResult]
+)
 
 
 class ChatResultTypedDict(TypedDict):
@@ -38,8 +53,8 @@ class ChatResultTypedDict(TypedDict):
     alignment: NotRequired[AlignmentTypedDict]
     r"""Beta. The result of the alignment plugin for this request; the shape may change."""
     openrouter_metadata: NotRequired[OpenRouterMetadataTypedDict]
-    safeguard_results: NotRequired[List[ArmorSafeguardResultTypedDict]]
-    r"""OpenRouter Armor's verdict for each client tool call of this response, present whenever Armor evaluated the response (even when nothing was flagged). Independent of the `openrouter_metadata` opt-in."""
+    safeguard_results: NotRequired[List[ChatResultSafeguardResultTypedDict]]
+    r"""The safeguard verdict for each client tool call of this response: OpenRouter Armor's, or the provider's own server-side safeguard results when it evaluated them. Present whenever a safeguard evaluated the response (even when nothing was flagged). Independent of the `openrouter_metadata` opt-in."""
     service_tier: NotRequired[Nullable[str]]
     r"""The service tier used by the upstream provider for this request"""
     usage: NotRequired[ChatUsageTypedDict]
@@ -71,8 +86,8 @@ class ChatResult(BaseModel):
 
     openrouter_metadata: Optional[OpenRouterMetadata] = None
 
-    safeguard_results: Optional[List[ArmorSafeguardResult]] = None
-    r"""OpenRouter Armor's verdict for each client tool call of this response, present whenever Armor evaluated the response (even when nothing was flagged). Independent of the `openrouter_metadata` opt-in."""
+    safeguard_results: Optional[List[ChatResultSafeguardResult]] = None
+    r"""The safeguard verdict for each client tool call of this response: OpenRouter Armor's, or the provider's own server-side safeguard results when it evaluated them. Present whenever a safeguard evaluated the response (even when nothing was flagged). Independent of the `openrouter_metadata` opt-in."""
 
     service_tier: OptionalNullable[str] = UNSET
     r"""The service tier used by the upstream provider for this request"""

@@ -2,6 +2,10 @@
 
 from __future__ import annotations
 from .alignment import Alignment, AlignmentTypedDict
+from .anthropicsafeguardresult import (
+    AnthropicSafeguardResult,
+    AnthropicSafeguardResultTypedDict,
+)
 from .apierrortype import APIErrorType
 from .applypatchservertool import ApplyPatchServerTool, ApplyPatchServerToolTypedDict
 from .armorsafeguardresult import ArmorSafeguardResult, ArmorSafeguardResultTypedDict
@@ -433,6 +437,18 @@ class OpenResponsesResultAccessPrograms(BaseModel):
     cyber: OpenResponsesResultCyber
 
 
+OpenResponsesResultSafeguardResultTypedDict = TypeAliasType(
+    "OpenResponsesResultSafeguardResultTypedDict",
+    Union[ArmorSafeguardResultTypedDict, AnthropicSafeguardResultTypedDict],
+)
+
+
+OpenResponsesResultSafeguardResult = TypeAliasType(
+    "OpenResponsesResultSafeguardResult",
+    Union[ArmorSafeguardResult, AnthropicSafeguardResult],
+)
+
+
 class OpenResponsesResultTypedDict(TypedDict):
     r"""Complete non-streaming response from the Responses API"""
 
@@ -485,8 +501,8 @@ class OpenResponsesResultTypedDict(TypedDict):
     input_transformations: NotRequired[List[ResponsesInputTransformationTypedDict]]
     r"""Input items the upstream provider changed before inference (OpenAI `input_transformations`). Present only when the provider reported the field; empty when it changed nothing."""
     openrouter_metadata: NotRequired[OpenRouterMetadataTypedDict]
-    safeguard_results: NotRequired[List[ArmorSafeguardResultTypedDict]]
-    r"""OpenRouter Armor's verdict for each client tool call of this response, present whenever Armor evaluated the response (even when nothing was flagged). Independent of the `openrouter_metadata` opt-in."""
+    safeguard_results: NotRequired[List[OpenResponsesResultSafeguardResultTypedDict]]
+    r"""The safeguard verdict for each client tool call of this response: OpenRouter Armor's, or the provider's own server-side safeguard results when it evaluated them. Present whenever a safeguard evaluated the response (even when nothing was flagged). Independent of the `openrouter_metadata` opt-in."""
 
 
 class OpenResponsesResult(BaseModel):
@@ -581,8 +597,8 @@ class OpenResponsesResult(BaseModel):
 
     openrouter_metadata: Optional[OpenRouterMetadata] = None
 
-    safeguard_results: Optional[List[ArmorSafeguardResult]] = None
-    r"""OpenRouter Armor's verdict for each client tool call of this response, present whenever Armor evaluated the response (even when nothing was flagged). Independent of the `openrouter_metadata` opt-in."""
+    safeguard_results: Optional[List[OpenResponsesResultSafeguardResult]] = None
+    r"""The safeguard verdict for each client tool call of this response: OpenRouter Armor's, or the provider's own server-side safeguard results when it evaluated them. Present whenever a safeguard evaluated the response (even when nothing was flagged). Independent of the `openrouter_metadata` opt-in."""
 
     @model_serializer(mode="wrap")
     def serialize_model(self, handler):
