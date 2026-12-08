@@ -8,18 +8,21 @@ from .imagegeneration import ImageGeneration, ImageGenerationTypedDict
 from .rerank import Rerank, RerankTypedDict
 from .stt import STT, STTTypedDict
 from .textgeneration import TextGeneration, TextGenerationTypedDict
+from .threedgeneration import ThreeDGeneration, ThreeDGenerationTypedDict
 from .tts import TTS, TTSTypedDict
 from .unknown import Unknown, UnknownTypedDict
 from .videogeneration import VideoGeneration, VideoGenerationTypedDict
 from openrouter.types import BaseModel, UNSET_SENTINEL
+import pydantic
 from pydantic import model_serializer
 from typing import Optional
-from typing_extensions import NotRequired, TypedDict
+from typing_extensions import Annotated, NotRequired, TypedDict
 
 
 class PerfLast30mByWorkloadTypedDict(TypedDict):
-    r"""Endpoint performance over the last 30 minutes, keyed by the kind of request served (e.g. `text_generation`, `image_generation`). Additive to the legacy singular latency and throughput fields; image and video generation report end-to-end latency. Only visible when authenticated with an API key or cookie."""
+    r"""Endpoint performance over the last 30 minutes, keyed by the kind of request served (e.g. `text_generation`, `image_generation`). Additive to the legacy singular latency and throughput fields. Image and video report end-to-end generation time. 3D measures time from job admission to artifact storage, excluding download. Only visible when authenticated with an API key or cookie."""
 
+    threed_generation: NotRequired[ThreeDGenerationTypedDict]
     decisions: NotRequired[DecisionsTypedDict]
     embeddings: NotRequired[EmbeddingsTypedDict]
     extractions: NotRequired[ExtractionsTypedDict]
@@ -33,7 +36,11 @@ class PerfLast30mByWorkloadTypedDict(TypedDict):
 
 
 class PerfLast30mByWorkload(BaseModel):
-    r"""Endpoint performance over the last 30 minutes, keyed by the kind of request served (e.g. `text_generation`, `image_generation`). Additive to the legacy singular latency and throughput fields; image and video generation report end-to-end latency. Only visible when authenticated with an API key or cookie."""
+    r"""Endpoint performance over the last 30 minutes, keyed by the kind of request served (e.g. `text_generation`, `image_generation`). Additive to the legacy singular latency and throughput fields. Image and video report end-to-end generation time. 3D measures time from job admission to artifact storage, excluding download. Only visible when authenticated with an API key or cookie."""
+
+    threed_generation: Annotated[
+        Optional[ThreeDGeneration], pydantic.Field(alias="3d_generation")
+    ] = None
 
     decisions: Optional[Decisions] = None
 
@@ -59,6 +66,7 @@ class PerfLast30mByWorkload(BaseModel):
     def serialize_model(self, handler):
         optional_fields = set(
             [
+                "3d_generation",
                 "decisions",
                 "embeddings",
                 "extractions",
@@ -83,3 +91,9 @@ class PerfLast30mByWorkload(BaseModel):
                     m[k] = val
 
         return m
+
+
+try:
+    PerfLast30mByWorkload.model_rebuild()
+except NameError:
+    pass
