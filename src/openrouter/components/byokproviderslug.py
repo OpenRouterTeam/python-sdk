@@ -57,6 +57,7 @@ BYOKProviderSlug = Union[
         "google-vertex",
         "groq",
         "heygen",
+        "hyperbolic",
         "inception",
         "inceptron",
         "inferact-vllm",

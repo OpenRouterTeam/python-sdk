@@ -1,0 +1,22 @@
+---
+title: "VideoGenerationRequestQuality"
+---
+
+Rendering quality tier for models that support speed vs. quality modes (e.g. low = fast, high = quality). Only accepted by models that advertise supported_qualities.
+
+## Example Usage
+
+```python
+from openrouter.components import VideoGenerationRequestQuality
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
+value: VideoGenerationRequestQuality = "low"
+```
+
+
+## Values
+
+This is an open enum. Unrecognized values will not fail type checks.
+
+- `"low"`
+- `"high"`

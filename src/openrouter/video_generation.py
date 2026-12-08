@@ -45,6 +45,7 @@ class VideoGeneration(BaseSDK):
                 components.VideoGenerationRequestProviderTypedDict,
             ]
         ] = None,
+        quality: Optional[components.VideoGenerationRequestQuality] = None,
         resolution: Optional[components.VideoGenerationRequestResolution] = None,
         seed: Optional[int] = None,
         session_id: Optional[str] = None,
@@ -82,6 +83,7 @@ class VideoGeneration(BaseSDK):
         :param previous_job_id: ID of a completed video job to edit or extend, as returned by the submit response. The new job runs on the same model and endpoint that produced the previous one. Only models that support continuation accept this field.
         :param prompt: Text prompt describing the video to generate. Optional for models that support generating a video from image input alone; required by all other models.
         :param provider: Provider routing preferences (order, only, ignore), request-level data policy (zdr, data_collection) and provider-specific passthrough configuration. Sorting by price, latency, or throughput and automatic provider fallbacks are not supported. No video endpoint currently offers Zero Data Retention, so `zdr: true` fails routing.
+        :param quality: Rendering quality tier for models that support speed vs. quality modes (e.g. low = fast, high = quality). Only accepted by models that advertise supported_qualities.
         :param resolution: Resolution of the generated video
         :param seed: If specified, the generation will sample deterministically, such that repeated requests with the same seed and parameters should return the same result. Determinism is not guaranteed for all providers. POST /videos returns 400 if every otherwise eligible endpoint explicitly declares seed unsupported.
         :param session_id: A unique identifier for grouping related requests (e.g., a conversation or agent workflow). Used for observability grouping in Broadcast and private logging; never sent to the provider. If provided in both the request body and the x-session-id header, the body value takes precedence. Maximum of 256 characters.
@@ -127,6 +129,7 @@ class VideoGeneration(BaseSDK):
                 provider=utils.get_pydantic_model(
                     provider, Optional[components.VideoGenerationRequestProvider]
                 ),
+                quality=quality,
                 resolution=resolution,
                 seed=seed,
                 session_id=session_id,
@@ -294,6 +297,7 @@ class VideoGeneration(BaseSDK):
                 components.VideoGenerationRequestProviderTypedDict,
             ]
         ] = None,
+        quality: Optional[components.VideoGenerationRequestQuality] = None,
         resolution: Optional[components.VideoGenerationRequestResolution] = None,
         seed: Optional[int] = None,
         session_id: Optional[str] = None,
@@ -331,6 +335,7 @@ class VideoGeneration(BaseSDK):
         :param previous_job_id: ID of a completed video job to edit or extend, as returned by the submit response. The new job runs on the same model and endpoint that produced the previous one. Only models that support continuation accept this field.
         :param prompt: Text prompt describing the video to generate. Optional for models that support generating a video from image input alone; required by all other models.
         :param provider: Provider routing preferences (order, only, ignore), request-level data policy (zdr, data_collection) and provider-specific passthrough configuration. Sorting by price, latency, or throughput and automatic provider fallbacks are not supported. No video endpoint currently offers Zero Data Retention, so `zdr: true` fails routing.
+        :param quality: Rendering quality tier for models that support speed vs. quality modes (e.g. low = fast, high = quality). Only accepted by models that advertise supported_qualities.
         :param resolution: Resolution of the generated video
         :param seed: If specified, the generation will sample deterministically, such that repeated requests with the same seed and parameters should return the same result. Determinism is not guaranteed for all providers. POST /videos returns 400 if every otherwise eligible endpoint explicitly declares seed unsupported.
         :param session_id: A unique identifier for grouping related requests (e.g., a conversation or agent workflow). Used for observability grouping in Broadcast and private logging; never sent to the provider. If provided in both the request body and the x-session-id header, the body value takes precedence. Maximum of 256 characters.
@@ -376,6 +381,7 @@ class VideoGeneration(BaseSDK):
                 provider=utils.get_pydantic_model(
                     provider, Optional[components.VideoGenerationRequestProvider]
                 ),
+                quality=quality,
                 resolution=resolution,
                 seed=seed,
                 session_id=session_id,

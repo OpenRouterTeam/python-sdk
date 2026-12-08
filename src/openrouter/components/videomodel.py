@@ -54,6 +54,15 @@ SupportedFrameImage = Union[
 ]
 
 
+SupportedQuality = Union[
+    Literal[
+        "low",
+        "high",
+    ],
+    UnrecognizedStr,
+]
+
+
 SupportedResolution = Union[
     Literal[
         "360p",
@@ -238,6 +247,8 @@ class VideoModelTypedDict(TypedDict):
     r"""Supported video durations in seconds. -1 means the model accepts duration -1 and chooses the length itself."""
     supported_frame_images: Nullable[List[SupportedFrameImage]]
     r"""Supported frame image types (e.g. first_frame, last_frame)"""
+    supported_qualities: Nullable[List[SupportedQuality]]
+    r"""Supported rendering quality tiers (e.g. low, high)"""
     supported_resolutions: Nullable[List[SupportedResolution]]
     r"""Supported output resolutions"""
     supported_sizes: Nullable[List[SupportedSize]]
@@ -295,6 +306,9 @@ class VideoModel(BaseModel):
     supported_frame_images: Nullable[List[SupportedFrameImage]]
     r"""Supported frame image types (e.g. first_frame, last_frame)"""
 
+    supported_qualities: Nullable[List[SupportedQuality]]
+    r"""Supported rendering quality tiers (e.g. low, high)"""
+
     supported_resolutions: Nullable[List[SupportedResolution]]
     r"""Supported output resolutions"""
 
@@ -343,6 +357,7 @@ class VideoModel(BaseModel):
                 "supported_aspect_ratios",
                 "supported_durations",
                 "supported_frame_images",
+                "supported_qualities",
                 "supported_resolutions",
                 "supported_sizes",
                 "supported_tasks",
