@@ -231,7 +231,7 @@ wheels = [
 
 [[package]]
 name = "openrouter"
-version = "1.3.263"
+version = "1.3.264"
 source = { editable = "." }
 dependencies = [
     { name = "httpcore" },

@@ -4856,6 +4856,11 @@ if TYPE_CHECKING:
         SpeechEnumParameterType,
         SpeechEnumParameterTypedDict,
     )
+    from .speechgenerationjobresponse import (
+        SpeechGenerationJobResponse,
+        SpeechGenerationJobResponseStatus,
+        SpeechGenerationJobResponseTypedDict,
+    )
     from .speechinput import SpeechInput, SpeechInputTypedDict
     from .speechinputmodality import (
         AudioEnum,
@@ -9031,6 +9036,9 @@ __all__ = [
     "SpeechEnumParameter",
     "SpeechEnumParameterType",
     "SpeechEnumParameterTypedDict",
+    "SpeechGenerationJobResponse",
+    "SpeechGenerationJobResponseStatus",
+    "SpeechGenerationJobResponseTypedDict",
     "SpeechInput",
     "SpeechInputModality",
     "SpeechInputModalityAudio",
@@ -13231,6 +13239,9 @@ _dynamic_imports: dict[str, str] = {
     "SpeechEnumParameter": ".speechenumparameter",
     "SpeechEnumParameterType": ".speechenumparameter",
     "SpeechEnumParameterTypedDict": ".speechenumparameter",
+    "SpeechGenerationJobResponse": ".speechgenerationjobresponse",
+    "SpeechGenerationJobResponseStatus": ".speechgenerationjobresponse",
+    "SpeechGenerationJobResponseTypedDict": ".speechgenerationjobresponse",
     "SpeechInput": ".speechinput",
     "SpeechInputTypedDict": ".speechinput",
     "AudioEnum": ".speechinputmodality",
