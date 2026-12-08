@@ -418,8 +418,8 @@ ResponsesRequestToolUnionTypedDict = TypeAliasType(
         WebSearchServerToolTypedDict,
         Preview20250311WebSearchServerToolTypedDict,
         LegacyWebSearchServerToolTypedDict,
-        McpServerToolTypedDict,
         ImageGenerationServerToolTypedDict,
+        McpServerToolTypedDict,
     ],
 )
 

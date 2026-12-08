@@ -240,8 +240,8 @@ AdditionalToolsItemToolUnionTypedDict = TypeAliasType(
         PreviewWebSearchServerToolTypedDict,
         Preview20250311WebSearchServerToolTypedDict,
         LegacyWebSearchServerToolTypedDict,
-        McpServerToolTypedDict,
         ImageGenerationServerToolTypedDict,
+        McpServerToolTypedDict,
     ],
 )
 
@@ -277,8 +277,8 @@ AdditionalToolsItemToolUnion = TypeAliasType(
         PreviewWebSearchServerTool,
         Preview20250311WebSearchServerTool,
         LegacyWebSearchServerTool,
-        McpServerTool,
         ImageGenerationServerTool,
+        McpServerTool,
     ],
 )
 
