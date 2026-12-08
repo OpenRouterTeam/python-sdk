@@ -223,7 +223,7 @@ class VideoModelTypedDict(TypedDict):
     creativity: Nullable[List[int]]
     r"""Supported creativity levels for video upscaling models"""
     generate_audio: Nullable[bool]
-    r"""Whether the model supports generating audio alongside video"""
+    r"""Whether the model generates audio alongside video by default (models with always-on audio report true here and omit generate_audio from output_modalities supported_parameters)"""
     id: str
     r"""Unique identifier for the model"""
     name: str
@@ -272,7 +272,7 @@ class VideoModel(BaseModel):
     r"""Supported creativity levels for video upscaling models"""
 
     generate_audio: Nullable[bool]
-    r"""Whether the model supports generating audio alongside video"""
+    r"""Whether the model generates audio alongside video by default (models with always-on audio report true here and omit generate_audio from output_modalities supported_parameters)"""
 
     id: str
     r"""Unique identifier for the model"""
