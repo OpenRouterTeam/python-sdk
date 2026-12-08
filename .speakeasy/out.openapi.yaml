@@ -7743,6 +7743,7 @@ components:
         - 'antdigital'
         - 'anthropic'
         - 'anthropic/2'
+        - 'anyscale'
         - 'arcee-ai'
         - 'assemblyai'
         - 'atlas-cloud'
@@ -22503,7 +22504,6 @@ components:
               type: 'string'
             provider:
               enum:
-                - 'AnyScale'
                 - 'Atoma'
                 - 'Cent-ML'
                 - 'CrofAI'
@@ -22542,6 +22542,7 @@ components:
                 - 'Amazon Bedrock'
                 - 'Amazon Nova'
                 - 'Anthropic'
+                - 'AnyScale'
                 - 'Arcee AI'
                 - 'AssemblyAI'
                 - 'AtlasCloud'
@@ -32953,6 +32954,7 @@ components:
         - 'Amazon Bedrock'
         - 'Amazon Nova'
         - 'Anthropic'
+        - 'AnyScale'
         - 'Arcee AI'
         - 'AssemblyAI'
         - 'AtlasCloud'
@@ -33762,7 +33764,6 @@ components:
         provider_name:
           description: 'Name of the provider'
           enum:
-            - 'AnyScale'
             - 'Atoma'
             - 'Cent-ML'
             - 'CrofAI'
@@ -33801,6 +33802,7 @@ components:
             - 'Amazon Bedrock'
             - 'Amazon Nova'
             - 'Anthropic'
+            - 'AnyScale'
             - 'Arcee AI'
             - 'AssemblyAI'
             - 'AtlasCloud'
@@ -46683,6 +46685,7 @@ paths:
               - 'antdigital'
               - 'anthropic'
               - 'anthropic/2'
+              - 'anyscale'
               - 'arcee-ai'
               - 'assemblyai'
               - 'atlas-cloud'
