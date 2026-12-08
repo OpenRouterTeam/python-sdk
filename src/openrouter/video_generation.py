@@ -49,6 +49,7 @@ class VideoGeneration(BaseSDK):
         seed: Optional[int] = None,
         session_id: Optional[str] = None,
         size: Optional[str] = None,
+        task: Optional[components.Task] = None,
         trace: Optional[
             Union[components.TraceConfig, components.TraceConfigTypedDict]
         ] = None,
@@ -85,6 +86,7 @@ class VideoGeneration(BaseSDK):
         :param seed: If specified, the generation will sample deterministically, such that repeated requests with the same seed and parameters should return the same result. Determinism is not guaranteed for all providers. POST /videos returns 400 if every otherwise eligible endpoint explicitly declares seed unsupported.
         :param session_id: A unique identifier for grouping related requests (e.g., a conversation or agent workflow). Used for observability grouping in Broadcast and private logging; never sent to the provider. If provided in both the request body and the x-session-id header, the body value takes precedence. Maximum of 256 characters.
         :param size: Exact pixel dimensions of the generated video in \"WIDTHxHEIGHT\" format (e.g. \"1280x720\"). Interchangeable with resolution + aspect_ratio.
+        :param task: What to do with the request. `generate` makes a new video, and treats any `video_url` input reference as a reference; omit `task` to keep each model's earlier behavior, where some models (such as Gemini Omni) treat a lone `video_url` as the source to edit; `edit` transforms the source video passed as a `video_url` input reference; `extend` continues it (or the `previous_job_id` video, on models that support continuation), and `duration` sets the length of the added segment. Only models that list the value in supported_tasks accept `edit` or `extend`.
         :param trace: Metadata for observability and tracing. Known keys (trace_id, trace_name, span_name, generation_name, parent_span_id) have special handling. Additional keys are passed through as custom metadata to configured broadcast destinations.
         :param upscale_factor: Upscale factor for video upscaling models only. This parameter is not supported by video generation models.
         :param user: A unique identifier representing your end-user. Forwarded to Broadcast and private logging as the end-user id; never sent to the provider.
@@ -129,6 +131,7 @@ class VideoGeneration(BaseSDK):
                 seed=seed,
                 session_id=session_id,
                 size=size,
+                task=task,
                 trace=utils.get_pydantic_model(trace, Optional[components.TraceConfig]),
                 upscale_factor=upscale_factor,
                 user=user,
@@ -295,6 +298,7 @@ class VideoGeneration(BaseSDK):
         seed: Optional[int] = None,
         session_id: Optional[str] = None,
         size: Optional[str] = None,
+        task: Optional[components.Task] = None,
         trace: Optional[
             Union[components.TraceConfig, components.TraceConfigTypedDict]
         ] = None,
@@ -331,6 +335,7 @@ class VideoGeneration(BaseSDK):
         :param seed: If specified, the generation will sample deterministically, such that repeated requests with the same seed and parameters should return the same result. Determinism is not guaranteed for all providers. POST /videos returns 400 if every otherwise eligible endpoint explicitly declares seed unsupported.
         :param session_id: A unique identifier for grouping related requests (e.g., a conversation or agent workflow). Used for observability grouping in Broadcast and private logging; never sent to the provider. If provided in both the request body and the x-session-id header, the body value takes precedence. Maximum of 256 characters.
         :param size: Exact pixel dimensions of the generated video in \"WIDTHxHEIGHT\" format (e.g. \"1280x720\"). Interchangeable with resolution + aspect_ratio.
+        :param task: What to do with the request. `generate` makes a new video, and treats any `video_url` input reference as a reference; omit `task` to keep each model's earlier behavior, where some models (such as Gemini Omni) treat a lone `video_url` as the source to edit; `edit` transforms the source video passed as a `video_url` input reference; `extend` continues it (or the `previous_job_id` video, on models that support continuation), and `duration` sets the length of the added segment. Only models that list the value in supported_tasks accept `edit` or `extend`.
         :param trace: Metadata for observability and tracing. Known keys (trace_id, trace_name, span_name, generation_name, parent_span_id) have special handling. Additional keys are passed through as custom metadata to configured broadcast destinations.
         :param upscale_factor: Upscale factor for video upscaling models only. This parameter is not supported by video generation models.
         :param user: A unique identifier representing your end-user. Forwarded to Broadcast and private logging as the end-user id; never sent to the provider.
@@ -375,6 +380,7 @@ class VideoGeneration(BaseSDK):
                 seed=seed,
                 session_id=session_id,
                 size=size,
+                task=task,
                 trace=utils.get_pydantic_model(trace, Optional[components.TraceConfig]),
                 upscale_factor=upscale_factor,
                 user=user,

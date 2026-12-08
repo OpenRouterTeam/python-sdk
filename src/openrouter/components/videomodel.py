@@ -163,6 +163,16 @@ SupportedSize = Union[
 ]
 
 
+SupportedTask = Union[
+    Literal[
+        "generate",
+        "edit",
+        "extend",
+    ],
+    UnrecognizedStr,
+]
+
+
 class UpscaleFactorTypedDict(TypedDict):
     r"""Supported upscale factor range for video upscaling models"""
 
@@ -232,6 +242,8 @@ class VideoModelTypedDict(TypedDict):
     r"""Supported output resolutions"""
     supported_sizes: Nullable[List[SupportedSize]]
     r"""Supported output sizes (width x height)"""
+    supported_tasks: Nullable[List[SupportedTask]]
+    r"""Request task values the model accepts (generate, edit, extend). Null means generate only."""
     upscale_factor: Nullable[UpscaleFactorTypedDict]
     r"""Supported upscale factor range for video upscaling models"""
     description: NotRequired[str]
@@ -289,6 +301,9 @@ class VideoModel(BaseModel):
     supported_sizes: Nullable[List[SupportedSize]]
     r"""Supported output sizes (width x height)"""
 
+    supported_tasks: Nullable[List[SupportedTask]]
+    r"""Request task values the model accepts (generate, edit, extend). Null means generate only."""
+
     upscale_factor: Nullable[UpscaleFactor]
     r"""Supported upscale factor range for video upscaling models"""
 
@@ -330,6 +345,7 @@ class VideoModel(BaseModel):
                 "supported_frame_images",
                 "supported_resolutions",
                 "supported_sizes",
+                "supported_tasks",
                 "upscale_factor",
             ]
         )
