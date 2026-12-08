@@ -880,6 +880,16 @@ class VideoGenerationRequestProvider(BaseModel):
         return m
 
 
+VideoGenerationRequestQuality = Union[
+    Literal[
+        "low",
+        "high",
+    ],
+    UnrecognizedStr,
+]
+r"""Rendering quality tier for models that support speed vs. quality modes (e.g. low = fast, high = quality). Only accepted by models that advertise supported_qualities."""
+
+
 VideoGenerationRequestResolution = Union[
     Literal[
         "360p",
@@ -929,6 +939,8 @@ class VideoGenerationRequestTypedDict(TypedDict):
     r"""Text prompt describing the video to generate. Optional for models that support generating a video from image input alone; required by all other models."""
     provider: NotRequired[VideoGenerationRequestProviderTypedDict]
     r"""Provider routing preferences (order, only, ignore), request-level data policy (zdr, data_collection) and provider-specific passthrough configuration. Sorting by price, latency, or throughput and automatic provider fallbacks are not supported. No video endpoint currently offers Zero Data Retention, so `zdr: true` fails routing."""
+    quality: NotRequired[VideoGenerationRequestQuality]
+    r"""Rendering quality tier for models that support speed vs. quality modes (e.g. low = fast, high = quality). Only accepted by models that advertise supported_qualities."""
     resolution: NotRequired[VideoGenerationRequestResolution]
     r"""Resolution of the generated video"""
     seed: NotRequired[int]
@@ -980,6 +992,9 @@ class VideoGenerationRequest(BaseModel):
     provider: Optional[VideoGenerationRequestProvider] = None
     r"""Provider routing preferences (order, only, ignore), request-level data policy (zdr, data_collection) and provider-specific passthrough configuration. Sorting by price, latency, or throughput and automatic provider fallbacks are not supported. No video endpoint currently offers Zero Data Retention, so `zdr: true` fails routing."""
 
+    quality: Optional[VideoGenerationRequestQuality] = None
+    r"""Rendering quality tier for models that support speed vs. quality modes (e.g. low = fast, high = quality). Only accepted by models that advertise supported_qualities."""
+
     resolution: Optional[VideoGenerationRequestResolution] = None
     r"""Resolution of the generated video"""
 
@@ -1018,6 +1033,7 @@ class VideoGenerationRequest(BaseModel):
                 "previous_job_id",
                 "prompt",
                 "provider",
+                "quality",
                 "resolution",
                 "seed",
                 "session_id",
