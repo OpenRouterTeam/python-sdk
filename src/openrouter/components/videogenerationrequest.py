@@ -124,6 +124,7 @@ class VideoGenerationRequestOptionsTypedDict(TypedDict):
     elevenlabs: NotRequired[Dict[str, Any]]
     enfer: NotRequired[Dict[str, Any]]
     fake_provider: NotRequired[Dict[str, Any]]
+    fal: NotRequired[Dict[str, Any]]
     featherless: NotRequired[Dict[str, Any]]
     fireworks: NotRequired[Dict[str, Any]]
     fish_audio: NotRequired[Dict[str, Any]]
@@ -357,6 +358,8 @@ class VideoGenerationRequestOptions(BaseModel):
     fake_provider: Annotated[
         Optional[Dict[str, Any]], pydantic.Field(alias="fake-provider")
     ] = None
+
+    fal: Optional[Dict[str, Any]] = None
 
     featherless: Optional[Dict[str, Any]] = None
 
@@ -671,6 +674,7 @@ class VideoGenerationRequestOptions(BaseModel):
                 "elevenlabs",
                 "enfer",
                 "fake-provider",
+                "fal",
                 "featherless",
                 "fireworks",
                 "fish-audio",

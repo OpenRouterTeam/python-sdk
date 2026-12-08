@@ -2568,6 +2568,11 @@ if TYPE_CHECKING:
         ImageGenCompletedEventTypedDict,
     )
     from .imagegeneration import ImageGeneration, ImageGenerationTypedDict
+    from .imagegenerationjobresponse import (
+        ImageGenerationJobResponse,
+        ImageGenerationJobResponseStatus,
+        ImageGenerationJobResponseTypedDict,
+    )
     from .imagegenerationlayer import (
         ImageGenerationLayer,
         ImageGenerationLayerBackground,
@@ -7365,6 +7370,9 @@ __all__ = [
     "ImageGenTextChunkEventType",
     "ImageGenTextChunkEventTypedDict",
     "ImageGeneration",
+    "ImageGenerationJobResponse",
+    "ImageGenerationJobResponseStatus",
+    "ImageGenerationJobResponseTypedDict",
     "ImageGenerationLayer",
     "ImageGenerationLayerBackground",
     "ImageGenerationLayerBoundingBox",
@@ -11488,6 +11496,9 @@ _dynamic_imports: dict[str, str] = {
     "ImageGenCompletedEventTypedDict": ".imagegencompletedevent",
     "ImageGeneration": ".imagegeneration",
     "ImageGenerationTypedDict": ".imagegeneration",
+    "ImageGenerationJobResponse": ".imagegenerationjobresponse",
+    "ImageGenerationJobResponseStatus": ".imagegenerationjobresponse",
+    "ImageGenerationJobResponseTypedDict": ".imagegenerationjobresponse",
     "ImageGenerationLayer": ".imagegenerationlayer",
     "ImageGenerationLayerBackground": ".imagegenerationlayer",
     "ImageGenerationLayerTypedDict": ".imagegenerationlayer",

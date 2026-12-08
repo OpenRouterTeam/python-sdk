@@ -125,6 +125,7 @@ Provider = Union[
         "digitalocean",
         "doubleword",
         "elevenlabs",
+        "fal",
         "featherless",
         "fireworks",
         "fish-audio",

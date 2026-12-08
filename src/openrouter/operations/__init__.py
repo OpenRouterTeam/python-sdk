@@ -210,6 +210,12 @@ if TYPE_CHECKING:
         CreateImagesResponse,
         CreateImagesResponseTypedDict,
     )
+    from .createimagesjobs import (
+        CreateImagesJobsGlobals,
+        CreateImagesJobsGlobalsTypedDict,
+        CreateImagesJobsRequest,
+        CreateImagesJobsRequestTypedDict,
+    )
     from .createkeys import (
         CreateKeysData,
         CreateKeysDataTypedDict,
@@ -989,6 +995,12 @@ if TYPE_CHECKING:
         ListImageModelsRequest,
         ListImageModelsRequestTypedDict,
     )
+    from .listimagesjobs import (
+        ListImagesJobsGlobals,
+        ListImagesJobsGlobalsTypedDict,
+        ListImagesJobsRequest,
+        ListImagesJobsRequestTypedDict,
+    )
     from .listinternconnections import (
         ListInternConnectionsData,
         ListInternConnectionsDataTypedDict,
@@ -1572,6 +1584,10 @@ __all__ = [
     "CreateGuardrailRequestTypedDict",
     "CreateImagesGlobals",
     "CreateImagesGlobalsTypedDict",
+    "CreateImagesJobsGlobals",
+    "CreateImagesJobsGlobalsTypedDict",
+    "CreateImagesJobsRequest",
+    "CreateImagesJobsRequestTypedDict",
     "CreateImagesRequest",
     "CreateImagesRequestTypedDict",
     "CreateImagesResponse",
@@ -2128,6 +2144,10 @@ __all__ = [
     "ListImageModelsGlobalsTypedDict",
     "ListImageModelsRequest",
     "ListImageModelsRequestTypedDict",
+    "ListImagesJobsGlobals",
+    "ListImagesJobsGlobalsTypedDict",
+    "ListImagesJobsRequest",
+    "ListImagesJobsRequestTypedDict",
     "ListInternConnectionsData",
     "ListInternConnectionsDataTypedDict",
     "ListInternConnectionsGlobals",
@@ -2635,6 +2655,10 @@ _dynamic_imports: dict[str, str] = {
     "CreateImagesRequestTypedDict": ".createimages",
     "CreateImagesResponse": ".createimages",
     "CreateImagesResponseTypedDict": ".createimages",
+    "CreateImagesJobsGlobals": ".createimagesjobs",
+    "CreateImagesJobsGlobalsTypedDict": ".createimagesjobs",
+    "CreateImagesJobsRequest": ".createimagesjobs",
+    "CreateImagesJobsRequestTypedDict": ".createimagesjobs",
     "CreateKeysData": ".createkeys",
     "CreateKeysDataTypedDict": ".createkeys",
     "CreateKeysGlobals": ".createkeys",
@@ -3206,6 +3230,10 @@ _dynamic_imports: dict[str, str] = {
     "ListImageModelsGlobalsTypedDict": ".listimagemodels",
     "ListImageModelsRequest": ".listimagemodels",
     "ListImageModelsRequestTypedDict": ".listimagemodels",
+    "ListImagesJobsGlobals": ".listimagesjobs",
+    "ListImagesJobsGlobalsTypedDict": ".listimagesjobs",
+    "ListImagesJobsRequest": ".listimagesjobs",
+    "ListImagesJobsRequestTypedDict": ".listimagesjobs",
     "ListInternConnectionsData": ".listinternconnections",
     "ListInternConnectionsDataTypedDict": ".listinternconnections",
     "ListInternConnectionsGlobals": ".listinternconnections",

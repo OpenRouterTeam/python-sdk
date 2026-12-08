@@ -49,6 +49,7 @@ ProviderName = Union[
         "DigitalOcean",
         "Doubleword",
         "ElevenLabs",
+        "Fal",
         "Featherless",
         "Fireworks",
         "Fish Audio",
