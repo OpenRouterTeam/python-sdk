@@ -97,6 +97,12 @@ if TYPE_CHECKING:
         CreateAudioSpeechRequest,
         CreateAudioSpeechRequestTypedDict,
     )
+    from .createaudiospeechjobs import (
+        CreateAudioSpeechJobsGlobals,
+        CreateAudioSpeechJobsGlobalsTypedDict,
+        CreateAudioSpeechJobsRequest,
+        CreateAudioSpeechJobsRequestTypedDict,
+    )
     from .createaudiotranscriptions import (
         CreateAudioTranscriptionsGlobals,
         CreateAudioTranscriptionsGlobalsTypedDict,
@@ -873,6 +879,12 @@ if TYPE_CHECKING:
         ListAccountPoliciesResponse,
         ListAccountPoliciesResponseTypedDict,
     )
+    from .listaudiospeechjobs import (
+        ListAudioSpeechJobsGlobals,
+        ListAudioSpeechJobsGlobalsTypedDict,
+        ListAudioSpeechJobsRequest,
+        ListAudioSpeechJobsRequestTypedDict,
+    )
     from .listbatches import (
         ListBatchesGlobals,
         ListBatchesGlobalsTypedDict,
@@ -1519,6 +1531,10 @@ __all__ = [
     "CreateAccountPolicyRequestTypedDict",
     "CreateAudioSpeechGlobals",
     "CreateAudioSpeechGlobalsTypedDict",
+    "CreateAudioSpeechJobsGlobals",
+    "CreateAudioSpeechJobsGlobalsTypedDict",
+    "CreateAudioSpeechJobsRequest",
+    "CreateAudioSpeechJobsRequestTypedDict",
     "CreateAudioSpeechRequest",
     "CreateAudioSpeechRequestTypedDict",
     "CreateAudioTranscriptionsGlobals",
@@ -2052,6 +2068,10 @@ __all__ = [
     "ListAccountPoliciesRequestTypedDict",
     "ListAccountPoliciesResponse",
     "ListAccountPoliciesResponseTypedDict",
+    "ListAudioSpeechJobsGlobals",
+    "ListAudioSpeechJobsGlobalsTypedDict",
+    "ListAudioSpeechJobsRequest",
+    "ListAudioSpeechJobsRequestTypedDict",
     "ListBYOKKeysGlobals",
     "ListBYOKKeysGlobalsTypedDict",
     "ListBYOKKeysRequest",
@@ -2564,6 +2584,10 @@ _dynamic_imports: dict[str, str] = {
     "CreateAudioSpeechGlobalsTypedDict": ".createaudiospeech",
     "CreateAudioSpeechRequest": ".createaudiospeech",
     "CreateAudioSpeechRequestTypedDict": ".createaudiospeech",
+    "CreateAudioSpeechJobsGlobals": ".createaudiospeechjobs",
+    "CreateAudioSpeechJobsGlobalsTypedDict": ".createaudiospeechjobs",
+    "CreateAudioSpeechJobsRequest": ".createaudiospeechjobs",
+    "CreateAudioSpeechJobsRequestTypedDict": ".createaudiospeechjobs",
     "CreateAudioTranscriptionsGlobals": ".createaudiotranscriptions",
     "CreateAudioTranscriptionsGlobalsTypedDict": ".createaudiotranscriptions",
     "CreateAudioTranscriptionsRequest": ".createaudiotranscriptions",
@@ -3140,6 +3164,10 @@ _dynamic_imports: dict[str, str] = {
     "ListAccountPoliciesRequestTypedDict": ".listaccountpolicies",
     "ListAccountPoliciesResponse": ".listaccountpolicies",
     "ListAccountPoliciesResponseTypedDict": ".listaccountpolicies",
+    "ListAudioSpeechJobsGlobals": ".listaudiospeechjobs",
+    "ListAudioSpeechJobsGlobalsTypedDict": ".listaudiospeechjobs",
+    "ListAudioSpeechJobsRequest": ".listaudiospeechjobs",
+    "ListAudioSpeechJobsRequestTypedDict": ".listaudiospeechjobs",
     "ListBatchesGlobals": ".listbatches",
     "ListBatchesGlobalsTypedDict": ".listbatches",
     "ListBatchesRequest": ".listbatches",

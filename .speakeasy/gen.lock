@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: 030e79d970f028fea5bdbf5cc504a51d
+  docChecksum: 962b3dfa95b78a1e9d9552eb85451e60
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.263
-  configChecksum: d90261e7c003f1f519058e3e695eac7e
+  releaseVersion: 1.3.264
+  configChecksum: aef89567d5909c5325d2e859b2dee30e
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: 097ef2cd-f636-43b5-a7de-9d388492941f
-  pristine_commit_hash: ecc1ca52e815487e406da5a8eca08626412a48e6
-  pristine_tree_hash: 925729b08ba697aa0e5c8e9ead6f037b9f86085c
+  generation_id: 8bb65e19-dabc-481f-aef8-25feb0f6f165
+  pristine_commit_hash: 75ec701afdd9b77e7e5ca90f39d3efe274414b1c
+  pristine_tree_hash: 0aff21c39f793d2a4da6383bb6914507131e117e
 features:
   python:
     acceptHeaders: 3.0.0
@@ -8682,6 +8682,14 @@ trackedFiles:
     id: 032be9391ba1
     last_write_checksum: sha1:d7f2962bdc52ccf85ffdbb17fe1d4e02a57798e3
     pristine_git_object: edbaa3cf98b346a5f1c3693a464f623f1428e04a
+  docs/components/speechgenerationjobresponse.mdx:
+    id: 2a566916c9c3
+    last_write_checksum: sha1:f8627bc6eb32cac353f34e61047c4864f3274ee1
+    pristine_git_object: 4a226d7009636074cee74654a1ccc09ae316f1b9
+  docs/components/speechgenerationjobresponsestatus.mdx:
+    id: 61935d261a24
+    last_write_checksum: sha1:02cb3e1eaee8e80191e202ae7654e177a0f8635c
+    pristine_git_object: 0f92f8082a704f7cf84450f26a1e304e25d82b1d
   docs/components/speechinput.mdx:
     id: 663248d32888
     last_write_checksum: sha1:801f7658532bb7ffebc7ea38e142eb1c9302d77b
@@ -10538,6 +10546,14 @@ trackedFiles:
     id: 9b19782b0fc7
     last_write_checksum: sha1:4b7fad5dac8a256bdc55553b4ae5c7f4cefc0b3a
     pristine_git_object: a2404fcab96cd64cb440cf3b5bca8a06dcb8a498
+  docs/operations/createaudiospeechjobsglobals.mdx:
+    id: 45f6e35b002f
+    last_write_checksum: sha1:5eff0b50bc840dd94adfdbf157c31aaf7413dc78
+    pristine_git_object: 0c895bd5ed4251c1190ded2f566152770329bdec
+  docs/operations/createaudiospeechjobsrequest.mdx:
+    id: 3e0a4d038b67
+    last_write_checksum: sha1:fd1854848be75d5da5b19f0a7e4df69b79a3f3e1
+    pristine_git_object: fdc2b551212fe6923e3b01714e9e4efb992734f5
   docs/operations/createaudiospeechrequest.mdx:
     id: 097a81eed964
     last_write_checksum: sha1:139e9dcb928b11e6cc663d9b657291c5c72c4bad
@@ -11646,6 +11662,14 @@ trackedFiles:
     id: 12c38fc11a9e
     last_write_checksum: sha1:ca108525b59e6ebcd1746f69092facb6d773a57e
     pristine_git_object: 259391ed6eaa7be4eea86e18793295e69e35aa62
+  docs/operations/listaudiospeechjobsglobals.mdx:
+    id: 60d5dd0c0e1e
+    last_write_checksum: sha1:c11feae413b0a079ad5c7561e6dc6dc507d8970a
+    pristine_git_object: 003dbf2d4348f430655799854c5d234e4e090d29
+  docs/operations/listaudiospeechjobsrequest.mdx:
+    id: b75964f7d7f2
+    last_write_checksum: sha1:032fa0022e0680f450ec247bd042f02fdca88ea0
+    pristine_git_object: f420ab3049080ef4d77cfd69704ba777669467dc
   docs/operations/listbatchesglobals.mdx:
     id: dbed29868962
     last_write_checksum: sha1:50cded70fe30b2c0da4bbb8dee456e793e023a6a
@@ -12728,8 +12752,8 @@ trackedFiles:
     pristine_git_object: bcbe30fccceb97caa3a0e170038245dcc7f1e540
   docs/sdks/tts/README.mdx:
     id: cd1132543884
-    last_write_checksum: sha1:12d82bc85654432e2ddecd5d27a52d6c2f11a0b8
-    pristine_git_object: cad4ad95f21040807e3f329b154790361a3dd86d
+    last_write_checksum: sha1:baf2e8e7bb6eb8a5304d9f3d5219c224f8943010
+    pristine_git_object: de0a95c446a984ba6f7c09dafaa5e78ee0d4234c
   docs/sdks/vault/README.mdx:
     id: 3738c6722acd
     last_write_checksum: sha1:290b439ff730b9eabf4a6ef93737d1c61006b0fa
@@ -12748,8 +12772,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:fcd4418b5a552b665365821314e0433f5d307ce4
-    pristine_git_object: 1a76c8365498c740330d7e0f080e9db1666ac9e5
+    last_write_checksum: sha1:838867a175a4be14d8e3e9b43099803a72696ecc
+    pristine_git_object: 5e0dfb3b7e08703f54d62a029008296cf30b5a7e
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -12776,8 +12800,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:189a4fbb7cbb7eb19ab0eadb252e2d5b781213a3
-    pristine_git_object: 6aa35b4b88a1f83f31aee08dc5c15d375dbca179
+    last_write_checksum: sha1:42e9ffbe1857877e8448bdb499c64eb03e83f354
+    pristine_git_object: 4c97c47e8662ce4b113942102562ef16156c5a11
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:80cc0f39649445431cc2247ed0e0765438467766
@@ -12824,8 +12848,8 @@ trackedFiles:
     pristine_git_object: ad3d247954547814054c01989a2dff3d12b3e4e1
   src/openrouter/components/__init__.py:
     id: 81754e97b3f4
-    last_write_checksum: sha1:94dc251c6eaa67e0cac4c5ea9f3c4f083b850fe2
-    pristine_git_object: 1b377e7d04e62001ec81139f44539eebc531c0e8
+    last_write_checksum: sha1:028128d6726c1bc11731d3321a0b3a99948c70f9
+    pristine_git_object: eb2a79fb0c0dd50af3d6a41292257a29fd054177
   src/openrouter/components/aabenchmarkentry.py:
     id: e2e0f0b48c82
     last_write_checksum: sha1:89b00ca0879ec0b15748164998c2f976cb905df0
@@ -16310,6 +16334,10 @@ trackedFiles:
     id: edfe3e5c287c
     last_write_checksum: sha1:dec28c479253e9fce17078fb08d77872ea447229
     pristine_git_object: 2892182b8d9e834cf37731e18dfe645b22d7bd06
+  src/openrouter/components/speechgenerationjobresponse.py:
+    id: 580aec351f3a
+    last_write_checksum: sha1:9952c4d7b5f867de9e0e119ec2e22c9438988bf1
+    pristine_git_object: 16e80b0b62c8558178f489e7e25b43de689426b2
   src/openrouter/components/speechinput.py:
     id: 14e46bea4b32
     last_write_checksum: sha1:511d19d682544c5e51c2995ae3c2a3dda6349c13
@@ -17136,8 +17164,8 @@ trackedFiles:
     pristine_git_object: 039fd484b407d7ca13177a892db5939b312ee50d
   src/openrouter/operations/__init__.py:
     id: 9afcea1e7161
-    last_write_checksum: sha1:1eeeb546e77cfa68e081e0d2ce64f3528a9c61ed
-    pristine_git_object: e99c26eb0643ef383f07446d1a0e31d56688e6c1
+    last_write_checksum: sha1:58516d25a287c0b1bbec902411e6a9cac117b0c4
+    pristine_git_object: c873a39d0b41efd42e73e29797116b33fcd2a528
   src/openrouter/operations/activateprivateendpoint.py:
     id: 3b39eec5d66f
     last_write_checksum: sha1:9406e6b3d38c82895fd795f637702ef579cc6d36
@@ -17198,6 +17226,10 @@ trackedFiles:
     id: af9df6195878
     last_write_checksum: sha1:5beec05ba93a68805ad27e05603265864a608dc9
     pristine_git_object: fe1cbc4a51e44f1e9cc5b618664b7a4d11a51bc5
+  src/openrouter/operations/createaudiospeechjobs.py:
+    id: ffc02a446823
+    last_write_checksum: sha1:b7f1e9a429602041b3e551a68e3d5e415e43e5b6
+    pristine_git_object: ad98185d0261b3693ce7935e5302e50f4fc9363a
   src/openrouter/operations/createaudiotranscriptions.py:
     id: 53f76e1550e4
     last_write_checksum: sha1:80072ad426adddceec1d13756ba0c239cbad7014
@@ -17598,6 +17630,10 @@ trackedFiles:
     id: 43e7588167c6
     last_write_checksum: sha1:b45f72d17215528a2ae562e37ca99826ecea706b
     pristine_git_object: 1d150e3dc9f807f31e1e25def377b7d71d2ff675
+  src/openrouter/operations/listaudiospeechjobs.py:
+    id: 30f2aea3826a
+    last_write_checksum: sha1:2069d81d58f581deaf3a6ac91866b0af5de6ed74
+    pristine_git_object: e15dc1b1177bf79e5efddece1d1e74ea556f56a3
   src/openrouter/operations/listbatches.py:
     id: 9ad1345dc956
     last_write_checksum: sha1:b7017793a979647ef2ec7fee333e34063664c9eb
@@ -17956,8 +17992,8 @@ trackedFiles:
     pristine_git_object: 701fa8597ff85f41a60736ade55fcb32f9ec7125
   src/openrouter/tts.py:
     id: 5055d4b95f1d
-    last_write_checksum: sha1:0485b4c07ff790f8ae4f5a58976c0695a87ed08d
-    pristine_git_object: c1791666d6ff5755339ea44f568581598bac50eb
+    last_write_checksum: sha1:fbb52b4c249499cfb42a47136092f37790bc2fe7
+    pristine_git_object: 3afb2d4beba9de6a7431a49404bd04d29c110520
   src/openrouter/types/__init__.py:
     id: 5eab536205b7
     last_write_checksum: sha1:f9ad14217f832e74f594285960125add50324be9
@@ -23551,5 +23587,43 @@ examples:
           application/json: {"error": {"code": 404, "message": "Resource not found"}}
         "500":
           application/json: {"error": {"code": 500, "message": "Internal Server Error"}}
+  createAudioSpeechJobs:
+    speakeasy-default-create-audio-speech-jobs:
+      requestBody:
+        application/json: {"input": "Hello world", "model": "mistralai/voxtral-mini-tts-2603"}
+      responses:
+        "202":
+          application/json: {"generation_id": "gen-tts-1789480874-Ab3dEf9hIjKlMnOpQrSt", "id": "gen-tts-1789480874-Ab3dEf9hIjKlMnOpQrSt", "polling_url": "https://openrouter.ai/api/v1/audio/speech/jobs/gen-tts-1789480874-Ab3dEf9hIjKlMnOpQrSt", "status": "pending"}
+        "400":
+          application/json: {"error": {"code": 400, "message": "Invalid request parameters"}}
+        "401":
+          application/json: {"error": {"code": 401, "message": "Missing Authentication header"}}
+        "402":
+          application/json: {"error": {"code": 402, "message": "Insufficient credits. Add more using https://openrouter.ai/credits"}}
+        "403":
+          application/json: {"error": {"code": 403, "message": "Only management keys can perform this operation"}}
+        "429":
+          application/json: {"error": {"code": 429, "message": "Rate limit exceeded"}}
+        "500":
+          application/json: {"error": {"code": 500, "message": "Internal Server Error"}}
+  listAudioSpeechJobs:
+    speakeasy-default-list-audio-speech-jobs:
+      parameters:
+        path:
+          jobId: "gen-tts-1789480874-Ab3dEf9hIjKlMnOpQrSt"
+      responses:
+        "200":
+          application/json: {"generation_id": "gen-tts-1789480874-Ab3dEf9hIjKlMnOpQrSt", "id": "gen-tts-1789480874-Ab3dEf9hIjKlMnOpQrSt", "polling_url": "https://openrouter.ai/api/v1/audio/speech/jobs/gen-tts-1789480874-Ab3dEf9hIjKlMnOpQrSt", "status": "pending"}
+        "401":
+          application/json: {"error": {"code": 401, "message": "Missing Authentication header"}}
+        "403":
+          application/json: {"error": {"code": 403, "message": "Only management keys can perform this operation"}}
+        "404":
+          application/json: {"error": {"code": 404, "message": "Resource not found"}}
+        "500":
+          application/json: {"error": {"code": 500, "message": "Internal Server Error"}}
 examplesVersion: 1.0.2
-releaseNotes: "## Python SDK Changes:\n* `open_router.alpha.decisions.create()`: \n  *  `request.provider.ignore[].union(ProviderName).enum(any_scale)` **Added**\n* `open_router.alpha.extractions.create()`: \n  *  `request.provider.ignore[].union(ProviderName).enum(any_scale)` **Added**\n* `open_router.tts.create_speech()`: \n  *  `request.provider.ignore[].union(ProviderName).enum(any_scale)` **Added**\n* `open_router.stt.create_transcription()`: \n  *  `request.provider.ignore[].union(ProviderName).enum(any_scale)` **Added**\n* `open_router.batch.create_batches()`: \n  *  `request.provider.only[].union(ProviderName).enum(any_scale)` **Added**\n* `open_router.byok.list()`: \n  *  `request.provider` **Changed**\n  *  `response.data[].provider.enum(anyscale)` **Added**\n* `open_router.byok.create()`: \n  *  `request.provider.enum(anyscale)` **Added**\n  *  `response.data.provider.enum(anyscale)` **Added**\n* `open_router.byok.get()`:  `response.data.provider.enum(anyscale)` **Added**\n* `open_router.byok.update()`:  `response.data.provider.enum(anyscale)` **Added**\n* `open_router.embeddings.generate()`: \n  *  `request.provider.ignore[].union(ProviderName).enum(any_scale)` **Added**\n* `open_router.endpoints.list_zdr_endpoints()`:  `response.data[].provider_name.enum(any_scale)` **Added**\n* `open_router.endpoints.list()`:  `response.data.endpoints[].provider_name.enum(any_scale)` **Added**\n* `open_router.images.create_job()`: \n  *  `request.provider.ignore[].union(ProviderName).enum(any_scale)` **Added**\n* `open_router.presets.create_presets_chat_completions()`: \n  *  `request.provider.ignore[].union(ProviderName).enum(any_scale)` **Added**\n* `open_router.presets.create_presets_messages()`: \n  *  `request.provider.ignore[].union(ProviderName).enum(any_scale)` **Added**\n* `open_router.presets.create_presets_responses()`: \n  *  `request.provider.ignore[].union(ProviderName).enum(any_scale)` **Added**\n* `open_router.rerank.rerank()`: \n  *  `request.provider.ignore[].union(ProviderName).enum(any_scale)` **Added**\n* `open_router.system_one.create()`: \n  *  `request.provider.ignore[].union(ProviderName).enum(any_scale)` **Added**\n* `open_router.video_generation.generate()`: \n  *  `request.provider.ignore[].union(ProviderName).enum(any_scale)` **Added**\n"
+releaseNotes: |
+  ## Python SDK Changes:
+  * `open_router.tts.create_speech_job()`: **Added**
+  * `open_router.tts.get_speech_job()`: **Added**
