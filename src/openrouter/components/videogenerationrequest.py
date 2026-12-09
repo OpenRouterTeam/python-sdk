@@ -813,8 +813,10 @@ VideoGenerationRequestOrder = TypeAliasType(
 
 
 class VideoGenerationRequestProviderTypedDict(TypedDict):
-    r"""Provider routing preferences (order, only, ignore), request-level data policy (zdr, data_collection) and provider-specific passthrough configuration. Sorting by price, latency, or throughput and automatic provider fallbacks are not supported. No video endpoint currently offers Zero Data Retention, so `zdr: true` fails routing."""
+    r"""Provider routing preferences (order, allow_fallbacks, only, ignore), request-level data policy (zdr, data_collection) and provider-specific passthrough configuration. Sorting by price, latency, or throughput and automatic retry fallbacks are not supported. No video endpoint currently offers Zero Data Retention, so `zdr: true` fails routing."""
 
+    allow_fallbacks: NotRequired[Nullable[bool]]
+    r"""Whether to allow routing to providers outside `provider.order` when none of the listed providers is eligible. Video generation submits to one endpoint and is not retried on a backup provider if submission fails. Setting `false` with `provider.order` fails with a routing 404 if none of the listed providers can serve the request."""
     data_collection: NotRequired[Nullable[VideoGenerationRequestDataCollection]]
     r"""Data collection setting. If no available model provider meets the requirement, your request will return an error.
     - allow: (default) allow providers that may train on user data
@@ -833,7 +835,10 @@ class VideoGenerationRequestProviderTypedDict(TypedDict):
 
 
 class VideoGenerationRequestProvider(BaseModel):
-    r"""Provider routing preferences (order, only, ignore), request-level data policy (zdr, data_collection) and provider-specific passthrough configuration. Sorting by price, latency, or throughput and automatic provider fallbacks are not supported. No video endpoint currently offers Zero Data Retention, so `zdr: true` fails routing."""
+    r"""Provider routing preferences (order, allow_fallbacks, only, ignore), request-level data policy (zdr, data_collection) and provider-specific passthrough configuration. Sorting by price, latency, or throughput and automatic retry fallbacks are not supported. No video endpoint currently offers Zero Data Retention, so `zdr: true` fails routing."""
+
+    allow_fallbacks: OptionalNullable[bool] = UNSET
+    r"""Whether to allow routing to providers outside `provider.order` when none of the listed providers is eligible. Video generation submits to one endpoint and is not retried on a backup provider if submission fails. Setting `false` with `provider.order` fails with a routing 404 if none of the listed providers can serve the request."""
 
     data_collection: OptionalNullable[VideoGenerationRequestDataCollection] = UNSET
     r"""Data collection setting. If no available model provider meets the requirement, your request will return an error.
@@ -859,9 +864,19 @@ class VideoGenerationRequestProvider(BaseModel):
     @model_serializer(mode="wrap")
     def serialize_model(self, handler):
         optional_fields = set(
-            ["data_collection", "ignore", "only", "options", "order", "zdr"]
+            [
+                "allow_fallbacks",
+                "data_collection",
+                "ignore",
+                "only",
+                "options",
+                "order",
+                "zdr",
+            ]
         )
-        nullable_fields = set(["data_collection", "ignore", "only", "order", "zdr"])
+        nullable_fields = set(
+            ["allow_fallbacks", "data_collection", "ignore", "only", "order", "zdr"]
+        )
         serialized = handler(self)
         m = {}
 
@@ -942,7 +957,7 @@ class VideoGenerationRequestTypedDict(TypedDict):
     prompt: NotRequired[str]
     r"""Text prompt describing the video to generate. Optional for models that support generating a video from image input alone; required by all other models."""
     provider: NotRequired[VideoGenerationRequestProviderTypedDict]
-    r"""Provider routing preferences (order, only, ignore), request-level data policy (zdr, data_collection) and provider-specific passthrough configuration. Sorting by price, latency, or throughput and automatic provider fallbacks are not supported. No video endpoint currently offers Zero Data Retention, so `zdr: true` fails routing."""
+    r"""Provider routing preferences (order, allow_fallbacks, only, ignore), request-level data policy (zdr, data_collection) and provider-specific passthrough configuration. Sorting by price, latency, or throughput and automatic retry fallbacks are not supported. No video endpoint currently offers Zero Data Retention, so `zdr: true` fails routing."""
     quality: NotRequired[VideoGenerationRequestQuality]
     r"""Rendering quality tier for models that support speed vs. quality modes (e.g. low = fast, high = quality). Only accepted by models that advertise supported_qualities."""
     resolution: NotRequired[VideoGenerationRequestResolution]
@@ -994,7 +1009,7 @@ class VideoGenerationRequest(BaseModel):
     r"""Text prompt describing the video to generate. Optional for models that support generating a video from image input alone; required by all other models."""
 
     provider: Optional[VideoGenerationRequestProvider] = None
-    r"""Provider routing preferences (order, only, ignore), request-level data policy (zdr, data_collection) and provider-specific passthrough configuration. Sorting by price, latency, or throughput and automatic provider fallbacks are not supported. No video endpoint currently offers Zero Data Retention, so `zdr: true` fails routing."""
+    r"""Provider routing preferences (order, allow_fallbacks, only, ignore), request-level data policy (zdr, data_collection) and provider-specific passthrough configuration. Sorting by price, latency, or throughput and automatic retry fallbacks are not supported. No video endpoint currently offers Zero Data Retention, so `zdr: true` fails routing."""
 
     quality: Optional[VideoGenerationRequestQuality] = None
     r"""Rendering quality tier for models that support speed vs. quality modes (e.g. low = fast, high = quality). Only accepted by models that advertise supported_qualities."""
