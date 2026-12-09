@@ -4873,6 +4873,10 @@ if TYPE_CHECKING:
         SpeechGenerationJobResponseStatus,
         SpeechGenerationJobResponseTypedDict,
     )
+    from .speechgenerationusage import (
+        SpeechGenerationUsage,
+        SpeechGenerationUsageTypedDict,
+    )
     from .speechinput import SpeechInput, SpeechInputTypedDict
     from .speechinputmodality import (
         AudioEnum,
@@ -9059,6 +9063,8 @@ __all__ = [
     "SpeechGenerationJobResponse",
     "SpeechGenerationJobResponseStatus",
     "SpeechGenerationJobResponseTypedDict",
+    "SpeechGenerationUsage",
+    "SpeechGenerationUsageTypedDict",
     "SpeechInput",
     "SpeechInputModality",
     "SpeechInputModalityAudio",
@@ -13270,6 +13276,8 @@ _dynamic_imports: dict[str, str] = {
     "SpeechGenerationJobResponse": ".speechgenerationjobresponse",
     "SpeechGenerationJobResponseStatus": ".speechgenerationjobresponse",
     "SpeechGenerationJobResponseTypedDict": ".speechgenerationjobresponse",
+    "SpeechGenerationUsage": ".speechgenerationusage",
+    "SpeechGenerationUsageTypedDict": ".speechgenerationusage",
     "SpeechInput": ".speechinput",
     "SpeechInputTypedDict": ".speechinput",
     "AudioEnum": ".speechinputmodality",
