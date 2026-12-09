@@ -155,6 +155,7 @@ class ImageGenerationProviderPreferencesOptionsTypedDict(TypedDict):
     nextbit: NotRequired[Dict[str, Any]]
     nineteen: NotRequired[Dict[str, Any]]
     novita: NotRequired[Dict[str, Any]]
+    nscale: NotRequired[Dict[str, Any]]
     nvidia: NotRequired[Dict[str, Any]]
     octoai: NotRequired[Dict[str, Any]]
     ollama: NotRequired[Dict[str, Any]]
@@ -457,6 +458,8 @@ class ImageGenerationProviderPreferencesOptions(BaseModel):
 
     novita: Optional[Dict[str, Any]] = None
 
+    nscale: Optional[Dict[str, Any]] = None
+
     nvidia: Optional[Dict[str, Any]] = None
 
     octoai: Optional[Dict[str, Any]] = None
@@ -705,6 +708,7 @@ class ImageGenerationProviderPreferencesOptions(BaseModel):
                 "nextbit",
                 "nineteen",
                 "novita",
+                "nscale",
                 "nvidia",
                 "octoai",
                 "ollama",

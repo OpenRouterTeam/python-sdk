@@ -115,6 +115,7 @@ ProviderResponseProviderName = Union[
         "Nebius",
         "Nex AGI",
         "NextBit",
+        "Nscale",
         "Novita",
         "Nvidia",
         "Ollama",

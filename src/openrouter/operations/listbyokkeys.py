@@ -165,6 +165,7 @@ Provider = Union[
         "nex-agi",
         "nextbit",
         "novita",
+        "nscale",
         "nvidia",
         "ollama",
         "open-inference",
