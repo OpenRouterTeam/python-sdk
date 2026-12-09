@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: 4ac7b52ad85e3160008535650ecc1bcd
+  docChecksum: affdbac7a2e312acef506506cd09caae
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.265
-  configChecksum: 8bf3811f91d545a5c6a09c95886e339a
+  releaseVersion: 1.3.266
+  configChecksum: 82c6b66db624a2709925cc3c7218fab3
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: 1ca7b9e6-ca07-405f-855d-8f6819fa1ae8
-  pristine_commit_hash: 3eb5c10abffe39d287812a6dac579015afb784d2
-  pristine_tree_hash: c7e1c71e4adcbbb7130e130cb3976f384782f45b
+  generation_id: 22fe142e-168f-485c-8dcd-3eec9edd958e
+  pristine_commit_hash: 27d629be69aeb6d64b63c363bd3a694a059de1f0
+  pristine_tree_hash: 9366929efea01f96d8fc05f1aac601da43cc8715
 features:
   python:
     acceptHeaders: 3.0.0
@@ -8700,12 +8700,16 @@ trackedFiles:
     pristine_git_object: edbaa3cf98b346a5f1c3693a464f623f1428e04a
   docs/components/speechgenerationjobresponse.mdx:
     id: 2a566916c9c3
-    last_write_checksum: sha1:f8627bc6eb32cac353f34e61047c4864f3274ee1
-    pristine_git_object: 4a226d7009636074cee74654a1ccc09ae316f1b9
+    last_write_checksum: sha1:5435427ce52f2b030a03334479e2db989390cc5b
+    pristine_git_object: d840d5625b759bc7122210a19ac9080f3f39c97d
   docs/components/speechgenerationjobresponsestatus.mdx:
     id: 61935d261a24
     last_write_checksum: sha1:02cb3e1eaee8e80191e202ae7654e177a0f8635c
     pristine_git_object: 0f92f8082a704f7cf84450f26a1e304e25d82b1d
+  docs/components/speechgenerationusage.mdx:
+    id: b332e8ec2fba
+    last_write_checksum: sha1:82ae5a541bb044489da55d2695870a1f4fa51970
+    pristine_git_object: 485547de38dea0cc965180795b9a4192459201de
   docs/components/speechinput.mdx:
     id: 663248d32888
     last_write_checksum: sha1:801f7658532bb7ffebc7ea38e142eb1c9302d77b
@@ -12708,8 +12712,8 @@ trackedFiles:
     pristine_git_object: d20f08df58953fa2580431fcfb9daa50ada0bb10
   docs/sdks/images/README.mdx:
     id: 534a6c102c4f
-    last_write_checksum: sha1:b85b0ed4dd2bb7fd9fd8ea25419cdbedbc54243b
-    pristine_git_object: ebc9622870dff35cff3ad89c480b0b7063333621
+    last_write_checksum: sha1:67879fcd4c6430c251c76d210e2f25d4fa19cacf
+    pristine_git_object: 42f0fec2456bdf1a12fff7f59108a552ea903c40
   docs/sdks/models/README.mdx:
     id: 58f1ca464e0b
     last_write_checksum: sha1:8c4deb763fc3242d9440685715c3b85d1fc4c79f
@@ -12768,8 +12772,8 @@ trackedFiles:
     pristine_git_object: bcbe30fccceb97caa3a0e170038245dcc7f1e540
   docs/sdks/tts/README.mdx:
     id: cd1132543884
-    last_write_checksum: sha1:baf2e8e7bb6eb8a5304d9f3d5219c224f8943010
-    pristine_git_object: de0a95c446a984ba6f7c09dafaa5e78ee0d4234c
+    last_write_checksum: sha1:500ac446d741c72db728877a48de20ccf5ee3b92
+    pristine_git_object: 616a35537f3ae1265ce331553f70773b24381195
   docs/sdks/vault/README.mdx:
     id: 3738c6722acd
     last_write_checksum: sha1:290b439ff730b9eabf4a6ef93737d1c61006b0fa
@@ -12788,8 +12792,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:2e408d6e39c9a63b9aa14c860abd771e0b23f5b7
-    pristine_git_object: 406988b60a238b649f066b96d27b3d9bd3422b1d
+    last_write_checksum: sha1:c8474d8d7d145546b7ef4766b6c93dc06c4ed0fb
+    pristine_git_object: 1f2c7eeb85111fd5a0933d603613c3cc2ebe83fe
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -12816,8 +12820,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:e4a064ae76ff1f939c370df9b257125362fa40aa
-    pristine_git_object: bd4a22625fd3ec485d8cfc05f1a893d84ac76461
+    last_write_checksum: sha1:2aae8003663904c9467a20898806a7d785077c73
+    pristine_git_object: 17d34d4cf4d39787bae99abc5ea1624f121921e2
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:80cc0f39649445431cc2247ed0e0765438467766
@@ -12864,8 +12868,8 @@ trackedFiles:
     pristine_git_object: ad3d247954547814054c01989a2dff3d12b3e4e1
   src/openrouter/components/__init__.py:
     id: 81754e97b3f4
-    last_write_checksum: sha1:dfad22f95b2903646085b6f9536f5306f698c093
-    pristine_git_object: d1abad0fe2dd7ba5dbffa2d1d9966f47ed0e17b5
+    last_write_checksum: sha1:5099ef3739fa276103a02bef0246466cbc9bffe4
+    pristine_git_object: 63b2d1b50fadbb5b7da1ae244218d4b0c9b2b14a
   src/openrouter/components/aabenchmarkentry.py:
     id: e2e0f0b48c82
     last_write_checksum: sha1:89b00ca0879ec0b15748164998c2f976cb905df0
@@ -16352,8 +16356,12 @@ trackedFiles:
     pristine_git_object: 2892182b8d9e834cf37731e18dfe645b22d7bd06
   src/openrouter/components/speechgenerationjobresponse.py:
     id: 580aec351f3a
-    last_write_checksum: sha1:9952c4d7b5f867de9e0e119ec2e22c9438988bf1
-    pristine_git_object: 16e80b0b62c8558178f489e7e25b43de689426b2
+    last_write_checksum: sha1:7424f92b9a01118be208d439bd5280b1bbd49900
+    pristine_git_object: a47df78bb96101c2e98929380f3ecdec34fb6041
+  src/openrouter/components/speechgenerationusage.py:
+    id: 74fe2933c3b8
+    last_write_checksum: sha1:559de69bb6612621d00c761c877d334b21c56851
+    pristine_git_object: d2a087c76ec36687fefa75db2bfb0033d3a017a7
   src/openrouter/components/speechinput.py:
     id: 14e46bea4b32
     last_write_checksum: sha1:511d19d682544c5e51c2995ae3c2a3dda6349c13
@@ -17152,8 +17160,8 @@ trackedFiles:
     pristine_git_object: 89560b566073785535643e694c112bedbd3db13d
   src/openrouter/images.py:
     id: c4d7adf63ae0
-    last_write_checksum: sha1:eac1727440217617358c943624e32bdb6e5d8c2d
-    pristine_git_object: 0290a04f8fc440bc2b11f69f6efe4bdcbf5ecd01
+    last_write_checksum: sha1:c5bd7608506107f06541ac3b08a85a5bd1e679fe
+    pristine_git_object: 05f0c2ada5367871e4079e7b8ae6a8a5b863e2b4
   src/openrouter/models/__init__.py:
     id: ed73b93abb3f
     last_write_checksum: sha1:932a790ae66ccd7d7022b39c659bcf72a664ebea
@@ -18008,8 +18016,8 @@ trackedFiles:
     pristine_git_object: 701fa8597ff85f41a60736ade55fcb32f9ec7125
   src/openrouter/tts.py:
     id: 5055d4b95f1d
-    last_write_checksum: sha1:fbb52b4c249499cfb42a47136092f37790bc2fe7
-    pristine_git_object: 3afb2d4beba9de6a7431a49404bd04d29c110520
+    last_write_checksum: sha1:d46530c002bfa584fc5ca719a2e6caa962dbe74a
+    pristine_git_object: 9f9632ad8220229fe46fe1fad3169836549ecc8e
   src/openrouter/types/__init__.py:
     id: 5eab536205b7
     last_write_checksum: sha1:f9ad14217f832e74f594285960125add50324be9
@@ -23622,6 +23630,8 @@ examples:
           application/json: {"error": {"code": 429, "message": "Rate limit exceeded"}}
         "500":
           application/json: {"error": {"code": 500, "message": "Internal Server Error"}}
+        "404":
+          application/json: {"error": {"code": 404, "message": "Resource not found"}}
   listAudioSpeechJobs:
     speakeasy-default-list-audio-speech-jobs:
       parameters:
@@ -23639,9 +23649,4 @@ examples:
         "500":
           application/json: {"error": {"code": 500, "message": "Internal Server Error"}}
 examplesVersion: 1.0.2
-releaseNotes: |
-  ## Python SDK Changes:
-  * `open_router.batch.create_batches()`:  `response.results[].response.body` **Changed** (Breaking ⚠️)
-  * `open_router.batch.get_batches()`:  `response.results[].response.body` **Changed** (Breaking ⚠️)
-  * `open_router.batch.cancel()`:  `response.results[].response.body` **Changed** (Breaking ⚠️)
-  * `open_router.batch.get_results()`:  `response.data[].response.body` **Changed** (Breaking ⚠️)
+releaseNotes: "## Python SDK Changes:\n* `open_router.tts.create_speech_job()`: \n  *  `response.usage` **Added**\n  *  `error.status[404]` **Added**\n* `open_router.tts.get_speech_job()`:  `response.usage` **Added**\n"
