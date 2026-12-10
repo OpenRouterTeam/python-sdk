@@ -1,0 +1,28 @@
+---
+title: "DefaultResolution"
+---
+
+Resolution the model renders and bills at when the request omits resolution. Omitted when the model does not publish one.
+
+## Example Usage
+
+```python
+from openrouter.components import DefaultResolution
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
+value: DefaultResolution = "360p"
+```
+
+
+## Values
+
+This is an open enum. Unrecognized values will not fail type checks.
+
+- `"360p"`
+- `"480p"`
+- `"720p"`
+- `"768p"`
+- `"1080p"`
+- `"1K"`
+- `"2K"`
+- `"4K"`

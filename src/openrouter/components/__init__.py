@@ -5491,6 +5491,7 @@ if TYPE_CHECKING:
         VideoGenerationUsageTypedDict,
     )
     from .videomodel import (
+        DefaultResolution,
         RequiredInputModality,
         SupportedAspectRatio,
         SupportedFrameImage,
@@ -6893,6 +6894,7 @@ __all__ = [
     "DefaultEffort",
     "DefaultParameters",
     "DefaultParametersTypedDict",
+    "DefaultResolution",
     "DefaultTypedDict",
     "DeferredBm25Search",
     "DeferredBm25SearchType",
@@ -13732,6 +13734,7 @@ _dynamic_imports: dict[str, str] = {
     "VideoGenerationResponseTypedDict": ".videogenerationresponse",
     "VideoGenerationUsage": ".videogenerationusage",
     "VideoGenerationUsageTypedDict": ".videogenerationusage",
+    "DefaultResolution": ".videomodel",
     "RequiredInputModality": ".videomodel",
     "SupportedAspectRatio": ".videomodel",
     "SupportedFrameImage": ".videomodel",
