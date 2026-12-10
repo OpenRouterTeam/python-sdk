@@ -16,6 +16,22 @@ from typing import Dict, List, Literal, Optional, Union
 from typing_extensions import NotRequired, TypedDict
 
 
+DefaultResolution = Union[
+    Literal[
+        "360p",
+        "480p",
+        "720p",
+        "768p",
+        "1080p",
+        "1K",
+        "2K",
+        "4K",
+    ],
+    UnrecognizedStr,
+]
+r"""Resolution the model renders and bills at when the request omits resolution. Omitted when the model does not publish one."""
+
+
 RequiredInputModality = Union[
     Literal[
         "text",
@@ -257,6 +273,8 @@ class VideoModelTypedDict(TypedDict):
     r"""Request task values the model accepts (generate, edit, extend). Null means generate only."""
     upscale_factor: Nullable[UpscaleFactorTypedDict]
     r"""Supported upscale factor range for video upscaling models"""
+    default_resolution: NotRequired[DefaultResolution]
+    r"""Resolution the model renders and bills at when the request omits resolution. Omitted when the model does not publish one."""
     description: NotRequired[str]
     r"""Description of the model"""
     hugging_face_id: NotRequired[Nullable[str]]
@@ -321,6 +339,9 @@ class VideoModel(BaseModel):
     upscale_factor: Nullable[UpscaleFactor]
     r"""Supported upscale factor range for video upscaling models"""
 
+    default_resolution: Optional[DefaultResolution] = None
+    r"""Resolution the model renders and bills at when the request omits resolution. Omitted when the model does not publish one."""
+
     description: Optional[str] = None
     r"""Description of the model"""
 
@@ -340,6 +361,7 @@ class VideoModel(BaseModel):
     def serialize_model(self, handler):
         optional_fields = set(
             [
+                "default_resolution",
                 "description",
                 "hugging_face_id",
                 "input_modalities",

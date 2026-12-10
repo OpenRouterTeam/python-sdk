@@ -61,6 +61,7 @@ from .reasoningdetailsummary import (
     ReasoningDetailSummaryTypedDict,
 )
 from .reasoningdetailtext import ReasoningDetailText, ReasoningDetailTextTypedDict
+from .sttresponse import STTResponse, STTResponseTypedDict
 from functools import partial
 from openrouter.types import (
     BaseModel,
@@ -1534,6 +1535,7 @@ BodyTypedDict = TypeAliasType(
         BodyAudioSpeechTypedDict,
         BodyListTypedDict,
         BatchImageGenerationResponseTypedDict,
+        STTResponseTypedDict,
         BodyChatCompletionTypedDict,
         BodyMessageTypedDict,
         OpenResponsesResultTypedDict,
@@ -1547,6 +1549,7 @@ Body = TypeAliasType(
         BodyAudioSpeech,
         BodyList,
         BatchImageGenerationResponse,
+        STTResponse,
         BodyChatCompletion,
         BodyMessage,
         OpenResponsesResult,
