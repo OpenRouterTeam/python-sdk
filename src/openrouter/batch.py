@@ -1056,7 +1056,7 @@ class Batch(BaseSDK):
                 errors.BatchErrorResponseData, http_res
             )
             raise errors.BatchErrorResponse(response_data, http_res)
-        if utils.match_response(http_res, ["500", "502"], "application/json"):
+        if utils.match_response(http_res, ["500", "502", "503"], "application/json"):
             response_data = unmarshal_json_response(
                 errors.BatchErrorResponseData, http_res
             )
@@ -1186,7 +1186,7 @@ class Batch(BaseSDK):
                 errors.BatchErrorResponseData, http_res
             )
             raise errors.BatchErrorResponse(response_data, http_res)
-        if utils.match_response(http_res, ["500", "502"], "application/json"):
+        if utils.match_response(http_res, ["500", "502", "503"], "application/json"):
             response_data = unmarshal_json_response(
                 errors.BatchErrorResponseData, http_res
             )
@@ -1607,7 +1607,7 @@ class Batch(BaseSDK):
                 errors.BatchErrorResponseData, http_res
             )
             raise errors.BatchErrorResponse(response_data, http_res)
-        if utils.match_response(http_res, ["500", "502"], "application/json"):
+        if utils.match_response(http_res, ["500", "502", "503"], "application/json"):
             response_data = unmarshal_json_response(
                 errors.BatchErrorResponseData, http_res
             )
@@ -1781,7 +1781,7 @@ class Batch(BaseSDK):
                 errors.BatchErrorResponseData, http_res
             )
             raise errors.BatchErrorResponse(response_data, http_res)
-        if utils.match_response(http_res, ["500", "502"], "application/json"):
+        if utils.match_response(http_res, ["500", "502", "503"], "application/json"):
             response_data = unmarshal_json_response(
                 errors.BatchErrorResponseData, http_res
             )
