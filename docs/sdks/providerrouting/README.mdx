@@ -1,0 +1,220 @@
+---
+title: "Provider Routing"
+description: "Manage provider routing configurations for a workspace. Configure provider order, traffic splits, and request override rules. Authenticate with a management key. Enterprise private beta feature."
+---
+
+## Overview
+
+Manage provider routing configurations for a workspace. Configure provider order, traffic splits, and request override rules. Authenticate with a management key. Enterprise private beta feature.
+
+### Available Operations
+
+* [list](#list) - List provider routing configurations
+* [delete](#delete) - Delete a workspace provider routing configuration
+* [get](#get) - Get a workspace provider routing configuration
+* [update](#update) - Create or update a workspace provider routing configuration
+
+## list
+
+List saved routing configurations that your management key can access. Each configuration sets provider order, traffic splits, and request override rules for one workspace. Enterprise private beta feature. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+
+### Example Usage
+
+```python
+from openrouter import OpenRouter
+import os
+
+
+with OpenRouter(
+    http_referer="<value>",
+    x_open_router_title="<value>",
+    x_open_router_categories="<value>",
+    api_key=os.getenv("OPENROUTER_API_KEY", ""),
+) as open_router:
+
+    res = open_router.provider_routing.list()
+
+    # Handle response
+    print(res)
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                         | Type                                                                                                                                              | Required                                                                                                                                          | Description                                                                                                                                       |
+| ------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `http_referer`                                                                                                                                    | *Optional[str]*                                                                                                                                   | ➖                                                                                                                                | The app identifier should be your app's URL and is used as the primary identifier for rankings.<br/>This is used to track API usage per application.<br/> |
+| `x_open_router_title`                                                                                                                             | *Optional[str]*                                                                                                                                   | ➖                                                                                                                                | The app display name allows you to customize how your app appears in OpenRouter's dashboard.<br/>                                                 |
+| `x_open_router_categories`                                                                                                                        | *Optional[str]*                                                                                                                                   | ➖                                                                                                                                | Comma-separated list of app categories (e.g. "cli-agent,cloud-agent"). Used for marketplace rankings.<br/>                                        |
+| `retries`                                                                                                                                         | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.mdx)                                                                                  | ➖                                                                                                                                | Configuration to override the default retry behavior of the client.                                                                               |
+
+### Response
+
+**[components.ListProviderRoutingConfigsResponse](../../components/listproviderroutingconfigsresponse.mdx)**
+
+### Errors
+
+| Error Type                         | Status Code                        | Content Type                       |
+| ---------------------------------- | ---------------------------------- | ---------------------------------- |
+| errors.UnauthorizedResponseError   | 401                                | application/json                   |
+| errors.ForbiddenResponseError      | 403                                | application/json                   |
+| errors.NotFoundResponseError       | 404                                | application/json                   |
+| errors.InternalServerResponseError | 500                                | application/json                   |
+| errors.OpenRouterDefaultError      | 4XX, 5XX                           | \*/\*                              |
+
+## delete
+
+Delete the saved routing configuration for a workspace to restore default OpenRouter routing. Send updated_at as a query parameter to enforce optimistic concurrency. On restricted (HIPAA) workspaces, DELETE works only for configurations without request_overrides. If a restricted configuration contains request_overrides, clear provider lists in the workspace dashboard instead. Enterprise private beta feature. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+
+### Example Usage
+
+```python
+from openrouter import OpenRouter
+import os
+
+
+with OpenRouter(
+    http_referer="<value>",
+    x_open_router_title="<value>",
+    x_open_router_categories="<value>",
+    api_key=os.getenv("OPENROUTER_API_KEY", ""),
+) as open_router:
+
+    res = open_router.provider_routing.delete(workspace_id="550e8400-e29b-41d4-a716-446655440000")
+
+    # Handle response
+    print(res)
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                         | Type                                                                                                                                              | Required                                                                                                                                          | Description                                                                                                                                       | Example                                                                                                                                           |
+| ------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `workspace_id`                                                                                                                                    | *str*                                                                                                                                             | ✔️                                                                                                                                | Workspace ID (UUID) or workspace slug                                                                                                             | 550e8400-e29b-41d4-a716-446655440000                                                                                                              |
+| `http_referer`                                                                                                                                    | *Optional[str]*                                                                                                                                   | ➖                                                                                                                                | The app identifier should be your app's URL and is used as the primary identifier for rankings.<br/>This is used to track API usage per application.<br/> |                                                                                                                                                   |
+| `x_open_router_title`                                                                                                                             | *Optional[str]*                                                                                                                                   | ➖                                                                                                                                | The app display name allows you to customize how your app appears in OpenRouter's dashboard.<br/>                                                 |                                                                                                                                                   |
+| `x_open_router_categories`                                                                                                                        | *Optional[str]*                                                                                                                                   | ➖                                                                                                                                | Comma-separated list of app categories (e.g. "cli-agent,cloud-agent"). Used for marketplace rankings.<br/>                                        |                                                                                                                                                   |
+| `updated_at`                                                                                                                                      | [date](https://docs.python.org/3/library/datetime.html#date-objects)                                                                              | ➖                                                                                                                                | Optional concurrency timestamp from a prior read. When sent, the delete returns 409 Conflict if the stored configuration changed.                 | 2026-04-02T15:30:00.000Z                                                                                                                          |
+| `retries`                                                                                                                                         | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.mdx)                                                                                  | ➖                                                                                                                                | Configuration to override the default retry behavior of the client.                                                                               |                                                                                                                                                   |
+
+### Response
+
+**[components.DeleteProviderRoutingConfigResponse](../../components/deleteproviderroutingconfigresponse.mdx)**
+
+### Errors
+
+| Error Type                         | Status Code                        | Content Type                       |
+| ---------------------------------- | ---------------------------------- | ---------------------------------- |
+| errors.BadRequestResponseError     | 400                                | application/json                   |
+| errors.UnauthorizedResponseError   | 401                                | application/json                   |
+| errors.ForbiddenResponseError      | 403                                | application/json                   |
+| errors.NotFoundResponseError       | 404                                | application/json                   |
+| errors.ConflictResponseError       | 409                                | application/json                   |
+| errors.InternalServerResponseError | 500                                | application/json                   |
+| errors.OpenRouterDefaultError      | 4XX, 5XX                           | \*/\*                              |
+
+## get
+
+Get the saved routing configuration for a workspace. The response includes provider order, traffic splits, request override rules, and catalog warnings. Enterprise private beta feature. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+
+### Example Usage
+
+```python
+from openrouter import OpenRouter
+import os
+
+
+with OpenRouter(
+    http_referer="<value>",
+    x_open_router_title="<value>",
+    x_open_router_categories="<value>",
+    api_key=os.getenv("OPENROUTER_API_KEY", ""),
+) as open_router:
+
+    res = open_router.provider_routing.get(workspace_id="550e8400-e29b-41d4-a716-446655440000")
+
+    # Handle response
+    print(res)
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                         | Type                                                                                                                                              | Required                                                                                                                                          | Description                                                                                                                                       | Example                                                                                                                                           |
+| ------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `workspace_id`                                                                                                                                    | *str*                                                                                                                                             | ✔️                                                                                                                                | Workspace ID (UUID) or workspace slug                                                                                                             | 550e8400-e29b-41d4-a716-446655440000                                                                                                              |
+| `http_referer`                                                                                                                                    | *Optional[str]*                                                                                                                                   | ➖                                                                                                                                | The app identifier should be your app's URL and is used as the primary identifier for rankings.<br/>This is used to track API usage per application.<br/> |                                                                                                                                                   |
+| `x_open_router_title`                                                                                                                             | *Optional[str]*                                                                                                                                   | ➖                                                                                                                                | The app display name allows you to customize how your app appears in OpenRouter's dashboard.<br/>                                                 |                                                                                                                                                   |
+| `x_open_router_categories`                                                                                                                        | *Optional[str]*                                                                                                                                   | ➖                                                                                                                                | Comma-separated list of app categories (e.g. "cli-agent,cloud-agent"). Used for marketplace rankings.<br/>                                        |                                                                                                                                                   |
+| `retries`                                                                                                                                         | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.mdx)                                                                                  | ➖                                                                                                                                | Configuration to override the default retry behavior of the client.                                                                               |                                                                                                                                                   |
+
+### Response
+
+**[components.ProviderRoutingConfigResponse](../../components/providerroutingconfigresponse.mdx)**
+
+### Errors
+
+| Error Type                         | Status Code                        | Content Type                       |
+| ---------------------------------- | ---------------------------------- | ---------------------------------- |
+| errors.BadRequestResponseError     | 400                                | application/json                   |
+| errors.UnauthorizedResponseError   | 401                                | application/json                   |
+| errors.ForbiddenResponseError      | 403                                | application/json                   |
+| errors.NotFoundResponseError       | 404                                | application/json                   |
+| errors.InternalServerResponseError | 500                                | application/json                   |
+| errors.OpenRouterDefaultError      | 4XX, 5XX                           | \*/\*                              |
+
+## update
+
+Create or partially update the routing configuration for a workspace. Omitted fields keep their current value, and null clears a section. At least one section (default, models, or request_overrides) must remain, or the request returns 400. Use DELETE to delete the whole configuration where allowed. Send updated_at from a prior read to enforce optimistic concurrency. Enterprise private beta feature. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+
+### Example Usage
+
+```python
+from openrouter import OpenRouter
+import os
+
+
+with OpenRouter(
+    http_referer="<value>",
+    x_open_router_title="<value>",
+    x_open_router_categories="<value>",
+    api_key=os.getenv("OPENROUTER_API_KEY", ""),
+) as open_router:
+
+    res = open_router.provider_routing.update(workspace_id="550e8400-e29b-41d4-a716-446655440000")
+
+    # Handle response
+    print(res)
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                                                                                                                                             | Type                                                                                                                                                                                                                                                                  | Required                                                                                                                                                                                                                                                              | Description                                                                                                                                                                                                                                                           | Example                                                                                                                                                                                                                                                               |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `workspace_id`                                                                                                                                                                                                                                                        | *str*                                                                                                                                                                                                                                                                 | ✔️                                                                                                                                                                                                                                                    | Workspace ID (UUID) or workspace slug                                                                                                                                                                                                                                 | 550e8400-e29b-41d4-a716-446655440000                                                                                                                                                                                                                                  |
+| `http_referer`                                                                                                                                                                                                                                                        | *Optional[str]*                                                                                                                                                                                                                                                       | ➖                                                                                                                                                                                                                                                    | The app identifier should be your app's URL and is used as the primary identifier for rankings.<br/>This is used to track API usage per application.<br/>                                                                                                             |                                                                                                                                                                                                                                                                       |
+| `x_open_router_title`                                                                                                                                                                                                                                                 | *Optional[str]*                                                                                                                                                                                                                                                       | ➖                                                                                                                                                                                                                                                    | The app display name allows you to customize how your app appears in OpenRouter's dashboard.<br/>                                                                                                                                                                     |                                                                                                                                                                                                                                                                       |
+| `x_open_router_categories`                                                                                                                                                                                                                                            | *Optional[str]*                                                                                                                                                                                                                                                       | ➖                                                                                                                                                                                                                                                    | Comma-separated list of app categories (e.g. "cli-agent,cloud-agent"). Used for marketplace rankings.<br/>                                                                                                                                                            |                                                                                                                                                                                                                                                                       |
+| `default`                                                                                                                                                                                                                                                             | List[[components.UpdateProviderRoutingConfigRequestDefaultUnion](../../components/updateproviderroutingconfigrequestdefaultunion.mdx)]                                                                                                                                 | ➖                                                                                                                                                                                                                                                    | Ordered default provider list and optional traffic splits. Each list holds at most 8 routes (counting every split member), and split shares must total 100. Omit to keep the current value. Send null to clear.                                                       |                                                                                                                                                                                                                                                                       |
+| `models`                                                                                                                                                                                                                                                              | Dict[str, List[[components.UpdateProviderRoutingConfigRequestModelUnion](../../components/updateproviderroutingconfigrequestmodelunion.mdx)]]                                                                                                                          | ➖                                                                                                                                                                                                                                                    | Per-model provider lists keyed by model permaslug. Each list holds at most 8 routes (counting every split member), and split shares must total 100. Replaces the entire models map when sent. Omit to keep the current value. Send null to clear all per-model lists. |                                                                                                                                                                                                                                                                       |
+| `request_overrides`                                                                                                                                                                                                                                                   | [OptionalNullable[components.UpdateProviderRoutingConfigRequestRequestOverrides]](../../components/updateproviderroutingconfigrequestrequestoverrides.mdx)                                                                                                             | ➖                                                                                                                                                                                                                                                    | Rules for client routing overrides. Replaces the entire request_overrides object when sent. Omit to keep the current value. Send null to clear.                                                                                                                       |                                                                                                                                                                                                                                                                       |
+| `updated_at`                                                                                                                                                                                                                                                          | [date](https://docs.python.org/3/library/datetime.html#date-objects)                                                                                                                                                                                                  | ➖                                                                                                                                                                                                                                                    | Optional concurrency timestamp from a prior read. When sent, the update returns 409 Conflict if the stored configuration changed.                                                                                                                                     | 2026-04-02T15:30:00.000Z                                                                                                                                                                                                                                              |
+| `retries`                                                                                                                                                                                                                                                             | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.mdx)                                                                                                                                                                                                      | ➖                                                                                                                                                                                                                                                    | Configuration to override the default retry behavior of the client.                                                                                                                                                                                                   |                                                                                                                                                                                                                                                                       |
+
+### Response
+
+**[components.ProviderRoutingConfigResponse](../../components/providerroutingconfigresponse.mdx)**
+
+### Errors
+
+| Error Type                         | Status Code                        | Content Type                       |
+| ---------------------------------- | ---------------------------------- | ---------------------------------- |
+| errors.BadRequestResponseError     | 400                                | application/json                   |
+| errors.UnauthorizedResponseError   | 401                                | application/json                   |
+| errors.ForbiddenResponseError      | 403                                | application/json                   |
+| errors.NotFoundResponseError       | 404                                | application/json                   |
+| errors.ConflictResponseError       | 409                                | application/json                   |
+| errors.InternalServerResponseError | 500                                | application/json                   |
+| errors.OpenRouterDefaultError      | 4XX, 5XX                           | \*/\*                              |

@@ -107,6 +107,7 @@ class VideoGenerationRequestOptionsTypedDict(TypedDict):
     claude_on_aws: NotRequired[Dict[str, Any]]
     cloudflare: NotRequired[Dict[str, Any]]
     cohere: NotRequired[Dict[str, Any]]
+    confidential_ai: NotRequired[Dict[str, Any]]
     coreweave: NotRequired[Dict[str, Any]]
     cosine: NotRequired[Dict[str, Any]]
     crofai: NotRequired[Dict[str, Any]]
@@ -323,6 +324,10 @@ class VideoGenerationRequestOptions(BaseModel):
     cloudflare: Optional[Dict[str, Any]] = None
 
     cohere: Optional[Dict[str, Any]] = None
+
+    confidential_ai: Annotated[
+        Optional[Dict[str, Any]], pydantic.Field(alias="confidential-ai")
+    ] = None
 
     coreweave: Optional[Dict[str, Any]] = None
 
@@ -660,6 +665,7 @@ class VideoGenerationRequestOptions(BaseModel):
                 "claude-on-aws",
                 "cloudflare",
                 "cohere",
+                "confidential-ai",
                 "coreweave",
                 "cosine",
                 "crofai",

@@ -113,6 +113,7 @@ Provider = Union[
         "claude-on-aws",
         "cloudflare",
         "cohere",
+        "confidential-ai",
         "coreweave",
         "cosine",
         "crusoe",
