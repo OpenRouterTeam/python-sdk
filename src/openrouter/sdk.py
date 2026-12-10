@@ -43,6 +43,7 @@ if TYPE_CHECKING:
     from openrouter.presets import Presets
     from openrouter.private_endpoints import PrivateEndpoints
     from openrouter.private_providers import PrivateProviders
+    from openrouter.provider_routing import ProviderRouting
     from openrouter.providers import Providers
     from openrouter.rerank import Rerank
     from openrouter.responses import Responses
@@ -121,6 +122,8 @@ class OpenRouter(BaseSDK):
     responses: "Responses"
     r"""OpenAI-compatible Responses API endpoints"""
     beta: "Beta"
+    provider_routing: "ProviderRouting"
+    r"""Manage provider routing configurations for a workspace. Configure provider order, traffic splits, and request override rules. Authenticate with a management key. Enterprise private beta feature."""
     scim: "Scim"
     r"""Management endpoints for SCIM group-to-workspace mappings, authenticated with a management key. These are not the SCIM 2.0 connector endpoints for your identity provider. In your identity provider, enter the SCIM endpoint URL shown when you enable provisioning under Settings > Members > SCIM Mappings. See https://openrouter.ai/docs/guides/features/scim-mappings#set-up-provisioning."""
     system_one: "SystemOne"
@@ -166,6 +169,7 @@ class OpenRouter(BaseSDK):
         "rerank": ("openrouter.rerank", "Rerank"),
         "responses": ("openrouter.responses", "Responses"),
         "beta": ("openrouter.beta", "Beta"),
+        "provider_routing": ("openrouter.provider_routing", "ProviderRouting"),
         "scim": ("openrouter.scim", "Scim"),
         "system_one": ("openrouter.systemone", "SystemOne"),
         "tools": ("openrouter.tools", "Tools"),

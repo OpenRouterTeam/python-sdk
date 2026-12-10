@@ -7,10 +7,14 @@ from typing import Dict, List, Literal, Optional, Union
 from typing_extensions import NotRequired, TypeAliasType, TypedDict
 
 
-DefaultTypedDict = TypeAliasType("DefaultTypedDict", Union[str, float, bool])
+ParameterDescriptorDefaultTypedDict = TypeAliasType(
+    "ParameterDescriptorDefaultTypedDict", Union[str, float, bool]
+)
 
 
-Default = TypeAliasType("Default", Union[str, float, bool])
+ParameterDescriptorDefault = TypeAliasType(
+    "ParameterDescriptorDefault", Union[str, float, bool]
+)
 
 
 ParameterDescriptorType = Union[
@@ -51,7 +55,7 @@ class ParameterDescriptorTypedDict(TypedDict):
     r"""A request parameter descriptor: `type` is range, integer, boolean, enum, array, object or unknown, with the constraint fields of that type."""
 
     type: ParameterDescriptorType
-    default: NotRequired[DefaultTypedDict]
+    default: NotRequired[ParameterDescriptorDefaultTypedDict]
     items: NotRequired[ParameterDescriptorTypedDict]
     r"""A request parameter descriptor: `type` is range, integer, boolean, enum, array, object or unknown, with the constraint fields of that type."""
     max: NotRequired[float]
@@ -67,7 +71,7 @@ class ParameterDescriptor(BaseModel):
 
     type: ParameterDescriptorType
 
-    default: Optional[Default] = None
+    default: Optional[ParameterDescriptorDefault] = None
 
     items: Optional[ParameterDescriptor] = None
     r"""A request parameter descriptor: `type` is range, integer, boolean, enum, array, object or unknown, with the constraint fields of that type."""

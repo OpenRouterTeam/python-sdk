@@ -468,6 +468,12 @@ if TYPE_CHECKING:
         DeletePrivateProviderResponse,
         DeletePrivateProviderResponseTypedDict,
     )
+    from .deleteproviderroutingconfig import (
+        DeleteProviderRoutingConfigGlobals,
+        DeleteProviderRoutingConfigGlobalsTypedDict,
+        DeleteProviderRoutingConfigRequest,
+        DeleteProviderRoutingConfigRequestTypedDict,
+    )
     from .deletescimgroupmapping import (
         DeleteScimGroupMappingGlobals,
         DeleteScimGroupMappingGlobalsTypedDict,
@@ -764,6 +770,12 @@ if TYPE_CHECKING:
         GetPrivateProviderRequestTypedDict,
         GetPrivateProviderResponse,
         GetPrivateProviderResponseTypedDict,
+    )
+    from .getproviderroutingconfig import (
+        GetProviderRoutingConfigGlobals,
+        GetProviderRoutingConfigGlobalsTypedDict,
+        GetProviderRoutingConfigRequest,
+        GetProviderRoutingConfigRequestTypedDict,
     )
     from .getrankingsdaily import (
         ContextBucket,
@@ -1142,6 +1154,12 @@ if TYPE_CHECKING:
         ListPrivateProvidersResponse,
         ListPrivateProvidersResponseTypedDict,
     )
+    from .listproviderroutingconfigs import (
+        ListProviderRoutingConfigsGlobals,
+        ListProviderRoutingConfigsGlobalsTypedDict,
+        ListProviderRoutingConfigsRequest,
+        ListProviderRoutingConfigsRequestTypedDict,
+    )
     from .listproviders import (
         Datacenter,
         Headquarters,
@@ -1412,6 +1430,12 @@ if TYPE_CHECKING:
         UpdatePrivateProviderRequestTypedDict,
         UpdatePrivateProviderResponse,
         UpdatePrivateProviderResponseTypedDict,
+    )
+    from .updateproviderroutingconfig import (
+        UpdateProviderRoutingConfigGlobals,
+        UpdateProviderRoutingConfigGlobalsTypedDict,
+        UpdateProviderRoutingConfigRequest,
+        UpdateProviderRoutingConfigRequestTypedDict,
     )
     from .updatescimgroupmapping import (
         UpdateScimGroupMappingGlobals,
@@ -1776,6 +1800,10 @@ __all__ = [
     "DeletePrivateProviderRequestTypedDict",
     "DeletePrivateProviderResponse",
     "DeletePrivateProviderResponseTypedDict",
+    "DeleteProviderRoutingConfigGlobals",
+    "DeleteProviderRoutingConfigGlobalsTypedDict",
+    "DeleteProviderRoutingConfigRequest",
+    "DeleteProviderRoutingConfigRequestTypedDict",
     "DeleteScimGroupMappingGlobals",
     "DeleteScimGroupMappingGlobalsTypedDict",
     "DeleteScimGroupMappingRequest",
@@ -1989,6 +2017,10 @@ __all__ = [
     "GetPrivateProviderRequestTypedDict",
     "GetPrivateProviderResponse",
     "GetPrivateProviderResponseTypedDict",
+    "GetProviderRoutingConfigGlobals",
+    "GetProviderRoutingConfigGlobalsTypedDict",
+    "GetProviderRoutingConfigRequest",
+    "GetProviderRoutingConfigRequestTypedDict",
     "GetRankingsDailyCategory",
     "GetRankingsDailyGlobals",
     "GetRankingsDailyGlobalsTypedDict",
@@ -2263,6 +2295,10 @@ __all__ = [
     "ListPrivateProvidersRequestTypedDict",
     "ListPrivateProvidersResponse",
     "ListPrivateProvidersResponseTypedDict",
+    "ListProviderRoutingConfigsGlobals",
+    "ListProviderRoutingConfigsGlobalsTypedDict",
+    "ListProviderRoutingConfigsRequest",
+    "ListProviderRoutingConfigsRequestTypedDict",
     "ListProvidersData",
     "ListProvidersDataTypedDict",
     "ListProvidersGlobals",
@@ -2488,6 +2524,10 @@ __all__ = [
     "UpdatePrivateProviderRequestTypedDict",
     "UpdatePrivateProviderResponse",
     "UpdatePrivateProviderResponseTypedDict",
+    "UpdateProviderRoutingConfigGlobals",
+    "UpdateProviderRoutingConfigGlobalsTypedDict",
+    "UpdateProviderRoutingConfigRequest",
+    "UpdateProviderRoutingConfigRequestTypedDict",
     "UpdateScimGroupMappingGlobals",
     "UpdateScimGroupMappingGlobalsTypedDict",
     "UpdateScimGroupMappingRequest",
@@ -2861,6 +2901,10 @@ _dynamic_imports: dict[str, str] = {
     "DeletePrivateProviderRequestTypedDict": ".deleteprivateprovider",
     "DeletePrivateProviderResponse": ".deleteprivateprovider",
     "DeletePrivateProviderResponseTypedDict": ".deleteprivateprovider",
+    "DeleteProviderRoutingConfigGlobals": ".deleteproviderroutingconfig",
+    "DeleteProviderRoutingConfigGlobalsTypedDict": ".deleteproviderroutingconfig",
+    "DeleteProviderRoutingConfigRequest": ".deleteproviderroutingconfig",
+    "DeleteProviderRoutingConfigRequestTypedDict": ".deleteproviderroutingconfig",
     "DeleteScimGroupMappingGlobals": ".deletescimgroupmapping",
     "DeleteScimGroupMappingGlobalsTypedDict": ".deletescimgroupmapping",
     "DeleteScimGroupMappingRequest": ".deletescimgroupmapping",
@@ -3080,6 +3124,10 @@ _dynamic_imports: dict[str, str] = {
     "GetPrivateProviderRequestTypedDict": ".getprivateprovider",
     "GetPrivateProviderResponse": ".getprivateprovider",
     "GetPrivateProviderResponseTypedDict": ".getprivateprovider",
+    "GetProviderRoutingConfigGlobals": ".getproviderroutingconfig",
+    "GetProviderRoutingConfigGlobalsTypedDict": ".getproviderroutingconfig",
+    "GetProviderRoutingConfigRequest": ".getproviderroutingconfig",
+    "GetProviderRoutingConfigRequestTypedDict": ".getproviderroutingconfig",
     "ContextBucket": ".getrankingsdaily",
     "GetRankingsDailyCategory": ".getrankingsdaily",
     "GetRankingsDailyGlobals": ".getrankingsdaily",
@@ -3359,6 +3407,10 @@ _dynamic_imports: dict[str, str] = {
     "ListPrivateProvidersRequestTypedDict": ".listprivateproviders",
     "ListPrivateProvidersResponse": ".listprivateproviders",
     "ListPrivateProvidersResponseTypedDict": ".listprivateproviders",
+    "ListProviderRoutingConfigsGlobals": ".listproviderroutingconfigs",
+    "ListProviderRoutingConfigsGlobalsTypedDict": ".listproviderroutingconfigs",
+    "ListProviderRoutingConfigsRequest": ".listproviderroutingconfigs",
+    "ListProviderRoutingConfigsRequestTypedDict": ".listproviderroutingconfigs",
     "Datacenter": ".listproviders",
     "Headquarters": ".listproviders",
     "ListProvidersData": ".listproviders",
@@ -3558,6 +3610,10 @@ _dynamic_imports: dict[str, str] = {
     "UpdatePrivateProviderRequestTypedDict": ".updateprivateprovider",
     "UpdatePrivateProviderResponse": ".updateprivateprovider",
     "UpdatePrivateProviderResponseTypedDict": ".updateprivateprovider",
+    "UpdateProviderRoutingConfigGlobals": ".updateproviderroutingconfig",
+    "UpdateProviderRoutingConfigGlobalsTypedDict": ".updateproviderroutingconfig",
+    "UpdateProviderRoutingConfigRequest": ".updateproviderroutingconfig",
+    "UpdateProviderRoutingConfigRequestTypedDict": ".updateproviderroutingconfig",
     "UpdateScimGroupMappingGlobals": ".updatescimgroupmapping",
     "UpdateScimGroupMappingGlobalsTypedDict": ".updatescimgroupmapping",
     "UpdateScimGroupMappingRequest": ".updatescimgroupmapping",

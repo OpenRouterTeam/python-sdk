@@ -36,6 +36,7 @@ ProviderName = Union[
         "Clarifai",
         "Cloudflare",
         "Cohere",
+        "Confidential AI",
         "CoreWeave",
         "Cosine",
         "Crucible",
