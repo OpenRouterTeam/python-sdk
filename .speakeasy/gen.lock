@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: 92f61fd4b0bd4cb2276b538e91b3e0a8
+  docChecksum: dcc57be09d2e4396120ce71903a9b625
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.275
-  configChecksum: 5c3d9f98aed963a610676252bf177792
+  releaseVersion: 1.3.276
+  configChecksum: 1043d05b69353d93a3ca4893173a15b7
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: 41db04ed-0f88-4502-8ddb-7630e81a9c6c
-  pristine_commit_hash: 214aabf0d099c24406f95465d36a9fce7c0a1b25
-  pristine_tree_hash: e5e839a8565ee45b9a9882cf1bfbbd2c4d5c5a01
+  generation_id: c6b9c546-401c-4a86-879a-30e1ace5e313
+  pristine_commit_hash: 0688f8fab75e7dbc2f2bc53a53f0379ed431aacd
+  pristine_tree_hash: fff062fb0385f777fc6a17e5e4fb91d0158850a2
 features:
   python:
     acceptHeaders: 3.0.0
@@ -13112,8 +13112,8 @@ trackedFiles:
     pristine_git_object: 42f0fec2456bdf1a12fff7f59108a552ea903c40
   docs/sdks/models/README.mdx:
     id: 58f1ca464e0b
-    last_write_checksum: sha1:8c4deb763fc3242d9440685715c3b85d1fc4c79f
-    pristine_git_object: 16faef027d968bc73ad0ff44493e4f874fe986c4
+    last_write_checksum: sha1:f4856a3f0caea0d8593e10ec669ec73b3245e721
+    pristine_git_object: fa47cf34f2b83589d5f65842c76bd9b8a74623dc
   docs/sdks/oauth/README.mdx:
     id: 42b5079343d2
     last_write_checksum: sha1:ed962f2d4afda6e456d031d8783a4825aeb85b97
@@ -13192,8 +13192,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:5ebd891a7268d28f2ea553b2e37926b4a9fad76e
-    pristine_git_object: 653ca7a61b711ca504075fa98f9b3bd53376535d
+    last_write_checksum: sha1:e40cd37e37c4bd6b49d068b80acda75eccd43bd6
+    pristine_git_object: f7c1d87355c9427535a94de2d0ed26d385c3651a
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -13220,8 +13220,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:d37a8a11aa6254c7a28062a83995867eaeb3fcae
-    pristine_git_object: 9b9cb8aac7c4c5bcd8c2120d2e62bdb51dfeb049
+    last_write_checksum: sha1:7be619e53eae4515bb2600e94c118998fde08996
+    pristine_git_object: ace33c9446f592ce769c618258c2a5577ea49e10
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:80cc0f39649445431cc2247ed0e0765438467766
@@ -17608,8 +17608,8 @@ trackedFiles:
     pristine_git_object: 5b741456655ff48919d17ffd552a6410f0587966
   src/openrouter/models_.py:
     id: 4e1ae1fe5b98
-    last_write_checksum: sha1:03ceaaf80e1e2d2a3d0b634e7bff7ca9a7fdfacd
-    pristine_git_object: dd6401e66b72573b5c91ec46e50c2762c4e9dcb2
+    last_write_checksum: sha1:1a0104d992ff8084c3646ece0aa0eeceb626edd9
+    pristine_git_object: a0626d25b5a7ae800f31f02648bb9e7426b12ac1
   src/openrouter/oauth.py:
     id: 1948ce27255b
     last_write_checksum: sha1:938c8b5ac63c1410e1173a2873b9c2493d720a1d
@@ -18798,6 +18798,16 @@ examples:
           application/json: {"error": {"code": 500, "message": "Internal Server Error"}}
         "403":
           application/json: {"error": {"code": 403, "message": "Only management keys can perform this operation"}}
+        "401":
+          application/json: {"error": {"code": 401, "message": "Missing Authentication header"}}
+        "408":
+          application/json: {"error": {"code": 408, "message": "Operation timed out. Please try again later."}}
+        "409":
+          application/json: {"error": {"code": 409, "message": "Resource conflict. Please try again later."}}
+        "429":
+          application/json: {"error": {"code": 429, "message": "Rate limit exceeded"}}
+        "503":
+          application/json: {"error": {"code": 503, "message": "Service temporarily unavailable"}}
   getModels:
     speakeasy-default-get-models:
       parameters:
@@ -24176,5 +24186,4 @@ examples:
 examplesVersion: 1.0.2
 releaseNotes: |
   ## Python SDK Changes:
-  * `open_router.api_keys.delete()`:  `response.propagation_seconds` **Added**
-  * `open_router.api_keys.update()`:  `response.propagation_seconds` **Added**
+  * `open_router.models.count()`:  `error` **Changed**
