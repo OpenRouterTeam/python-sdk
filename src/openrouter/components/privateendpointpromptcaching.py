@@ -11,7 +11,7 @@ class PrivateEndpointPromptCachingTypedDict(TypedDict):
     cache_control: bool
     r"""Forward top-level, message, and tool cache_control markers. Defaults on after endpoint validation accepts these fields; otherwise off. Set false to opt out, or true to declare support explicitly."""
     prompt_cache_key: bool
-    r"""Send an OpenRouter-derived, customer-isolated prompt_cache_key, not the caller-supplied key. Defaults on after endpoint validation accepts the field; otherwise off. Set false to opt out, or true to declare support explicitly. HIPAA and unknown workspace posture withhold OpenRouter caching directives and the derived key; this does not control upstream retention."""
+    r"""Send an OpenRouter-derived, customer-isolated prompt_cache_key, not the caller-supplied key. Defaults on after endpoint validation accepts the field; otherwise off. Set false to opt out, or true to declare support explicitly. HIPAA and unknown workspace posture withhold OpenRouter caching directives and the derived key unless OpenRouter has allowed HIPAA prompt caching on the endpoint; this does not control upstream retention."""
 
 
 class PrivateEndpointPromptCaching(BaseModel):
@@ -21,4 +21,4 @@ class PrivateEndpointPromptCaching(BaseModel):
     r"""Forward top-level, message, and tool cache_control markers. Defaults on after endpoint validation accepts these fields; otherwise off. Set false to opt out, or true to declare support explicitly."""
 
     prompt_cache_key: bool
-    r"""Send an OpenRouter-derived, customer-isolated prompt_cache_key, not the caller-supplied key. Defaults on after endpoint validation accepts the field; otherwise off. Set false to opt out, or true to declare support explicitly. HIPAA and unknown workspace posture withhold OpenRouter caching directives and the derived key; this does not control upstream retention."""
+    r"""Send an OpenRouter-derived, customer-isolated prompt_cache_key, not the caller-supplied key. Defaults on after endpoint validation accepts the field; otherwise off. Set false to opt out, or true to declare support explicitly. HIPAA and unknown workspace posture withhold OpenRouter caching directives and the derived key unless OpenRouter has allowed HIPAA prompt caching on the endpoint; this does not control upstream retention."""
