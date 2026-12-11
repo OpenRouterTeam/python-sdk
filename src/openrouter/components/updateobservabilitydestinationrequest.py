@@ -30,7 +30,7 @@ class UpdateObservabilityDestinationRequestTypedDict(TypedDict):
     broadcast_generation_request_context: NotRequired[bool]
     r"""Whether to include request-context generation metadata."""
     config: NotRequired[Dict[str, Any]]
-    r"""Provider-specific configuration fields to update. Masked values are ignored; unset fields keep their current value."""
+    r"""Provider-specific configuration fields to update. Masked values are ignored; unset fields keep their current value; `null` clears a field so its default applies."""
     enabled: NotRequired[bool]
     r"""Whether the destination is enabled."""
     filter_rules: NotRequired[Nullable[ObservabilityFilterRulesConfigNullableTypedDict]]
@@ -61,7 +61,7 @@ class UpdateObservabilityDestinationRequest(BaseModel):
     r"""Whether to include request-context generation metadata."""
 
     config: Optional[Dict[str, Any]] = None
-    r"""Provider-specific configuration fields to update. Masked values are ignored; unset fields keep their current value."""
+    r"""Provider-specific configuration fields to update. Masked values are ignored; unset fields keep their current value; `null` clears a field so its default applies."""
 
     enabled: Optional[bool] = None
     r"""Whether the destination is enabled."""
