@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: 01d60eca43d74324255bb86a99d58d2c
+  docChecksum: 32a5d375f358304a0376d90e8aa4754e
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.278
-  configChecksum: 916131817b8875052d1e5797021e8d96
+  releaseVersion: 1.3.279
+  configChecksum: a556a0c79179cb62391c91e4863b36a4
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: d7d4313e-010e-482d-9737-8fd83d15573a
-  pristine_commit_hash: 96fcec86182992159ad01ce7853570bc2eba1d9f
-  pristine_tree_hash: 502c463842f4cf424d282b6fd1df4e713a7e9250
+  generation_id: 2d5caaa7-d8ad-41ec-ab97-6526864ace14
+  pristine_commit_hash: 38e3c341b016c7b593b3d27e8c2228a3bd925a9a
+  pristine_tree_hash: cabc041d67cb5e6c13f7f746ef3862810ca646ea
 features:
   python:
     acceptHeaders: 3.0.0
@@ -7912,8 +7912,8 @@ trackedFiles:
     pristine_git_object: 39c75b1536bc48dba971e42dd5a17b1ea67e6040
   docs/components/privateendpointpromptcaching.mdx:
     id: e185b93a4db9
-    last_write_checksum: sha1:fb7ada567924bdac4c5fc97c200f2cfbf93f1161
-    pristine_git_object: b411ee8e54d07219ac3c9a2888e7e349f0aebdd9
+    last_write_checksum: sha1:bca83baddf9275db644da7f3c18f0276a94c85ae
+    pristine_git_object: 9df54835691816be2019fa5e56d6b3e0badf4b16
   docs/components/privateendpointquantization.mdx:
     id: 5f4c25ee2e5a
     last_write_checksum: sha1:e2a1a4b70c13660740bb22feee4c2008a74cc46a
@@ -10120,8 +10120,8 @@ trackedFiles:
     pristine_git_object: ec3df81fe733a4e648afc6c07b2aa00c830a74b3
   docs/components/updateprivateendpointpromptcaching.mdx:
     id: ea6ae13d5f7a
-    last_write_checksum: sha1:f9d1b4b18a45dfe37b29a5067d51ddf0ff48ae1c
-    pristine_git_object: 836a76e525c0397f56197d100c8a5cdd853314c8
+    last_write_checksum: sha1:477ff9bc25437236ca6a56af469ddaba5cbe4973
+    pristine_git_object: db5e6f969ff49719a64c99c36394b2b4e5e942c0
   docs/components/updateprivateendpointrequest.mdx:
     id: 8a1aa4763af9
     last_write_checksum: sha1:92290beb45d2607a2571f8e1ff756be3ee97db2a
@@ -13192,8 +13192,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:0bcf6b76dd8b2749d8ee3d2f4cdefa1660263acb
-    pristine_git_object: 134a6f1f60681b5d1f1ac46b466c0a3faabf10ac
+    last_write_checksum: sha1:1fda6a3784d35d3426ba19d655c7fc0c2de836f7
+    pristine_git_object: 0f60f04407d4a76153eea07c0683bf4e2e2e1a2d
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -13220,8 +13220,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:7b1ab5dc814ec7cac0115418ab440ce53b8574f0
-    pristine_git_object: e2630cd667d087cf9dcc6733d484f8a7e9718ff8
+    last_write_checksum: sha1:bbdab1cc113d958986b06c8f7ea126d1ec4d939f
+    pristine_git_object: c9d57d5c7b49b21dc87d5724cbb0f9c08b62748d
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:80cc0f39649445431cc2247ed0e0765438467766
@@ -16344,8 +16344,8 @@ trackedFiles:
     pristine_git_object: 8ab720b740586c7709f13f4bdba16214327a73b0
   src/openrouter/components/privateendpointpromptcaching.py:
     id: 225dcedffcf9
-    last_write_checksum: sha1:cea37f022bdba126a5d5b60a392c5e408eeb03ce
-    pristine_git_object: 4904cdb2b026773128e107f75aed7a2525cd0971
+    last_write_checksum: sha1:1a6dce03cfd3e4a212f2cec4aaf2572a16273ba5
+    pristine_git_object: 3c115e27c0313ff6383a7caf045994c64f5f0932
   src/openrouter/components/privateendpointquantization.py:
     id: 6365eda62b77
     last_write_checksum: sha1:97c7fadefe3d6664f5ecb01d5b65a0a9be0af9ed
@@ -17208,8 +17208,8 @@ trackedFiles:
     pristine_git_object: add97f9dbdd883540c97aaeffb4a9f227097b07e
   src/openrouter/components/updateprivateendpointpromptcaching.py:
     id: 79e2f95dcd61
-    last_write_checksum: sha1:efc99cd7e57568097880297b66647c62d1aae3fa
-    pristine_git_object: 8fadd77bad4522b22abe8935bb4699dcaac04606
+    last_write_checksum: sha1:602e47185e4638a7d179748802f83b5ac7f9a1c4
+    pristine_git_object: 073f42345d2bd394c05f0bd94e63f7a4e62da202
   src/openrouter/components/updateprivateendpointrequest.py:
     id: 51a950d71ff3
     last_write_checksum: sha1:7d0d90d6a715ecf9f05973da4f0a0b69deb1b91c
