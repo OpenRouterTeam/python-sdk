@@ -24,6 +24,8 @@ class ContentFilterReadEntryTypedDict(TypedDict):
     r"""Whether inference applies this pattern. False for a pattern saved before pattern validation that is too complex to run safely; it is kept but skipped until replaced."""
     label: NotRequired[Nullable[str]]
     r"""Optional label used in redaction placeholders or error messages"""
+    name: NotRequired[Nullable[str]]
+    r"""Optional name for this pattern, reported in guardrail events as `custom_patterns_detected` so you can tell which pattern matched. The entity type stays `CUSTOM`. Up to 50 letters, numbers, spaces, underscores, hyphens or periods."""
 
 
 class ContentFilterReadEntry(BaseModel):
@@ -41,10 +43,13 @@ class ContentFilterReadEntry(BaseModel):
     label: OptionalNullable[str] = UNSET
     r"""Optional label used in redaction placeholders or error messages"""
 
+    name: OptionalNullable[str] = UNSET
+    r"""Optional name for this pattern, reported in guardrail events as `custom_patterns_detected` so you can tell which pattern matched. The entity type stays `CUSTOM`. Up to 50 letters, numbers, spaces, underscores, hyphens or periods."""
+
     @model_serializer(mode="wrap")
     def serialize_model(self, handler):
-        optional_fields = set(["label"])
-        nullable_fields = set(["label"])
+        optional_fields = set(["label", "name"])
+        nullable_fields = set(["label", "name"])
         serialized = handler(self)
         m = {}
 
