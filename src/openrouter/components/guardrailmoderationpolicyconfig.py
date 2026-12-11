@@ -160,6 +160,7 @@ class ContentFilterTypedDict(TypedDict):
     action: GuardrailModerationPolicyConfigContentFilterAction
     pattern: str
     label: NotRequired[Nullable[str]]
+    name: NotRequired[Nullable[str]]
 
 
 class ContentFilter(BaseModel):
@@ -169,10 +170,12 @@ class ContentFilter(BaseModel):
 
     label: OptionalNullable[str] = UNSET
 
+    name: OptionalNullable[str] = UNSET
+
     @model_serializer(mode="wrap")
     def serialize_model(self, handler):
-        optional_fields = set(["label"])
-        nullable_fields = set(["label"])
+        optional_fields = set(["label", "name"])
+        nullable_fields = set(["label", "name"])
         serialized = handler(self)
         m = {}
 

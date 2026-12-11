@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: 49265d3d625b211e0b8b9b659e61a6d6
+  docChecksum: cad81ada42a6a5ad414862d0718e9758
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.273
-  configChecksum: 76b749fd6b8f8d3c7d82695cf16c7c1c
+  releaseVersion: 1.3.274
+  configChecksum: 6a0afec136ea44f9b96fe70f9f91bbbf
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: 4f26a3d2-4d23-4ddf-96e2-865eca3d0a03
-  pristine_commit_hash: 8026f1fe33a8ff26f84de97a0594fc920e621fa6
-  pristine_tree_hash: 7449ebeb8b9baf380b0232366f25059fb33c8000
+  generation_id: 13ee6e2e-8a79-4118-9490-55ba29d8f39f
+  pristine_commit_hash: 0d6201d16b1a27aa460bb88f3ee67913eaabdd91
+  pristine_tree_hash: 968f311f23d120c78861a907ad75623102f11e89
 features:
   python:
     acceptHeaders: 3.0.0
@@ -2724,8 +2724,8 @@ trackedFiles:
     pristine_git_object: 764214802b0ad8b198c7cf0ce4e9a04596dd4f5d
   docs/components/contentfilter.mdx:
     id: 83a303d0c87b
-    last_write_checksum: sha1:1702d57ba62adb36f2e6f1320a57f3f43c89c6f9
-    pristine_git_object: 3257193527974e6b56bc9629e9579d3f5f6e5d3b
+    last_write_checksum: sha1:2b5f418fcc5c63e41920dc538d23b08ad983902a
+    pristine_git_object: 70c1b73bc6049b7ed8821e5f2b814bf2481fdfa9
   docs/components/contentfilteraction.mdx:
     id: 11728ebb9679
     last_write_checksum: sha1:7229d738394684c0cb32a45230469d182ca08520
@@ -2752,12 +2752,12 @@ trackedFiles:
     pristine_git_object: 76125652209b61ec2def3efe9ee8a58a2fc28a69
   docs/components/contentfilterentry.mdx:
     id: e5d65035c6cb
-    last_write_checksum: sha1:ea5a9c809cbb6200745c7cfb66c90cfbb08cece1
-    pristine_git_object: 3c403ebfaf37d008ac6ea149c251b7290ff42301
+    last_write_checksum: sha1:f52266b388d9ecec576f80c2c40c029a007fd35d
+    pristine_git_object: 37c828e3f84a4359214c1ec2b0c2105c7c8f57fc
   docs/components/contentfilterreadentry.mdx:
     id: 5a8e6c4e402e
-    last_write_checksum: sha1:cb4e732270307966fc119d309372c04c85d16453
-    pristine_git_object: e76e781ebe9c10107d7981baa5ba49cbdc815421
+    last_write_checksum: sha1:66b8446e487ed10e45ef47edcdc2509e2d61b64f
+    pristine_git_object: 30466b9230d9f9d05964e7d4194f5fd2424497f7
   docs/components/contentimageurl.mdx:
     id: 4092a59d86b4
     last_write_checksum: sha1:24ec3b39f3c2b4a5c46d7b88ba38d7b0292c2b06
@@ -13192,8 +13192,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:15b2a11fb025731238ee2eb6f1ffc82a597d24e3
-    pristine_git_object: 77907f2eaf717f21d01e882eee079b2b8f8f38e4
+    last_write_checksum: sha1:9b4b1d5eaecfa5122b3a27ce5f5f9e42e6076265
+    pristine_git_object: aae98b8178f1d8b80dd2b1a1b7f753a242514396
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -13220,8 +13220,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:7f769ae8484ef79061f132c4fe51764d86ca59a8
-    pristine_git_object: 3f8431eb2b35a0414a0288ea98fc0e81282f1094
+    last_write_checksum: sha1:d4f4a05555ea4ca91b112efb3a1f6bd3aa945f9c
+    pristine_git_object: 91efce771c05716821f6000329d9708c98ea9114
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:80cc0f39649445431cc2247ed0e0765438467766
@@ -14432,12 +14432,12 @@ trackedFiles:
     pristine_git_object: a9ea7e360c6058abdb72e86d903b5ed1c4ae4825
   src/openrouter/components/contentfilterentry.py:
     id: 149ebe184f88
-    last_write_checksum: sha1:63dcb28479bc328253a4d102a6c191fa0e515394
-    pristine_git_object: 882178bfe6217c6cf9947ca1ce9fe67d07830262
+    last_write_checksum: sha1:18179a0847bab21f0bd474061b0771853f9a9e8a
+    pristine_git_object: e0fea25ef029fe8d81299ca49bcbb54cb714e9ce
   src/openrouter/components/contentfilterreadentry.py:
     id: 9fb39b4a7350
-    last_write_checksum: sha1:9e169db041e977fe6b42c313991d3fecfd488fac
-    pristine_git_object: 3a227dba2a7c5c7fd802bf354977f8c9aeb7b544
+    last_write_checksum: sha1:50c6d5aaffe939948108aacfec4ebb1667ac037a
+    pristine_git_object: c99bac8c17b40586a8d9baa4b8173d5da4ebd829
   src/openrouter/components/contentpartaddedevent.py:
     id: a074d4f3e193
     last_write_checksum: sha1:ce0fc4800d5dae3328f0185add65758d149c5d4a
@@ -15144,8 +15144,8 @@ trackedFiles:
     pristine_git_object: c1b0f478af6ae5240d4ea76a66305258f9e33e67
   src/openrouter/components/guardrailmoderationpolicyconfig.py:
     id: 95252e545b13
-    last_write_checksum: sha1:a4f271e2e056520301737a25ee9072bb6b7e3e42
-    pristine_git_object: 31492614603ec070a66797c60c531ca4cda4046a
+    last_write_checksum: sha1:e95dc98dfef9b7840d0d28b2bdf0a8d4c0df7615
+    pristine_git_object: 2d0dee0b721a217b6a80582f08cd44b1ce40f5e3
   src/openrouter/components/guardrailpolicyassignmentresponse.py:
     id: 683f03ecd6a5
     last_write_checksum: sha1:7755ec4f8743f98407647c5899c5ccdf76b9f6a5
@@ -24174,4 +24174,4 @@ examples:
         "500":
           application/json: {"error": {"code": 500, "message": "Internal Server Error"}}
 examplesVersion: 1.0.2
-releaseNotes: "## Python SDK Changes:\n* `open_router.provider_routing.list()`: **Added**\n* `open_router.provider_routing.delete()`: **Added**\n* `open_router.provider_routing.get()`: **Added**\n* `open_router.provider_routing.update()`: **Added**\n* `open_router.alpha.decisions.create()`:  `request.provider` **Changed**\n* `open_router.alpha.extractions.create()`:  `request.provider` **Changed**\n* `open_router.tts.create_speech()`:  `request.provider` **Changed**\n* `open_router.tts.create_speech_job()`:  `request.provider` **Changed**\n* `open_router.stt.create_transcription()`:  `request.provider` **Changed**\n* `open_router.batch.create_batches()`: \n  *  `request.provider.only[].union(ProviderName).enum(confidential_ai)` **Added**\n* `open_router.byok.list()`: \n  *  `request.provider` **Changed**\n  *  `response.data[].provider.enum(confidential_ai)` **Added**\n* `open_router.byok.create()`: \n  *  `request.provider.enum(confidential_ai)` **Added**\n  *  `response.data.provider.enum(confidential_ai)` **Added**\n* `open_router.byok.get()`:  `response.data.provider.enum(confidential_ai)` **Added**\n* `open_router.byok.update()`:  `response.data.provider.enum(confidential_ai)` **Added**\n* `open_router.embeddings.generate()`:  `request.provider` **Changed**\n* `open_router.endpoints.list_zdr_endpoints()`:  `response.data[].provider_name.enum(confidential_ai)` **Added**\n* `open_router.endpoints.list()`:  `response.data.endpoints[].provider_name.enum(confidential_ai)` **Added**\n* `open_router.generations.get_generation()`:  `response.data.provider_responses[].provider_name.enum(confidential_ai)` **Added**\n* `open_router.images.create_job()`:  `request.provider` **Changed**\n* `open_router.presets.create_presets_chat_completions()`:  `request.provider` **Changed**\n* `open_router.presets.create_presets_messages()`:  `request.provider` **Changed**\n* `open_router.presets.create_presets_responses()`:  `request.provider` **Changed**\n* `open_router.rerank.rerank()`:  `request.provider` **Changed**\n* `open_router.system_one.create()`:  `request.provider` **Changed**\n* `open_router.video_generation.generate()`:  `request.provider` **Changed**\n"
+releaseNotes: "## Python SDK Changes:\n* `open_router.guardrails.list()`:  `response.data[].content_filters[].name` **Added**\n* `open_router.guardrails.create()`: \n  *  `request.content_filters[].name` **Added**\n  *  `response.data.content_filters[].name` **Added**\n* `open_router.guardrails.get()`:  `response.data.content_filters[].name` **Added**\n* `open_router.guardrails.update()`: \n  *  `request.content_filters[].name` **Added**\n  *  `response.data.content_filters[].name` **Added**\n* `open_router.guardrail_policies.list_account_policies()`:  `response.data[].union(moderation).config.content_filters[].name` **Added**\n* `open_router.guardrail_policies.create_account_policy()`: \n  *  `request.account_guardrail_policy_request.union(moderation).config.content_filters[].name` **Added**\n  *  `response.data.union(moderation).config.content_filters[].name` **Added**\n* `open_router.guardrail_policies.update_account_policy()`: \n  *  `request.account_guardrail_policy_request.union(moderation).config.content_filters[].name` **Added**\n  *  `response.data.union(moderation).config.content_filters[].name` **Added**\n* `open_router.guardrail_policies.list_moderation_policies()`:  `response.data[].config.content_filters[].name` **Added**\n* `open_router.guardrail_policies.create_moderation_policy()`: \n  *  `request.config.content_filters[].name` **Added**\n  *  `response.data.config.content_filters[].name` **Added**\n* `open_router.guardrail_policies.get_moderation_policy()`:  `response.data.config.content_filters[].name` **Added**\n* `open_router.guardrail_policies.update_moderation_policy()`: \n  *  `request.config.content_filters[].name` **Added**\n  *  `response.data.config.content_filters[].name` **Added**\n"
