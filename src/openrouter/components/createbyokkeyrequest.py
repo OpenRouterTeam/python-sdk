@@ -28,7 +28,7 @@ r"""Your declaration of the data region in which the upstream provider account b
 
 class CreateBYOKKeyRequestTypedDict(TypedDict):
     key: str
-    r"""The raw provider API key or credential. This value is encrypted at rest and never returned in API responses."""
+    r"""The raw provider API key or credential. This value is encrypted at rest and never returned in API responses. Amazon Bedrock key JSON with an `authMode` field (IAM role keys) can only be added in the OpenRouter dashboard, which generates their external ID; this endpoint rejects it with a 400."""
     provider: BYOKProviderSlug
     r"""The upstream provider this credential authenticates against, as a lowercase slug (e.g. `openai`, `anthropic`, `amazon-bedrock`)."""
     allowed_api_key_hashes: NotRequired[Nullable[List[str]]]
@@ -59,7 +59,7 @@ class CreateBYOKKeyRequestTypedDict(TypedDict):
 
 class CreateBYOKKeyRequest(BaseModel):
     key: str
-    r"""The raw provider API key or credential. This value is encrypted at rest and never returned in API responses."""
+    r"""The raw provider API key or credential. This value is encrypted at rest and never returned in API responses. Amazon Bedrock key JSON with an `authMode` field (IAM role keys) can only be added in the OpenRouter dashboard, which generates their external ID; this endpoint rejects it with a 400."""
 
     provider: BYOKProviderSlug
     r"""The upstream provider this credential authenticates against, as a lowercase slug (e.g. `openai`, `anthropic`, `amazon-bedrock`)."""
