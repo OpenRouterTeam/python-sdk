@@ -9,6 +9,7 @@ from openrouter.types import (
     UNSET_SENTINEL,
 )
 from pydantic import model_serializer
+from typing import Optional
 from typing_extensions import NotRequired, TypedDict
 
 
@@ -20,6 +21,8 @@ class CostDetailsTypedDict(TypedDict):
     server_tool_cost: NotRequired[Nullable[float]]
     r"""Metered server-tool execution cost (for example, shell sandbox time) billed for this request, in USD. Matches the billed checkpoint and settlement amounts exactly. 0 when a metered server tool ran but settled at zero dollars; absent when no metered server tool ran."""
     upstream_inference_cost: NotRequired[Nullable[float]]
+    upstream_inference_request_cost: NotRequired[float]
+    r"""Flat per-request fee charged by the endpoint for this request, in USD. Absent when the endpoint has no per-request fee."""
 
 
 class CostDetails(BaseModel):
@@ -34,9 +37,18 @@ class CostDetails(BaseModel):
 
     upstream_inference_cost: OptionalNullable[float] = UNSET
 
+    upstream_inference_request_cost: Optional[float] = None
+    r"""Flat per-request fee charged by the endpoint for this request, in USD. Absent when the endpoint has no per-request fee."""
+
     @model_serializer(mode="wrap")
     def serialize_model(self, handler):
-        optional_fields = set(["server_tool_cost", "upstream_inference_cost"])
+        optional_fields = set(
+            [
+                "server_tool_cost",
+                "upstream_inference_cost",
+                "upstream_inference_request_cost",
+            ]
+        )
         nullable_fields = set(["server_tool_cost", "upstream_inference_cost"])
         serialized = handler(self)
         m = {}

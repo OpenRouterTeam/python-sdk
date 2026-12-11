@@ -186,6 +186,7 @@ Provider = Union[
         "quiver",
         "recraft",
         "recursive",
+        "reflection",
         "reka",
         "relace",
         "respan",
