@@ -1348,7 +1348,7 @@ class Observability(BaseSDK):
         :param broadcast_generation_cost_allocation: Beta. When true, include openrouter_cost_allocation: per-token-kind usage and cost, sent only when they reconcile with the billed cost.
         :param broadcast_generation_identity: Whether to include identity generation metadata.
         :param broadcast_generation_request_context: Whether to include request-context generation metadata.
-        :param config: Provider-specific configuration fields to update. Masked values are ignored; unset fields keep their current value.
+        :param config: Provider-specific configuration fields to update. Masked values are ignored; unset fields keep their current value; `null` clears a field so its default applies.
         :param enabled: Whether the destination is enabled.
         :param filter_rules:
         :param name: Human-readable name for the destination.
@@ -1550,7 +1550,7 @@ class Observability(BaseSDK):
         :param broadcast_generation_cost_allocation: Beta. When true, include openrouter_cost_allocation: per-token-kind usage and cost, sent only when they reconcile with the billed cost.
         :param broadcast_generation_identity: Whether to include identity generation metadata.
         :param broadcast_generation_request_context: Whether to include request-context generation metadata.
-        :param config: Provider-specific configuration fields to update. Masked values are ignored; unset fields keep their current value.
+        :param config: Provider-specific configuration fields to update. Masked values are ignored; unset fields keep their current value; `null` clears a field so its default applies.
         :param enabled: Whether the destination is enabled.
         :param filter_rules:
         :param name: Human-readable name for the destination.
