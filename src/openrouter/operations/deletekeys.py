@@ -153,12 +153,17 @@ class DeleteKeysRequest(BaseModel):
 class DeleteKeysResponseTypedDict(TypedDict):
     r"""API key deleted successfully"""
 
+    propagation_seconds: float
+    r"""Requests using the deleted key may still succeed for up to this many seconds while the change propagates during normal operation."""
     deleted: Literal[True]
     r"""Confirmation that the API key was deleted"""
 
 
 class DeleteKeysResponse(BaseModel):
     r"""API key deleted successfully"""
+
+    propagation_seconds: float
+    r"""Requests using the deleted key may still succeed for up to this many seconds while the change propagates during normal operation."""
 
     DELETED: Annotated[
         Annotated[Literal[True], AfterValidator(validate_const(True))],

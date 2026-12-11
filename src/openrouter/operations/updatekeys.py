@@ -484,6 +484,8 @@ class UpdateKeysResponseTypedDict(TypedDict):
 
     data: UpdateKeysDataTypedDict
     r"""The updated API key information"""
+    propagation_seconds: NotRequired[float]
+    r"""Present when the request disabled the key. Requests using the key may still succeed for up to this many seconds while the change propagates during normal operation."""
 
 
 class UpdateKeysResponse(BaseModel):
@@ -491,3 +493,22 @@ class UpdateKeysResponse(BaseModel):
 
     data: UpdateKeysData
     r"""The updated API key information"""
+
+    propagation_seconds: Optional[float] = None
+    r"""Present when the request disabled the key. Requests using the key may still succeed for up to this many seconds while the change propagates during normal operation."""
+
+    @model_serializer(mode="wrap")
+    def serialize_model(self, handler):
+        optional_fields = set(["propagation_seconds"])
+        serialized = handler(self)
+        m = {}
+
+        for n, f in type(self).model_fields.items():
+            k = f.alias or n
+            val = serialized.get(k, serialized.get(n))
+
+            if val != UNSET_SENTINEL:
+                if val is not None or k not in optional_fields:
+                    m[k] = val
+
+        return m
