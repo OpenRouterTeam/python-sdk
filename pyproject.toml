@@ -1,6 +1,6 @@
 [project]
 name = "openrouter"
-version = "1.3.274"
+version = "1.3.275"
 description = "Official Python Client SDK for OpenRouter."
 authors = [{ name = "OpenRouter" },]
 readme = "README-PYPI.md"
