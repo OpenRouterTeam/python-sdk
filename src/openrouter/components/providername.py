@@ -108,6 +108,7 @@ ProviderName = Union[
         "Phala",
         "Recraft",
         "Recursive",
+        "Reflection",
         "Reka",
         "Relace",
         "Respan",
