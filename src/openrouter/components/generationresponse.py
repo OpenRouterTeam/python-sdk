@@ -123,7 +123,7 @@ class GenerationResponseDataTypedDict(TypedDict):
     upstream_id: Nullable[str]
     r"""Upstream provider's identifier for this generation"""
     upstream_inference_cost: Nullable[float]
-    r"""Cost charged by the upstream provider"""
+    r"""Cost the upstream provider charged on your own provider key (BYOK only; null or 0 otherwise). Not the sum of the upstream_inference_*_cost lines"""
     usage: float
     r"""Usage amount in USD"""
     user_agent: Nullable[str]
@@ -140,6 +140,12 @@ class GenerationResponseDataTypedDict(TypedDict):
     r"""If this generation was served from response cache, contains the original generation ID. Null otherwise."""
     session_id: NotRequired[Nullable[str]]
     r"""Session identifier grouping multiple generations in the same session"""
+    upstream_inference_completions_cost: NotRequired[Nullable[float]]
+    r"""Billed cost of the completion tokens in USD, after any discount, or null if not recorded. Not a breakdown of upstream_inference_cost"""
+    upstream_inference_prompt_cost: NotRequired[Nullable[float]]
+    r"""Billed cost of the prompt tokens in USD, after any discount, or null if not recorded. Not a breakdown of upstream_inference_cost"""
+    upstream_inference_request_cost: NotRequired[Nullable[float]]
+    r"""Flat per-request fee the endpoint charged for this generation in USD, or null if the endpoint has no per-request fee or the fee was not recorded (generations stored before this field existed). Never discounted. Not a breakdown of upstream_inference_cost"""
 
 
 class GenerationResponseData(BaseModel):
@@ -257,7 +263,7 @@ class GenerationResponseData(BaseModel):
     r"""Upstream provider's identifier for this generation"""
 
     upstream_inference_cost: Nullable[float]
-    r"""Cost charged by the upstream provider"""
+    r"""Cost the upstream provider charged on your own provider key (BYOK only; null or 0 otherwise). Not the sum of the upstream_inference_*_cost lines"""
 
     usage: float
     r"""Usage amount in USD"""
@@ -283,6 +289,15 @@ class GenerationResponseData(BaseModel):
     session_id: OptionalNullable[str] = UNSET
     r"""Session identifier grouping multiple generations in the same session"""
 
+    upstream_inference_completions_cost: OptionalNullable[float] = UNSET
+    r"""Billed cost of the completion tokens in USD, after any discount, or null if not recorded. Not a breakdown of upstream_inference_cost"""
+
+    upstream_inference_prompt_cost: OptionalNullable[float] = UNSET
+    r"""Billed cost of the prompt tokens in USD, after any discount, or null if not recorded. Not a breakdown of upstream_inference_cost"""
+
+    upstream_inference_request_cost: OptionalNullable[float] = UNSET
+    r"""Flat per-request fee the endpoint charged for this generation in USD, or null if the endpoint has no per-request fee or the fee was not recorded (generations stored before this field existed). Never discounted. Not a breakdown of upstream_inference_cost"""
+
     @model_serializer(mode="wrap")
     def serialize_model(self, handler):
         optional_fields = set(
@@ -291,6 +306,9 @@ class GenerationResponseData(BaseModel):
                 "request_id",
                 "response_cache_source_id",
                 "session_id",
+                "upstream_inference_completions_cost",
+                "upstream_inference_prompt_cost",
+                "upstream_inference_request_cost",
             ]
         )
         nullable_fields = set(
@@ -329,7 +347,10 @@ class GenerationResponseData(BaseModel):
                 "tokens_completion",
                 "tokens_prompt",
                 "upstream_id",
+                "upstream_inference_completions_cost",
                 "upstream_inference_cost",
+                "upstream_inference_prompt_cost",
+                "upstream_inference_request_cost",
                 "user_agent",
                 "web_search_engine",
                 "workspace_id",

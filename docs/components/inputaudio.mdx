@@ -2,12 +2,13 @@
 title: "InputAudio"
 ---
 
-Audio input content item
+Audio input content item. Send either `input_audio` or `audio_url`.
 
 
 ## Fields
 
-| Field                                                                    | Type                                                                     | Required                                                                 | Description                                                              |
-| ------------------------------------------------------------------------ | ------------------------------------------------------------------------ | ------------------------------------------------------------------------ | ------------------------------------------------------------------------ |
-| `input_audio`                                                            | [components.InputAudioInputAudio](../components/inputaudioinputaudio.mdx) | ✔️                                                       | N/A                                                                      |
-| `type`                                                                   | [components.InputAudioType](../components/inputaudiotype.mdx)             | ✔️                                                       | N/A                                                                      |
+| Field                                                                              | Type                                                                               | Required                                                                           | Description                                                                        |
+| ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| `audio_url`                                                                        | *Optional[str]*                                                                    | ➖                                                                 | Base64 audio as a `data:audio/wav` or `data:audio/mpeg` data URL                   |
+| `input_audio`                                                                      | [Optional[components.InputAudioInputAudio]](../components/inputaudioinputaudio.mdx) | ➖                                                                 | N/A                                                                                |
+| `type`                                                                             | [components.InputAudioType](../components/inputaudiotype.mdx)                       | ✔️                                                                 | N/A                                                                                |
