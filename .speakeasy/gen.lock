@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: 7b9c0964fd666b40b1787c6a36d879d5
+  docChecksum: 236fa0ffe9a2d004e38a26e720c58343
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.282
-  configChecksum: 1b6e5fd713e0c8705232eefa29068f8e
+  releaseVersion: 1.3.283
+  configChecksum: fe52ff9eb316c4c812204cb1cd1b4d95
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: 8c2bde96-8f28-4abc-b9e0-4060096e753d
-  pristine_commit_hash: 644f1755772f8cfc47c8e1d75a12c9a224c838b9
-  pristine_tree_hash: 86eb01190169cea295032df45478981f89dae7cf
+  generation_id: 162f0273-8072-4b9e-ad39-1718186eb361
+  pristine_commit_hash: c94f2350a2cffeb3d8878ef6dd51fbded97f7d08
+  pristine_tree_hash: 8c6575e62c426a41899417357d70e51a0aa9aadd
 features:
   python:
     acceptHeaders: 3.0.0
@@ -10424,8 +10424,8 @@ trackedFiles:
     pristine_git_object: 47158d146ef4e92c5f47cb737170922102bfec11
   docs/components/videogenerationrequest.mdx:
     id: b92ddbd15ee4
-    last_write_checksum: sha1:98b5a407c448fc6c00e6b7710a460b4a9897236b
-    pristine_git_object: e0c2542a01de972b0a8e55a3b584ad02a8c8326e
+    last_write_checksum: sha1:77a66e44adcd857ff98f93a072e60eea26a66bcc
+    pristine_git_object: 1ca9387b6cd55b7df2c92edc1c80bb08a58ee6c8
   docs/components/videogenerationrequestaspectratio.mdx:
     id: c14859c0d8c3
     last_write_checksum: sha1:27537e5df9281880ba0ac6cc84d75166ea0f6915
@@ -13180,8 +13180,8 @@ trackedFiles:
     pristine_git_object: 63da02745c8b365676c3a049a527dc6964b1480b
   docs/sdks/videogeneration/README.mdx:
     id: 9a8fa04c3872
-    last_write_checksum: sha1:3f7b53929370c8535cbbdadf26e12fcac4497af5
-    pristine_git_object: 9a5938e3d3c4ccb0d23fce70221c9e2ca65ddaaf
+    last_write_checksum: sha1:04249d33ce919b6941a0b6ff7a1cdab6a503f7cc
+    pristine_git_object: d5bb1c00d8f8b3ec1a7af200a3a8dde3e546857d
   docs/sdks/workspaces/README.mdx:
     id: 0c75d023ef6b
     last_write_checksum: sha1:de729c7c10c0503de8b658eeca0dda6721893a41
@@ -13192,8 +13192,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:f4bf45139f65bf144ae57bf1399cb20e9bbb9503
-    pristine_git_object: 794c357292cbef2cad9480ec42e3592d8deead65
+    last_write_checksum: sha1:559020625592f1f9d0fcf34b92bce9c56ce9dfbe
+    pristine_git_object: f755be544770c0249f8a1a24e6e401c32b7ef3b1
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -13220,8 +13220,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:731b61184ff09fe8c868afe95b245abbc4ca6175
-    pristine_git_object: 6cc66cea1d89a078f2f47add27750dc3de0f19d3
+    last_write_checksum: sha1:8ed9ee5e5f08fc3a0f88c4370fc1a1fa7ea45d20
+    pristine_git_object: 6b50bd40c34ddfe0a63f3653f42e425086ea3808
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:80cc0f39649445431cc2247ed0e0765438467766
@@ -17304,8 +17304,8 @@ trackedFiles:
     pristine_git_object: c2f15eb53f14024dfd1e620c52a564bf4682854f
   src/openrouter/components/videogenerationrequest.py:
     id: 70e3c9ff288c
-    last_write_checksum: sha1:0b2283ae1b75f31212edd198c070b3906f54677f
-    pristine_git_object: 3d46f8a2db8615479d7a61f25d0e88ef7bed361e
+    last_write_checksum: sha1:e5a175880e5f53a5507ee37220f57bea93f2c61c
+    pristine_git_object: aab52d7a918b5eea54dd3dd86119fb4b58256b16
   src/openrouter/components/videogenerationresponse.py:
     id: 541f1321b072
     last_write_checksum: sha1:ade64d372a44e23b6a0237ba2a5a860d6868e72a
@@ -18564,8 +18564,8 @@ trackedFiles:
     pristine_git_object: 301f5a486f27e1dcfcb4c9029b47d6df7b683d95
   src/openrouter/video_generation.py:
     id: d0a90c1b8efe
-    last_write_checksum: sha1:37e0a65693d072e4681ab50eb67bc281758d6b62
-    pristine_git_object: f75dbdf4350ccd5b81b9d411d0ce12892973064a
+    last_write_checksum: sha1:df426d1b0782b3b083f7d60800002ee6311038b4
+    pristine_git_object: ef64e15ee95fec7acab0b73ce89eae62168c593f
   src/openrouter/workspaces.py:
     id: cd6c533b1802
     last_write_checksum: sha1:ca0c91cf94644abcaa005b7d78449c034c3107ef
@@ -24184,4 +24184,3 @@ examples:
         "500":
           application/json: {"error": {"code": 500, "message": "Internal Server Error"}}
 examplesVersion: 1.0.2
-releaseNotes: "## Python SDK Changes:\n* `open_router.alpha.decisions.create()`:  `request.provider` **Changed**\n* `open_router.alpha.extractions.create()`:  `request.provider` **Changed**\n* `open_router.tts.create_speech()`:  `request.provider` **Changed**\n* `open_router.tts.create_speech_job()`:  `request.provider` **Changed**\n* `open_router.stt.create_transcription()`:  `request.provider` **Changed**\n* `open_router.batch.create_batches()`: \n  *  `request.provider.only[].union(ProviderName).enum(juice)` **Added**\n* `open_router.byok.list()`: \n  *  `request.provider` **Changed**\n  *  `response.data[].provider.enum(juice)` **Added**\n* `open_router.byok.create()`: \n  *  `request.provider.enum(juice)` **Added**\n  *  `response.data.provider.enum(juice)` **Added**\n* `open_router.byok.get()`:  `response.data.provider.enum(juice)` **Added**\n* `open_router.byok.update()`:  `response.data.provider.enum(juice)` **Added**\n* `open_router.embeddings.generate()`:  `request.provider` **Changed**\n* `open_router.endpoints.list_zdr_endpoints()`:  `response.data[].provider_name.enum(juice)` **Added**\n* `open_router.endpoints.list()`:  `response.data.endpoints[].provider_name.enum(juice)` **Added**\n* `open_router.generations.get_generation()`:  `response.data.provider_responses[].provider_name.enum(juice)` **Added**\n* `open_router.images.create_job()`:  `request.provider` **Changed**\n* `open_router.presets.create_presets_chat_completions()`:  `request.provider` **Changed**\n* `open_router.presets.create_presets_messages()`:  `request.provider` **Changed**\n* `open_router.presets.create_presets_responses()`:  `request.provider` **Changed**\n* `open_router.rerank.rerank()`:  `request.provider` **Changed**\n* `open_router.system_one.create()`:  `request.provider` **Changed**\n* `open_router.video_generation.generate()`:  `request.provider` **Changed**\n"
