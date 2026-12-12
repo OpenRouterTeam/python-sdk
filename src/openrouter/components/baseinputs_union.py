@@ -57,7 +57,7 @@ from typing_extensions import Annotated, NotRequired, TypeAliasType, TypedDict
 BaseInputsContent1TypedDict = TypeAliasType(
     "BaseInputsContent1TypedDict",
     Union[
-        InputAudioTypedDict, InputTextTypedDict, InputImageTypedDict, InputFileTypedDict
+        InputTextTypedDict, InputAudioTypedDict, InputImageTypedDict, InputFileTypedDict
     ],
 )
 

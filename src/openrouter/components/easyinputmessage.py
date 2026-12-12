@@ -82,8 +82,8 @@ class EasyInputMessageContentInputImage(BaseModel):
 EasyInputMessageContentUnion1TypedDict = TypeAliasType(
     "EasyInputMessageContentUnion1TypedDict",
     Union[
-        InputAudioTypedDict,
         InputTextTypedDict,
+        InputAudioTypedDict,
         InputVideoTypedDict,
         EasyInputMessageContentInputImageTypedDict,
         InputFileTypedDict,

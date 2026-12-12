@@ -82,8 +82,8 @@ class InputMessageItemContentInputImage(BaseModel):
 InputMessageItemContentUnionTypedDict = TypeAliasType(
     "InputMessageItemContentUnionTypedDict",
     Union[
-        InputAudioTypedDict,
         InputTextTypedDict,
+        InputAudioTypedDict,
         InputVideoTypedDict,
         InputMessageItemContentInputImageTypedDict,
         InputFileTypedDict,
