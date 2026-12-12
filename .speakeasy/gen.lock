@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: 236fa0ffe9a2d004e38a26e720c58343
+  docChecksum: 417d27f5f6db251b6081b73c11b011bb
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.283
-  configChecksum: fe52ff9eb316c4c812204cb1cd1b4d95
+  releaseVersion: 1.3.284
+  configChecksum: c74d7562cdfcacdb41232f567abbcb89
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: 162f0273-8072-4b9e-ad39-1718186eb361
-  pristine_commit_hash: c94f2350a2cffeb3d8878ef6dd51fbded97f7d08
-  pristine_tree_hash: 8c6575e62c426a41899417357d70e51a0aa9aadd
+  generation_id: e8ac2668-ea11-4d45-8275-0b852d7c86a2
+  pristine_commit_hash: acade2a0af053ec2781535c498cc3755f86f11d8
+  pristine_tree_hash: a08f83e67ca807b4380cd75fd345c7f461432bd2
 features:
   python:
     acceptHeaders: 3.0.0
@@ -136,8 +136,8 @@ trackedFiles:
     pristine_git_object: bdaff581135b54aed7401439fcf1bdb70adb60d7
   docs/components/additionaltoolsitemtoolunion.mdx:
     id: b3e8598b1887
-    last_write_checksum: sha1:f7229e458a2be280052ede18c6e65fa4f7b60994
-    pristine_git_object: f96cb36418ebea4589f6fcdfc4a5b550dfaf3710
+    last_write_checksum: sha1:7ec773146a02dfd76f122aa0a11097def27fecf7
+    pristine_git_object: d3aeaa8b0c80de25c99683d80344cf5a17473999
   docs/components/additionaltoolsitemtypefunction.mdx:
     id: bf179b4008af
     last_write_checksum: sha1:c0d4fee7d39fbd3d08c44bbe0e7b929350c5d7e8
@@ -272,8 +272,8 @@ trackedFiles:
     pristine_git_object: 28ee7a5691f7254183a33644a1d72cdc4202e23b
   docs/components/alignmentresponsesrejected.mdx:
     id: eea4008474f0
-    last_write_checksum: sha1:e4a3f90fe876233bce47f448cd341e8910e7af30
-    pristine_git_object: 6a729b0aa6beea1ecd9f95d7fb28822f8eb46abf
+    last_write_checksum: sha1:ab321e03d695d747d5b4ad7e2a39b2c5c42136e3
+    pristine_git_object: 41a315307721e3dbf29e70f45dbf0e1e279f153d
   docs/components/alignmentrule.mdx:
     id: ce3e91b088a0
     last_write_checksum: sha1:86898783d585075925509829c460b5547271af9a
@@ -1432,8 +1432,8 @@ trackedFiles:
     pristine_git_object: a329f02114cdfd8afdf6da1eb5db67ab0056f854
   docs/components/basereasoningconfig.mdx:
     id: 3c6f03de40b1
-    last_write_checksum: sha1:03154dd4a61c8a10fd70b79a3a56f85bd9403d8c
-    pristine_git_object: 4e05525ed8b10415016a6fc65cc07aeb73a1b954
+    last_write_checksum: sha1:e9396be856fc5a1d0f2c7835241b49687e72dc13
+    pristine_git_object: 01af74053556290252addf3cc6b33774eaaa9805
   docs/components/bashservertool.mdx:
     id: 664dbaf53aa3
     last_write_checksum: sha1:b873984cd1315691075d623bacde88537e744348
@@ -2486,6 +2486,30 @@ trackedFiles:
     id: "137661546600"
     last_write_checksum: sha1:52a29f08a47bd145d257e91179c8eabdefe3c1de
     pristine_git_object: 6354befd490009d58b64685af835349db22c7492
+  docs/components/clockcallitem.mdx:
+    id: 57982ad3fb4c
+    last_write_checksum: sha1:47611a4f3d3535946ef2025e44fb3d1074fd2780
+    pristine_git_object: fd4870a4f5eceaadcad905e31f9095a7d2f41c83
+  docs/components/clockcallitemtype.mdx:
+    id: b7cf73e3ed82
+    last_write_checksum: sha1:62f4080b0ee18ec6bf350ce53c27d7bc1af13ef1
+    pristine_git_object: 0d4b46a513b6c2dff87c60fd554ebc71c23c965d
+  docs/components/clockcalloutputitem.mdx:
+    id: a5533acffbac
+    last_write_checksum: sha1:b0cc5fdd43ec19e0fc7648cf9e46a85fe331ab85
+    pristine_git_object: 13d68a05bedf9093debfc855a9b6a58833b14671
+  docs/components/clockcalloutputitemtype.mdx:
+    id: 163828c39c45
+    last_write_checksum: sha1:aa54bad6276feef9243e6cd0b6a74cf7062b343f
+    pristine_git_object: 811b4fd98e641d88bc1d6484a388cb9a1dac64f5
+  docs/components/clocktool.mdx:
+    id: df8f5ec831b3
+    last_write_checksum: sha1:63d8b998b5545bc3d58009fecc00e0367f7f55c3
+    pristine_git_object: b54070897e18defdcf10fe33debe66ebff74038d
+  docs/components/clocktooltype.mdx:
+    id: 9e8ba2b02644
+    last_write_checksum: sha1:4cf8ed1185edc62a84ff30ca5272be884189b6ab
+    pristine_git_object: 6670ad2138235652cf47dfbcedcffd88e1bdb02b
   docs/components/code.mdx:
     id: 1cc125f1dfa9
     last_write_checksum: sha1:b4d938a194de1393a6284379c0afcaafd216cb68
@@ -3054,6 +3078,14 @@ trackedFiles:
     id: bd891a5d3518
     last_write_checksum: sha1:d95f00e04283964e9fd32dfe2d4f1825d07f810c
     pristine_git_object: 5164338698e2194e88ddf0b9b4c4755733adf620
+  docs/components/currenttimereminderitem.mdx:
+    id: 851ee29dfa24
+    last_write_checksum: sha1:8050a5908176e21a4adaf932a84098d3b7c1070e
+    pristine_git_object: a3332ef7ce99ecde9cb353bdf05d795a14f4c3e2
+  docs/components/currenttimereminderitemtype.mdx:
+    id: e2af8eb74b1b
+    last_write_checksum: sha1:16b6c3b16bf1a2780a31cb636fb1c01c0973efd8
+    pristine_git_object: ffb54d54c37f287f4f45f5f8450198821a5bb622
   docs/components/customorigin.mdx:
     id: d8cde6e1769c
     last_write_checksum: sha1:ba0625f9d3ee76b3fc259a7105dae6005d3713e4
@@ -3146,6 +3178,10 @@ trackedFiles:
     id: 8250df00c843
     last_write_checksum: sha1:addf1f380a24cd6f8b36a572d99c5ee28e483fc1
     pristine_git_object: 23b3fdfc750fcb578ab751f7726f5fa8ba854b80
+  docs/components/deadline.mdx:
+    id: 13513dcc645b
+    last_write_checksum: sha1:f32a42311160e3caf7fc1e9fd23ef2bf2c6a5d14
+    pristine_git_object: e32b434a5bddbedd7821d92c63048f0c0846ab69
   docs/components/debugevent.mdx:
     id: 6ca5a59f1fa4
     last_write_checksum: sha1:f5e9439ba65c43e58b207d130dbe7febb36a08de
@@ -3598,6 +3634,10 @@ trackedFiles:
     id: c88d7d2ee926
     last_write_checksum: sha1:2a0a510f30de769428866419370714fde8eb9d4b
     pristine_git_object: 29d30d239eda60cffcc45f295e35a16c1279d09a
+  docs/components/experimentalreasoning.mdx:
+    id: d987e7eceaa1
+    last_write_checksum: sha1:77a5cd538643f3a87e373015d0c0e094cc6a2a4a
+    pristine_git_object: 596b8966df85927ce3b566fd670cd52c7574a40a
   docs/components/externaluser.mdx:
     id: 7a1a923e3215
     last_write_checksum: sha1:971b1cbcfc942f9b528ba8658b1fa89cc5c38479
@@ -4776,8 +4816,8 @@ trackedFiles:
     pristine_git_object: 0cb88a681b086f15a48055547249d8e76f29b853
   docs/components/incompletedetailsreason.mdx:
     id: 6a1c5cd23ea5
-    last_write_checksum: sha1:eacda3b875edda65cdcabe75a30907101ed9419a
-    pristine_git_object: 21d0997769bfbe13a5f58dafa4b5fd77948e541c
+    last_write_checksum: sha1:742f6953cb893c8a5b62f3815c050f9aafe1a6fb
+    pristine_git_object: f3a28f781a12321556806b811dcd13ef39f1fc99
   docs/components/input1.mdx:
     id: d94dc7f66d38
     last_write_checksum: sha1:1a7d9a891b6d8f1ade0192a3e60946280dd96e1d
@@ -4960,8 +5000,8 @@ trackedFiles:
     pristine_git_object: 33aee92c61bf7ab9beded4e193f50a2c08462378
   docs/components/inputsunion1.mdx:
     id: c216609d21ce
-    last_write_checksum: sha1:88d6b1cc9e8cce59257891c4f23f21e46eb0c722
-    pristine_git_object: 15339c96c674a0f91f255b7fde8608c0a7759095
+    last_write_checksum: sha1:eb14dfa5806b3c1e621fd412289f6537d7505e55
+    pristine_git_object: 8b83f914396b2d8043d34e80e4589da0e40d7ccd
   docs/components/inputtext.mdx:
     id: c8a97322a50a
     last_write_checksum: sha1:7cebf6a159830481658f474b33c1ee2a27c12e41
@@ -6796,8 +6836,8 @@ trackedFiles:
     pristine_git_object: c3ae8ea391b2a329696f0d6eafbe1790a68e988c
   docs/components/openresponsesresulttoolunion.mdx:
     id: d43b7e93f04a
-    last_write_checksum: sha1:631474df38328aa73dd3a511412cbf6b111e2686
-    pristine_git_object: b44420f5ea43572910e5af10772c888eb964557c
+    last_write_checksum: sha1:4341ca5c4d1015e34d5f53c49e1b8a458731df87
+    pristine_git_object: eed0c2580640aa5a23ea68245bf36b4f62a3d39d
   docs/components/openresponsesresulttype.mdx:
     id: 59f334d128a7
     last_write_checksum: sha1:c74e9c086d4911223620a11dcd45c5eb9b9160fb
@@ -7308,8 +7348,8 @@ trackedFiles:
     pristine_git_object: 510bb66605a709aea0c2025829cd1b1d1a46e673
   docs/components/outputitems.mdx:
     id: 876e956be23e
-    last_write_checksum: sha1:709e4571a6dcef4b6bf5fd577674c8ef1c5f7bc5
-    pristine_git_object: 7b09b45f7e7f7637df45e795529e28ab73c3cc21
+    last_write_checksum: sha1:5efbbbfb374c07ff76a7cb0dce06ee30dc301a64
+    pristine_git_object: 6a2ddf06353d70f50f6678ee88438e0fc249e99f
   docs/components/outputitemtoolsearchcall.mdx:
     id: a4b724d8dbac
     last_write_checksum: sha1:c2145eaae9bada389c149682ec18ee64f9851b02
@@ -7766,6 +7806,22 @@ trackedFiles:
     id: a503880c4645
     last_write_checksum: sha1:f038145f0a077c2365411be7f10e24ef5d01dbf3
     pristine_git_object: fe172997e0c96a1a31650d492a25ed8b7265895c
+  docs/components/persistentconfigurationupdateitem.mdx:
+    id: fc63c386674a
+    last_write_checksum: sha1:5761a6f384a19b26e5276486935614f574c175a2
+    pristine_git_object: b4ee37ef81332102d9309e92c0969723df66ebd8
+  docs/components/persistentconfigurationupdateitemtype.mdx:
+    id: 8b0775a5af0f
+    last_write_checksum: sha1:6eb282cb7954a40c43d8e0ed79cf1872a2dbe0db
+    pristine_git_object: 36cf9031e257683d9920881d4fbc8c12f79117bf
+  docs/components/persistentreasoning.mdx:
+    id: 403b80a10257
+    last_write_checksum: sha1:56b8faea33298cdc828aa692e403888eac216a3c
+    pristine_git_object: 625bfeecb690f562d4f5018196df57077a149289
+  docs/components/persistentreasoningupdate.mdx:
+    id: 1763bc8fe81c
+    last_write_checksum: sha1:3e9245e977ceeee4f6e19a677bfebcc9ffd6a0e0
+    pristine_git_object: 52f38370583e3562de84bd81a7aa91dcf45c46d9
   docs/components/piifilter.mdx:
     id: ea137ead0a73
     last_write_checksum: sha1:448fead4a8f9a62382253b8e0275218aebf0a24c
@@ -8344,12 +8400,24 @@ trackedFiles:
     pristine_git_object: 60cd43ecd647adcb50df7e60df6323600ed2336b
   docs/components/reasoningconfig.mdx:
     id: e5500b541923
-    last_write_checksum: sha1:d0c2075480dc28715b323ca56739e39d32f91402
-    pristine_git_object: a91acea9bc58d88b2a506088f98fc97fc2f68505
+    last_write_checksum: sha1:64e91f3622d74f8b1c346a2f282229f0503eb1da
+    pristine_git_object: 41f0e4e92c0aaedc28ed47c22b7b6d87c9d0a759
   docs/components/reasoningcontext.mdx:
     id: 8187c67b9cf1
     last_write_checksum: sha1:b24b2ff096dbdf64839e0842812a043a95f2f9a8
     pristine_git_object: fa199a5442e9a1af6f58a63fc04bc597e1e660d0
+  docs/components/reasoningdeadlineitem.mdx:
+    id: 2be5c3ccd460
+    last_write_checksum: sha1:b38fe8451f56aaeb3382830f6be3af36904a9581
+    pristine_git_object: d7636427b7a6f2c83bcd53ccd4ca8ba054343788
+  docs/components/reasoningdeadlineitemreason.mdx:
+    id: 3a15e33c5d22
+    last_write_checksum: sha1:a3d476710e3ec8c17f89a3fc37012bc994ba7cec
+    pristine_git_object: 1145923a040f02bf7bbbabd242f57eb9e91f1905
+  docs/components/reasoningdeadlineitemtype.mdx:
+    id: 05caa5ad5b27
+    last_write_checksum: sha1:6789d032d231f6c6c7d74732149090bcc95c89f7
+    pristine_git_object: be877d2ce50de1d6be29e791ce27051135505ddf
   docs/components/reasoningdeltaevent.mdx:
     id: 2ec3838c029f
     last_write_checksum: sha1:047c0f58137dcff3da7047fb52d45b573f265a2e
@@ -8628,8 +8696,8 @@ trackedFiles:
     pristine_git_object: c0da234d5bf7f1231246c2e3619a355cca8ce264
   docs/components/responsesrequesttoolunion.mdx:
     id: 96bafa5d19b1
-    last_write_checksum: sha1:e6b9851b8eeea3e29a9cdb754d62891f59d6a0aa
-    pristine_git_object: 1eefc25c291fc76dfd2936347df067ed514c2490
+    last_write_checksum: sha1:7f1eabcbde1647506acdbaaf490c7469632665b9
+    pristine_git_object: 5b368f354901bc9a0aa06705e047aae7d2d653fd
   docs/components/responsesrequesttype.mdx:
     id: b2720876d384
     last_write_checksum: sha1:9ed21e9f3c79e3936a4f6bc9df24eea499cc1e56
@@ -9700,8 +9768,8 @@ trackedFiles:
     pristine_git_object: 0af01dab5a2b7149d36595b1241d210bff24b7a0
   docs/components/toolsearchoutputitemtoolunion.mdx:
     id: b0ea571f5d27
-    last_write_checksum: sha1:c0cb71d0926f0394cc8fb749d27160d21ef4884b
-    pristine_git_object: 56268e759c2730bfe45448ed1aef62f1a80ba036
+    last_write_checksum: sha1:d234c75dd60d688aaba6fd86c2adbd5fecc1c276
+    pristine_git_object: 9428ad7069feec91282313f926bddf041af86fde
   docs/components/toolsearchoutputitemtypefunction.mdx:
     id: 6a6efebc029a
     last_write_checksum: sha1:059e58a497256a4cb22de1ab332b6961a85192da
@@ -13192,8 +13260,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:559020625592f1f9d0fcf34b92bce9c56ce9dfbe
-    pristine_git_object: f755be544770c0249f8a1a24e6e401c32b7ef3b1
+    last_write_checksum: sha1:7f19ed68bb6636abec62aa33ec39eb37307fddfe
+    pristine_git_object: 9ebe0f78d28558372729a53b989e0362b4dbfad5
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -13220,8 +13288,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:8ed9ee5e5f08fc3a0f88c4370fc1a1fa7ea45d20
-    pristine_git_object: 6b50bd40c34ddfe0a63f3653f42e425086ea3808
+    last_write_checksum: sha1:fc5371bbfca5db23ee2f26e3d4023fff874539de
+    pristine_git_object: 0d074a523f68d92593d442536d8a3c7a5f5e1e59
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:80cc0f39649445431cc2247ed0e0765438467766
@@ -13268,8 +13336,8 @@ trackedFiles:
     pristine_git_object: ad3d247954547814054c01989a2dff3d12b3e4e1
   src/openrouter/components/__init__.py:
     id: 81754e97b3f4
-    last_write_checksum: sha1:10a32b7f778cb0b70b9b8a92f19756c361959e86
-    pristine_git_object: 01041d89ac6d5534fae643321b78ddcc257cd022
+    last_write_checksum: sha1:95b7004b76abadd6630af23b9d1f3366bb90a613
+    pristine_git_object: 2a0db3a4f31e90a8decb70490d4a6ec4c458ba0c
   src/openrouter/components/aabenchmarkentry.py:
     id: e2e0f0b48c82
     last_write_checksum: sha1:89b00ca0879ec0b15748164998c2f976cb905df0
@@ -13296,8 +13364,8 @@ trackedFiles:
     pristine_git_object: 1138e6f6bc025546a86877749ce83aca4c46499a
   src/openrouter/components/additionaltoolsitem.py:
     id: 2761ab789f41
-    last_write_checksum: sha1:2234af5d667ca5c739ba9833f904efee6bf6d801
-    pristine_git_object: f5b957774d2114f035f5b50091eff5198524058e
+    last_write_checksum: sha1:d4eab93308fcfd9a5461db02a722a9f95793a631
+    pristine_git_object: 4a84fc36c825f811df1d71cdbe7debd15eb0eaed
   src/openrouter/components/advisorreasoning.py:
     id: d5af5c19fc73
     last_write_checksum: sha1:0fd32e4ff2d89f7cea861d6e691e82a7e1ff62f2
@@ -13356,8 +13424,8 @@ trackedFiles:
     pristine_git_object: b2fa33dbe51cef3ebba3298492fea70c1112dc95
   src/openrouter/components/alignmentresponsesrejected.py:
     id: f95a8a915824
-    last_write_checksum: sha1:816ac126e1deeca874447c90b36392fdc5dc414e
-    pristine_git_object: 887ee3823877774aea8cde83f82eefa6d87676fd
+    last_write_checksum: sha1:63fa42348a17120bfc7b31dac5d553b428fd0a86
+    pristine_git_object: 0e7bb60371496d8be750d386ec8fa8996dd0cabd
   src/openrouter/components/alignmentrule.py:
     id: 54982e2c3889
     last_write_checksum: sha1:b244b847343e4f1e3c1c3c458e6cf44a5e8a6c34
@@ -13888,8 +13956,8 @@ trackedFiles:
     pristine_git_object: 0231b6421b344b7952fc318cd0bd11cb97154827
   src/openrouter/components/basereasoningconfig.py:
     id: 8bd09a7e873a
-    last_write_checksum: sha1:db86178d4a8ebbd0279ba6107b9ae8a6eafa1c44
-    pristine_git_object: c70517b14d7851590774b1a21cd813827a875e5e
+    last_write_checksum: sha1:857d49757b94655c878dccdf6d51b7b0c8fe6414
+    pristine_git_object: 0a603d3d8cddf202c082e31ef8a48dccb9d2c7d1
   src/openrouter/components/bashservertool.py:
     id: 1c5881bea648
     last_write_checksum: sha1:fd74247241c7371ff595e3b5e8fb1cac31f66ddc
@@ -14318,6 +14386,18 @@ trackedFiles:
     id: b1a795f24e24
     last_write_checksum: sha1:7a4bf8b05ce68e676fb5812d48356c254567c46b
     pristine_git_object: af3a75ddd104affe7b8a2620da156903dfbb798c
+  src/openrouter/components/clockcallitem.py:
+    id: 1e81d6705f51
+    last_write_checksum: sha1:2d9ff11e829532c55c3a5da66591fe3fc27c56c3
+    pristine_git_object: 40aeb44d4ac142d429a8931e6f5d258681ff57dc
+  src/openrouter/components/clockcalloutputitem.py:
+    id: d38145984f1b
+    last_write_checksum: sha1:741db5340f79c72de552103929ebd92d1ea8df01
+    pristine_git_object: 07cd5c6fdff5415b1f2c18d86cd6a65a25488dfd
+  src/openrouter/components/clocktool.py:
+    id: 6343ee7e9535
+    last_write_checksum: sha1:02f96ae55affb8d1d40879b2963dc787ccc3d34c
+    pristine_git_object: af2194fc0bfad08f37a4e87a9b64020714a26cfa
   src/openrouter/components/codeinterpretercallcodedeltaevent.py:
     id: 57cd88fa2bbd
     last_write_checksum: sha1:494b5f489144b2b2e30203bd4cdf43df102508f6
@@ -14574,6 +14654,10 @@ trackedFiles:
     id: 986d9ff993c1
     last_write_checksum: sha1:7e9028b437a9e33a7541ba222cf01e6629f5c74d
     pristine_git_object: 54c7b43902b4c72a43cf4ea1fa965edbdecb5304
+  src/openrouter/components/currenttimereminderitem.py:
+    id: 8a0b6d95350f
+    last_write_checksum: sha1:aab3409427f126db00ab27018e14886534c51e21
+    pristine_git_object: 8d07dcdb899b38c74a13962007dc8f21ac8596d7
   src/openrouter/components/customtool.py:
     id: e83b0c530680
     last_write_checksum: sha1:fa82a245f117959b2a67851155efdb0d4d4797a0
@@ -14782,6 +14866,10 @@ trackedFiles:
     id: 8e87043bec43
     last_write_checksum: sha1:a8930d46fd48231b5350bc284c138c9264638fad
     pristine_git_object: 0b90b1c374c54aba3b1129f296456dc301ccb185
+  src/openrouter/components/experimentalreasoning.py:
+    id: a62a20504b8f
+    last_write_checksum: sha1:947534b3eeef77cc9924f8ea7923682dac692312
+    pristine_git_object: 26238cb1f655c95bdc9b1f8fbe15d6855e029d82
   src/openrouter/components/externaluser.py:
     id: d1757b316a3e
     last_write_checksum: sha1:f9fdc0f3eb752070f903f0f376fd64f08883ec6a
@@ -15288,8 +15376,8 @@ trackedFiles:
     pristine_git_object: d8a39f6587ab7b80f097dda43b908d406539a905
   src/openrouter/components/incompletedetails.py:
     id: 1984e5246b23
-    last_write_checksum: sha1:38a35c72db59842fff15b5e290dcb531c9cb7ba5
-    pristine_git_object: 73633e4141e7e4d9794e900218ddfac9a7bb21e0
+    last_write_checksum: sha1:56023e5ea8fc1e8a943fcc708080e18aad3ce1d1
+    pristine_git_object: d57bdfbf192f7d408afec3683dcfc359fc7301e7
   src/openrouter/components/inputaudio.py:
     id: f8f101a46dda
     last_write_checksum: sha1:3fa85e4d6b2ff7b953301c8b414e204a4c72eab4
@@ -15316,8 +15404,8 @@ trackedFiles:
     pristine_git_object: 0347fb279f757b084116e5edc50b2f441c69e4a0
   src/openrouter/components/inputs_union.py:
     id: 17d6239cb6a7
-    last_write_checksum: sha1:3cc7c236633e75c2e2c56172a3f080594a5e7466
-    pristine_git_object: 21426aeeede5670ea4a3d4efe6c3a3a1d50ec96b
+    last_write_checksum: sha1:c1f50ecb209ce725ff69db61c5fee5860f3d6897
+    pristine_git_object: 35e10e46697ba66584378acd9b0881fb7a99bdae
   src/openrouter/components/inputtext.py:
     id: a995ae96be99
     last_write_checksum: sha1:94c720a449e0d5a3f23ee7195f648422f61ac114
@@ -15936,8 +16024,8 @@ trackedFiles:
     pristine_git_object: 08d990d8cc07b7928158fc55784cd9d613f4c58b
   src/openrouter/components/openresponsesresult.py:
     id: 78f7e33b19e6
-    last_write_checksum: sha1:b77baef3e454b2887f35603e35e3209933e8379e
-    pristine_git_object: 74af2c5a7ed2d7f14c8cf372aec9705c1d4b996b
+    last_write_checksum: sha1:8d0fc7c3f30fd61584187425c516dcecb84caae4
+    pristine_git_object: cbbda1feadcd3f793316c4dbbcb2ff072b6459e1
   src/openrouter/components/openrouterfile.py:
     id: df1961bcb130
     last_write_checksum: sha1:1a9a1b1e640f4d0ef78ce0caa160b5ab342f02cc
@@ -16124,8 +16212,8 @@ trackedFiles:
     pristine_git_object: 616b0f5112e106777b4c096aeea6fef58ff32020
   src/openrouter/components/outputitems.py:
     id: 90f107de3116
-    last_write_checksum: sha1:67213253c5f68778b3ae9f09b97b37845d6f1887
-    pristine_git_object: 07be3d7f3dd2962a3de8a31a0ab9ef91293aac97
+    last_write_checksum: sha1:20c56d0587352df17a707a829cde7c5bb47559c7
+    pristine_git_object: b81fc83115bda0b7d0658be5cb4156f041a77cd3
   src/openrouter/components/outputitemtoolsearchcall.py:
     id: 745440da2bc3
     last_write_checksum: sha1:30856f53e47f0384072bc1459b82ed0bf6f57b3f
@@ -16250,6 +16338,18 @@ trackedFiles:
     id: 5a170d7d1f2e
     last_write_checksum: sha1:9b269bd87a1f704a0f0fa731da57cb35bc960674
     pristine_git_object: d572e3bfa6c8a55afa7d4f057fa17186652a98a1
+  src/openrouter/components/persistentconfigurationupdateitem.py:
+    id: 0669bd06c534
+    last_write_checksum: sha1:6cb99aee943fa70cd726d49f86e5e883857165d5
+    pristine_git_object: a1649a60cdc682e612567b9e3ae6cc80d454ab37
+  src/openrouter/components/persistentreasoning.py:
+    id: cee180c1d53d
+    last_write_checksum: sha1:cc9c6979e91ac536091fadc679f6cb8b961a10b9
+    pristine_git_object: 80989c7c242a78386b442278fc38bf6c04961122
+  src/openrouter/components/persistentreasoningupdate.py:
+    id: d7c1f26e42cb
+    last_write_checksum: sha1:a1546238eaf21934b2fe2c681b0cc237f946b19c
+    pristine_git_object: 53a803ebd3750296562b235a914acd73d54a9e2f
   src/openrouter/components/pipelinestage.py:
     id: b87ef92fdac2
     last_write_checksum: sha1:c084750496c0070666980e5e16822f287715a47d
@@ -16486,6 +16586,10 @@ trackedFiles:
     id: 39d2491701d9
     last_write_checksum: sha1:91e931a7ef777351be84e50d342fe635b0e1d8be
     pristine_git_object: 79fc4af70b05b0bb716ccd1ba43ec1e7443ec41a
+  src/openrouter/components/reasoningdeadlineitem.py:
+    id: a4634d29ee30
+    last_write_checksum: sha1:6fecacfefeec73ac8bc1571366af4e6fd7151da7
+    pristine_git_object: 03bacf94983e0ff136ab97e1a293a2261720ccd4
   src/openrouter/components/reasoningdeltaevent.py:
     id: 6de06228d1f6
     last_write_checksum: sha1:efff164cfffbf6b89ab270ac4912243649149457
@@ -16604,8 +16708,8 @@ trackedFiles:
     pristine_git_object: 4ce1bb3d5b4c7b38de27fb2f567dfefb4d997287
   src/openrouter/components/responsesrequest.py:
     id: 8c850080ec5d
-    last_write_checksum: sha1:4e096ec71165132d0d1aa512a3696211a2374859
-    pristine_git_object: 2a4fa55c8ccf77b24e8ad1408baab53dd72c2d82
+    last_write_checksum: sha1:6e1e619065c27495dce97c49406d06ff0f6ffe1e
+    pristine_git_object: eb38ae25dc838f1055ca591e834be17051c75d68
   src/openrouter/components/responsesstreamingresponse.py:
     id: 142379f3bd90
     last_write_checksum: sha1:a48d6f3610f5d15248ef4d25a0d88a0a4a1a9db7
@@ -17072,8 +17176,8 @@ trackedFiles:
     pristine_git_object: 61f716e4713759aff37d73562aa55ab335b3a178
   src/openrouter/components/toolsearchoutputitem.py:
     id: 8d1db20e5746
-    last_write_checksum: sha1:9f29349c7ea8d56f1fb037c8cb5c7154ab3d44a7
-    pristine_git_object: c0d2269df7a9feee11273e584089be12ff20c6b9
+    last_write_checksum: sha1:b71f368898f41eaf2201a24f00ecb2bb8ec87436
+    pristine_git_object: 3472a4958b4cd1860321876d3d6cc6b8e6cb73ad
   src/openrouter/components/toolsearchservertool.py:
     id: 3aa6de41ca07
     last_write_checksum: sha1:21dc898a1519400cbfbda4aa35eda60a9dcbf668
@@ -24184,3 +24288,10 @@ examples:
         "500":
           application/json: {"error": {"code": 500, "message": "Internal Server Error"}}
 examplesVersion: 1.0.2
+releaseNotes: |
+  ## Python SDK Changes:
+  * `open_router.batch.create_batches()`:  `response.results[].response.body.union(OpenResponsesResult)` **Changed**
+  * `open_router.batch.get_batches()`:  `response.results[].response.body.union(OpenResponsesResult)` **Changed**
+  * `open_router.batch.cancel()`:  `response.results[].response.body.union(OpenResponsesResult)` **Changed**
+  * `open_router.batch.get_results()`:  `response.data[].response.body.union(OpenResponsesResult)` **Changed**
+  * `open_router.presets.create_presets_responses()`:  `request` **Changed**

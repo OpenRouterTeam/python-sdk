@@ -11,6 +11,7 @@ from .applypatchservertool import ApplyPatchServerTool, ApplyPatchServerToolType
 from .armorsafeguardresult import ArmorSafeguardResult, ArmorSafeguardResultTypedDict
 from .baseinputs_union import BaseInputsUnion, BaseInputsUnionTypedDict
 from .basereasoningconfig import BaseReasoningConfig, BaseReasoningConfigTypedDict
+from .clocktool import ClockTool, ClockToolTypedDict
 from .codeinterpreterservertool import (
     CodeInterpreterServerTool,
     CodeInterpreterServerToolTypedDict,
@@ -173,6 +174,7 @@ OpenResponsesResultToolUnionTypedDict = TypeAliasType(
     "OpenResponsesResultToolUnionTypedDict",
     Union[
         CodexLocalShellToolTypedDict,
+        ClockToolTypedDict,
         ApplyPatchServerToolTypedDict,
         ShellServerToolTypedDict,
         CodeInterpreterServerToolTypedDict,
@@ -180,9 +182,9 @@ OpenResponsesResultToolUnionTypedDict = TypeAliasType(
         ComputerUseServerToolTypedDict,
         FileSearchServerToolTypedDict,
         CustomToolTypedDict,
-        LegacyWebSearchServerToolTypedDict,
         WebSearchServerToolTypedDict,
         OpenResponsesResultToolFunctionTypedDict,
+        LegacyWebSearchServerToolTypedDict,
         Preview20250311WebSearchServerToolTypedDict,
         PreviewWebSearchServerToolTypedDict,
         ImageGenerationServerToolTypedDict,
@@ -217,6 +219,7 @@ _OPEN_RESPONSES_RESULT_TOOL_UNION_VARIANTS: dict[str, Any] = {
     "apply_patch": ApplyPatchServerTool,
     "custom": CustomTool,
     "namespace": NamespaceTool,
+    "clock": ClockTool,
 }
 
 
@@ -237,6 +240,7 @@ OpenResponsesResultToolUnion = Annotated[
         ApplyPatchServerTool,
         CustomTool,
         NamespaceTool,
+        ClockTool,
         UnknownOpenResponsesResultToolUnion,
     ],
     BeforeValidator(

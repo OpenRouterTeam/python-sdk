@@ -10,6 +10,7 @@ from typing_extensions import NotRequired, TypedDict
 IncompleteDetailsReason = Union[
     Literal[
         "max_output_tokens",
+        "reasoning_deadline_exceeded",
         "content_filter",
     ],
     UnrecognizedStr,
