@@ -1,0 +1,14 @@
+---
+title: "PersistentConfigurationUpdateItem"
+---
+
+Append after a tool result to renew the active turn for another 24 hours.
+
+
+## Fields
+
+| Field                                                                                                      | Type                                                                                                       | Required                                                                                                   | Description                                                                                                | Example                                                                                                    |
+| ---------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+| `id`                                                                                                       | *OptionalNullable[str]*                                                                                    | ➖                                                                                         | N/A                                                                                                        |                                                                                                            |
+| `reasoning`                                                                                                | [components.PersistentReasoningUpdate](../components/persistentreasoningupdate.mdx)                         | ✔️                                                                                         | Renew the deadline without changing the preceding conversation.                                            | \{<br/>"experimental": \{<br/>"persistent": \{<br/>"deadline": "24h"<br/>}<br/>}<br/>}                        |
+| `type`                                                                                                     | [components.PersistentConfigurationUpdateItemType](../components/persistentconfigurationupdateitemtype.mdx) | ✔️                                                                                         | N/A                                                                                                        |                                                                                                            |

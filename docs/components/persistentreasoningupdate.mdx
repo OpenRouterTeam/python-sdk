@@ -1,0 +1,12 @@
+---
+title: "PersistentReasoningUpdate"
+---
+
+Renew the deadline without changing the preceding conversation.
+
+
+## Fields
+
+| Field                                                                                                 | Type                                                                                                  | Required                                                                                              | Description                                                                                           | Example                                                                                               |
+| ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| `experimental`                                                                                        | [Nullable[components.ExperimentalReasoning]](../components/experimentalreasoning.mdx)                  | ✔️                                                                                    | Responses-only persistent reasoning. Replay all output items in order, including encrypted reasoning. | \{<br/>"persistent": \{<br/>"deadline": "24h"<br/>}<br/>}                                               |

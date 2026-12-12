@@ -20,6 +20,7 @@ from .autobetarouterplugin import AutoBetaRouterPlugin, AutoBetaRouterPluginType
 from .autorouterplugin import AutoRouterPlugin, AutoRouterPluginTypedDict
 from .bashservertool import BashServerTool, BashServerToolTypedDict
 from .chatdebugoptions import ChatDebugOptions, ChatDebugOptionsTypedDict
+from .clocktool import ClockTool, ClockToolTypedDict
 from .codeinterpreterservertool import (
     CodeInterpreterServerTool,
     CodeInterpreterServerToolTypedDict,
@@ -33,6 +34,7 @@ from .contextcompressionplugin import (
 from .customtool import CustomTool, CustomToolTypedDict
 from .datetimeservertool import DatetimeServerTool, DatetimeServerToolTypedDict
 from .deferredtoolscontrol import DeferredToolsControl, DeferredToolsControlTypedDict
+from .experimentalreasoning import ExperimentalReasoning, ExperimentalReasoningTypedDict
 from .fileparserplugin import FileParserPlugin, FileParserPluginTypedDict
 from .filesearchservertool import FileSearchServerTool, FileSearchServerToolTypedDict
 from .filesservertool import FilesServerTool, FilesServerToolTypedDict
@@ -223,6 +225,8 @@ class ReasoningConfigTypedDict(TypedDict):
     context: NotRequired[Nullable[ReasoningContext]]
     r"""Controls which reasoning is available to the model. `auto` uses the model default (same as omitting); `all_turns` includes reasoning from earlier turns passed in input; `current_turn` limits to the current turn only. Only supported by OpenAI GPT-5.6 and newer."""
     effort: NotRequired[Nullable[ReasoningEffort]]
+    experimental: NotRequired[Nullable[ExperimentalReasoningTypedDict]]
+    r"""Responses-only persistent reasoning. Replay all output items in order, including encrypted reasoning."""
     mode: NotRequired[Nullable[ReasoningMode]]
     r"""Selects the reasoning mode. `standard` is the default; `pro` engages deeper reasoning on models that support it, billed at standard token rates. Only supported by OpenAI GPT-5.6 and newer."""
     summary: NotRequired[Nullable[ReasoningSummaryVerbosity]]
@@ -236,6 +240,9 @@ class ReasoningConfig(BaseModel):
 
     effort: OptionalNullable[ReasoningEffort] = UNSET
 
+    experimental: OptionalNullable[ExperimentalReasoning] = UNSET
+    r"""Responses-only persistent reasoning. Replay all output items in order, including encrypted reasoning."""
+
     mode: OptionalNullable[ReasoningMode] = UNSET
     r"""Selects the reasoning mode. `standard` is the default; `pro` engages deeper reasoning on models that support it, billed at standard token rates. Only supported by OpenAI GPT-5.6 and newer."""
 
@@ -248,10 +255,26 @@ class ReasoningConfig(BaseModel):
     @model_serializer(mode="wrap")
     def serialize_model(self, handler):
         optional_fields = set(
-            ["context", "effort", "mode", "summary", "enabled", "max_tokens"]
+            [
+                "context",
+                "effort",
+                "experimental",
+                "mode",
+                "summary",
+                "enabled",
+                "max_tokens",
+            ]
         )
         nullable_fields = set(
-            ["context", "effort", "mode", "summary", "enabled", "max_tokens"]
+            [
+                "context",
+                "effort",
+                "experimental",
+                "mode",
+                "summary",
+                "enabled",
+                "max_tokens",
+            ]
         )
         serialized = handler(self)
         m = {}
@@ -392,32 +415,33 @@ ResponsesRequestToolUnionTypedDict = TypeAliasType(
     "ResponsesRequestToolUnionTypedDict",
     Union[
         CodexLocalShellToolTypedDict,
+        ClockToolTypedDict,
         ApplyPatchServerToolTypedDict,
         ShellServerToolTypedDict,
         SearchModelsServerToolOpenRouterTypedDict,
-        WebFetchServerToolTypedDict,
+        WebSearchServerToolOpenRouterTypedDict,
         McpServerToolOpenRouterTypedDict,
-        ToolSearchServerToolTypedDict,
         CodeInterpreterServerToolTypedDict,
+        ToolSearchServerToolTypedDict,
         ShellServerToolOpenRouterTypedDict,
         BashServerToolTypedDict,
         ApplyPatchServerToolOpenRouterTypedDict,
-        WebSearchServerToolOpenRouterTypedDict,
+        WebFetchServerToolTypedDict,
         ImageGenerationServerToolOpenRouterTypedDict,
         FusionServerToolOpenRouterTypedDict,
-        FilesServerToolTypedDict,
         AdvisorServerToolOpenRouterTypedDict,
         SubagentServerToolOpenRouterTypedDict,
         DatetimeServerToolTypedDict,
+        FilesServerToolTypedDict,
         NamespaceToolTypedDict,
         ComputerUseServerToolTypedDict,
         FileSearchServerToolTypedDict,
         CustomToolTypedDict,
-        PreviewWebSearchServerToolTypedDict,
         ResponsesRequestToolFunctionTypedDict,
-        WebSearchServerToolTypedDict,
         Preview20250311WebSearchServerToolTypedDict,
         LegacyWebSearchServerToolTypedDict,
+        WebSearchServerToolTypedDict,
+        PreviewWebSearchServerToolTypedDict,
         ImageGenerationServerToolTypedDict,
         McpServerToolTypedDict,
     ],
@@ -462,6 +486,7 @@ ResponsesRequestToolUnion = Annotated[
         Annotated[ShellServerToolOpenRouter, Tag("openrouter:shell")],
         Annotated[ToolSearchServerTool, Tag("openrouter:tool_search")],
         Annotated[McpServerToolOpenRouter, Tag("openrouter:mcp")],
+        Annotated[ClockTool, Tag("clock")],
     ],
     Discriminator(lambda m: get_discriminator(m, "type", "type")),
 ]

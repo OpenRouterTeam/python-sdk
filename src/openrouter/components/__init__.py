@@ -1441,6 +1441,13 @@ if TYPE_CHECKING:
         ClientClosedRequestResponseErrorData,
         ClientClosedRequestResponseErrorDataTypedDict,
     )
+    from .clockcallitem import ClockCallItem, ClockCallItemType, ClockCallItemTypedDict
+    from .clockcalloutputitem import (
+        ClockCallOutputItem,
+        ClockCallOutputItemType,
+        ClockCallOutputItemTypedDict,
+    )
+    from .clocktool import ClockTool, ClockToolType, ClockToolTypedDict
     from .codeinterpretercallcodedeltaevent import (
         CodeInterpreterCallCodeDeltaEvent,
         CodeInterpreterCallCodeDeltaEventType,
@@ -1744,6 +1751,11 @@ if TYPE_CHECKING:
         CreateWorkspaceResponse,
         CreateWorkspaceResponseTypedDict,
     )
+    from .currenttimereminderitem import (
+        CurrentTimeReminderItem,
+        CurrentTimeReminderItemType,
+        CurrentTimeReminderItemTypedDict,
+    )
     from .customtool import (
         CustomTool,
         CustomToolTypeCustom,
@@ -2033,6 +2045,10 @@ if TYPE_CHECKING:
         EnumCapabilityTypedDict,
     )
     from .errorevent import ErrorEvent, ErrorEventType, ErrorEventTypedDict
+    from .experimentalreasoning import (
+        ExperimentalReasoning,
+        ExperimentalReasoningTypedDict,
+    )
     from .externaluser import ExternalUser, ExternalUserTypedDict
     from .externaluserresponse import (
         ExternalUserResponse,
@@ -4385,6 +4401,20 @@ if TYPE_CHECKING:
         PerfLast30mByWorkloadTypedDict,
     )
     from .perrequestlimits import PerRequestLimits, PerRequestLimitsTypedDict
+    from .persistentconfigurationupdateitem import (
+        PersistentConfigurationUpdateItem,
+        PersistentConfigurationUpdateItemType,
+        PersistentConfigurationUpdateItemTypedDict,
+    )
+    from .persistentreasoning import (
+        Deadline,
+        PersistentReasoning,
+        PersistentReasoningTypedDict,
+    )
+    from .persistentreasoningupdate import (
+        PersistentReasoningUpdate,
+        PersistentReasoningUpdateTypedDict,
+    )
     from .pipelinestage import PipelineStage, PipelineStageTypedDict
     from .pipelinestagetype import PipelineStageType
     from .prediction import (
@@ -4675,6 +4705,12 @@ if TYPE_CHECKING:
         RankingsDailyResponseTypedDict,
     )
     from .reasoningcontext import ReasoningContext
+    from .reasoningdeadlineitem import (
+        ReasoningDeadlineItem,
+        ReasoningDeadlineItemReason,
+        ReasoningDeadlineItemType,
+        ReasoningDeadlineItemTypedDict,
+    )
     from .reasoningdeltaevent import (
         ReasoningDeltaEvent,
         ReasoningDeltaEventType,
@@ -6720,6 +6756,15 @@ __all__ = [
     "ClearToolInputsTypedDict",
     "ClientClosedRequestResponseErrorData",
     "ClientClosedRequestResponseErrorDataTypedDict",
+    "ClockCallItem",
+    "ClockCallItemType",
+    "ClockCallItemTypedDict",
+    "ClockCallOutputItem",
+    "ClockCallOutputItemType",
+    "ClockCallOutputItemTypedDict",
+    "ClockTool",
+    "ClockToolType",
+    "ClockToolTypedDict",
     "Code",
     "CodeEndpointNotFound",
     "CodeEnum",
@@ -6950,6 +6995,9 @@ __all__ = [
     "Criterion",
     "CriterionTypedDict",
     "Crv",
+    "CurrentTimeReminderItem",
+    "CurrentTimeReminderItemType",
+    "CurrentTimeReminderItemTypedDict",
     "CustomOrigin",
     "CustomOriginState",
     "CustomOriginStatus",
@@ -6986,6 +7034,7 @@ __all__ = [
     "DatetimeServerToolConfigTypedDict",
     "DatetimeServerToolType",
     "DatetimeServerToolTypedDict",
+    "Deadline",
     "DebugEvent",
     "DebugEventDebug",
     "DebugEventDebugTypedDict",
@@ -7173,6 +7222,8 @@ __all__ = [
     "ErrorTypeMcpProtocolError",
     "ErrorTypeMcpToolExecutionError",
     "ErrorTypedDict",
+    "ExperimentalReasoning",
+    "ExperimentalReasoningTypedDict",
     "ExternalUser",
     "ExternalUserResponse",
     "ExternalUserResponseTypedDict",
@@ -8816,6 +8867,13 @@ __all__ = [
     "PercentileThroughputCutoffsTypedDict",
     "PerfLast30mByWorkload",
     "PerfLast30mByWorkloadTypedDict",
+    "PersistentConfigurationUpdateItem",
+    "PersistentConfigurationUpdateItemType",
+    "PersistentConfigurationUpdateItemTypedDict",
+    "PersistentReasoning",
+    "PersistentReasoningTypedDict",
+    "PersistentReasoningUpdate",
+    "PersistentReasoningUpdateTypedDict",
     "PiiFilter",
     "PiiFilterAction",
     "PiiFilterTypedDict",
@@ -9047,6 +9105,10 @@ __all__ = [
     "ReasoningConfig",
     "ReasoningConfigTypedDict",
     "ReasoningContext",
+    "ReasoningDeadlineItem",
+    "ReasoningDeadlineItemReason",
+    "ReasoningDeadlineItemType",
+    "ReasoningDeadlineItemTypedDict",
     "ReasoningDeltaEvent",
     "ReasoningDeltaEventType",
     "ReasoningDeltaEventTypedDict",
@@ -11027,6 +11089,15 @@ _dynamic_imports: dict[str, str] = {
     "ClassifierSetFilterOperator": ".classifiersetfilteroperator",
     "ClientClosedRequestResponseErrorData": ".clientclosedrequestresponseerrordata",
     "ClientClosedRequestResponseErrorDataTypedDict": ".clientclosedrequestresponseerrordata",
+    "ClockCallItem": ".clockcallitem",
+    "ClockCallItemType": ".clockcallitem",
+    "ClockCallItemTypedDict": ".clockcallitem",
+    "ClockCallOutputItem": ".clockcalloutputitem",
+    "ClockCallOutputItemType": ".clockcalloutputitem",
+    "ClockCallOutputItemTypedDict": ".clockcalloutputitem",
+    "ClockTool": ".clocktool",
+    "ClockToolType": ".clocktool",
+    "ClockToolTypedDict": ".clocktool",
     "CodeInterpreterCallCodeDeltaEvent": ".codeinterpretercallcodedeltaevent",
     "CodeInterpreterCallCodeDeltaEventType": ".codeinterpretercallcodedeltaevent",
     "CodeInterpreterCallCodeDeltaEventTypedDict": ".codeinterpretercallcodedeltaevent",
@@ -11219,6 +11290,9 @@ _dynamic_imports: dict[str, str] = {
     "CreateWorkspaceRequestTypedDict": ".createworkspacerequest",
     "CreateWorkspaceResponse": ".createworkspaceresponse",
     "CreateWorkspaceResponseTypedDict": ".createworkspaceresponse",
+    "CurrentTimeReminderItem": ".currenttimereminderitem",
+    "CurrentTimeReminderItemType": ".currenttimereminderitem",
+    "CurrentTimeReminderItemTypedDict": ".currenttimereminderitem",
     "CustomTool": ".customtool",
     "CustomToolTypeCustom": ".customtool",
     "CustomToolTypedDict": ".customtool",
@@ -11431,6 +11505,8 @@ _dynamic_imports: dict[str, str] = {
     "ErrorEvent": ".errorevent",
     "ErrorEventType": ".errorevent",
     "ErrorEventTypedDict": ".errorevent",
+    "ExperimentalReasoning": ".experimentalreasoning",
+    "ExperimentalReasoningTypedDict": ".experimentalreasoning",
     "ExternalUser": ".externaluser",
     "ExternalUserTypedDict": ".externaluser",
     "ExternalUserResponse": ".externaluserresponse",
@@ -13223,6 +13299,14 @@ _dynamic_imports: dict[str, str] = {
     "PerfLast30mByWorkloadTypedDict": ".perflast30mbyworkload",
     "PerRequestLimits": ".perrequestlimits",
     "PerRequestLimitsTypedDict": ".perrequestlimits",
+    "PersistentConfigurationUpdateItem": ".persistentconfigurationupdateitem",
+    "PersistentConfigurationUpdateItemType": ".persistentconfigurationupdateitem",
+    "PersistentConfigurationUpdateItemTypedDict": ".persistentconfigurationupdateitem",
+    "Deadline": ".persistentreasoning",
+    "PersistentReasoning": ".persistentreasoning",
+    "PersistentReasoningTypedDict": ".persistentreasoning",
+    "PersistentReasoningUpdate": ".persistentreasoningupdate",
+    "PersistentReasoningUpdateTypedDict": ".persistentreasoningupdate",
     "PipelineStage": ".pipelinestage",
     "PipelineStageTypedDict": ".pipelinestage",
     "PipelineStageType": ".pipelinestagetype",
@@ -13458,6 +13542,10 @@ _dynamic_imports: dict[str, str] = {
     "RankingsDailyResponse": ".rankingsdailyresponse",
     "RankingsDailyResponseTypedDict": ".rankingsdailyresponse",
     "ReasoningContext": ".reasoningcontext",
+    "ReasoningDeadlineItem": ".reasoningdeadlineitem",
+    "ReasoningDeadlineItemReason": ".reasoningdeadlineitem",
+    "ReasoningDeadlineItemType": ".reasoningdeadlineitem",
+    "ReasoningDeadlineItemTypedDict": ".reasoningdeadlineitem",
     "ReasoningDeltaEvent": ".reasoningdeltaevent",
     "ReasoningDeltaEventType": ".reasoningdeltaevent",
     "ReasoningDeltaEventTypedDict": ".reasoningdeltaevent",
