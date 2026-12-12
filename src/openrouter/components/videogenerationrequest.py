@@ -148,6 +148,7 @@ class VideoGenerationRequestOptionsTypedDict(TypedDict):
     inocloud: NotRequired[Dict[str, Any]]
     io_net: NotRequired[Dict[str, Any]]
     ionstream: NotRequired[Dict[str, Any]]
+    juice: NotRequired[Dict[str, Any]]
     klusterai: NotRequired[Dict[str, Any]]
     krea: NotRequired[Dict[str, Any]]
     kt: NotRequired[Dict[str, Any]]
@@ -422,6 +423,8 @@ class VideoGenerationRequestOptions(BaseModel):
     io_net: Annotated[Optional[Dict[str, Any]], pydantic.Field(alias="io-net")] = None
 
     ionstream: Optional[Dict[str, Any]] = None
+
+    juice: Optional[Dict[str, Any]] = None
 
     klusterai: Optional[Dict[str, Any]] = None
 
@@ -706,6 +709,7 @@ class VideoGenerationRequestOptions(BaseModel):
                 "inocloud",
                 "io-net",
                 "ionstream",
+                "juice",
                 "klusterai",
                 "krea",
                 "kt",

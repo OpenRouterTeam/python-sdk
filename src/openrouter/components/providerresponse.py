@@ -96,6 +96,7 @@ ProviderResponseProviderName = Union[
         "Io Net",
         "Inferact vLLM",
         "Inflection",
+        "Juice",
         "KT",
         "LangChain",
         "Liquid",

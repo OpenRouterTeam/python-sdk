@@ -146,6 +146,7 @@ Provider = Union[
         "inflection",
         "io-net",
         "ionstream",
+        "juice",
         "krea",
         "kt",
         "langchain",
