@@ -17,6 +17,10 @@ from .applypatchservertool_openrouter import (
 )
 from .armorplugin import ArmorPlugin, ArmorPluginTypedDict
 from .autobetarouterplugin import AutoBetaRouterPlugin, AutoBetaRouterPluginTypedDict
+from .autoparetorouterplugin import (
+    AutoParetoRouterPlugin,
+    AutoParetoRouterPluginTypedDict,
+)
 from .autorouterplugin import AutoRouterPlugin, AutoRouterPluginTypedDict
 from .bashservertool import BashServerTool, BashServerToolTypedDict
 from .chatdebugoptions import ChatDebugOptions, ChatDebugOptionsTypedDict
@@ -187,13 +191,14 @@ ResponsesRequestPluginTypedDict = TypeAliasType(
         SwitchyardRouterPluginTypedDict,
         FileParserPluginTypedDict,
         ContextCompressionPluginTypedDict,
-        WebFetchPluginTypedDict,
         ParetoRouterPluginTypedDict,
         JevRouterPluginTypedDict,
+        WebFetchPluginTypedDict,
+        AutoParetoRouterPluginTypedDict,
         AutoBetaRouterPluginTypedDict,
         AlignmentPluginTypedDict,
-        FusionPluginTypedDict,
         AutoRouterPluginTypedDict,
+        FusionPluginTypedDict,
         ArmorPluginTypedDict,
         WebSearchPluginTypedDict,
     ],
@@ -205,6 +210,7 @@ ResponsesRequestPlugin = Annotated[
         Annotated[AlignmentPlugin, Tag("alignment")],
         Annotated[ArmorPlugin, Tag("armor")],
         Annotated[AutoBetaRouterPlugin, Tag("auto-beta-router")],
+        Annotated[AutoParetoRouterPlugin, Tag("auto-pareto-router")],
         Annotated[AutoRouterPlugin, Tag("auto-router")],
         Annotated[ContextCompressionPlugin, Tag("context-compression")],
         Annotated[FileParserPlugin, Tag("file-parser")],
