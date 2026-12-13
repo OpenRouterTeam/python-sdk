@@ -75,7 +75,7 @@ class GetGenerationGlobals(BaseModel):
 
 class GetGenerationRequestTypedDict(TypedDict):
     id: str
-    r"""The generation ID"""
+    r"""The generation ID, including a 3D generation job ID"""
     http_referer: NotRequired[str]
     r"""The app identifier should be your app's URL and is used as the primary identifier for rankings.
     This is used to track API usage per application.
@@ -95,7 +95,7 @@ class GetGenerationRequest(BaseModel):
     id: Annotated[
         str, FieldMetadata(query=QueryParamMetadata(style="form", explode=True))
     ]
-    r"""The generation ID"""
+    r"""The generation ID, including a 3D generation job ID"""
 
     http_referer: Annotated[
         Optional[str],
