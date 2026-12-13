@@ -26,7 +26,7 @@ class Generations(BaseSDK):
     ) -> components.GenerationResponse:
         r"""Get request & usage metadata for a generation
 
-        :param id: The generation ID
+        :param id: The generation ID, including a 3D generation job ID
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
             This is used to track API usage per application.
 
@@ -187,7 +187,7 @@ class Generations(BaseSDK):
     ) -> components.GenerationResponse:
         r"""Get request & usage metadata for a generation
 
-        :param id: The generation ID
+        :param id: The generation ID, including a 3D generation job ID
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
             This is used to track API usage per application.
 

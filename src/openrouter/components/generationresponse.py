@@ -23,6 +23,7 @@ APIType = Union[
         "decisions",
         "extractions",
         "video",
+        "3d",
         "tts",
         "stt",
         "image",
