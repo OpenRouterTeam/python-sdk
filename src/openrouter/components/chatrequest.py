@@ -8,10 +8,6 @@ from .anthropiccachecontroldirective import (
 )
 from .armorplugin import ArmorPlugin, ArmorPluginTypedDict
 from .autobetarouterplugin import AutoBetaRouterPlugin, AutoBetaRouterPluginTypedDict
-from .autoparetorouterplugin import (
-    AutoParetoRouterPlugin,
-    AutoParetoRouterPluginTypedDict,
-)
 from .autorouterplugin import AutoRouterPlugin, AutoRouterPluginTypedDict
 from .chatdebugoptions import ChatDebugOptions, ChatDebugOptionsTypedDict
 from .chatformatgrammarconfig import (
@@ -96,14 +92,13 @@ ChatRequestPluginTypedDict = TypeAliasType(
         SwitchyardRouterPluginTypedDict,
         FileParserPluginTypedDict,
         ContextCompressionPluginTypedDict,
+        WebFetchPluginTypedDict,
         ParetoRouterPluginTypedDict,
         JevRouterPluginTypedDict,
-        WebFetchPluginTypedDict,
-        AutoParetoRouterPluginTypedDict,
         AutoBetaRouterPluginTypedDict,
         AlignmentPluginTypedDict,
-        AutoRouterPluginTypedDict,
         FusionPluginTypedDict,
+        AutoRouterPluginTypedDict,
         ArmorPluginTypedDict,
         WebSearchPluginTypedDict,
     ],
@@ -115,7 +110,6 @@ ChatRequestPlugin = Annotated[
         Annotated[AlignmentPlugin, Tag("alignment")],
         Annotated[ArmorPlugin, Tag("armor")],
         Annotated[AutoBetaRouterPlugin, Tag("auto-beta-router")],
-        Annotated[AutoParetoRouterPlugin, Tag("auto-pareto-router")],
         Annotated[AutoRouterPlugin, Tag("auto-router")],
         Annotated[ContextCompressionPlugin, Tag("context-compression")],
         Annotated[FileParserPlugin, Tag("file-parser")],

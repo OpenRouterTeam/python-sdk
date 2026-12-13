@@ -48,7 +48,7 @@ ProviderPreferencesIgnore = TypeAliasType(
 )
 
 
-class ProviderPreferencesMaxPriceTypedDict(TypedDict):
+class MaxPriceTypedDict(TypedDict):
     r"""The object specifying the maximum price you want to pay for this request. USD price per million tokens, for prompt and completion."""
 
     audio: NotRequired[str]
@@ -63,7 +63,7 @@ class ProviderPreferencesMaxPriceTypedDict(TypedDict):
     r"""Maximum price in USD per request"""
 
 
-class ProviderPreferencesMaxPrice(BaseModel):
+class MaxPrice(BaseModel):
     r"""The object specifying the maximum price you want to pay for this request. USD price per million tokens, for prompt and completion."""
 
     audio: Optional[str] = None
@@ -149,7 +149,7 @@ class ProviderPreferencesTypedDict(TypedDict):
     r"""Whether to restrict routing to only models that allow text distillation. When true, only models where the author has allowed distillation will be used."""
     ignore: NotRequired[Nullable[List[ProviderPreferencesIgnoreTypedDict]]]
     r"""List of provider slugs to ignore. If provided, this list is merged with your account-wide ignored provider settings for this request."""
-    max_price: NotRequired[ProviderPreferencesMaxPriceTypedDict]
+    max_price: NotRequired[MaxPriceTypedDict]
     r"""The object specifying the maximum price you want to pay for this request. USD price per million tokens, for prompt and completion."""
     only: NotRequired[Nullable[List[ProviderPreferencesOnlyTypedDict]]]
     r"""List of provider slugs to allow. If provided, this list is merged with your account-wide allowed provider settings for this request."""
@@ -196,7 +196,7 @@ class ProviderPreferences(BaseModel):
     ignore: OptionalNullable[List[ProviderPreferencesIgnore]] = UNSET
     r"""List of provider slugs to ignore. If provided, this list is merged with your account-wide ignored provider settings for this request."""
 
-    max_price: Optional[ProviderPreferencesMaxPrice] = None
+    max_price: Optional[MaxPrice] = None
     r"""The object specifying the maximum price you want to pay for this request. USD price per million tokens, for prompt and completion."""
 
     only: OptionalNullable[List[ProviderPreferencesOnly]] = UNSET
