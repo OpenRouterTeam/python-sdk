@@ -2,13 +2,13 @@
 
 from .basesdk import BaseSDK
 from .sdkconfiguration import SDKConfiguration
-from openrouter.decisions import Decisions
+from openrouter.alpha_decisions import AlphaDecisions
 from openrouter.extractions import Extractions
 from typing import Optional
 
 
 class Alpha(BaseSDK):
-    decisions: Decisions
+    decisions: AlphaDecisions
     r"""Alpha feature endpoints for Decisions requests"""
     extractions: Extractions
     r"""Alpha feature endpoints for Extractions requests"""
@@ -21,7 +21,9 @@ class Alpha(BaseSDK):
         self._init_sdks()
 
     def _init_sdks(self):
-        self.decisions = Decisions(self.sdk_configuration, parent_ref=self.parent_ref)
+        self.decisions = AlphaDecisions(
+            self.sdk_configuration, parent_ref=self.parent_ref
+        )
         self.extractions = Extractions(
             self.sdk_configuration, parent_ref=self.parent_ref
         )

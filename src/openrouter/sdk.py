@@ -28,6 +28,7 @@ if TYPE_CHECKING:
     from openrouter.containers import Containers
     from openrouter.credits import Credits
     from openrouter.datasets import Datasets
+    from openrouter.decisions import Decisions
     from openrouter.embeddings import Embeddings
     from openrouter.endpoints import Endpoints
     from openrouter.externalusers import ExternalUsers
@@ -86,6 +87,8 @@ class OpenRouter(BaseSDK):
     r"""Credit management endpoints"""
     datasets: "Datasets"
     r"""Public OpenRouter usage datasets. Data returned by these endpoints is licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/): reuse and republish it, including commercially, with attribution to OpenRouter."""
+    decisions: "Decisions"
+    r"""Decisions endpoints"""
     embeddings: "Embeddings"
     r"""Text embedding endpoints"""
     endpoints: "Endpoints"
@@ -150,6 +153,7 @@ class OpenRouter(BaseSDK):
         "containers": ("openrouter.containers", "Containers"),
         "credits": ("openrouter.credits", "Credits"),
         "datasets": ("openrouter.datasets", "Datasets"),
+        "decisions": ("openrouter.decisions", "Decisions"),
         "embeddings": ("openrouter.embeddings", "Embeddings"),
         "endpoints": ("openrouter.endpoints", "Endpoints"),
         "external_users": ("openrouter.externalusers", "ExternalUsers"),

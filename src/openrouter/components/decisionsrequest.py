@@ -27,8 +27,8 @@ from typing import Any, Dict, List, Optional, Union
 from typing_extensions import Annotated, NotRequired, TypeAliasType, TypedDict
 
 
-QuestionsTypedDict = TypeAliasType(
-    "QuestionsTypedDict",
+DecisionsRequestQuestionsTypedDict = TypeAliasType(
+    "DecisionsRequestQuestionsTypedDict",
     Union[
         DecisionsBoxQuestionTypedDict,
         DecisionsNoulQuestionTypedDict,
@@ -39,7 +39,7 @@ QuestionsTypedDict = TypeAliasType(
 r"""A Decisions question using a boolean, choice, ordered score, or image bounding-box evaluation."""
 
 
-Questions = Annotated[
+DecisionsRequestQuestions = Annotated[
     Union[
         Annotated[DecisionsBoxQuestion, Tag("box")],
         Annotated[DecisionsChoiceQuestion, Tag("choice")],
@@ -51,18 +51,22 @@ Questions = Annotated[
 r"""A Decisions question using a boolean, choice, ordered score, or image bounding-box evaluation."""
 
 
-StateTypedDict = TypeAliasType("StateTypedDict", Union[str, Dict[str, Any], List[Any]])
+DecisionsRequestStateTypedDict = TypeAliasType(
+    "DecisionsRequestStateTypedDict", Union[str, Dict[str, Any], List[Any]]
+)
 r"""The content to evaluate: a plain string, or a JSON object or array of related context."""
 
 
-State = TypeAliasType("State", Union[str, Dict[str, Any], List[Any]])
+DecisionsRequestState = TypeAliasType(
+    "DecisionsRequestState", Union[str, Dict[str, Any], List[Any]]
+)
 r"""The content to evaluate: a plain string, or a JSON object or array of related context."""
 
 
 class DecisionsRequestTypedDict(TypedDict):
     model: str
-    questions: Dict[str, QuestionsTypedDict]
-    state: StateTypedDict
+    questions: Dict[str, DecisionsRequestQuestionsTypedDict]
+    state: DecisionsRequestStateTypedDict
     r"""The content to evaluate: a plain string, or a JSON object or array of related context."""
     assets: NotRequired[Dict[str, DecisionsImageAssetTypedDict]]
     r"""Images keyed by reference string, as in TypeSafe's API. Write a reference wherever the image belongs in `state`, `instructions`, or `criteria`; every asset must be referenced at least once, or the request fails with `400` naming the unused key. TypeSafe Jev endpoints receive `assets` as written and read a reference as a whole string value or inside longer text. Every other provider has each whole-string reference resolved to an `image_url` part before the request is sent, so it is accepted only where that provider reads `image_url` parts (top-level `state` items), and a reference inside longer text fails with `400`. `image_url` parts and `assets` can be mixed in one request."""
@@ -77,9 +81,9 @@ class DecisionsRequestTypedDict(TypedDict):
 class DecisionsRequest(BaseModel):
     model: str
 
-    questions: Dict[str, Questions]
+    questions: Dict[str, DecisionsRequestQuestions]
 
-    state: State
+    state: DecisionsRequestState
     r"""The content to evaluate: a plain string, or a JSON object or array of related context."""
 
     assets: Optional[Dict[str, DecisionsImageAsset]] = None

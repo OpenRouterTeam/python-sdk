@@ -10,24 +10,23 @@ from typing import Any, Dict, Mapping, Optional, Union
 
 
 class Decisions(BaseSDK):
-    r"""Alpha feature endpoints for Decisions requests"""
+    r"""Decisions endpoints"""
 
     def create(
         self,
         *,
         model: str,
         questions: Union[
-            Mapping[str, components.Questions],
-            Mapping[str, components.QuestionsTypedDict],
+            Mapping[str, components.DecisionsV1RequestQuestions],
+            Mapping[str, components.DecisionsV1RequestQuestionsTypedDict],
         ],
-        state: Union[components.State, components.StateTypedDict],
         http_referer: Optional[str] = None,
         x_open_router_title: Optional[str] = None,
         x_open_router_categories: Optional[str] = None,
         assets: Optional[
             Union[
-                Mapping[str, components.DecisionsImageAsset],
-                Mapping[str, components.DecisionsImageAssetTypedDict],
+                Mapping[str, components.ExtractionAsset],
+                Mapping[str, components.ExtractionAssetTypedDict],
             ]
         ] = None,
         provider: OptionalNullable[
@@ -35,7 +34,14 @@ class Decisions(BaseSDK):
                 components.ProviderPreferences, components.ProviderPreferencesTypedDict
             ]
         ] = UNSET,
+        reference_date: Optional[str] = None,
         session_id: Optional[str] = None,
+        state: Optional[
+            Union[
+                components.DecisionsV1RequestState,
+                components.DecisionsV1RequestStateTypedDict,
+            ]
+        ] = None,
         trace: Optional[
             Union[components.TraceConfig, components.TraceConfigTypedDict]
         ] = None,
@@ -44,14 +50,13 @@ class Decisions(BaseSDK):
         server_url: Optional[str] = None,
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
-    ) -> components.DecisionsResponse:
+    ) -> components.DecisionsV1Response:
         r"""Submit a Decisions request
 
-        Asks a Decisions model typed questions (`noul`, `choice`, `score`, `box`) about the content in `state` and returns one typed answer per question with its probabilities. Images, audio and video go in `state` as `image_url`, `input_audio` and `video_url` parts; PNG and JPEG images can instead go once in `assets` and be referenced by key. Which question types, media parts and asset references an endpoint accepts depends on the provider; a request an endpoint cannot serve fails with `400` before anything is sent upstream. See the [Multimodal Decisions guide](/docs/guides/community/multimodal-decisions) for the per-provider table. Typed fields (text, numbers, dates, lists, estimates, forecasts) come from [`POST /api/alpha/extractions`](/docs/guides/community/extractions), which takes the same envelope with `fields` in place of `questions` (text `state` only; images and PDFs go in `assets`). Alpha: the shape may change.
+        Asks a Decisions model typed questions about the content in `state` and returns one typed answer per question. Every `/api/alpha/decisions` body works here unchanged. On top of `noul` (also accepted as `predicate`), `choice`, `score` and `box`, a question can ask for a value (`extract_text`, `extract_number`, `extract_date`, `extract_time`, `extract_datetime`, `extract_duration`, `extract_estimate`, `extract_forecast`), with its settings in `criteria`, and `multi_extract_text`, `multi_extract_number` and `multi_extract_date` return lists. An optional top-level `reference_date` anchors dates written without a year. `state` is a string, object or array for every question type, and may be omitted when every question is a value question and the request carries assets; value questions read images and PDFs from `assets`. A request that mixes value questions with `noul`, `choice`, `score` or `box` runs as one generation on an endpoint that serves both, and merges the answers, with summed usage. A type, setting or asset an endpoint cannot serve fails with `400` before anything is sent upstream. A mixed request succeeds or fails as a whole, and a failed request is not billed. Generated SDKs retry this operation only on `429`, never on `5xx` or connection errors.
 
         :param model:
         :param questions:
-        :param state: The content to evaluate: a plain string, or a JSON object or array of related context.
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
             This is used to track API usage per application.
 
@@ -59,9 +64,11 @@ class Decisions(BaseSDK):
 
         :param x_open_router_categories: Comma-separated list of app categories (e.g. \"cli-agent,cloud-agent\"). Used for marketplace rankings.
 
-        :param assets: Images keyed by reference string, as in TypeSafe's API. Write a reference wherever the image belongs in `state`, `instructions`, or `criteria`; every asset must be referenced at least once, or the request fails with `400` naming the unused key. TypeSafe Jev endpoints receive `assets` as written and read a reference as a whole string value or inside longer text. Every other provider has each whole-string reference resolved to an `image_url` part before the request is sent, so it is accepted only where that provider reads `image_url` parts (top-level `state` items), and a reference inside longer text fails with `400`. `image_url` parts and `assets` can be mixed in one request.
+        :param assets: Assets keyed by reference string. Write a reference wherever the asset belongs in `state` or a question `instructions`; every asset must be referenced at least once. A value-only request with an empty or omitted `state` is the exception: its assets are read without a reference, as on `/api/alpha/extractions`. Requests with `noul`, `choice`, `score` or `box` questions follow `/api/alpha/decisions`, which takes PNG and JPEG assets only and always requires a reference. When value questions carry two or more assets, an object or array `state` cannot name an asset as a whole value (for example `{\"receipt\": \"receipt_a\"}`), because the extractor reads images by position and cannot map the key; that returns 400. Name it inside a string `state` or a question `instructions` instead.
         :param provider:
+        :param reference_date: ISO date that anchors dates written without a year in `extract_date`, `extract_datetime` and `multi_extract_date` answers, as on `/api/alpha/extractions`. Other question types do not read it.
         :param session_id: A unique identifier for grouping related requests (e.g., a conversation or agent workflow). Used for observability grouping in Broadcast and private logging; never sent to the provider. If provided in both the request body and the x-session-id header, the body value takes precedence. Maximum of 256 characters.
+        :param state: The content to evaluate: a plain string, or a JSON object or array of related context. Required when any question is `noul`, `choice`, `score` or `box`: omitting it then returns 400. A request whose questions are all value questions may omit it when it carries assets. Value questions read an object or array `state` as its JSON serialization, so their span offsets index that string, not the original field values; inline `image_url`, `input_audio` and `video_url` parts are not read by value questions and are rejected with 400.
         :param trace: Metadata for observability and tracing. Known keys (trace_id, trace_name, span_name, generation_name, parent_span_id) have special handling. Additional keys are passed through as custom metadata to configured broadcast destinations.
         :param user:
         :param retries: Override the default retry configuration for this method
@@ -77,25 +84,28 @@ class Decisions(BaseSDK):
         if server_url is not None:
             base_url = server_url
         else:
-            base_url = operations.CREATE_API_ALPHA_DECISIONS_SERVERS[0]
+            base_url = self._get_url(base_url, url_variables)
 
-        request = operations.CreateAPIAlphaDecisionsRequest(
+        request = operations.CreateDecisionsRequest(
             http_referer=http_referer,
             x_open_router_title=x_open_router_title,
             x_open_router_categories=x_open_router_categories,
-            decisions_request=components.DecisionsRequest(
+            decisions_v1_request=components.DecisionsV1Request(
                 assets=utils.get_pydantic_model(
-                    assets, Optional[Dict[str, components.DecisionsImageAsset]]
+                    assets, Optional[Dict[str, components.ExtractionAsset]]
                 ),
                 model=model,
                 provider=utils.get_pydantic_model(
                     provider, OptionalNullable[components.ProviderPreferences]
                 ),
                 questions=utils.get_pydantic_model(
-                    questions, Dict[str, components.Questions]
+                    questions, Dict[str, components.DecisionsV1RequestQuestions]
                 ),
+                reference_date=reference_date,
                 session_id=session_id,
-                state=utils.unmarshal(state, components.State),
+                state=utils.unmarshal(
+                    state, Optional[components.DecisionsV1RequestState]
+                ),
                 trace=utils.get_pydantic_model(trace, Optional[components.TraceConfig]),
                 user=user,
             ),
@@ -103,7 +113,7 @@ class Decisions(BaseSDK):
 
         req = self._build_request(
             method="POST",
-            path="/api/alpha/decisions",
+            path="/decisions",
             base_url=base_url,
             url_variables=url_variables,
             request=request,
@@ -113,18 +123,18 @@ class Decisions(BaseSDK):
             user_agent_header="user-agent",
             accept_header_value="application/json",
             http_headers=http_headers,
-            _globals=operations.CreateAPIAlphaDecisionsGlobals(
+            _globals=operations.CreateDecisionsGlobals(
                 http_referer=self.sdk_configuration.globals.http_referer,
                 x_open_router_title=self.sdk_configuration.globals.x_open_router_title,
                 x_open_router_categories=self.sdk_configuration.globals.x_open_router_categories,
             ),
             security=self.sdk_configuration.security,
             get_serialized_body=lambda: utils.serialize_request_body(
-                request.decisions_request,
+                request.decisions_v1_request,
                 False,
                 False,
                 "json",
-                components.DecisionsRequest,
+                components.DecisionsV1Request,
             ),
             allow_empty_value=None,
             timeout_ms=timeout_ms,
@@ -135,23 +145,23 @@ class Decisions(BaseSDK):
                 retries = self.sdk_configuration.retry_config
             else:
                 retries = utils.RetryConfig(
-                    "backoff", utils.BackoffStrategy(500, 60000, 1.5, 3600000), True
+                    "backoff", utils.BackoffStrategy(500, 60000, 1.5, 3600000), False
                 )
 
         retry_config = None
         if isinstance(retries, utils.RetryConfig):
-            retry_config = (retries, ["5XX"])
+            retry_config = (retries, ["429"])
 
         http_res = self.do_request(
             hook_ctx=HookContext(
                 config=self.sdk_configuration,
                 base_url=base_url or "",
-                operation_id="createApiAlphaDecisions",
+                operation_id="createDecisions",
                 oauth2_scopes=None,
                 security_source=get_security_from_env(
                     self.sdk_configuration.security, components.Security
                 ),
-                tags=["alpha.decisions"],
+                tags=["Decisions"],
                 extensions=None,
             ),
             request=req,
@@ -161,7 +171,7 @@ class Decisions(BaseSDK):
 
         response_data: Any = None
         if utils.match_response(http_res, "200", "application/json"):
-            return unmarshal_json_response(components.DecisionsResponse, http_res)
+            return unmarshal_json_response(components.DecisionsV1Response, http_res)
         if utils.match_response(http_res, "400", "application/json"):
             response_data = unmarshal_json_response(
                 errors.BadRequestResponseErrorData, http_res
@@ -240,17 +250,16 @@ class Decisions(BaseSDK):
         *,
         model: str,
         questions: Union[
-            Mapping[str, components.Questions],
-            Mapping[str, components.QuestionsTypedDict],
+            Mapping[str, components.DecisionsV1RequestQuestions],
+            Mapping[str, components.DecisionsV1RequestQuestionsTypedDict],
         ],
-        state: Union[components.State, components.StateTypedDict],
         http_referer: Optional[str] = None,
         x_open_router_title: Optional[str] = None,
         x_open_router_categories: Optional[str] = None,
         assets: Optional[
             Union[
-                Mapping[str, components.DecisionsImageAsset],
-                Mapping[str, components.DecisionsImageAssetTypedDict],
+                Mapping[str, components.ExtractionAsset],
+                Mapping[str, components.ExtractionAssetTypedDict],
             ]
         ] = None,
         provider: OptionalNullable[
@@ -258,7 +267,14 @@ class Decisions(BaseSDK):
                 components.ProviderPreferences, components.ProviderPreferencesTypedDict
             ]
         ] = UNSET,
+        reference_date: Optional[str] = None,
         session_id: Optional[str] = None,
+        state: Optional[
+            Union[
+                components.DecisionsV1RequestState,
+                components.DecisionsV1RequestStateTypedDict,
+            ]
+        ] = None,
         trace: Optional[
             Union[components.TraceConfig, components.TraceConfigTypedDict]
         ] = None,
@@ -267,14 +283,13 @@ class Decisions(BaseSDK):
         server_url: Optional[str] = None,
         timeout_ms: Optional[int] = None,
         http_headers: Optional[Mapping[str, str]] = None,
-    ) -> components.DecisionsResponse:
+    ) -> components.DecisionsV1Response:
         r"""Submit a Decisions request
 
-        Asks a Decisions model typed questions (`noul`, `choice`, `score`, `box`) about the content in `state` and returns one typed answer per question with its probabilities. Images, audio and video go in `state` as `image_url`, `input_audio` and `video_url` parts; PNG and JPEG images can instead go once in `assets` and be referenced by key. Which question types, media parts and asset references an endpoint accepts depends on the provider; a request an endpoint cannot serve fails with `400` before anything is sent upstream. See the [Multimodal Decisions guide](/docs/guides/community/multimodal-decisions) for the per-provider table. Typed fields (text, numbers, dates, lists, estimates, forecasts) come from [`POST /api/alpha/extractions`](/docs/guides/community/extractions), which takes the same envelope with `fields` in place of `questions` (text `state` only; images and PDFs go in `assets`). Alpha: the shape may change.
+        Asks a Decisions model typed questions about the content in `state` and returns one typed answer per question. Every `/api/alpha/decisions` body works here unchanged. On top of `noul` (also accepted as `predicate`), `choice`, `score` and `box`, a question can ask for a value (`extract_text`, `extract_number`, `extract_date`, `extract_time`, `extract_datetime`, `extract_duration`, `extract_estimate`, `extract_forecast`), with its settings in `criteria`, and `multi_extract_text`, `multi_extract_number` and `multi_extract_date` return lists. An optional top-level `reference_date` anchors dates written without a year. `state` is a string, object or array for every question type, and may be omitted when every question is a value question and the request carries assets; value questions read images and PDFs from `assets`. A request that mixes value questions with `noul`, `choice`, `score` or `box` runs as one generation on an endpoint that serves both, and merges the answers, with summed usage. A type, setting or asset an endpoint cannot serve fails with `400` before anything is sent upstream. A mixed request succeeds or fails as a whole, and a failed request is not billed. Generated SDKs retry this operation only on `429`, never on `5xx` or connection errors.
 
         :param model:
         :param questions:
-        :param state: The content to evaluate: a plain string, or a JSON object or array of related context.
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
             This is used to track API usage per application.
 
@@ -282,9 +297,11 @@ class Decisions(BaseSDK):
 
         :param x_open_router_categories: Comma-separated list of app categories (e.g. \"cli-agent,cloud-agent\"). Used for marketplace rankings.
 
-        :param assets: Images keyed by reference string, as in TypeSafe's API. Write a reference wherever the image belongs in `state`, `instructions`, or `criteria`; every asset must be referenced at least once, or the request fails with `400` naming the unused key. TypeSafe Jev endpoints receive `assets` as written and read a reference as a whole string value or inside longer text. Every other provider has each whole-string reference resolved to an `image_url` part before the request is sent, so it is accepted only where that provider reads `image_url` parts (top-level `state` items), and a reference inside longer text fails with `400`. `image_url` parts and `assets` can be mixed in one request.
+        :param assets: Assets keyed by reference string. Write a reference wherever the asset belongs in `state` or a question `instructions`; every asset must be referenced at least once. A value-only request with an empty or omitted `state` is the exception: its assets are read without a reference, as on `/api/alpha/extractions`. Requests with `noul`, `choice`, `score` or `box` questions follow `/api/alpha/decisions`, which takes PNG and JPEG assets only and always requires a reference. When value questions carry two or more assets, an object or array `state` cannot name an asset as a whole value (for example `{\"receipt\": \"receipt_a\"}`), because the extractor reads images by position and cannot map the key; that returns 400. Name it inside a string `state` or a question `instructions` instead.
         :param provider:
+        :param reference_date: ISO date that anchors dates written without a year in `extract_date`, `extract_datetime` and `multi_extract_date` answers, as on `/api/alpha/extractions`. Other question types do not read it.
         :param session_id: A unique identifier for grouping related requests (e.g., a conversation or agent workflow). Used for observability grouping in Broadcast and private logging; never sent to the provider. If provided in both the request body and the x-session-id header, the body value takes precedence. Maximum of 256 characters.
+        :param state: The content to evaluate: a plain string, or a JSON object or array of related context. Required when any question is `noul`, `choice`, `score` or `box`: omitting it then returns 400. A request whose questions are all value questions may omit it when it carries assets. Value questions read an object or array `state` as its JSON serialization, so their span offsets index that string, not the original field values; inline `image_url`, `input_audio` and `video_url` parts are not read by value questions and are rejected with 400.
         :param trace: Metadata for observability and tracing. Known keys (trace_id, trace_name, span_name, generation_name, parent_span_id) have special handling. Additional keys are passed through as custom metadata to configured broadcast destinations.
         :param user:
         :param retries: Override the default retry configuration for this method
@@ -300,25 +317,28 @@ class Decisions(BaseSDK):
         if server_url is not None:
             base_url = server_url
         else:
-            base_url = operations.CREATE_API_ALPHA_DECISIONS_SERVERS[0]
+            base_url = self._get_url(base_url, url_variables)
 
-        request = operations.CreateAPIAlphaDecisionsRequest(
+        request = operations.CreateDecisionsRequest(
             http_referer=http_referer,
             x_open_router_title=x_open_router_title,
             x_open_router_categories=x_open_router_categories,
-            decisions_request=components.DecisionsRequest(
+            decisions_v1_request=components.DecisionsV1Request(
                 assets=utils.get_pydantic_model(
-                    assets, Optional[Dict[str, components.DecisionsImageAsset]]
+                    assets, Optional[Dict[str, components.ExtractionAsset]]
                 ),
                 model=model,
                 provider=utils.get_pydantic_model(
                     provider, OptionalNullable[components.ProviderPreferences]
                 ),
                 questions=utils.get_pydantic_model(
-                    questions, Dict[str, components.Questions]
+                    questions, Dict[str, components.DecisionsV1RequestQuestions]
                 ),
+                reference_date=reference_date,
                 session_id=session_id,
-                state=utils.unmarshal(state, components.State),
+                state=utils.unmarshal(
+                    state, Optional[components.DecisionsV1RequestState]
+                ),
                 trace=utils.get_pydantic_model(trace, Optional[components.TraceConfig]),
                 user=user,
             ),
@@ -326,7 +346,7 @@ class Decisions(BaseSDK):
 
         req = self._build_request_async(
             method="POST",
-            path="/api/alpha/decisions",
+            path="/decisions",
             base_url=base_url,
             url_variables=url_variables,
             request=request,
@@ -336,18 +356,18 @@ class Decisions(BaseSDK):
             user_agent_header="user-agent",
             accept_header_value="application/json",
             http_headers=http_headers,
-            _globals=operations.CreateAPIAlphaDecisionsGlobals(
+            _globals=operations.CreateDecisionsGlobals(
                 http_referer=self.sdk_configuration.globals.http_referer,
                 x_open_router_title=self.sdk_configuration.globals.x_open_router_title,
                 x_open_router_categories=self.sdk_configuration.globals.x_open_router_categories,
             ),
             security=self.sdk_configuration.security,
             get_serialized_body=lambda: utils.serialize_request_body(
-                request.decisions_request,
+                request.decisions_v1_request,
                 False,
                 False,
                 "json",
-                components.DecisionsRequest,
+                components.DecisionsV1Request,
             ),
             allow_empty_value=None,
             timeout_ms=timeout_ms,
@@ -358,23 +378,23 @@ class Decisions(BaseSDK):
                 retries = self.sdk_configuration.retry_config
             else:
                 retries = utils.RetryConfig(
-                    "backoff", utils.BackoffStrategy(500, 60000, 1.5, 3600000), True
+                    "backoff", utils.BackoffStrategy(500, 60000, 1.5, 3600000), False
                 )
 
         retry_config = None
         if isinstance(retries, utils.RetryConfig):
-            retry_config = (retries, ["5XX"])
+            retry_config = (retries, ["429"])
 
         http_res = await self.do_request_async(
             hook_ctx=HookContext(
                 config=self.sdk_configuration,
                 base_url=base_url or "",
-                operation_id="createApiAlphaDecisions",
+                operation_id="createDecisions",
                 oauth2_scopes=None,
                 security_source=get_security_from_env(
                     self.sdk_configuration.security, components.Security
                 ),
-                tags=["alpha.decisions"],
+                tags=["Decisions"],
                 extensions=None,
             ),
             request=req,
@@ -384,7 +404,7 @@ class Decisions(BaseSDK):
 
         response_data: Any = None
         if utils.match_response(http_res, "200", "application/json"):
-            return unmarshal_json_response(components.DecisionsResponse, http_res)
+            return unmarshal_json_response(components.DecisionsV1Response, http_res)
         if utils.match_response(http_res, "400", "application/json"):
             response_data = unmarshal_json_response(
                 errors.BadRequestResponseErrorData, http_res
