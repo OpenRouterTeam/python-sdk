@@ -131,6 +131,7 @@ BYOKProviderSlug = Union[
         "tencent",
         "tenstorrent",
         "thinkingmachines",
+        "tinfoil",
         "together",
         "typesafe",
         "unbiased",

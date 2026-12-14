@@ -156,6 +156,7 @@ ProviderResponseProviderName = Union[
         "Tencent",
         "Tenstorrent",
         "Thinking Machines",
+        "Tinfoil",
         "Together",
         "Unbiased",
         "Upstage",
