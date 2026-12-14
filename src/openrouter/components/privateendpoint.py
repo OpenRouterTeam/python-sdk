@@ -27,7 +27,7 @@ class PrivateEndpointTypedDict(TypedDict):
     base_url: Nullable[str]
     r"""HTTPS base URL of your deployment, or `null` for providers whose URL is derived from the BYOK credential (Azure, Amazon Bedrock, Google Vertex)."""
     declared_parameters: List[str]
-    r"""Parameters you declared the upstream supports. Requests that use a parameter only route to this endpoint when it is tested or declared."""
+    r"""Parameters you declared the upstream supports. Requests that use a parameter route to this endpoint when it is declared, tested, or was inherited from the catalog for this model and provider when the endpoint was created."""
     declared_region: Nullable[PrivateEndpointDeclaredRegion]
     r"""Where you attest this deployment processes data. `global` means not regional; `null` means undeclared."""
     declared_zdr: Nullable[bool]
@@ -63,7 +63,7 @@ class PrivateEndpoint(BaseModel):
     r"""HTTPS base URL of your deployment, or `null` for providers whose URL is derived from the BYOK credential (Azure, Amazon Bedrock, Google Vertex)."""
 
     declared_parameters: List[str]
-    r"""Parameters you declared the upstream supports. Requests that use a parameter only route to this endpoint when it is tested or declared."""
+    r"""Parameters you declared the upstream supports. Requests that use a parameter route to this endpoint when it is declared, tested, or was inherited from the catalog for this model and provider when the endpoint was created."""
 
     declared_region: Nullable[PrivateEndpointDeclaredRegion]
     r"""Where you attest this deployment processes data. `global` means not regional; `null` means undeclared."""

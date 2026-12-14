@@ -50,7 +50,7 @@ class CreatePrivateEndpointRequestTypedDict(TypedDict):
     base_url: NotRequired[str]
     r"""HTTPS base URL of your deployment. Required unless the provider derives its URL from the BYOK credential (Azure, Amazon Bedrock, Google Vertex)."""
     declared_parameters: NotRequired[List[PrivateEndpointDeclaredParameter]]
-    r"""Parameters the upstream supports beyond the tested ones. Replaces the earlier declaration; tested parameters stay. Order and repeated names are ignored, but the list holds at most as many entries as there are declarable parameters, repeats included. `tool_choice` requires `tools` to be tested or declared."""
+    r"""Parameters the upstream supports beyond the tested ones. Replaces the earlier declaration; tested and catalog-inherited parameters stay. Order and repeated names are ignored, but the list holds at most as many entries as there are declarable parameters, repeats included. `tool_choice` requires `tools` to be in this list or already on the endpoint and tested, listed by the catalog, or not declared by you. A catalog listing does not add `tools` to an endpoint that lacks it."""
     declared_region: NotRequired[Nullable[CreatePrivateEndpointRequestDeclaredRegion]]
     r"""Attest where this deployment processes data."""
     declared_zdr: NotRequired[Nullable[bool]]
@@ -78,7 +78,7 @@ class CreatePrivateEndpointRequest(BaseModel):
     r"""HTTPS base URL of your deployment. Required unless the provider derives its URL from the BYOK credential (Azure, Amazon Bedrock, Google Vertex)."""
 
     declared_parameters: Optional[List[PrivateEndpointDeclaredParameter]] = None
-    r"""Parameters the upstream supports beyond the tested ones. Replaces the earlier declaration; tested parameters stay. Order and repeated names are ignored, but the list holds at most as many entries as there are declarable parameters, repeats included. `tool_choice` requires `tools` to be tested or declared."""
+    r"""Parameters the upstream supports beyond the tested ones. Replaces the earlier declaration; tested and catalog-inherited parameters stay. Order and repeated names are ignored, but the list holds at most as many entries as there are declarable parameters, repeats included. `tool_choice` requires `tools` to be in this list or already on the endpoint and tested, listed by the catalog, or not declared by you. A catalog listing does not add `tools` to an endpoint that lacks it."""
 
     declared_region: OptionalNullable[CreatePrivateEndpointRequestDeclaredRegion] = (
         UNSET

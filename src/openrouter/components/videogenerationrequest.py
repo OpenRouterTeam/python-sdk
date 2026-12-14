@@ -225,6 +225,7 @@ class VideoGenerationRequestOptionsTypedDict(TypedDict):
     tencent: NotRequired[Dict[str, Any]]
     tenstorrent: NotRequired[Dict[str, Any]]
     thinkingmachines: NotRequired[Dict[str, Any]]
+    tinfoil: NotRequired[Dict[str, Any]]
     together: NotRequired[Dict[str, Any]]
     together_lite: NotRequired[Dict[str, Any]]
     typesafe: NotRequired[Dict[str, Any]]
@@ -600,6 +601,8 @@ class VideoGenerationRequestOptions(BaseModel):
 
     thinkingmachines: Optional[Dict[str, Any]] = None
 
+    tinfoil: Optional[Dict[str, Any]] = None
+
     together: Optional[Dict[str, Any]] = None
 
     together_lite: Annotated[
@@ -786,6 +789,7 @@ class VideoGenerationRequestOptions(BaseModel):
                 "tencent",
                 "tenstorrent",
                 "thinkingmachines",
+                "tinfoil",
                 "together",
                 "together-lite",
                 "typesafe",
