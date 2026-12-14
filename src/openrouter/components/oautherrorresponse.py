@@ -11,6 +11,7 @@ ErrorEnum = Union[
         "invalid_grant",
         "unsupported_grant_type",
         "invalid_scope",
+        "invalid_target",
         "server_error",
         "temporarily_unavailable",
     ],

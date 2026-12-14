@@ -33,25 +33,24 @@ r"""Must be `urn:ietf:params:oauth:token-type:jwt`."""
 class TokenExchangeRequestTypedDict(TypedDict):
     r"""RFC 8693 token exchange request body (application/x-www-form-urlencoded)."""
 
-    federation_policy_id: str
-    r"""The federation policy to evaluate, from Settings → Workload identity. Binds the exchange to one organization."""
     grant_type: GrantType
     r"""Must be `urn:ietf:params:oauth:grant-type:token-exchange`."""
     subject_token: str
     r"""The JWT issued by your identity provider."""
     subject_token_type: SubjectTokenType
     r"""Must be `urn:ietf:params:oauth:token-type:jwt`."""
+    federation_policy_id: NotRequired[str]
+    r"""The federation policy to evaluate, from Settings → Workload identity. Binds the exchange to one organization. Required unless `resource` is sent."""
     requested_token_type: NotRequired[RequestedTokenType]
     r"""Optional; when present must be `urn:ietf:params:oauth:token-type:access_token`."""
+    resource: NotRequired[str]
+    r"""Optional RFC 8707 resource indicator: the workspace to issue for, as `https://openrouter.ai/workspaces/<workspace id>`. When sent without `federation_policy_id` it must be sent once and in exactly that form. Ignored when `federation_policy_id` names a policy that acts as an API key."""
     scope: NotRequired[TokenExchangeRequestScope]
     r"""Optional; when present must match the policy's key: `management` for a management key, `inference` otherwise."""
 
 
 class TokenExchangeRequest(BaseModel):
     r"""RFC 8693 token exchange request body (application/x-www-form-urlencoded)."""
-
-    federation_policy_id: Annotated[str, FieldMetadata(form=True)]
-    r"""The federation policy to evaluate, from Settings → Workload identity. Binds the exchange to one organization."""
 
     grant_type: Annotated[GrantType, FieldMetadata(form=True)]
     r"""Must be `urn:ietf:params:oauth:grant-type:token-exchange`."""
@@ -62,10 +61,16 @@ class TokenExchangeRequest(BaseModel):
     subject_token_type: Annotated[SubjectTokenType, FieldMetadata(form=True)]
     r"""Must be `urn:ietf:params:oauth:token-type:jwt`."""
 
+    federation_policy_id: Annotated[Optional[str], FieldMetadata(form=True)] = None
+    r"""The federation policy to evaluate, from Settings → Workload identity. Binds the exchange to one organization. Required unless `resource` is sent."""
+
     requested_token_type: Annotated[
         Optional[RequestedTokenType], FieldMetadata(form=True)
     ] = None
     r"""Optional; when present must be `urn:ietf:params:oauth:token-type:access_token`."""
+
+    resource: Annotated[Optional[str], FieldMetadata(form=True)] = None
+    r"""Optional RFC 8707 resource indicator: the workspace to issue for, as `https://openrouter.ai/workspaces/<workspace id>`. When sent without `federation_policy_id` it must be sent once and in exactly that form. Ignored when `federation_policy_id` names a policy that acts as an API key."""
 
     scope: Annotated[Optional[TokenExchangeRequestScope], FieldMetadata(form=True)] = (
         None
@@ -74,7 +79,9 @@ class TokenExchangeRequest(BaseModel):
 
     @model_serializer(mode="wrap")
     def serialize_model(self, handler):
-        optional_fields = set(["requested_token_type", "scope"])
+        optional_fields = set(
+            ["federation_policy_id", "requested_token_type", "resource", "scope"]
+        )
         serialized = handler(self)
         m = {}
 

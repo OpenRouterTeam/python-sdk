@@ -675,6 +675,16 @@ if TYPE_CHECKING:
         GetFileMetadataRequest,
         GetFileMetadataRequestTypedDict,
     )
+    from .getfilesusage import (
+        GetFilesUsageGlobals,
+        GetFilesUsageGlobalsTypedDict,
+        GetFilesUsageRequest,
+        GetFilesUsageRequestTypedDict,
+        GetFilesUsageResponse,
+        GetFilesUsageResponseTypedDict,
+        Workspace,
+        WorkspaceTypedDict,
+    )
     from .getgeneration import (
         GetGenerationGlobals,
         GetGenerationGlobalsTypedDict,
@@ -1956,6 +1966,12 @@ __all__ = [
     "GetFileMetadataGlobalsTypedDict",
     "GetFileMetadataRequest",
     "GetFileMetadataRequestTypedDict",
+    "GetFilesUsageGlobals",
+    "GetFilesUsageGlobalsTypedDict",
+    "GetFilesUsageRequest",
+    "GetFilesUsageRequestTypedDict",
+    "GetFilesUsageResponse",
+    "GetFilesUsageResponseTypedDict",
     "GetGenerationGlobals",
     "GetGenerationGlobalsTypedDict",
     "GetGenerationRequest",
@@ -2568,6 +2584,8 @@ __all__ = [
     "ValidatePrivateEndpointRequest",
     "ValidatePrivateEndpointRequestTypedDict",
     "Window",
+    "Workspace",
+    "WorkspaceTypedDict",
     "Zdr",
 ]
 
@@ -3064,6 +3082,14 @@ _dynamic_imports: dict[str, str] = {
     "GetFileMetadataGlobalsTypedDict": ".getfilemetadata",
     "GetFileMetadataRequest": ".getfilemetadata",
     "GetFileMetadataRequestTypedDict": ".getfilemetadata",
+    "GetFilesUsageGlobals": ".getfilesusage",
+    "GetFilesUsageGlobalsTypedDict": ".getfilesusage",
+    "GetFilesUsageRequest": ".getfilesusage",
+    "GetFilesUsageRequestTypedDict": ".getfilesusage",
+    "GetFilesUsageResponse": ".getfilesusage",
+    "GetFilesUsageResponseTypedDict": ".getfilesusage",
+    "Workspace": ".getfilesusage",
+    "WorkspaceTypedDict": ".getfilesusage",
     "GetGenerationGlobals": ".getgeneration",
     "GetGenerationGlobalsTypedDict": ".getgeneration",
     "GetGenerationRequest": ".getgeneration",

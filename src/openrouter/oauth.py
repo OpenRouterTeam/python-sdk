@@ -894,14 +894,15 @@ class OAuth(BaseSDK):
     def create_oauth_token(
         self,
         *,
-        federation_policy_id: str,
         grant_type: components.GrantType,
         subject_token: str,
         subject_token_type: components.SubjectTokenType,
         http_referer: Optional[str] = None,
         x_open_router_title: Optional[str] = None,
         x_open_router_categories: Optional[str] = None,
+        federation_policy_id: Optional[str] = None,
         requested_token_type: Optional[components.RequestedTokenType] = None,
+        resource: Optional[str] = None,
         scope: Optional[components.TokenExchangeRequestScope] = None,
         retries: OptionalNullable[utils.RetryConfig] = UNSET,
         server_url: Optional[str] = None,
@@ -912,7 +913,6 @@ class OAuth(BaseSDK):
 
         RFC 8693 token exchange. Presents a JWT from an issuer your organization trusts (Settings → Workload identity) and receives a short-lived OpenRouter access token that acts as the API key the matching federation policy targets.
 
-        :param federation_policy_id: The federation policy to evaluate, from Settings → Workload identity. Binds the exchange to one organization.
         :param grant_type: Must be `urn:ietf:params:oauth:grant-type:token-exchange`.
         :param subject_token: The JWT issued by your identity provider.
         :param subject_token_type: Must be `urn:ietf:params:oauth:token-type:jwt`.
@@ -923,7 +923,9 @@ class OAuth(BaseSDK):
 
         :param x_open_router_categories: Comma-separated list of app categories (e.g. \"cli-agent,cloud-agent\"). Used for marketplace rankings.
 
+        :param federation_policy_id: The federation policy to evaluate, from Settings → Workload identity. Binds the exchange to one organization. Required unless `resource` is sent.
         :param requested_token_type: Optional; when present must be `urn:ietf:params:oauth:token-type:access_token`.
+        :param resource: Optional RFC 8707 resource indicator: the workspace to issue for, as `https://openrouter.ai/workspaces/<workspace id>`. When sent without `federation_policy_id` it must be sent once and in exactly that form. Ignored when `federation_policy_id` names a policy that acts as an API key.
         :param scope: Optional; when present must match the policy's key: `management` for a management key, `inference` otherwise.
         :param retries: Override the default retry configuration for this method
         :param server_url: Override the default server URL for this method
@@ -948,6 +950,7 @@ class OAuth(BaseSDK):
                 federation_policy_id=federation_policy_id,
                 grant_type=grant_type,
                 requested_token_type=requested_token_type,
+                resource=resource,
                 scope=scope,
                 subject_token=subject_token,
                 subject_token_type=subject_token_type,
@@ -1041,14 +1044,15 @@ class OAuth(BaseSDK):
     async def create_oauth_token_async(
         self,
         *,
-        federation_policy_id: str,
         grant_type: components.GrantType,
         subject_token: str,
         subject_token_type: components.SubjectTokenType,
         http_referer: Optional[str] = None,
         x_open_router_title: Optional[str] = None,
         x_open_router_categories: Optional[str] = None,
+        federation_policy_id: Optional[str] = None,
         requested_token_type: Optional[components.RequestedTokenType] = None,
+        resource: Optional[str] = None,
         scope: Optional[components.TokenExchangeRequestScope] = None,
         retries: OptionalNullable[utils.RetryConfig] = UNSET,
         server_url: Optional[str] = None,
@@ -1059,7 +1063,6 @@ class OAuth(BaseSDK):
 
         RFC 8693 token exchange. Presents a JWT from an issuer your organization trusts (Settings → Workload identity) and receives a short-lived OpenRouter access token that acts as the API key the matching federation policy targets.
 
-        :param federation_policy_id: The federation policy to evaluate, from Settings → Workload identity. Binds the exchange to one organization.
         :param grant_type: Must be `urn:ietf:params:oauth:grant-type:token-exchange`.
         :param subject_token: The JWT issued by your identity provider.
         :param subject_token_type: Must be `urn:ietf:params:oauth:token-type:jwt`.
@@ -1070,7 +1073,9 @@ class OAuth(BaseSDK):
 
         :param x_open_router_categories: Comma-separated list of app categories (e.g. \"cli-agent,cloud-agent\"). Used for marketplace rankings.
 
+        :param federation_policy_id: The federation policy to evaluate, from Settings → Workload identity. Binds the exchange to one organization. Required unless `resource` is sent.
         :param requested_token_type: Optional; when present must be `urn:ietf:params:oauth:token-type:access_token`.
+        :param resource: Optional RFC 8707 resource indicator: the workspace to issue for, as `https://openrouter.ai/workspaces/<workspace id>`. When sent without `federation_policy_id` it must be sent once and in exactly that form. Ignored when `federation_policy_id` names a policy that acts as an API key.
         :param scope: Optional; when present must match the policy's key: `management` for a management key, `inference` otherwise.
         :param retries: Override the default retry configuration for this method
         :param server_url: Override the default server URL for this method
@@ -1095,6 +1100,7 @@ class OAuth(BaseSDK):
                 federation_policy_id=federation_policy_id,
                 grant_type=grant_type,
                 requested_token_type=requested_token_type,
+                resource=resource,
                 scope=scope,
                 subject_token=subject_token,
                 subject_token_type=subject_token_type,
