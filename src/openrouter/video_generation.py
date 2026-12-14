@@ -939,7 +939,7 @@ class VideoGeneration(BaseSDK):
                 errors.BadGatewayResponseErrorData, http_res, http_res_text
             )
             raise errors.BadGatewayResponseError(response_data, http_res, http_res_text)
-        if utils.match_response(http_res, "4XX", "*"):
+        if utils.match_response(http_res, ["416", "4XX"], "*"):
             http_res_text = utils.stream_to_text(http_res)
             raise errors.OpenRouterDefaultError(
                 "API error occurred", http_res, http_res_text
@@ -1111,7 +1111,7 @@ class VideoGeneration(BaseSDK):
                 errors.BadGatewayResponseErrorData, http_res, http_res_text
             )
             raise errors.BadGatewayResponseError(response_data, http_res, http_res_text)
-        if utils.match_response(http_res, "4XX", "*"):
+        if utils.match_response(http_res, ["416", "4XX"], "*"):
             http_res_text = await utils.stream_to_text_async(http_res)
             raise errors.OpenRouterDefaultError(
                 "API error occurred", http_res, http_res_text
