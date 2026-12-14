@@ -7,7 +7,7 @@ from typing import Literal, Optional, Union
 from typing_extensions import NotRequired, TypeAliasType, TypedDict
 
 
-Interval = Union[
+ExtractionForecastFieldInterval = Union[
     Literal[
         "step",
         "minute",
@@ -75,7 +75,7 @@ ExtractionForecastFieldType = Literal["forecast",]
 class ExtractionForecastFieldTypedDict(TypedDict):
     horizon: int
     r"""Number of forecast steps."""
-    interval: Interval
+    interval: ExtractionForecastFieldInterval
     max: ExtractionForecastFieldMaxTypedDict
     min: ExtractionForecastFieldMinTypedDict
     type: ExtractionForecastFieldType
@@ -93,7 +93,7 @@ class ExtractionForecastField(BaseModel):
     horizon: int
     r"""Number of forecast steps."""
 
-    interval: Interval
+    interval: ExtractionForecastFieldInterval
 
     max: ExtractionForecastFieldMax
 

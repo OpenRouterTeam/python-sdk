@@ -13,36 +13,42 @@ from typing import Any, Dict, List, Literal, Optional, Union
 from typing_extensions import NotRequired, TypeAliasType, TypedDict
 
 
-FalseTTypedDict = TypeAliasType(
-    "FalseTTypedDict", Union[str, Dict[str, Any], List[Any]]
+DecisionsNoulQuestionFalseTypedDict = TypeAliasType(
+    "DecisionsNoulQuestionFalseTypedDict", Union[str, Dict[str, Any], List[Any]]
 )
 r"""A plain string, or a JSON object or array of structured guidance."""
 
 
-FalseT = TypeAliasType("FalseT", Union[str, Dict[str, Any], List[Any]])
+DecisionsNoulQuestionFalse = TypeAliasType(
+    "DecisionsNoulQuestionFalse", Union[str, Dict[str, Any], List[Any]]
+)
 r"""A plain string, or a JSON object or array of structured guidance."""
 
 
-TrueTTypedDict = TypeAliasType("TrueTTypedDict", Union[str, Dict[str, Any], List[Any]])
+DecisionsNoulQuestionTrueTypedDict = TypeAliasType(
+    "DecisionsNoulQuestionTrueTypedDict", Union[str, Dict[str, Any], List[Any]]
+)
 r"""A plain string, or a JSON object or array of structured guidance."""
 
 
-TrueT = TypeAliasType("TrueT", Union[str, Dict[str, Any], List[Any]])
+DecisionsNoulQuestionTrue = TypeAliasType(
+    "DecisionsNoulQuestionTrue", Union[str, Dict[str, Any], List[Any]]
+)
 r"""A plain string, or a JSON object or array of structured guidance."""
 
 
 class DecisionsNoulQuestionCriteriaTypedDict(TypedDict):
-    false: NotRequired[Nullable[FalseTTypedDict]]
+    false: NotRequired[Nullable[DecisionsNoulQuestionFalseTypedDict]]
     r"""A plain string, or a JSON object or array of structured guidance."""
-    true: NotRequired[Nullable[TrueTTypedDict]]
+    true: NotRequired[Nullable[DecisionsNoulQuestionTrueTypedDict]]
     r"""A plain string, or a JSON object or array of structured guidance."""
 
 
 class DecisionsNoulQuestionCriteria(BaseModel):
-    false: OptionalNullable[FalseT] = UNSET
+    false: OptionalNullable[DecisionsNoulQuestionFalse] = UNSET
     r"""A plain string, or a JSON object or array of structured guidance."""
 
-    true: OptionalNullable[TrueT] = UNSET
+    true: OptionalNullable[DecisionsNoulQuestionTrue] = UNSET
     r"""A plain string, or a JSON object or array of structured guidance."""
 
     @model_serializer(mode="wrap")

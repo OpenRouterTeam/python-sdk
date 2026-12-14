@@ -17,10 +17,12 @@ class SystemOne(BaseSDK):
         *,
         model: str,
         questions: Union[
-            Mapping[str, components.Questions],
-            Mapping[str, components.QuestionsTypedDict],
+            Mapping[str, components.DecisionsRequestQuestions],
+            Mapping[str, components.DecisionsRequestQuestionsTypedDict],
         ],
-        state: Union[components.State, components.StateTypedDict],
+        state: Union[
+            components.DecisionsRequestState, components.DecisionsRequestStateTypedDict
+        ],
         http_referer: Optional[str] = None,
         x_open_router_title: Optional[str] = None,
         x_open_router_categories: Optional[str] = None,
@@ -92,10 +94,10 @@ class SystemOne(BaseSDK):
                     provider, OptionalNullable[components.ProviderPreferences]
                 ),
                 questions=utils.get_pydantic_model(
-                    questions, Dict[str, components.Questions]
+                    questions, Dict[str, components.DecisionsRequestQuestions]
                 ),
                 session_id=session_id,
-                state=utils.unmarshal(state, components.State),
+                state=utils.unmarshal(state, components.DecisionsRequestState),
                 trace=utils.get_pydantic_model(trace, Optional[components.TraceConfig]),
                 user=user,
             ),
@@ -240,10 +242,12 @@ class SystemOne(BaseSDK):
         *,
         model: str,
         questions: Union[
-            Mapping[str, components.Questions],
-            Mapping[str, components.QuestionsTypedDict],
+            Mapping[str, components.DecisionsRequestQuestions],
+            Mapping[str, components.DecisionsRequestQuestionsTypedDict],
         ],
-        state: Union[components.State, components.StateTypedDict],
+        state: Union[
+            components.DecisionsRequestState, components.DecisionsRequestStateTypedDict
+        ],
         http_referer: Optional[str] = None,
         x_open_router_title: Optional[str] = None,
         x_open_router_categories: Optional[str] = None,
@@ -315,10 +319,10 @@ class SystemOne(BaseSDK):
                     provider, OptionalNullable[components.ProviderPreferences]
                 ),
                 questions=utils.get_pydantic_model(
-                    questions, Dict[str, components.Questions]
+                    questions, Dict[str, components.DecisionsRequestQuestions]
                 ),
                 session_id=session_id,
-                state=utils.unmarshal(state, components.State),
+                state=utils.unmarshal(state, components.DecisionsRequestState),
                 trace=utils.get_pydantic_model(trace, Optional[components.TraceConfig]),
                 user=user,
             ),

@@ -159,6 +159,12 @@ if TYPE_CHECKING:
         CreateCapacityPolicyRequest,
         CreateCapacityPolicyRequestTypedDict,
     )
+    from .createdecisions import (
+        CreateDecisionsGlobals,
+        CreateDecisionsGlobalsTypedDict,
+        CreateDecisionsRequest,
+        CreateDecisionsRequestTypedDict,
+    )
     from .createembeddings import (
         Content,
         ContentImageURL,
@@ -1600,6 +1606,10 @@ __all__ = [
     "CreateCapacityPolicyGlobalsTypedDict",
     "CreateCapacityPolicyRequest",
     "CreateCapacityPolicyRequestTypedDict",
+    "CreateDecisionsGlobals",
+    "CreateDecisionsGlobalsTypedDict",
+    "CreateDecisionsRequest",
+    "CreateDecisionsRequestTypedDict",
     "CreateEmbeddingsData",
     "CreateEmbeddingsDataTypedDict",
     "CreateEmbeddingsGlobals",
@@ -2670,6 +2680,10 @@ _dynamic_imports: dict[str, str] = {
     "CreateCapacityPolicyGlobalsTypedDict": ".createcapacitypolicy",
     "CreateCapacityPolicyRequest": ".createcapacitypolicy",
     "CreateCapacityPolicyRequestTypedDict": ".createcapacitypolicy",
+    "CreateDecisionsGlobals": ".createdecisions",
+    "CreateDecisionsGlobalsTypedDict": ".createdecisions",
+    "CreateDecisionsRequest": ".createdecisions",
+    "CreateDecisionsRequestTypedDict": ".createdecisions",
     "Content": ".createembeddings",
     "ContentImageURL": ".createembeddings",
     "ContentImageURLTypedDict": ".createembeddings",
