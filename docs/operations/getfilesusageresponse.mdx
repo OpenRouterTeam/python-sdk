@@ -1,0 +1,14 @@
+---
+title: "GetFilesUsageResponse"
+---
+
+Entity storage total and usage for the authorized workspace.
+
+
+## Fields
+
+| Field                                                                                                                | Type                                                                                                                 | Required                                                                                                             | Description                                                                                                          |
+| -------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| `limit_bytes`                                                                                                        | *Nullable[int]*                                                                                                      | ✔️                                                                                                   | Entity storage cap in bytes; `null` when the entity has no cap.                                                      |
+| `used_bytes`                                                                                                         | *int*                                                                                                                | ✔️                                                                                                   | Bytes stored across every workspace of the entity.                                                                   |
+| `workspace`                                                                                                          | [operations.Workspace](../operations/workspace.mdx)                                                                   | ✔️                                                                                                   | Usage of the authorized workspace only; other workspaces are not disclosed. Uploads still in flight are not counted. |
