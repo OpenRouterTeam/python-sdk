@@ -8,6 +8,8 @@ from typing_extensions import NotRequired, TypedDict
 
 
 class DecisionsV1MultiExtractNumberQuestionCriteriaTypedDict(TypedDict):
+    r"""Settings for this value type: the keys of the matching `/api/alpha/extractions` field type other than `type`, `instructions` and, for `multi_extract_*`, `items`: the question type sets the item type."""
+
     decimals: NotRequired[int]
     r"""Decimal places kept in `value`."""
     integer: NotRequired[bool]
@@ -19,6 +21,8 @@ class DecisionsV1MultiExtractNumberQuestionCriteriaTypedDict(TypedDict):
 
 
 class DecisionsV1MultiExtractNumberQuestionCriteria(BaseModel):
+    r"""Settings for this value type: the keys of the matching `/api/alpha/extractions` field type other than `type`, `instructions` and, for `multi_extract_*`, `items`: the question type sets the item type."""
+
     decimals: Optional[int] = None
     r"""Decimal places kept in `value`."""
 
@@ -56,6 +60,7 @@ class DecisionsV1MultiExtractNumberQuestionTypedDict(TypedDict):
 
     type: DecisionsV1MultiExtractNumberQuestionType
     criteria: NotRequired[DecisionsV1MultiExtractNumberQuestionCriteriaTypedDict]
+    r"""Settings for this value type: the keys of the matching `/api/alpha/extractions` field type other than `type`, `instructions` and, for `multi_extract_*`, `items`: the question type sets the item type."""
     instructions: NotRequired[str]
     r"""What the answer should contain."""
 
@@ -66,6 +71,7 @@ class DecisionsV1MultiExtractNumberQuestion(BaseModel):
     type: DecisionsV1MultiExtractNumberQuestionType
 
     criteria: Optional[DecisionsV1MultiExtractNumberQuestionCriteria] = None
+    r"""Settings for this value type: the keys of the matching `/api/alpha/extractions` field type other than `type`, `instructions` and, for `multi_extract_*`, `items`: the question type sets the item type."""
 
     instructions: Optional[str] = None
     r"""What the answer should contain."""

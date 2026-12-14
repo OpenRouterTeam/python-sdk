@@ -138,8 +138,9 @@ r"""The content to evaluate: a plain string, or a JSON object or array of relate
 class DecisionsV1RequestTypedDict(TypedDict):
     model: str
     questions: Dict[str, DecisionsV1RequestQuestionsTypedDict]
+    r"""Questions keyed by name; each answer is returned under the same key."""
     assets: NotRequired[Dict[str, ExtractionAssetTypedDict]]
-    r"""Assets keyed by reference string. Write a reference wherever the asset belongs in `state` or a question `instructions`; every asset must be referenced at least once. A value-only request with an empty or omitted `state` is the exception: its assets are read without a reference, as on `/api/alpha/extractions`. Requests with `noul`, `choice`, `score` or `box` questions follow `/api/alpha/decisions`, which takes PNG and JPEG assets only and always requires a reference. When value questions carry two or more assets, an object or array `state` cannot name an asset as a whole value (for example `{\"receipt\": \"receipt_a\"}`), because the extractor reads images by position and cannot map the key; that returns 400. Name it inside a string `state` or a question `instructions` instead."""
+    r"""Assets keyed by reference string. Value questions read images and PDFs from here. Write a reference wherever the asset belongs in `state` or a question `instructions`; every asset must be referenced at least once. A value-only request with an empty or omitted `state` is the exception: its assets are read without a reference, as on `/api/alpha/extractions`. Requests with `noul`, `choice`, `score` or `box` questions follow `/api/alpha/decisions`, which takes PNG and JPEG assets only and always requires a reference. When value questions carry two or more assets, an object or array `state` cannot name an asset as a whole value (for example `{\"receipt\": \"receipt_a\"}`), because the extractor reads images by position and cannot map the key; that returns 400. Name it inside a string `state` or a question `instructions` instead."""
     provider: NotRequired[Nullable[ProviderPreferencesTypedDict]]
     reference_date: NotRequired[str]
     r"""ISO date that anchors dates written without a year in `extract_date`, `extract_datetime` and `multi_extract_date` answers, as on `/api/alpha/extractions`. Other question types do not read it."""
@@ -156,9 +157,10 @@ class DecisionsV1Request(BaseModel):
     model: str
 
     questions: Dict[str, DecisionsV1RequestQuestions]
+    r"""Questions keyed by name; each answer is returned under the same key."""
 
     assets: Optional[Dict[str, ExtractionAsset]] = None
-    r"""Assets keyed by reference string. Write a reference wherever the asset belongs in `state` or a question `instructions`; every asset must be referenced at least once. A value-only request with an empty or omitted `state` is the exception: its assets are read without a reference, as on `/api/alpha/extractions`. Requests with `noul`, `choice`, `score` or `box` questions follow `/api/alpha/decisions`, which takes PNG and JPEG assets only and always requires a reference. When value questions carry two or more assets, an object or array `state` cannot name an asset as a whole value (for example `{\"receipt\": \"receipt_a\"}`), because the extractor reads images by position and cannot map the key; that returns 400. Name it inside a string `state` or a question `instructions` instead."""
+    r"""Assets keyed by reference string. Value questions read images and PDFs from here. Write a reference wherever the asset belongs in `state` or a question `instructions`; every asset must be referenced at least once. A value-only request with an empty or omitted `state` is the exception: its assets are read without a reference, as on `/api/alpha/extractions`. Requests with `noul`, `choice`, `score` or `box` questions follow `/api/alpha/decisions`, which takes PNG and JPEG assets only and always requires a reference. When value questions carry two or more assets, an object or array `state` cannot name an asset as a whole value (for example `{\"receipt\": \"receipt_a\"}`), because the extractor reads images by position and cannot map the key; that returns 400. Name it inside a string `state` or a question `instructions` instead."""
 
     provider: OptionalNullable[ProviderPreferences] = UNSET
 
