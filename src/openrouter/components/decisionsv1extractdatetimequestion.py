@@ -8,7 +8,7 @@ from typing_extensions import NotRequired, TypedDict
 
 
 class DecisionsV1ExtractDatetimeQuestionCriteriaTypedDict(TypedDict):
-    r"""Settings for this value type: the keys of the matching `/api/alpha/extractions` field type other than `type`, `instructions` and, for `multi_extract_*`, `items`: the question type sets the item type."""
+    r"""Settings for this value type. `type` and `instructions` stay on the question, and `multi_extract_*` criteria take no `items`: the question type sets the item type."""
 
     null_threshold: NotRequired[float]
     r"""Probability of null above which `value` is null. Default 0.5."""
@@ -17,7 +17,7 @@ class DecisionsV1ExtractDatetimeQuestionCriteriaTypedDict(TypedDict):
 
 
 class DecisionsV1ExtractDatetimeQuestionCriteria(BaseModel):
-    r"""Settings for this value type: the keys of the matching `/api/alpha/extractions` field type other than `type`, `instructions` and, for `multi_extract_*`, `items`: the question type sets the item type."""
+    r"""Settings for this value type. `type` and `instructions` stay on the question, and `multi_extract_*` criteria take no `items`: the question type sets the item type."""
 
     null_threshold: Optional[float] = None
     r"""Probability of null above which `value` is null. Default 0.5."""
@@ -50,7 +50,7 @@ class DecisionsV1ExtractDatetimeQuestionTypedDict(TypedDict):
 
     type: DecisionsV1ExtractDatetimeQuestionType
     criteria: NotRequired[DecisionsV1ExtractDatetimeQuestionCriteriaTypedDict]
-    r"""Settings for this value type: the keys of the matching `/api/alpha/extractions` field type other than `type`, `instructions` and, for `multi_extract_*`, `items`: the question type sets the item type."""
+    r"""Settings for this value type. `type` and `instructions` stay on the question, and `multi_extract_*` criteria take no `items`: the question type sets the item type."""
     instructions: NotRequired[str]
     r"""What the answer should contain."""
 
@@ -61,7 +61,7 @@ class DecisionsV1ExtractDatetimeQuestion(BaseModel):
     type: DecisionsV1ExtractDatetimeQuestionType
 
     criteria: Optional[DecisionsV1ExtractDatetimeQuestionCriteria] = None
-    r"""Settings for this value type: the keys of the matching `/api/alpha/extractions` field type other than `type`, `instructions` and, for `multi_extract_*`, `items`: the question type sets the item type."""
+    r"""Settings for this value type. `type` and `instructions` stay on the question, and `multi_extract_*` criteria take no `items`: the question type sets the item type."""
 
     instructions: Optional[str] = None
     r"""What the answer should contain."""

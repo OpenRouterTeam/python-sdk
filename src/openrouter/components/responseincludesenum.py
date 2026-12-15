@@ -15,6 +15,7 @@ ResponseIncludesEnum = Union[
         "code_interpreter_call.outputs",
         "web_search_call.results",
         "web_search_call.action.sources",
+        "message.output_text.logprobs",
     ],
     UnrecognizedStr,
 ]

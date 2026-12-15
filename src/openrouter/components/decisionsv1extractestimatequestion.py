@@ -63,7 +63,7 @@ DecisionsV1ExtractEstimateQuestionStepUnion = TypeAliasType(
 
 
 class DecisionsV1ExtractEstimateQuestionCriteriaTypedDict(TypedDict):
-    r"""Settings for this value type: the keys of the matching `/api/alpha/extractions` field type other than `type`, `instructions` and, for `multi_extract_*`, `items`: the question type sets the item type."""
+    r"""Settings for this value type. `type` and `instructions` stay on the question, and `multi_extract_*` criteria take no `items`: the question type sets the item type."""
 
     max: DecisionsV1ExtractEstimateQuestionMaxTypedDict
     min: DecisionsV1ExtractEstimateQuestionMinTypedDict
@@ -76,7 +76,7 @@ class DecisionsV1ExtractEstimateQuestionCriteriaTypedDict(TypedDict):
 
 
 class DecisionsV1ExtractEstimateQuestionCriteria(BaseModel):
-    r"""Settings for this value type: the keys of the matching `/api/alpha/extractions` field type other than `type`, `instructions` and, for `multi_extract_*`, `items`: the question type sets the item type."""
+    r"""Settings for this value type. `type` and `instructions` stay on the question, and `multi_extract_*` criteria take no `items`: the question type sets the item type."""
 
     max: DecisionsV1ExtractEstimateQuestionMax
 
@@ -116,7 +116,7 @@ class DecisionsV1ExtractEstimateQuestionTypedDict(TypedDict):
     r"""A number or date distribution between `criteria.min` and `criteria.max`."""
 
     criteria: DecisionsV1ExtractEstimateQuestionCriteriaTypedDict
-    r"""Settings for this value type: the keys of the matching `/api/alpha/extractions` field type other than `type`, `instructions` and, for `multi_extract_*`, `items`: the question type sets the item type."""
+    r"""Settings for this value type. `type` and `instructions` stay on the question, and `multi_extract_*` criteria take no `items`: the question type sets the item type."""
     type: DecisionsV1ExtractEstimateQuestionType
     instructions: NotRequired[str]
     r"""What the answer should contain."""
@@ -126,7 +126,7 @@ class DecisionsV1ExtractEstimateQuestion(BaseModel):
     r"""A number or date distribution between `criteria.min` and `criteria.max`."""
 
     criteria: DecisionsV1ExtractEstimateQuestionCriteria
-    r"""Settings for this value type: the keys of the matching `/api/alpha/extractions` field type other than `type`, `instructions` and, for `multi_extract_*`, `items`: the question type sets the item type."""
+    r"""Settings for this value type. `type` and `instructions` stay on the question, and `multi_extract_*` criteria take no `items`: the question type sets the item type."""
 
     type: DecisionsV1ExtractEstimateQuestionType
 
