@@ -602,7 +602,7 @@ class APIKeyTags(BaseSDK):
     ) -> components.DeleteAPIKeyTagResponse:
         r"""Delete an API key tag key
 
-        Delete a defined tag key. This also removes the tag from every API key that carries it and from the required tag keys of the organization and every workspace. Deleting the last defined key while a policy requires tags and allows only defined keys returns 400. Requires an organization-scoped management key that can update organization settings, every API key, and the settings of every workspace. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        Delete a defined tag key. This also removes the tag from every API key that carries it and from the required tag keys of the organization and every workspace. Deleting the last defined key while a policy requires tags and allows only defined keys returns 400. Requires an organization-scoped management key that can update organization settings and every API key. Deleting a key that a workspace requires also needs permission to update the settings of every workspace, and returns 403 without it. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param key: The tag key, as API keys carry it (for example `team` in `team:search`). Matched case-insensitively.
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
@@ -740,7 +740,7 @@ class APIKeyTags(BaseSDK):
     ) -> components.DeleteAPIKeyTagResponse:
         r"""Delete an API key tag key
 
-        Delete a defined tag key. This also removes the tag from every API key that carries it and from the required tag keys of the organization and every workspace. Deleting the last defined key while a policy requires tags and allows only defined keys returns 400. Requires an organization-scoped management key that can update organization settings, every API key, and the settings of every workspace. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        Delete a defined tag key. This also removes the tag from every API key that carries it and from the required tag keys of the organization and every workspace. Deleting the last defined key while a policy requires tags and allows only defined keys returns 400. Requires an organization-scoped management key that can update organization settings and every API key. Deleting a key that a workspace requires also needs permission to update the settings of every workspace, and returns 403 without it. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param key: The tag key, as API keys carry it (for example `team` in `team:search`). Matched case-insensitively.
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
