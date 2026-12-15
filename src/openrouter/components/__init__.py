@@ -5547,6 +5547,11 @@ if TYPE_CHECKING:
         ToolChoiceAllowedType,
         ToolChoiceAllowedTypedDict,
     )
+    from .toolchoicecustom import (
+        ToolChoiceCustom,
+        ToolChoiceCustomType,
+        ToolChoiceCustomTypedDict,
+    )
     from .toolchoicemcp import ToolChoiceMcp, ToolChoiceMcpType, ToolChoiceMcpTypedDict
     from .toolchoicesupport import ToolChoiceSupport, ToolChoiceSupportTypedDict
     from .toolsearchcallitem import (
@@ -10009,6 +10014,9 @@ __all__ = [
     "ToolChoiceAnyTypedDict",
     "ToolChoiceAuto",
     "ToolChoiceAutoTypedDict",
+    "ToolChoiceCustom",
+    "ToolChoiceCustomType",
+    "ToolChoiceCustomTypedDict",
     "ToolChoiceMcp",
     "ToolChoiceMcpType",
     "ToolChoiceMcpTypedDict",
@@ -14552,6 +14560,9 @@ _dynamic_imports: dict[str, str] = {
     "ToolChoiceAllowed": ".toolchoiceallowed",
     "ToolChoiceAllowedType": ".toolchoiceallowed",
     "ToolChoiceAllowedTypedDict": ".toolchoiceallowed",
+    "ToolChoiceCustom": ".toolchoicecustom",
+    "ToolChoiceCustomType": ".toolchoicecustom",
+    "ToolChoiceCustomTypedDict": ".toolchoicecustom",
     "ToolChoiceMcp": ".toolchoicemcp",
     "ToolChoiceMcpType": ".toolchoicemcp",
     "ToolChoiceMcpTypedDict": ".toolchoicemcp",
