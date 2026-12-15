@@ -125,6 +125,7 @@ ProviderName = Union[
         "StepFun",
         "Stealth",
         "StreamLake",
+        "Subquadratic",
         "Switchpoint",
         "Tencent",
         "Tenstorrent",

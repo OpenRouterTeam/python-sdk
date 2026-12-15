@@ -204,6 +204,7 @@ Provider = Union[
         "speechify",
         "stepfun",
         "streamlake",
+        "subquadratic",
         "switchpoint",
         "tencent",
         "tenstorrent",

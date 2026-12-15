@@ -38,6 +38,8 @@ class ModelReasoningTypedDict(TypedDict):
     default_effort: NotRequired[Nullable[DefaultEffort]]
     default_enabled: NotRequired[bool]
     r"""Default reasoning enabled state when the client does not set `reasoning.enabled`."""
+    persistent: NotRequired[bool]
+    r"""Present and `true` when the model supports Persistent reasoning in Codex. This is a separate mode, not a `reasoning.effort` value."""
     supported_efforts: NotRequired[Nullable[List[Nullable[ReasoningEffort]]]]
     r"""Allowed reasoning effort values for this model, in descending effort order (highest first). Null means no allowlist — all gateway effort values are accepted."""
     supports_max_tokens: NotRequired[bool]
@@ -55,6 +57,9 @@ class ModelReasoning(BaseModel):
     default_enabled: Optional[bool] = None
     r"""Default reasoning enabled state when the client does not set `reasoning.enabled`."""
 
+    persistent: Optional[bool] = None
+    r"""Present and `true` when the model supports Persistent reasoning in Codex. This is a separate mode, not a `reasoning.effort` value."""
+
     supported_efforts: OptionalNullable[List[Nullable[ReasoningEffort]]] = UNSET
     r"""Allowed reasoning effort values for this model, in descending effort order (highest first). Null means no allowlist — all gateway effort values are accepted."""
 
@@ -67,6 +72,7 @@ class ModelReasoning(BaseModel):
             [
                 "default_effort",
                 "default_enabled",
+                "persistent",
                 "supported_efforts",
                 "supports_max_tokens",
             ]

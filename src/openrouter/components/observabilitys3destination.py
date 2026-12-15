@@ -47,7 +47,7 @@ class ObservabilityS3DestinationConfigTypedDict(TypedDict):
     headers: NotRequired[Dict[str, str]]
     r"""Custom HTTP headers to include in requests to this destination."""
     path_template: NotRequired[str]
-    r"""Template for S3 object path. The filename ({traceId}-{timestamp}.json) is automatically appended. Available variables: {prefix}, {date}, {year}, {month}, {day}, {apiKeyName}"""
+    r"""Template for S3 object path. The filename ({traceId}-{timestamp}.json) is automatically appended. Available variables: {prefix}, {date}, {year}, {month}, {day}, {apiKeyName}, {generationId}"""
     prefix: NotRequired[str]
     provider: NotRequired[ProviderEnum]
     r"""The object storage service that hosts the bucket. AWS S3 supports IAM role authentication; the other providers use access keys."""
@@ -81,7 +81,7 @@ class ObservabilityS3DestinationConfig(BaseModel):
     path_template: Annotated[Optional[str], pydantic.Field(alias="pathTemplate")] = (
         "{prefix}/{date}"
     )
-    r"""Template for S3 object path. The filename ({traceId}-{timestamp}.json) is automatically appended. Available variables: {prefix}, {date}, {year}, {month}, {day}, {apiKeyName}"""
+    r"""Template for S3 object path. The filename ({traceId}-{timestamp}.json) is automatically appended. Available variables: {prefix}, {date}, {year}, {month}, {day}, {apiKeyName}, {generationId}"""
 
     prefix: Optional[str] = "openrouter-traces"
 
