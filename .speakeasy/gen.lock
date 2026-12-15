@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: e0fc0d326ff17e520f492344fde7f822
+  docChecksum: 9fa95393063c74b92c6b572263e6914a
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.304
-  configChecksum: 4553243b54dadd7e6e0c285280f180e4
+  releaseVersion: 1.3.305
+  configChecksum: aa7d803b7f91639b611105ec57b1262b
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: 9a6d67e2-29c3-438e-b28a-6abddfc34603
-  pristine_commit_hash: 4b78efc84f14bf5daf6bb8c2752fe3bb8f0969d4
-  pristine_tree_hash: 90a41e7e53e739a46b37503e6c7ac5eeab5c0f0c
+  generation_id: 9863f64c-aab7-4c4f-a7d9-4c89216f54a2
+  pristine_commit_hash: 6f2986cd747e84c48968563dc335cf60307bccbc
+  pristine_tree_hash: cd179321b62988a4c15159b10ea95719defe00b1
 features:
   python:
     acceptHeaders: 3.0.0
@@ -8264,12 +8264,16 @@ trackedFiles:
     pristine_git_object: fe172997e0c96a1a31650d492a25ed8b7265895c
   docs/components/persistentconfigurationupdateitem.mdx:
     id: fc63c386674a
-    last_write_checksum: sha1:5761a6f384a19b26e5276486935614f574c175a2
-    pristine_git_object: b4ee37ef81332102d9309e92c0969723df66ebd8
+    last_write_checksum: sha1:2bbbfa624729c77845eec89364e39789fda64594
+    pristine_git_object: 01cb205f5fdcb20416c8890edb15aad636cdb1c5
   docs/components/persistentconfigurationupdateitemtype.mdx:
     id: 8b0775a5af0f
     last_write_checksum: sha1:6eb282cb7954a40c43d8e0ed79cf1872a2dbe0db
     pristine_git_object: 36cf9031e257683d9920881d4fbc8c12f79117bf
+  docs/components/persistentconfigurationupdatetools.mdx:
+    id: bdc6694f52ff
+    last_write_checksum: sha1:6d251ecb2f7c5dc07994061c52454354b34835ed
+    pristine_git_object: 939db25029e5699780ce446b126b6d6af16ad1d5
   docs/components/persistentreasoning.mdx:
     id: 403b80a10257
     last_write_checksum: sha1:56b8faea33298cdc828aa692e403888eac216a3c
@@ -8278,6 +8282,18 @@ trackedFiles:
     id: 1763bc8fe81c
     last_write_checksum: sha1:3e9245e977ceeee4f6e19a677bfebcc9ffd6a0e0
     pristine_git_object: 52f38370583e3562de84bd81a7aa91dcf45c46d9
+  docs/components/persistentupdateaddedtool.mdx:
+    id: 493005e24535
+    last_write_checksum: sha1:f2af2f4b6e33c7b51d7f93c895c83ea2202b0d81
+    pristine_git_object: 579758a30aad5d489fc174274451ab1c40af6a21
+  docs/components/persistentupdateclocktooldefinition.mdx:
+    id: 45f1850929eb
+    last_write_checksum: sha1:448daaa860640660761603f2b3521820c713ec53
+    pristine_git_object: 59698b7a4163239cb9c906b68529545fb1e092af
+  docs/components/persistentupdateclocktooldefinitiontype.mdx:
+    id: 08c9ac6d3d6a
+    last_write_checksum: sha1:42de98d2daa308d8c37537d753ca67e1d044820c
+    pristine_git_object: b2544f4199bae0feb67379bae0a00aae6dce4616
   docs/components/piifilter.mdx:
     id: ea137ead0a73
     last_write_checksum: sha1:448fead4a8f9a62382253b8e0275218aebf0a24c
@@ -13792,8 +13808,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:794b924975dabc5f46f1f23206bb44029eca64e2
-    pristine_git_object: 5986c7295e84f5c8fafbf760a71efd657aeb6862
+    last_write_checksum: sha1:484b888f6b42edaefbb62fdf7199687ab65d1c65
+    pristine_git_object: 8e53554b0b10e82478c2386b25c9a5204305ad8e
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -13820,8 +13836,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:1b31ad2374d9729304e87f69756566e958099c6f
-    pristine_git_object: 59006bfb71c4d85fb8945f6f6e4233aa40754fd5
+    last_write_checksum: sha1:8dd22d340377f7e9bb0934cf35e946e839caaada
+    pristine_git_object: 828a94192bb70057cb3996ec54e76d0d7629e4e8
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:a88e00e06fe5d27c1ac7cf80e826fdf973118f66
@@ -13876,8 +13892,8 @@ trackedFiles:
     pristine_git_object: ad3d247954547814054c01989a2dff3d12b3e4e1
   src/openrouter/components/__init__.py:
     id: 81754e97b3f4
-    last_write_checksum: sha1:4a9b4562c030a2662fbfcf4139b5ee01e6f5c55d
-    pristine_git_object: c7b0f407cb521596606afd2b3027fcb8181b9a80
+    last_write_checksum: sha1:722cbc6c5621b1b524ab861e8e9f4f7ee12a7c64
+    pristine_git_object: dd4070a7ec0d2e9d70b1a8f81ae32bd3dd23a8e2
   src/openrouter/components/aabenchmarkentry.py:
     id: e2e0f0b48c82
     last_write_checksum: sha1:89b00ca0879ec0b15748164998c2f976cb905df0
@@ -16068,8 +16084,8 @@ trackedFiles:
     pristine_git_object: 0347fb279f757b084116e5edc50b2f441c69e4a0
   src/openrouter/components/inputs_union.py:
     id: 17d6239cb6a7
-    last_write_checksum: sha1:c1f50ecb209ce725ff69db61c5fee5860f3d6897
-    pristine_git_object: 35e10e46697ba66584378acd9b0881fb7a99bdae
+    last_write_checksum: sha1:da89e22d632fdd425d5f8c9904e14b154e224e5f
+    pristine_git_object: d816cacae993d1868871ab15117e84a40af4b892
   src/openrouter/components/inputtext.py:
     id: a995ae96be99
     last_write_checksum: sha1:94c720a449e0d5a3f23ee7195f648422f61ac114
@@ -17008,8 +17024,12 @@ trackedFiles:
     pristine_git_object: d572e3bfa6c8a55afa7d4f057fa17186652a98a1
   src/openrouter/components/persistentconfigurationupdateitem.py:
     id: 0669bd06c534
-    last_write_checksum: sha1:6cb99aee943fa70cd726d49f86e5e883857165d5
-    pristine_git_object: a1649a60cdc682e612567b9e3ae6cc80d454ab37
+    last_write_checksum: sha1:5eb8f359e91a53c2de204b457320159606c44150
+    pristine_git_object: a4defd1cab60f02cc9a0748b3721a530874a5933
+  src/openrouter/components/persistentconfigurationupdatetools.py:
+    id: d036eceafa1d
+    last_write_checksum: sha1:930be2ce34ee4ea076f06f12bc4ab773a9349d29
+    pristine_git_object: ff76312e62716dfe153eb77e00ceaf95bfe13530
   src/openrouter/components/persistentreasoning.py:
     id: cee180c1d53d
     last_write_checksum: sha1:cc9c6979e91ac536091fadc679f6cb8b961a10b9
@@ -17018,6 +17038,14 @@ trackedFiles:
     id: d7c1f26e42cb
     last_write_checksum: sha1:a1546238eaf21934b2fe2c681b0cc237f946b19c
     pristine_git_object: 53a803ebd3750296562b235a914acd73d54a9e2f
+  src/openrouter/components/persistentupdateaddedtool.py:
+    id: 6d23b056eb97
+    last_write_checksum: sha1:3e41d0ea3f1d29d846905084ca8c1cda868b94b0
+    pristine_git_object: b14145ecaecc2f33b1c61dd4f35c5a8261323a2e
+  src/openrouter/components/persistentupdateclocktooldefinition.py:
+    id: 589a77f11782
+    last_write_checksum: sha1:b6cadb4a55f234bfecec850d8449e1a27a257172
+    pristine_git_object: 5ca2f0d8d9ff714242ced14863a60e6cbee5db72
   src/openrouter/components/pipelinestage.py:
     id: b87ef92fdac2
     last_write_checksum: sha1:c084750496c0070666980e5e16822f287715a47d
@@ -25142,4 +25170,4 @@ examples:
         "500":
           application/json: {"error": {"code": 500, "message": "Internal Server Error"}}
 examplesVersion: 1.0.2
-releaseNotes: "## Python SDK Changes:\n* `open_router.alpha.decisions.create()`:  `request.provider` **Changed**\n* `open_router.alpha.extractions.create()`:  `request.provider` **Changed**\n* `open_router.tts.create_speech()`:  `request.provider` **Changed**\n* `open_router.tts.create_speech_job()`:  `request.provider` **Changed**\n* `open_router.stt.create_transcription()`:  `request.provider` **Changed**\n* `open_router.batch.create_batches()`: \n  *  `request.provider.only[].union(ProviderName).enum(subquadratic)` **Added**\n* `open_router.byok.list()`: \n  *  `request.provider` **Changed**\n  *  `response.data[].provider.enum(subquadratic)` **Added**\n* `open_router.byok.create()`: \n  *  `request.provider.enum(subquadratic)` **Added**\n  *  `response.data.provider.enum(subquadratic)` **Added**\n* `open_router.byok.get()`:  `response.data.provider.enum(subquadratic)` **Added**\n* `open_router.byok.update()`:  `response.data.provider.enum(subquadratic)` **Added**\n* `open_router.datasets.get_app_rankings()`:  `request` **Changed**\n* `open_router.decisions.create()`:  `request.provider` **Changed**\n* `open_router.embeddings.generate()`:  `request.provider` **Changed**\n* `open_router.embeddings.list_models()`:  `response.data[].reasoning.persistent` **Added**\n* `open_router.endpoints.list_zdr_endpoints()`:  `response.data[].provider_name.enum(subquadratic)` **Added**\n* `open_router.endpoints.list()`:  `response.data.endpoints[].provider_name.enum(subquadratic)` **Added**\n* `open_router.generations.get_generation()`:  `response.data.provider_responses[].provider_name.enum(subquadratic)` **Added**\n* `open_router.images.create_job()`:  `request.provider` **Changed**\n* `open_router.models.get()`:  `response.data.reasoning.persistent` **Added**\n* `open_router.models.list()`:  `response.data[].reasoning.persistent` **Added**\n* `open_router.models.list_for_user()`:  `response.data[].reasoning.persistent` **Added**\n* `open_router.presets.create_presets_chat_completions()`:  `request.provider` **Changed**\n* `open_router.presets.create_presets_messages()`:  `request.provider` **Changed**\n* `open_router.presets.create_presets_responses()`:  `request.provider` **Changed**\n* `open_router.rerank.rerank()`:  `request.provider` **Changed**\n* `open_router.rerank.list_models()`:  `response.data[].reasoning.persistent` **Added**\n* `open_router.system_one.create()`:  `request.provider` **Changed**\n* `open_router.video_generation.generate()`:  `request.provider` **Changed**\n"
+releaseNotes: "## Python SDK Changes:\n* `open_router.presets.create_presets_responses()`: \n  *  `request.input.union(Array<>)[].union(PersistentConfigurationUpdateItem).tools` **Added**\n"

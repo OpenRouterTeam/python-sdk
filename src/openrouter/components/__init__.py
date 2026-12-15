@@ -4643,6 +4643,10 @@ if TYPE_CHECKING:
         PersistentConfigurationUpdateItemType,
         PersistentConfigurationUpdateItemTypedDict,
     )
+    from .persistentconfigurationupdatetools import (
+        PersistentConfigurationUpdateTools,
+        PersistentConfigurationUpdateToolsTypedDict,
+    )
     from .persistentreasoning import (
         Deadline,
         PersistentReasoning,
@@ -4651,6 +4655,15 @@ if TYPE_CHECKING:
     from .persistentreasoningupdate import (
         PersistentReasoningUpdate,
         PersistentReasoningUpdateTypedDict,
+    )
+    from .persistentupdateaddedtool import (
+        PersistentUpdateAddedTool,
+        PersistentUpdateAddedToolTypedDict,
+    )
+    from .persistentupdateclocktooldefinition import (
+        PersistentUpdateClockToolDefinition,
+        PersistentUpdateClockToolDefinitionType,
+        PersistentUpdateClockToolDefinitionTypedDict,
     )
     from .pipelinestage import PipelineStage, PipelineStageTypedDict
     from .pipelinestagetype import PipelineStageType
@@ -9307,10 +9320,17 @@ __all__ = [
     "PersistentConfigurationUpdateItem",
     "PersistentConfigurationUpdateItemType",
     "PersistentConfigurationUpdateItemTypedDict",
+    "PersistentConfigurationUpdateTools",
+    "PersistentConfigurationUpdateToolsTypedDict",
     "PersistentReasoning",
     "PersistentReasoningTypedDict",
     "PersistentReasoningUpdate",
     "PersistentReasoningUpdateTypedDict",
+    "PersistentUpdateAddedTool",
+    "PersistentUpdateAddedToolTypedDict",
+    "PersistentUpdateClockToolDefinition",
+    "PersistentUpdateClockToolDefinitionType",
+    "PersistentUpdateClockToolDefinitionTypedDict",
     "PiiFilter",
     "PiiFilterAction",
     "PiiFilterTypedDict",
@@ -13923,11 +13943,18 @@ _dynamic_imports: dict[str, str] = {
     "PersistentConfigurationUpdateItem": ".persistentconfigurationupdateitem",
     "PersistentConfigurationUpdateItemType": ".persistentconfigurationupdateitem",
     "PersistentConfigurationUpdateItemTypedDict": ".persistentconfigurationupdateitem",
+    "PersistentConfigurationUpdateTools": ".persistentconfigurationupdatetools",
+    "PersistentConfigurationUpdateToolsTypedDict": ".persistentconfigurationupdatetools",
     "Deadline": ".persistentreasoning",
     "PersistentReasoning": ".persistentreasoning",
     "PersistentReasoningTypedDict": ".persistentreasoning",
     "PersistentReasoningUpdate": ".persistentreasoningupdate",
     "PersistentReasoningUpdateTypedDict": ".persistentreasoningupdate",
+    "PersistentUpdateAddedTool": ".persistentupdateaddedtool",
+    "PersistentUpdateAddedToolTypedDict": ".persistentupdateaddedtool",
+    "PersistentUpdateClockToolDefinition": ".persistentupdateclocktooldefinition",
+    "PersistentUpdateClockToolDefinitionType": ".persistentupdateclocktooldefinition",
+    "PersistentUpdateClockToolDefinitionTypedDict": ".persistentupdateclocktooldefinition",
     "PipelineStage": ".pipelinestage",
     "PipelineStageTypedDict": ".pipelinestage",
     "PipelineStageType": ".pipelinestagetype",
