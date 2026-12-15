@@ -96,7 +96,7 @@ DecisionsV1RequestQuestionsTypedDict = TypeAliasType(
         DecisionsV1ExtractForecastQuestionTypedDict,
     ],
 )
-r"""A typed question. `noul`, `choice`, `score` and `box` are the alpha Decisions questions, unchanged, and `predicate` is another name for `noul`. The value types (`extract_text`, `extract_number`, `extract_date`, `extract_time`, `extract_datetime`, `extract_duration`, `extract_estimate`, `extract_forecast`) take their settings in `criteria`. `multi_extract_text`, `multi_extract_number` and `multi_extract_date` answer with several values."""
+r"""A typed question. `noul`, `choice`, `score` and `box` are the original Decisions questions, and `predicate` is another name for `noul`. The value types (`extract_text`, `extract_number`, `extract_date`, `extract_time`, `extract_datetime`, `extract_duration`, `extract_estimate`, `extract_forecast`) take their settings in `criteria`. `multi_extract_text`, `multi_extract_number` and `multi_extract_date` answer with several values."""
 
 
 DecisionsV1RequestQuestions = Annotated[
@@ -120,7 +120,7 @@ DecisionsV1RequestQuestions = Annotated[
     ],
     Discriminator(lambda m: get_discriminator(m, "type", "type")),
 ]
-r"""A typed question. `noul`, `choice`, `score` and `box` are the alpha Decisions questions, unchanged, and `predicate` is another name for `noul`. The value types (`extract_text`, `extract_number`, `extract_date`, `extract_time`, `extract_datetime`, `extract_duration`, `extract_estimate`, `extract_forecast`) take their settings in `criteria`. `multi_extract_text`, `multi_extract_number` and `multi_extract_date` answer with several values."""
+r"""A typed question. `noul`, `choice`, `score` and `box` are the original Decisions questions, and `predicate` is another name for `noul`. The value types (`extract_text`, `extract_number`, `extract_date`, `extract_time`, `extract_datetime`, `extract_duration`, `extract_estimate`, `extract_forecast`) take their settings in `criteria`. `multi_extract_text`, `multi_extract_number` and `multi_extract_date` answer with several values."""
 
 
 DecisionsV1RequestStateTypedDict = TypeAliasType(
@@ -140,10 +140,10 @@ class DecisionsV1RequestTypedDict(TypedDict):
     questions: Dict[str, DecisionsV1RequestQuestionsTypedDict]
     r"""Questions keyed by name; each answer is returned under the same key."""
     assets: NotRequired[Dict[str, ExtractionAssetTypedDict]]
-    r"""Assets keyed by reference string. Value questions read images and PDFs from here. Write a reference wherever the asset belongs in `state` or a question `instructions`; every asset must be referenced at least once. A value-only request with an empty or omitted `state` is the exception: its assets are read without a reference, as on `/api/alpha/extractions`. Requests with `noul`, `choice`, `score` or `box` questions follow `/api/alpha/decisions`, which takes PNG and JPEG assets only and always requires a reference. When value questions carry two or more assets, an object or array `state` cannot name an asset as a whole value (for example `{\"receipt\": \"receipt_a\"}`), because the extractor reads images by position and cannot map the key; that returns 400. Name it inside a string `state` or a question `instructions` instead."""
+    r"""Assets keyed by reference string. Value questions read images and PDFs from here. Write a reference wherever the asset belongs in `state` or a question `instructions`; every asset must be referenced at least once. A value-only request with an empty or omitted `state` is the exception: its assets are read without a reference. `noul`, `choice`, `score` and `box` questions also receive the assets referenced in `state` or in their own `instructions` or `criteria`, and those assets must be PNG or JPEG; an asset referenced only by value questions can be a PDF. When value questions carry two or more assets, an object or array `state` cannot name an asset as a whole value (for example `{\"receipt\": \"receipt_a\"}`), because the extractor reads images by position and cannot map the key; that returns 400. Name it inside a string `state` or a question `instructions` instead."""
     provider: NotRequired[Nullable[ProviderPreferencesTypedDict]]
     reference_date: NotRequired[str]
-    r"""ISO date that anchors dates written without a year in `extract_date`, `extract_datetime` and `multi_extract_date` answers, as on `/api/alpha/extractions`. Other question types do not read it."""
+    r"""ISO date that anchors dates written without a year in `extract_date`, `extract_datetime` and `multi_extract_date` answers. Other question types do not read it."""
     session_id: NotRequired[str]
     r"""A unique identifier for grouping related requests (e.g., a conversation or agent workflow). Used for observability grouping in Broadcast and private logging; never sent to the provider. If provided in both the request body and the x-session-id header, the body value takes precedence. Maximum of 256 characters."""
     state: NotRequired[DecisionsV1RequestStateTypedDict]
@@ -160,12 +160,12 @@ class DecisionsV1Request(BaseModel):
     r"""Questions keyed by name; each answer is returned under the same key."""
 
     assets: Optional[Dict[str, ExtractionAsset]] = None
-    r"""Assets keyed by reference string. Value questions read images and PDFs from here. Write a reference wherever the asset belongs in `state` or a question `instructions`; every asset must be referenced at least once. A value-only request with an empty or omitted `state` is the exception: its assets are read without a reference, as on `/api/alpha/extractions`. Requests with `noul`, `choice`, `score` or `box` questions follow `/api/alpha/decisions`, which takes PNG and JPEG assets only and always requires a reference. When value questions carry two or more assets, an object or array `state` cannot name an asset as a whole value (for example `{\"receipt\": \"receipt_a\"}`), because the extractor reads images by position and cannot map the key; that returns 400. Name it inside a string `state` or a question `instructions` instead."""
+    r"""Assets keyed by reference string. Value questions read images and PDFs from here. Write a reference wherever the asset belongs in `state` or a question `instructions`; every asset must be referenced at least once. A value-only request with an empty or omitted `state` is the exception: its assets are read without a reference. `noul`, `choice`, `score` and `box` questions also receive the assets referenced in `state` or in their own `instructions` or `criteria`, and those assets must be PNG or JPEG; an asset referenced only by value questions can be a PDF. When value questions carry two or more assets, an object or array `state` cannot name an asset as a whole value (for example `{\"receipt\": \"receipt_a\"}`), because the extractor reads images by position and cannot map the key; that returns 400. Name it inside a string `state` or a question `instructions` instead."""
 
     provider: OptionalNullable[ProviderPreferences] = UNSET
 
     reference_date: Optional[str] = None
-    r"""ISO date that anchors dates written without a year in `extract_date`, `extract_datetime` and `multi_extract_date` answers, as on `/api/alpha/extractions`. Other question types do not read it."""
+    r"""ISO date that anchors dates written without a year in `extract_date`, `extract_datetime` and `multi_extract_date` answers. Other question types do not read it."""
 
     session_id: Optional[str] = None
     r"""A unique identifier for grouping related requests (e.g., a conversation or agent workflow). Used for observability grouping in Broadcast and private logging; never sent to the provider. If provided in both the request body and the x-session-id header, the body value takes precedence. Maximum of 256 characters."""

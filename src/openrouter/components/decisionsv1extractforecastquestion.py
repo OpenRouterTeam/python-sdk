@@ -78,7 +78,7 @@ DecisionsV1ExtractForecastQuestionStepUnion = TypeAliasType(
 
 
 class DecisionsV1ExtractForecastQuestionCriteriaTypedDict(TypedDict):
-    r"""Settings for this value type: the keys of the matching `/api/alpha/extractions` field type other than `type`, `instructions` and, for `multi_extract_*`, `items`: the question type sets the item type."""
+    r"""Settings for this value type. `type` and `instructions` stay on the question, and `multi_extract_*` criteria take no `items`: the question type sets the item type."""
 
     horizon: int
     r"""Number of forecast steps."""
@@ -94,7 +94,7 @@ class DecisionsV1ExtractForecastQuestionCriteriaTypedDict(TypedDict):
 
 
 class DecisionsV1ExtractForecastQuestionCriteria(BaseModel):
-    r"""Settings for this value type: the keys of the matching `/api/alpha/extractions` field type other than `type`, `instructions` and, for `multi_extract_*`, `items`: the question type sets the item type."""
+    r"""Settings for this value type. `type` and `instructions` stay on the question, and `multi_extract_*` criteria take no `items`: the question type sets the item type."""
 
     horizon: int
     r"""Number of forecast steps."""
@@ -139,7 +139,7 @@ class DecisionsV1ExtractForecastQuestionTypedDict(TypedDict):
     r"""A forecast: one estimate per step, `criteria.horizon` steps of `criteria.interval`."""
 
     criteria: DecisionsV1ExtractForecastQuestionCriteriaTypedDict
-    r"""Settings for this value type: the keys of the matching `/api/alpha/extractions` field type other than `type`, `instructions` and, for `multi_extract_*`, `items`: the question type sets the item type."""
+    r"""Settings for this value type. `type` and `instructions` stay on the question, and `multi_extract_*` criteria take no `items`: the question type sets the item type."""
     type: DecisionsV1ExtractForecastQuestionType
     instructions: NotRequired[str]
     r"""What the answer should contain."""
@@ -149,7 +149,7 @@ class DecisionsV1ExtractForecastQuestion(BaseModel):
     r"""A forecast: one estimate per step, `criteria.horizon` steps of `criteria.interval`."""
 
     criteria: DecisionsV1ExtractForecastQuestionCriteria
-    r"""Settings for this value type: the keys of the matching `/api/alpha/extractions` field type other than `type`, `instructions` and, for `multi_extract_*`, `items`: the question type sets the item type."""
+    r"""Settings for this value type. `type` and `instructions` stay on the question, and `multi_extract_*` criteria take no `items`: the question type sets the item type."""
 
     type: DecisionsV1ExtractForecastQuestionType
 
