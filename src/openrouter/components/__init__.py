@@ -4691,6 +4691,10 @@ if TYPE_CHECKING:
     from .privateendpointcheckreason import PrivateEndpointCheckReason
     from .privateendpointdeclaredparameter import PrivateEndpointDeclaredParameter
     from .privateendpointdeclaredregion import PrivateEndpointDeclaredRegion
+    from .privateendpointlistitem import (
+        PrivateEndpointListItem,
+        PrivateEndpointListItemTypedDict,
+    )
     from .privateendpointparametercheck import (
         PrivateEndpointParameterCheck,
         PrivateEndpointParameterCheckTypedDict,
@@ -4725,10 +4729,6 @@ if TYPE_CHECKING:
         PrivateEndpointSettingsTypedDict,
     )
     from .privateendpointstatus import PrivateEndpointStatus
-    from .privateendpointsummary import (
-        PrivateEndpointSummary,
-        PrivateEndpointSummaryTypedDict,
-    )
     from .privateendpointvalidation import (
         PrivateEndpointValidation,
         PrivateEndpointValidationTypedDict,
@@ -9321,6 +9321,8 @@ __all__ = [
     "PrivateEndpointCheckTypedDict",
     "PrivateEndpointDeclaredParameter",
     "PrivateEndpointDeclaredRegion",
+    "PrivateEndpointListItem",
+    "PrivateEndpointListItemTypedDict",
     "PrivateEndpointParameterCheck",
     "PrivateEndpointParameterCheckTypedDict",
     "PrivateEndpointPricing",
@@ -9343,8 +9345,6 @@ __all__ = [
     "PrivateEndpointSettingsToolChoiceTypedDict",
     "PrivateEndpointSettingsTypedDict",
     "PrivateEndpointStatus",
-    "PrivateEndpointSummary",
-    "PrivateEndpointSummaryTypedDict",
     "PrivateEndpointTypedDict",
     "PrivateEndpointValidation",
     "PrivateEndpointValidationNullable",
@@ -13914,6 +13914,8 @@ _dynamic_imports: dict[str, str] = {
     "PrivateEndpointCheckReason": ".privateendpointcheckreason",
     "PrivateEndpointDeclaredParameter": ".privateendpointdeclaredparameter",
     "PrivateEndpointDeclaredRegion": ".privateendpointdeclaredregion",
+    "PrivateEndpointListItem": ".privateendpointlistitem",
+    "PrivateEndpointListItemTypedDict": ".privateendpointlistitem",
     "PrivateEndpointParameterCheck": ".privateendpointparametercheck",
     "PrivateEndpointParameterCheckTypedDict": ".privateendpointparametercheck",
     "PrivateEndpointPricing": ".privateendpointpricing",
@@ -13936,8 +13938,6 @@ _dynamic_imports: dict[str, str] = {
     "PrivateEndpointSettingsToolChoiceTypedDict": ".privateendpointsettings",
     "PrivateEndpointSettingsTypedDict": ".privateendpointsettings",
     "PrivateEndpointStatus": ".privateendpointstatus",
-    "PrivateEndpointSummary": ".privateendpointsummary",
-    "PrivateEndpointSummaryTypedDict": ".privateendpointsummary",
     "PrivateEndpointValidation": ".privateendpointvalidation",
     "PrivateEndpointValidationTypedDict": ".privateendpointvalidation",
     "PrivateEndpointValidationNullable": ".privateendpointvalidationnullable",

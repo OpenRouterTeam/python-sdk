@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: 6e5cbc54e51c7f4d93ecc05320586a47
+  docChecksum: ec53295d5a2f938cf0aae813264d4d36
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.296
-  configChecksum: 96f1ec64208208bd9d822a5d30318963
+  releaseVersion: 1.3.297
+  configChecksum: c1698eef4800f5d106d86cfd6ba244ba
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: d66e5e8f-16df-4c5c-8f9e-aec4fee3f714
-  pristine_commit_hash: 39ad51fd9bc32e2cd7a45b82123cf903dfb6618d
-  pristine_tree_hash: d5f89921b8efb29547a176f49c984261126ed6ac
+  generation_id: 3ca618f2-95c8-4e9a-bdff-9caa565038eb
+  pristine_commit_hash: 6ac4726f83c553da1ae0f7eed110e06d63d547fe
+  pristine_tree_hash: f8e2fd99ced403f1ad9002be59114eab6d7733b5
 features:
   python:
     acceptHeaders: 3.0.0
@@ -5640,8 +5640,8 @@ trackedFiles:
     pristine_git_object: 79aae60c33f1372a61a6e1ef30acd1597b23d36b
   docs/components/listprivateendpointsresponse.mdx:
     id: 1f0f578cdc03
-    last_write_checksum: sha1:2c5e7e417ab848c26e2814edd71cfa85714e345a
-    pristine_git_object: bb009be73bfa9a35663879c009a4657c7b51eb2a
+    last_write_checksum: sha1:a395d8f746889b7eeb77455dc49e04eb59e4639b
+    pristine_git_object: 6b8f66e92b61a4abac901a51acfe54643eb26bdb
   docs/components/listproviderroutingconfigsresponse.mdx:
     id: 0f85e27f6299
     last_write_checksum: sha1:162b24a09ae0465c60d83511b225f9a07809d70b
@@ -8386,6 +8386,10 @@ trackedFiles:
     id: 6bc8d66ba11d
     last_write_checksum: sha1:049bc2538e8098eb26254f01c49c81ad3d3df57b
     pristine_git_object: d82f235f03d49c49a8051659a00a64753630d9b8
+  docs/components/privateendpointlistitem.mdx:
+    id: c92e23558c42
+    last_write_checksum: sha1:8a863ffc0dc2919d0830299b480e67931b354858
+    pristine_git_object: 66ca673b58552ebcd5e3b415bdf3f29457df5c43
   docs/components/privateendpointparametercheck.mdx:
     id: e199d78b0577
     last_write_checksum: sha1:febedf07352933e45c7b3fb8b50f65c26de97357
@@ -8438,10 +8442,6 @@ trackedFiles:
     id: 170564aaaa0f
     last_write_checksum: sha1:3cdf3d3142af4ece802933887e1659bca0ea26be
     pristine_git_object: 0e506ec40eec711423c4e24590d1d25e66f8abc9
-  docs/components/privateendpointsummary.mdx:
-    id: bae9c856a518
-    last_write_checksum: sha1:212fb4fb693ccaf1415c9dba247df73addb05ed4
-    pristine_git_object: 963ec56b82fcfb7b9c1e230ab8bea1e5eebccb72
   docs/components/privateendpointvalidation.mdx:
     id: 0cd006e42c34
     last_write_checksum: sha1:f22837293e22ff6a9643298f2e379364c69396c9
@@ -13652,8 +13652,8 @@ trackedFiles:
     pristine_git_object: 67f39fcdaa205ff6220de7aac6246a075811a922
   docs/sdks/privateendpoints/README.mdx:
     id: 54dee70b8cc7
-    last_write_checksum: sha1:4b48d3dce33c7d1ebba4c5ed119e0d5d6961ab37
-    pristine_git_object: c635ef80cce41a33a043a6a2b9a12370e7590a9d
+    last_write_checksum: sha1:5af759e25560e62316190ac8b088e36b3b608139
+    pristine_git_object: 713fe8cedef9c6b6231a4fde9502999468f51fd8
   docs/sdks/privateproviders/README.mdx:
     id: 517c31195442
     last_write_checksum: sha1:69cd8bc9ffad703ca458c861510c201be38f283b
@@ -13712,8 +13712,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:89ac44cc0e7aebe7b067671e884c942907a3c719
-    pristine_git_object: 746051a2f19dfc504e6c3b7290798869295ee784
+    last_write_checksum: sha1:0e9fa6b7c921d6d9904c085da302e811569fa864
+    pristine_git_object: d35025a1e3b7ca517c8413cf6a5c42950eac2d79
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -13740,8 +13740,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:fa2347f6ee6233ff3749d04baa21dd89ce6275a7
-    pristine_git_object: 39bb1a68890d2612c3e8295e25597fec98e6ff56
+    last_write_checksum: sha1:67ec81a618f98b63c5c40542c39b07b8ec39e03e
+    pristine_git_object: bbed379db70519267880f6f1ab51351592bcdaba
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:a88e00e06fe5d27c1ac7cf80e826fdf973118f66
@@ -13792,8 +13792,8 @@ trackedFiles:
     pristine_git_object: ad3d247954547814054c01989a2dff3d12b3e4e1
   src/openrouter/components/__init__.py:
     id: 81754e97b3f4
-    last_write_checksum: sha1:53c17a81187a70bd20c6fa916859c95c88b6fcab
-    pristine_git_object: e1b3743d1185dc88a1dbb1197530609ee232e91d
+    last_write_checksum: sha1:26c2db10d93986fd8b8e4733ff105b24166cee20
+    pristine_git_object: 128e6f3fb832b29e3072e4493b005b104854879c
   src/openrouter/components/aabenchmarkentry.py:
     id: e2e0f0b48c82
     last_write_checksum: sha1:89b00ca0879ec0b15748164998c2f976cb905df0
@@ -16064,8 +16064,8 @@ trackedFiles:
     pristine_git_object: d75ab3b91f58885e0d43d10d399f3f67a87349e8
   src/openrouter/components/listprivateendpointsresponse.py:
     id: c1f34ca67614
-    last_write_checksum: sha1:4974e6cc7656eac7d06e8dd2937c2383d878e3e1
-    pristine_git_object: 26d0cb4bd8e30db492ddfbaa0eb52d4292626864
+    last_write_checksum: sha1:0fec3caaab19ff8585f1a19df50b1d67cb3ea848
+    pristine_git_object: 83afd883855b2d01495445f16f5483caab073449
   src/openrouter/components/listproviderroutingconfigsresponse.py:
     id: 5714863a9acc
     last_write_checksum: sha1:68af8f2aace519e932cdeed5281599fbe6438f23
@@ -16990,6 +16990,10 @@ trackedFiles:
     id: 265271c1f0ed
     last_write_checksum: sha1:7b7a787dfecf4f3f62b70811498a563f5df35491
     pristine_git_object: 6a8d44a0b8ed4313318a9ebc0220de6b098cd01a
+  src/openrouter/components/privateendpointlistitem.py:
+    id: d95154c7d311
+    last_write_checksum: sha1:5b34e83f6d2a2466248a1ff51560e2fe7010513e
+    pristine_git_object: 0fbeebe328b94769e69016882357c42bf8ee3b0c
   src/openrouter/components/privateendpointparametercheck.py:
     id: e547f98a2a47
     last_write_checksum: sha1:624acb29167b3c79d2e836471aeb5f7193ad8363
@@ -17022,10 +17026,6 @@ trackedFiles:
     id: c997d801be04
     last_write_checksum: sha1:d31ca8b19b14c86ecb41e2f5825071c109b5881d
     pristine_git_object: 6fce70ae8bb27d59d3edd2fc25346bc365586c6c
-  src/openrouter/components/privateendpointsummary.py:
-    id: ad5aa342bfd4
-    last_write_checksum: sha1:26802ba74f7a774cb43957afca5355149fe70507
-    pristine_git_object: 3a62143a45b152e7a32c4b652419fb56ec91e6dd
   src/openrouter/components/privateendpointvalidation.py:
     id: c9afb5f7d655
     last_write_checksum: sha1:c92dea97aac382d1324915f6083d61c026063f65
@@ -19088,8 +19088,8 @@ trackedFiles:
     pristine_git_object: d3f21867d5566d38a7c2b07563aa18fe3923570f
   src/openrouter/private_endpoints.py:
     id: fdbce8846ed0
-    last_write_checksum: sha1:66bba10931dbfdfe54ce3ebb7d4f02b980dc8dae
-    pristine_git_object: 1cfa6ccfaef5084bc0c75037c5c237bcef1ee746
+    last_write_checksum: sha1:b1109382ea24f48b063ea7f3eda8d461ccb41dde
+    pristine_git_object: e1c569302d547fa2967d03471cf1bf9893c63bb3
   src/openrouter/private_providers.py:
     id: d2b888527155
     last_write_checksum: sha1:73483e415ea971a08d9d76b2ed55dc164ae3953a
@@ -22824,7 +22824,7 @@ examples:
     speakeasy-default-list-private-endpoints:
       responses:
         "200":
-          application/json: {"data": [{"created_at": "2026-09-24T10:30:00Z", "id": "5b1c4c4e-7d0a-4a8e-9f3a-2d6c1b0e8a11", "model_name": "OpenAI: GPT-4o", "model_permaslug": "openai/gpt-4o-2024-08-06", "model_slug": "openai/gpt-4o", "provider_name": "Azure", "status": "active"}]}
+          application/json: {"data": [{"created_at": "2026-09-24T10:30:00Z", "id": "5b1c4c4e-7d0a-4a8e-9f3a-2d6c1b0e8a11", "model_name": "OpenAI: GPT-4o", "model_permaslug": "openai/gpt-4o-2024-08-06", "model_slug": "openai/gpt-4o", "provider_name": "Azure", "status": "active", "is_owner": true}]}
         "401":
           application/json: {"error": {"code": 401, "message": "Missing Authentication header"}}
         "403":
@@ -24916,3 +24916,6 @@ examples:
         "503":
           application/json: {"error": {"code": 503, "message": "Service temporarily unavailable"}}
 examplesVersion: 1.0.2
+releaseNotes: |
+  ## Python SDK Changes:
+  * `open_router.private_endpoints.list()`:  `response.data[].is_owner` **Added**
