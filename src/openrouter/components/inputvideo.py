@@ -26,8 +26,14 @@ class InputVideoTypedDict(TypedDict):
     type: InputVideoType
     video_url: str
     r"""A base64 data URL or remote URL that resolves to a video file"""
+    end_offset: NotRequired[str]
+    r"""Offset where the clip ends, as seconds with an `s` suffix. Applied by providers that support video clipping (currently Google Gemini)."""
+    fps: NotRequired[float]
+    r"""Frames sampled per second, above 0 and at most 24. Applied by providers that support frame-rate control (currently Google Gemini)."""
     processing: NotRequired[InputVideoProcessing]
     r"""Video processing mode. `agentic` enables agentic video processing and `static` forces fixed-rate frame sampling on providers that support it (currently Google Gemini)."""
+    start_offset: NotRequired[str]
+    r"""Offset where the clip starts, as seconds with an `s` suffix. Applied by providers that support video clipping (currently Google Gemini)."""
 
 
 class InputVideo(BaseModel):
@@ -38,12 +44,21 @@ class InputVideo(BaseModel):
     video_url: str
     r"""A base64 data URL or remote URL that resolves to a video file"""
 
+    end_offset: Optional[str] = None
+    r"""Offset where the clip ends, as seconds with an `s` suffix. Applied by providers that support video clipping (currently Google Gemini)."""
+
+    fps: Optional[float] = None
+    r"""Frames sampled per second, above 0 and at most 24. Applied by providers that support frame-rate control (currently Google Gemini)."""
+
     processing: Optional[InputVideoProcessing] = None
     r"""Video processing mode. `agentic` enables agentic video processing and `static` forces fixed-rate frame sampling on providers that support it (currently Google Gemini)."""
 
+    start_offset: Optional[str] = None
+    r"""Offset where the clip starts, as seconds with an `s` suffix. Applied by providers that support video clipping (currently Google Gemini)."""
+
     @model_serializer(mode="wrap")
     def serialize_model(self, handler):
-        optional_fields = set(["processing"])
+        optional_fields = set(["end_offset", "fps", "processing", "start_offset"])
         serialized = handler(self)
         m = {}
 
