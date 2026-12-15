@@ -1265,6 +1265,12 @@ class Workspaces(BaseSDK):
         http_referer: Optional[str] = None,
         x_open_router_title: Optional[str] = None,
         x_open_router_categories: Optional[str] = None,
+        api_key_tag_policy: Optional[
+            Union[
+                components.APIKeyTagPolicyRequest,
+                components.APIKeyTagPolicyRequestTypedDict,
+            ]
+        ] = None,
         default_image_model: OptionalNullable[str] = UNSET,
         default_provider_sort: OptionalNullable[str] = UNSET,
         default_text_model: OptionalNullable[str] = UNSET,
@@ -1296,6 +1302,7 @@ class Workspaces(BaseSDK):
 
         :param x_open_router_categories: Comma-separated list of app categories (e.g. \"cli-agent,cloud-agent\"). Used for marketplace rankings.
 
+        :param api_key_tag_policy:
         :param default_image_model: Default image model for this workspace
         :param default_provider_sort: Default provider sort preference (price, throughput, latency, exacto)
         :param default_text_model: Default text model for this workspace
@@ -1329,6 +1336,9 @@ class Workspaces(BaseSDK):
             x_open_router_categories=x_open_router_categories,
             id=id,
             update_workspace_request=components.UpdateWorkspaceRequest(
+                api_key_tag_policy=utils.get_pydantic_model(
+                    api_key_tag_policy, Optional[components.APIKeyTagPolicyRequest]
+                ),
                 default_image_model=default_image_model,
                 default_provider_sort=default_provider_sort,
                 default_text_model=default_text_model,
@@ -1457,6 +1467,12 @@ class Workspaces(BaseSDK):
         http_referer: Optional[str] = None,
         x_open_router_title: Optional[str] = None,
         x_open_router_categories: Optional[str] = None,
+        api_key_tag_policy: Optional[
+            Union[
+                components.APIKeyTagPolicyRequest,
+                components.APIKeyTagPolicyRequestTypedDict,
+            ]
+        ] = None,
         default_image_model: OptionalNullable[str] = UNSET,
         default_provider_sort: OptionalNullable[str] = UNSET,
         default_text_model: OptionalNullable[str] = UNSET,
@@ -1488,6 +1504,7 @@ class Workspaces(BaseSDK):
 
         :param x_open_router_categories: Comma-separated list of app categories (e.g. \"cli-agent,cloud-agent\"). Used for marketplace rankings.
 
+        :param api_key_tag_policy:
         :param default_image_model: Default image model for this workspace
         :param default_provider_sort: Default provider sort preference (price, throughput, latency, exacto)
         :param default_text_model: Default text model for this workspace
@@ -1521,6 +1538,9 @@ class Workspaces(BaseSDK):
             x_open_router_categories=x_open_router_categories,
             id=id,
             update_workspace_request=components.UpdateWorkspaceRequest(
+                api_key_tag_policy=utils.get_pydantic_model(
+                    api_key_tag_policy, Optional[components.APIKeyTagPolicyRequest]
+                ),
                 default_image_model=default_image_model,
                 default_provider_sort=default_provider_sort,
                 default_text_model=default_text_model,

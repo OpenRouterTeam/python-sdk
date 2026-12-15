@@ -18,6 +18,7 @@ import weakref
 if TYPE_CHECKING:
     from openrouter.alpha import Alpha
     from openrouter.analytics import Analytics
+    from openrouter.api_key_tags import APIKeyTags
     from openrouter.api_keys import APIKeys
     from openrouter.batch import Batch
     from openrouter.benchmarks import Benchmarks
@@ -65,6 +66,8 @@ class OpenRouter(BaseSDK):
 
     analytics: "Analytics"
     r"""Analytics and usage endpoints"""
+    api_key_tags: "APIKeyTags"
+    r"""API Key Tags endpoints"""
     alpha: "Alpha"
     tts: "TTS"
     r"""Text-to-speech endpoints"""
@@ -141,6 +144,7 @@ class OpenRouter(BaseSDK):
     r"""Workspaces endpoints"""
     _sub_sdk_map = {
         "analytics": ("openrouter.analytics", "Analytics"),
+        "api_key_tags": ("openrouter.api_key_tags", "APIKeyTags"),
         "alpha": ("openrouter.alpha", "Alpha"),
         "tts": ("openrouter.tts", "TTS"),
         "stt": ("openrouter.stt", "STT"),
