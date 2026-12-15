@@ -200,6 +200,7 @@ class ImageGenerationProviderPreferencesOptionsTypedDict(TypedDict):
     stealth: NotRequired[Dict[str, Any]]
     stepfun: NotRequired[Dict[str, Any]]
     streamlake: NotRequired[Dict[str, Any]]
+    subquadratic: NotRequired[Dict[str, Any]]
     switchpoint: NotRequired[Dict[str, Any]]
     targon: NotRequired[Dict[str, Any]]
     tencent: NotRequired[Dict[str, Any]]
@@ -571,6 +572,8 @@ class ImageGenerationProviderPreferencesOptions(BaseModel):
 
     streamlake: Optional[Dict[str, Any]] = None
 
+    subquadratic: Optional[Dict[str, Any]] = None
+
     switchpoint: Optional[Dict[str, Any]] = None
 
     targon: Optional[Dict[str, Any]] = None
@@ -764,6 +767,7 @@ class ImageGenerationProviderPreferencesOptions(BaseModel):
                 "stealth",
                 "stepfun",
                 "streamlake",
+                "subquadratic",
                 "switchpoint",
                 "targon",
                 "tencent",
