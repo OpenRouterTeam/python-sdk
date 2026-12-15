@@ -18,7 +18,7 @@ class GuardrailBudgetPolicyConfigTypedDict(TypedDict):
     include_byok_in_budgets: NotRequired[bool]
     r"""Whether BYOK (bring-your-own-key) inference spend counts toward this guardrail's limit_usd, in addition to OpenRouter credit spend. Defaults to false."""
     limit_usd: NotRequired[Nullable[float]]
-    r"""Spending limit in USD. Must be provided together with `reset_interval`: a request that sets only one of the two is rejected with a 400."""
+    r"""Spending limit in USD"""
     reset_interval: NotRequired[Nullable[GuardrailInterval]]
     r"""Interval at which the limit resets (daily, weekly, monthly)"""
 
@@ -28,7 +28,7 @@ class GuardrailBudgetPolicyConfig(BaseModel):
     r"""Whether BYOK (bring-your-own-key) inference spend counts toward this guardrail's limit_usd, in addition to OpenRouter credit spend. Defaults to false."""
 
     limit_usd: OptionalNullable[float] = UNSET
-    r"""Spending limit in USD. Must be provided together with `reset_interval`: a request that sets only one of the two is rejected with a 400."""
+    r"""Spending limit in USD"""
 
     reset_interval: OptionalNullable[GuardrailInterval] = UNSET
     r"""Interval at which the limit resets (daily, weekly, monthly)"""

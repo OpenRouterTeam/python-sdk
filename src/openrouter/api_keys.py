@@ -630,7 +630,7 @@ class APIKeys(BaseSDK):
         :param expires_at: Optional ISO 8601 UTC expiration timestamp. Must include seconds (YYYY-MM-DDTHH:MM:SSZ; fractional seconds allowed); minute-precision timestamps are rejected.
         :param external: Optional partner-defined identity associated with the created API key.
         :param include_byok_in_limit: Whether external BYOK usage counts toward this key's limit. When false, only credit usage is checked against `limit`.
-        :param limit: Optional spending limit for the API key in USD
+        :param limit: Optional spending limit for the API key in USD. Must be 0, or at least 0.000001 and less than 1000000.
         :param limit_reset: Type of limit reset for the API key (daily, weekly, monthly, or null for no reset). Resets happen automatically at midnight UTC, and weeks are Monday through Sunday.
         :param tags: Custom key-value tags for the API key (at most 5, each tag key at most once). Keys are 1-32 characters of letters, numbers, spaces and - _ . /; the optional value is 1-64 characters and may also contain ':'. Matching is case-insensitive. Your plan limits how many distinct tag keys your account uses and how many distinct values each key has.
         :param workspace_id: The workspace to create the API key in. Defaults to the default workspace for an organization-scoped management key, or to the management key's own workspace for a workspace-scoped one, which cannot create keys elsewhere.
@@ -812,7 +812,7 @@ class APIKeys(BaseSDK):
         :param expires_at: Optional ISO 8601 UTC expiration timestamp. Must include seconds (YYYY-MM-DDTHH:MM:SSZ; fractional seconds allowed); minute-precision timestamps are rejected.
         :param external: Optional partner-defined identity associated with the created API key.
         :param include_byok_in_limit: Whether external BYOK usage counts toward this key's limit. When false, only credit usage is checked against `limit`.
-        :param limit: Optional spending limit for the API key in USD
+        :param limit: Optional spending limit for the API key in USD. Must be 0, or at least 0.000001 and less than 1000000.
         :param limit_reset: Type of limit reset for the API key (daily, weekly, monthly, or null for no reset). Resets happen automatically at midnight UTC, and weeks are Monday through Sunday.
         :param tags: Custom key-value tags for the API key (at most 5, each tag key at most once). Keys are 1-32 characters of letters, numbers, spaces and - _ . /; the optional value is 1-64 characters and may also contain ':'. Matching is case-insensitive. Your plan limits how many distinct tag keys your account uses and how many distinct values each key has.
         :param workspace_id: The workspace to create the API key in. Defaults to the default workspace for an organization-scoped management key, or to the management key's own workspace for a workspace-scoped one, which cannot create keys elsewhere.
@@ -1547,7 +1547,7 @@ class APIKeys(BaseSDK):
 
         :param disabled: Whether to disable the API key
         :param include_byok_in_limit: Whether external BYOK usage counts toward this key's limit. When false, only credit usage is checked against `limit`.
-        :param limit: New spending limit for the API key in USD
+        :param limit: New spending limit for the API key in USD. Must be 0, or at least 0.000001 and less than 1000000.
         :param limit_reset: New limit reset type for the API key (daily, weekly, monthly, or null for no reset). Resets happen automatically at midnight UTC, and weeks are Monday through Sunday.
         :param name: New name for the API key
         :param tags: Replace the API key's tags with this set (at most 5). Send an empty array to remove all tags.
@@ -1738,7 +1738,7 @@ class APIKeys(BaseSDK):
 
         :param disabled: Whether to disable the API key
         :param include_byok_in_limit: Whether external BYOK usage counts toward this key's limit. When false, only credit usage is checked against `limit`.
-        :param limit: New spending limit for the API key in USD
+        :param limit: New spending limit for the API key in USD. Must be 0, or at least 0.000001 and less than 1000000.
         :param limit_reset: New limit reset type for the API key (daily, weekly, monthly, or null for no reset). Resets happen automatically at midnight UTC, and weeks are Monday through Sunday.
         :param name: New name for the API key
         :param tags: Replace the API key's tags with this set (at most 5). Send an empty array to remove all tags.
