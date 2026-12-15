@@ -5730,3 +5730,13 @@ Based on:
 - [python v1.3.296] .
 ### Releases
 - [PyPI v1.3.296] https://pypi.org/project/openrouter/1.3.296 - .
+
+## 2026-12-15 05:13:17
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.803.2 (2.950.13) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [python v1.3.297] .
+### Releases
+- [PyPI v1.3.297] https://pypi.org/project/openrouter/1.3.297 - .

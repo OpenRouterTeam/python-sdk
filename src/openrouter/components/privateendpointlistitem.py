@@ -7,7 +7,7 @@ from pydantic import model_serializer
 from typing_extensions import TypedDict
 
 
-class PrivateEndpointSummaryTypedDict(TypedDict):
+class PrivateEndpointListItemTypedDict(TypedDict):
     created_at: str
     r"""ISO timestamp of when the endpoint was created."""
     id: str
@@ -22,9 +22,11 @@ class PrivateEndpointSummaryTypedDict(TypedDict):
     r"""Display name of the upstream provider."""
     status: PrivateEndpointStatus
     r"""Lifecycle state. `draft` endpoints are not routable until validated and activated; `disabled` endpoints are activated but temporarily not routable."""
+    is_owner: bool
+    r"""Whether your organization manages this endpoint. `false` means your organization has a routing grant but someone else, usually OpenRouter, manages the endpoint, so get, update, delete and state-change calls return 404. Check `status` for whether the endpoint is currently routable."""
 
 
-class PrivateEndpointSummary(BaseModel):
+class PrivateEndpointListItem(BaseModel):
     created_at: str
     r"""ISO timestamp of when the endpoint was created."""
 
@@ -45,6 +47,9 @@ class PrivateEndpointSummary(BaseModel):
 
     status: PrivateEndpointStatus
     r"""Lifecycle state. `draft` endpoints are not routable until validated and activated; `disabled` endpoints are activated but temporarily not routable."""
+
+    is_owner: bool
+    r"""Whether your organization manages this endpoint. `false` means your organization has a routing grant but someone else, usually OpenRouter, manages the endpoint, so get, update, delete and state-change calls return 404. Check `status` for whether the endpoint is currently routable."""
 
     @model_serializer(mode="wrap")
     def serialize_model(self, handler):
