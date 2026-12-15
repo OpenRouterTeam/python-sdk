@@ -154,7 +154,7 @@ class CreateKeysRequestBodyTypedDict(TypedDict):
     include_byok_in_limit: NotRequired[bool]
     r"""Whether external BYOK usage counts toward this key's limit. When false, only credit usage is checked against `limit`."""
     limit: NotRequired[Nullable[float]]
-    r"""Optional spending limit for the API key in USD"""
+    r"""Optional spending limit for the API key in USD. Must be 0, or at least 0.000001 and less than 1000000."""
     limit_reset: NotRequired[Nullable[CreateKeysLimitReset]]
     r"""Type of limit reset for the API key (daily, weekly, monthly, or null for no reset). Resets happen automatically at midnight UTC, and weeks are Monday through Sunday."""
     tags: NotRequired[List[CreateKeysTagRequestTypedDict]]
@@ -180,7 +180,7 @@ class CreateKeysRequestBody(BaseModel):
     r"""Whether external BYOK usage counts toward this key's limit. When false, only credit usage is checked against `limit`."""
 
     limit: OptionalNullable[float] = UNSET
-    r"""Optional spending limit for the API key in USD"""
+    r"""Optional spending limit for the API key in USD. Must be 0, or at least 0.000001 and less than 1000000."""
 
     limit_reset: OptionalNullable[CreateKeysLimitReset] = UNSET
     r"""Type of limit reset for the API key (daily, weekly, monthly, or null for no reset). Resets happen automatically at midnight UTC, and weeks are Monday through Sunday."""
