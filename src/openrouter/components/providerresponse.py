@@ -46,7 +46,7 @@ ProviderResponseProviderName = Union[
         "Amazon Bedrock",
         "Amazon Nova",
         "Anthropic",
-        "AnyScale",
+        "Anyscale",
         "Arcee AI",
         "AssemblyAI",
         "AtlasCloud",
