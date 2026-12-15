@@ -641,6 +641,13 @@ if TYPE_CHECKING:
         AnthropicWebSearchToolUserLocationTypedDict,
     )
     from .apierrortype import APIErrorType
+    from .apikeytag import APIKeyTag, APIKeyTagTypedDict
+    from .apikeytagpolicy import APIKeyTagPolicy, APIKeyTagPolicyTypedDict
+    from .apikeytagpolicyrequest import (
+        APIKeyTagPolicyRequest,
+        APIKeyTagPolicyRequestTypedDict,
+    )
+    from .apikeytagresponse import APIKeyTagResponse, APIKeyTagResponseTypedDict
     from .applypatchcallitem import (
         ApplyPatchCallItem,
         ApplyPatchCallItemType,
@@ -1651,6 +1658,10 @@ if TYPE_CHECKING:
         ContextCompressionPluginTypedDict,
     )
     from .costdetails import CostDetails, CostDetailsTypedDict
+    from .createapikeytagrequest import (
+        CreateAPIKeyTagRequest,
+        CreateAPIKeyTagRequestTypedDict,
+    )
     from .createbudgetguardrailpolicyrequest import (
         CreateBudgetGuardrailPolicyRequest,
         CreateBudgetGuardrailPolicyRequestPolicyType,
@@ -2172,6 +2183,10 @@ if TYPE_CHECKING:
     from .deferredtoolssearchstrategy import (
         DeferredToolsSearchStrategy,
         DeferredToolsSearchStrategyTypedDict,
+    )
+    from .deleteapikeytagresponse import (
+        DeleteAPIKeyTagResponse,
+        DeleteAPIKeyTagResponseTypedDict,
     )
     from .deletebyokkeyresponse import (
         DeleteBYOKKeyResponse,
@@ -3076,6 +3091,10 @@ if TYPE_CHECKING:
     from .listaccountguardrailpoliciesresponse import (
         ListAccountGuardrailPoliciesResponse,
         ListAccountGuardrailPoliciesResponseTypedDict,
+    )
+    from .listapikeytagsresponse import (
+        ListAPIKeyTagsResponse,
+        ListAPIKeyTagsResponseTypedDict,
     )
     from .listbudgetguardrailpoliciesresponse import (
         ListBudgetGuardrailPoliciesResponse,
@@ -5657,6 +5676,10 @@ if TYPE_CHECKING:
         UnprocessableEntityResponseErrorData,
         UnprocessableEntityResponseErrorDataTypedDict,
     )
+    from .updateapikeytagrequest import (
+        UpdateAPIKeyTagRequest,
+        UpdateAPIKeyTagRequestTypedDict,
+    )
     from .updatebudgetguardrailpolicyrequest import (
         UpdateBudgetGuardrailPolicyRequest,
         UpdateBudgetGuardrailPolicyRequestTypedDict,
@@ -6001,6 +6024,10 @@ if TYPE_CHECKING:
         WebSearchUserLocationServerToolTypedDict,
     )
     from .workspace import Workspace, WorkspaceTypedDict
+    from .workspaceapikeytagpolicy import (
+        WorkspaceAPIKeyTagPolicy,
+        WorkspaceAPIKeyTagPolicyTypedDict,
+    )
     from .workspacebudget import (
         WorkspaceBudget,
         WorkspaceBudgetResetInterval,
@@ -6018,6 +6045,14 @@ __all__ = [
     "AABenchmarkEntry",
     "AABenchmarkEntryTypedDict",
     "APIErrorType",
+    "APIKeyTag",
+    "APIKeyTagPolicy",
+    "APIKeyTagPolicyRequest",
+    "APIKeyTagPolicyRequestTypedDict",
+    "APIKeyTagPolicyTypedDict",
+    "APIKeyTagResponse",
+    "APIKeyTagResponseTypedDict",
+    "APIKeyTagTypedDict",
     "APIType",
     "Account",
     "AccountGuardrailPolicy",
@@ -7157,6 +7192,8 @@ __all__ = [
     "CostDetailsTypedDict",
     "Coverage",
     "CoverageTypedDict",
+    "CreateAPIKeyTagRequest",
+    "CreateAPIKeyTagRequestTypedDict",
     "CreateBYOKKeyRequest",
     "CreateBYOKKeyRequestDeclaredRegion",
     "CreateBYOKKeyRequestTypedDict",
@@ -7519,6 +7556,8 @@ __all__ = [
     "DeferredToolsDetailsTypedDict",
     "DeferredToolsSearchStrategy",
     "DeferredToolsSearchStrategyTypedDict",
+    "DeleteAPIKeyTagResponse",
+    "DeleteAPIKeyTagResponseTypedDict",
     "DeleteBYOKKeyResponse",
     "DeleteBYOKKeyResponseTypedDict",
     "DeleteGuardrailPolicyResponse",
@@ -8222,6 +8261,8 @@ __all__ = [
     "LevelModel",
     "Line",
     "LineTypedDict",
+    "ListAPIKeyTagsResponse",
+    "ListAPIKeyTagsResponseTypedDict",
     "ListAccountGuardrailPoliciesResponse",
     "ListAccountGuardrailPoliciesResponseTypedDict",
     "ListBYOKKeysResponse",
@@ -10226,6 +10267,8 @@ __all__ = [
     "UnknownTypedDict",
     "UnprocessableEntityResponseErrorData",
     "UnprocessableEntityResponseErrorDataTypedDict",
+    "UpdateAPIKeyTagRequest",
+    "UpdateAPIKeyTagRequestTypedDict",
     "UpdateBYOKKeyRequest",
     "UpdateBYOKKeyRequestDeclaredRegion",
     "UpdateBYOKKeyRequestTypedDict",
@@ -10446,6 +10489,8 @@ __all__ = [
     "WebSearchUserLocationType",
     "WebSearchUserLocationTypedDict",
     "Workspace",
+    "WorkspaceAPIKeyTagPolicy",
+    "WorkspaceAPIKeyTagPolicyTypedDict",
     "WorkspaceBudget",
     "WorkspaceBudgetInterval",
     "WorkspaceBudgetResetInterval",
@@ -10888,6 +10933,14 @@ _dynamic_imports: dict[str, str] = {
     "AnthropicWebSearchToolUserLocationType": ".anthropicwebsearchtooluserlocation",
     "AnthropicWebSearchToolUserLocationTypedDict": ".anthropicwebsearchtooluserlocation",
     "APIErrorType": ".apierrortype",
+    "APIKeyTag": ".apikeytag",
+    "APIKeyTagTypedDict": ".apikeytag",
+    "APIKeyTagPolicy": ".apikeytagpolicy",
+    "APIKeyTagPolicyTypedDict": ".apikeytagpolicy",
+    "APIKeyTagPolicyRequest": ".apikeytagpolicyrequest",
+    "APIKeyTagPolicyRequestTypedDict": ".apikeytagpolicyrequest",
+    "APIKeyTagResponse": ".apikeytagresponse",
+    "APIKeyTagResponseTypedDict": ".apikeytagresponse",
     "ApplyPatchCallItem": ".applypatchcallitem",
     "ApplyPatchCallItemType": ".applypatchcallitem",
     "ApplyPatchCallItemTypedDict": ".applypatchcallitem",
@@ -11628,6 +11681,8 @@ _dynamic_imports: dict[str, str] = {
     "ContextCompressionPluginTypedDict": ".contextcompressionplugin",
     "CostDetails": ".costdetails",
     "CostDetailsTypedDict": ".costdetails",
+    "CreateAPIKeyTagRequest": ".createapikeytagrequest",
+    "CreateAPIKeyTagRequestTypedDict": ".createapikeytagrequest",
     "CreateBudgetGuardrailPolicyRequest": ".createbudgetguardrailpolicyrequest",
     "CreateBudgetGuardrailPolicyRequestPolicyType": ".createbudgetguardrailpolicyrequest",
     "CreateBudgetGuardrailPolicyRequestTypedDict": ".createbudgetguardrailpolicyrequest",
@@ -12001,6 +12056,8 @@ _dynamic_imports: dict[str, str] = {
     "DeferredToolsDetailsTypedDict": ".deferredtoolsdetails",
     "DeferredToolsSearchStrategy": ".deferredtoolssearchstrategy",
     "DeferredToolsSearchStrategyTypedDict": ".deferredtoolssearchstrategy",
+    "DeleteAPIKeyTagResponse": ".deleteapikeytagresponse",
+    "DeleteAPIKeyTagResponseTypedDict": ".deleteapikeytagresponse",
     "DeleteBYOKKeyResponse": ".deletebyokkeyresponse",
     "DeleteBYOKKeyResponseTypedDict": ".deletebyokkeyresponse",
     "DeleteGuardrailPolicyResponse": ".deleteguardrailpolicyresponse",
@@ -12677,6 +12734,8 @@ _dynamic_imports: dict[str, str] = {
     "LegacyWebSearchServerToolTypedDict": ".legacy_websearchservertool",
     "ListAccountGuardrailPoliciesResponse": ".listaccountguardrailpoliciesresponse",
     "ListAccountGuardrailPoliciesResponseTypedDict": ".listaccountguardrailpoliciesresponse",
+    "ListAPIKeyTagsResponse": ".listapikeytagsresponse",
+    "ListAPIKeyTagsResponseTypedDict": ".listapikeytagsresponse",
     "ListBudgetGuardrailPoliciesResponse": ".listbudgetguardrailpoliciesresponse",
     "ListBudgetGuardrailPoliciesResponseTypedDict": ".listbudgetguardrailpoliciesresponse",
     "ListBYOKKeysResponse": ".listbyokkeysresponse",
@@ -14642,6 +14701,8 @@ _dynamic_imports: dict[str, str] = {
     "UnknownTypedDict": ".unknown",
     "UnprocessableEntityResponseErrorData": ".unprocessableentityresponseerrordata",
     "UnprocessableEntityResponseErrorDataTypedDict": ".unprocessableentityresponseerrordata",
+    "UpdateAPIKeyTagRequest": ".updateapikeytagrequest",
+    "UpdateAPIKeyTagRequestTypedDict": ".updateapikeytagrequest",
     "UpdateBudgetGuardrailPolicyRequest": ".updatebudgetguardrailpolicyrequest",
     "UpdateBudgetGuardrailPolicyRequestTypedDict": ".updatebudgetguardrailpolicyrequest",
     "UpdateBYOKKeyRequest": ".updatebyokkeyrequest",
@@ -14891,6 +14952,8 @@ _dynamic_imports: dict[str, str] = {
     "WebSearchUserLocationServerToolTypedDict": ".websearchuserlocationservertool",
     "Workspace": ".workspace",
     "WorkspaceTypedDict": ".workspace",
+    "WorkspaceAPIKeyTagPolicy": ".workspaceapikeytagpolicy",
+    "WorkspaceAPIKeyTagPolicyTypedDict": ".workspaceapikeytagpolicy",
     "WorkspaceBudget": ".workspacebudget",
     "WorkspaceBudgetResetInterval": ".workspacebudget",
     "WorkspaceBudgetTypedDict": ".workspacebudget",

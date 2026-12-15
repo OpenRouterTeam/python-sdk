@@ -91,6 +91,12 @@ if TYPE_CHECKING:
         CreateAPIAlphaExtractionsRequest,
         CreateAPIAlphaExtractionsRequestTypedDict,
     )
+    from .createapikeytag import (
+        CreateAPIKeyTagGlobals,
+        CreateAPIKeyTagGlobalsTypedDict,
+        CreateAPIKeyTagRequest,
+        CreateAPIKeyTagRequestTypedDict,
+    )
     from .createaudiospeech import (
         CreateAudioSpeechGlobals,
         CreateAudioSpeechGlobalsTypedDict,
@@ -377,6 +383,12 @@ if TYPE_CHECKING:
         DeleteAccountPolicyRequest,
         DeleteAccountPolicyRequestTypedDict,
     )
+    from .deleteapikeytag import (
+        DeleteAPIKeyTagGlobals,
+        DeleteAPIKeyTagGlobalsTypedDict,
+        DeleteAPIKeyTagRequest,
+        DeleteAPIKeyTagRequestTypedDict,
+    )
     from .deletebatch import (
         DeleteBatchGlobals,
         DeleteBatchGlobalsTypedDict,
@@ -579,6 +591,12 @@ if TYPE_CHECKING:
         GetAPIKeyPolicyAssignmentPolicyType,
         GetAPIKeyPolicyAssignmentRequest,
         GetAPIKeyPolicyAssignmentRequestTypedDict,
+    )
+    from .getapikeytag import (
+        GetAPIKeyTagGlobals,
+        GetAPIKeyTagGlobalsTypedDict,
+        GetAPIKeyTagRequest,
+        GetAPIKeyTagRequestTypedDict,
     )
     from .getapprankings import (
         GetAppRankingsCategory,
@@ -906,6 +924,12 @@ if TYPE_CHECKING:
         ListAccountPoliciesRequestTypedDict,
         ListAccountPoliciesResponse,
         ListAccountPoliciesResponseTypedDict,
+    )
+    from .listapikeytags import (
+        ListAPIKeyTagsGlobals,
+        ListAPIKeyTagsGlobalsTypedDict,
+        ListAPIKeyTagsRequest,
+        ListAPIKeyTagsRequestTypedDict,
     )
     from .listaudiospeechjobs import (
         ListAudioSpeechJobsGlobals,
@@ -1360,6 +1384,12 @@ if TYPE_CHECKING:
         UpdateAccountPolicyRequest,
         UpdateAccountPolicyRequestTypedDict,
     )
+    from .updateapikeytag import (
+        UpdateAPIKeyTagGlobals,
+        UpdateAPIKeyTagGlobalsTypedDict,
+        UpdateAPIKeyTagRequest,
+        UpdateAPIKeyTagRequestTypedDict,
+    )
     from .updatebudgetpolicy import (
         UpdateBudgetPolicyGlobals,
         UpdateBudgetPolicyGlobalsTypedDict,
@@ -1565,6 +1595,10 @@ __all__ = [
     "CreateAPIAlphaExtractionsGlobalsTypedDict",
     "CreateAPIAlphaExtractionsRequest",
     "CreateAPIAlphaExtractionsRequestTypedDict",
+    "CreateAPIKeyTagGlobals",
+    "CreateAPIKeyTagGlobalsTypedDict",
+    "CreateAPIKeyTagRequest",
+    "CreateAPIKeyTagRequestTypedDict",
     "CreateAccountPolicyGlobals",
     "CreateAccountPolicyGlobalsTypedDict",
     "CreateAccountPolicyRequest",
@@ -1750,6 +1784,10 @@ __all__ = [
     "CreateWorkspaceRequest",
     "CreateWorkspaceRequestTypedDict",
     "Datacenter",
+    "DeleteAPIKeyTagGlobals",
+    "DeleteAPIKeyTagGlobalsTypedDict",
+    "DeleteAPIKeyTagRequest",
+    "DeleteAPIKeyTagRequestTypedDict",
     "DeleteAccountPolicyGlobals",
     "DeleteAccountPolicyGlobalsTypedDict",
     "DeleteAccountPolicyRequest",
@@ -1896,6 +1934,10 @@ __all__ = [
     "GetAPIKeyPolicyAssignmentPolicyType",
     "GetAPIKeyPolicyAssignmentRequest",
     "GetAPIKeyPolicyAssignmentRequestTypedDict",
+    "GetAPIKeyTagGlobals",
+    "GetAPIKeyTagGlobalsTypedDict",
+    "GetAPIKeyTagRequest",
+    "GetAPIKeyTagRequestTypedDict",
     "GetAnalyticsMetaData",
     "GetAnalyticsMetaDataTypedDict",
     "GetAnalyticsMetaGlobals",
@@ -2120,6 +2162,10 @@ __all__ = [
     "KeepMembersEnum",
     "KeepMembersTypedDict",
     "LanguageType",
+    "ListAPIKeyTagsGlobals",
+    "ListAPIKeyTagsGlobalsTypedDict",
+    "ListAPIKeyTagsRequest",
+    "ListAPIKeyTagsRequestTypedDict",
     "ListAccountPoliciesGlobals",
     "ListAccountPoliciesGlobalsTypedDict",
     "ListAccountPoliciesRequest",
@@ -2483,6 +2529,10 @@ __all__ = [
     "TurnRange",
     "TypeImageURL",
     "TypeText",
+    "UpdateAPIKeyTagGlobals",
+    "UpdateAPIKeyTagGlobalsTypedDict",
+    "UpdateAPIKeyTagRequest",
+    "UpdateAPIKeyTagRequestTypedDict",
     "UpdateAccountPolicyGlobals",
     "UpdateAccountPolicyGlobalsTypedDict",
     "UpdateAccountPolicyRequest",
@@ -2648,6 +2698,10 @@ _dynamic_imports: dict[str, str] = {
     "CreateAPIAlphaExtractionsGlobalsTypedDict": ".createapialphaextractions",
     "CreateAPIAlphaExtractionsRequest": ".createapialphaextractions",
     "CreateAPIAlphaExtractionsRequestTypedDict": ".createapialphaextractions",
+    "CreateAPIKeyTagGlobals": ".createapikeytag",
+    "CreateAPIKeyTagGlobalsTypedDict": ".createapikeytag",
+    "CreateAPIKeyTagRequest": ".createapikeytag",
+    "CreateAPIKeyTagRequestTypedDict": ".createapikeytag",
     "CreateAudioSpeechGlobals": ".createaudiospeech",
     "CreateAudioSpeechGlobalsTypedDict": ".createaudiospeech",
     "CreateAudioSpeechRequest": ".createaudiospeech",
@@ -2866,6 +2920,10 @@ _dynamic_imports: dict[str, str] = {
     "DeleteAccountPolicyGlobalsTypedDict": ".deleteaccountpolicy",
     "DeleteAccountPolicyRequest": ".deleteaccountpolicy",
     "DeleteAccountPolicyRequestTypedDict": ".deleteaccountpolicy",
+    "DeleteAPIKeyTagGlobals": ".deleteapikeytag",
+    "DeleteAPIKeyTagGlobalsTypedDict": ".deleteapikeytag",
+    "DeleteAPIKeyTagRequest": ".deleteapikeytag",
+    "DeleteAPIKeyTagRequestTypedDict": ".deleteapikeytag",
     "DeleteBatchGlobals": ".deletebatch",
     "DeleteBatchGlobalsTypedDict": ".deletebatch",
     "DeleteBatchRequest": ".deletebatch",
@@ -3011,6 +3069,10 @@ _dynamic_imports: dict[str, str] = {
     "GetAPIKeyPolicyAssignmentPolicyType": ".getapikeypolicyassignment",
     "GetAPIKeyPolicyAssignmentRequest": ".getapikeypolicyassignment",
     "GetAPIKeyPolicyAssignmentRequestTypedDict": ".getapikeypolicyassignment",
+    "GetAPIKeyTagGlobals": ".getapikeytag",
+    "GetAPIKeyTagGlobalsTypedDict": ".getapikeytag",
+    "GetAPIKeyTagRequest": ".getapikeytag",
+    "GetAPIKeyTagRequestTypedDict": ".getapikeytag",
     "GetAppRankingsCategory": ".getapprankings",
     "GetAppRankingsGlobals": ".getapprankings",
     "GetAppRankingsGlobalsTypedDict": ".getapprankings",
@@ -3252,6 +3314,10 @@ _dynamic_imports: dict[str, str] = {
     "ListAccountPoliciesRequestTypedDict": ".listaccountpolicies",
     "ListAccountPoliciesResponse": ".listaccountpolicies",
     "ListAccountPoliciesResponseTypedDict": ".listaccountpolicies",
+    "ListAPIKeyTagsGlobals": ".listapikeytags",
+    "ListAPIKeyTagsGlobalsTypedDict": ".listapikeytags",
+    "ListAPIKeyTagsRequest": ".listapikeytags",
+    "ListAPIKeyTagsRequestTypedDict": ".listapikeytags",
     "ListAudioSpeechJobsGlobals": ".listaudiospeechjobs",
     "ListAudioSpeechJobsGlobalsTypedDict": ".listaudiospeechjobs",
     "ListAudioSpeechJobsRequest": ".listaudiospeechjobs",
@@ -3587,6 +3653,10 @@ _dynamic_imports: dict[str, str] = {
     "UpdateAccountPolicyGlobalsTypedDict": ".updateaccountpolicy",
     "UpdateAccountPolicyRequest": ".updateaccountpolicy",
     "UpdateAccountPolicyRequestTypedDict": ".updateaccountpolicy",
+    "UpdateAPIKeyTagGlobals": ".updateapikeytag",
+    "UpdateAPIKeyTagGlobalsTypedDict": ".updateapikeytag",
+    "UpdateAPIKeyTagRequest": ".updateapikeytag",
+    "UpdateAPIKeyTagRequestTypedDict": ".updateapikeytag",
     "UpdateBudgetPolicyGlobals": ".updatebudgetpolicy",
     "UpdateBudgetPolicyGlobalsTypedDict": ".updatebudgetpolicy",
     "UpdateBudgetPolicyRequest": ".updatebudgetpolicy",

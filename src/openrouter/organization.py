@@ -621,10 +621,16 @@ class Organization(BaseSDK):
     def update_settings(
         self,
         *,
-        is_filtered_model_catalog_enabled: bool,
         http_referer: Optional[str] = None,
         x_open_router_title: Optional[str] = None,
         x_open_router_categories: Optional[str] = None,
+        api_key_tag_policy: Optional[
+            Union[
+                components.APIKeyTagPolicyRequest,
+                components.APIKeyTagPolicyRequestTypedDict,
+            ]
+        ] = None,
+        is_filtered_model_catalog_enabled: Optional[bool] = None,
         retries: OptionalNullable[utils.RetryConfig] = UNSET,
         server_url: Optional[str] = None,
         timeout_ms: Optional[int] = None,
@@ -634,7 +640,6 @@ class Organization(BaseSDK):
 
         Update the settings of the organization associated with the authenticated management key. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
-        :param is_filtered_model_catalog_enabled: When true, the signed-in dashboard lists only the models the organization can use. `GET /api/v1/models` called with an API key always returns only the models that key can use, whatever this setting says; anonymous requests receive the public catalog.
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
             This is used to track API usage per application.
 
@@ -642,6 +647,8 @@ class Organization(BaseSDK):
 
         :param x_open_router_categories: Comma-separated list of app categories (e.g. \"cli-agent,cloud-agent\"). Used for marketplace rankings.
 
+        :param api_key_tag_policy: Rules for the tags on every API key in the organization. Each workspace's own rules apply on top. Present only when the management key can view organization settings. Replaced as a whole: send every field. A policy that some workspace could not meet returns 400.
+        :param is_filtered_model_catalog_enabled: When true, the signed-in dashboard lists only the models the organization can use. `GET /api/v1/models` called with an API key always returns only the models that key can use, whatever this setting says; anonymous requests receive the public catalog.
         :param retries: Override the default retry configuration for this method
         :param server_url: Override the default server URL for this method
         :param timeout_ms: Override the default request timeout configuration for this method in milliseconds
@@ -662,6 +669,9 @@ class Organization(BaseSDK):
             x_open_router_title=x_open_router_title,
             x_open_router_categories=x_open_router_categories,
             update_organization_settings_request=components.UpdateOrganizationSettingsRequest(
+                api_key_tag_policy=utils.get_pydantic_model(
+                    api_key_tag_policy, Optional[components.APIKeyTagPolicyRequest]
+                ),
                 is_filtered_model_catalog_enabled=is_filtered_model_catalog_enabled,
             ),
         )
@@ -770,10 +780,16 @@ class Organization(BaseSDK):
     async def update_settings_async(
         self,
         *,
-        is_filtered_model_catalog_enabled: bool,
         http_referer: Optional[str] = None,
         x_open_router_title: Optional[str] = None,
         x_open_router_categories: Optional[str] = None,
+        api_key_tag_policy: Optional[
+            Union[
+                components.APIKeyTagPolicyRequest,
+                components.APIKeyTagPolicyRequestTypedDict,
+            ]
+        ] = None,
+        is_filtered_model_catalog_enabled: Optional[bool] = None,
         retries: OptionalNullable[utils.RetryConfig] = UNSET,
         server_url: Optional[str] = None,
         timeout_ms: Optional[int] = None,
@@ -783,7 +799,6 @@ class Organization(BaseSDK):
 
         Update the settings of the organization associated with the authenticated management key. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
-        :param is_filtered_model_catalog_enabled: When true, the signed-in dashboard lists only the models the organization can use. `GET /api/v1/models` called with an API key always returns only the models that key can use, whatever this setting says; anonymous requests receive the public catalog.
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
             This is used to track API usage per application.
 
@@ -791,6 +806,8 @@ class Organization(BaseSDK):
 
         :param x_open_router_categories: Comma-separated list of app categories (e.g. \"cli-agent,cloud-agent\"). Used for marketplace rankings.
 
+        :param api_key_tag_policy: Rules for the tags on every API key in the organization. Each workspace's own rules apply on top. Present only when the management key can view organization settings. Replaced as a whole: send every field. A policy that some workspace could not meet returns 400.
+        :param is_filtered_model_catalog_enabled: When true, the signed-in dashboard lists only the models the organization can use. `GET /api/v1/models` called with an API key always returns only the models that key can use, whatever this setting says; anonymous requests receive the public catalog.
         :param retries: Override the default retry configuration for this method
         :param server_url: Override the default server URL for this method
         :param timeout_ms: Override the default request timeout configuration for this method in milliseconds
@@ -811,6 +828,9 @@ class Organization(BaseSDK):
             x_open_router_title=x_open_router_title,
             x_open_router_categories=x_open_router_categories,
             update_organization_settings_request=components.UpdateOrganizationSettingsRequest(
+                api_key_tag_policy=utils.get_pydantic_model(
+                    api_key_tag_policy, Optional[components.APIKeyTagPolicyRequest]
+                ),
                 is_filtered_model_catalog_enabled=is_filtered_model_catalog_enabled,
             ),
         )
