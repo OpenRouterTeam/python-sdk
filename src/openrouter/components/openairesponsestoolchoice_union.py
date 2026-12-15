@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 from .toolchoiceallowed import ToolChoiceAllowed, ToolChoiceAllowedTypedDict
+from .toolchoicecustom import ToolChoiceCustom, ToolChoiceCustomTypedDict
 from .toolchoicemcp import ToolChoiceMcp, ToolChoiceMcpTypedDict
 from openrouter.types import BaseModel
 from typing import Literal, Union
@@ -94,6 +95,7 @@ OpenAIResponsesToolChoiceUnionTypedDict = TypeAliasType(
         OpenAIResponsesToolChoiceApplyPatchTypedDict,
         OpenAIResponsesToolChoiceShellTypedDict,
         OpenAIResponsesToolChoiceFunctionTypedDict,
+        ToolChoiceCustomTypedDict,
         ToolChoiceAllowedTypedDict,
         ToolChoiceMcpTypedDict,
         OpenAIResponsesToolChoiceAuto,
@@ -110,6 +112,7 @@ OpenAIResponsesToolChoiceUnion = TypeAliasType(
         OpenAIResponsesToolChoiceApplyPatch,
         OpenAIResponsesToolChoiceShell,
         OpenAIResponsesToolChoiceFunction,
+        ToolChoiceCustom,
         ToolChoiceAllowed,
         ToolChoiceMcp,
         OpenAIResponsesToolChoiceAuto,
