@@ -84,9 +84,9 @@ InputMessageItemContentUnionTypedDict = TypeAliasType(
     Union[
         InputTextTypedDict,
         InputAudioTypedDict,
-        InputVideoTypedDict,
         InputMessageItemContentInputImageTypedDict,
         InputFileTypedDict,
+        InputVideoTypedDict,
     ],
 )
 

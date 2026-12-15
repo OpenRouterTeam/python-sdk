@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: 29eb0e16e157876d40b0005a3ab807c2
+  docChecksum: c51e4e65f8c3760fa78badf40c197680
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.300
-  configChecksum: f17cab88ab2bd5a0329a836455ad9e88
+  releaseVersion: 1.3.301
+  configChecksum: 426e50e28228bb776f6c9ff1dfb07e01
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: 6730c881-6a03-47f3-8a4b-6efca99fdf70
-  pristine_commit_hash: 687112c85f9303066a19b271fa7625cea82aceeb
-  pristine_tree_hash: 6055b08a9758b7070f3c93f402ec980639d5db6e
+  generation_id: 789d58b4-f6c8-4c23-91fd-e89343de347d
+  pristine_commit_hash: 40e1ea818007f371f0b1338ac523dff189a04d6d
+  pristine_tree_hash: c8f6e74e5769c52895a9a24645788bda0dfa067a
 features:
   python:
     acceptHeaders: 3.0.0
@@ -2092,8 +2092,8 @@ trackedFiles:
     pristine_git_object: bf252fdbab4eacb6f314ffca8a48f81267a2307d
   docs/components/chatcontentvideoinput.mdx:
     id: 9c532e9e6277
-    last_write_checksum: sha1:af32e1a613a131e9508a50dc2b88aa5b705d74ac
-    pristine_git_object: c4fdf1103caf2cdb3d1eb9398fb9ac2969c80432
+    last_write_checksum: sha1:b9212ce132a5b7db9fe0110454d544c41e09bb58
+    pristine_git_object: e7ea1380cb3d2281ef1837724a86e055832883b5
   docs/components/chatcontentvideoinputprocessing.mdx:
     id: 9234943ac2ac
     last_write_checksum: sha1:3f34d69974f75e58cf0b5d480e93a35c4204d431
@@ -5476,8 +5476,8 @@ trackedFiles:
     pristine_git_object: 53081e479fffa519e65d4903e895381506bf688e
   docs/components/inputvideo.mdx:
     id: 174b24b8f614
-    last_write_checksum: sha1:80c2654b3b5d5bb4020929a13755ad0d6da1564d
-    pristine_git_object: db23b7c036c11f56ef81cea0213141b38acc36bf
+    last_write_checksum: sha1:f120475cc52d6033146de0dc1f87888795ca92ca
+    pristine_git_object: 195652725664813487718b5eae6c77c3c1a17116
   docs/components/inputvideoprocessing.mdx:
     id: d6eaed6b7591
     last_write_checksum: sha1:724e96828c7bb1d7a17e4bc8b5b1c9fb5e5458d9
@@ -5576,8 +5576,8 @@ trackedFiles:
     pristine_git_object: d464372ce21dfbfced9f59da9265ac8428347336
   docs/components/legacychatcontentvideoinput.mdx:
     id: ca6bd671604d
-    last_write_checksum: sha1:b09022973d7222802989b905676ea855d4e9670f
-    pristine_git_object: 917a1b17938d8e4776b5ccc664f43aca2d5141b5
+    last_write_checksum: sha1:8e58276fb9c882d8ef4744499cddc3d008e2ef8c
+    pristine_git_object: 8c33f82a56232871c81fecc45ae6f26fd47b1da3
   docs/components/legacychatcontentvideoinputprocessing.mdx:
     id: e943fac24c7d
     last_write_checksum: sha1:23b65fc78f29ab9a6b9197bcd5d1e0989435b428
@@ -13792,8 +13792,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:40e6b183e8d2810b46cdf33415b03a8127695fd4
-    pristine_git_object: f480cd0609940e295a773fb8c39fc317e327a8c0
+    last_write_checksum: sha1:f84245340db567ec8f72d4e9eb0f25590e69d740
+    pristine_git_object: ea45a20ac03f647f620d0ec8852c88ab5e0d15a2
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -13820,8 +13820,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:b162c9aa58acd9579c77d73ec1441ef6124db1bc
-    pristine_git_object: 2fac60f3990ecd7f33774e069c1b649d1ca281e5
+    last_write_checksum: sha1:837aa7a375cc48facaec1b747545e4573beec782
+    pristine_git_object: 287610cf927bff4605c1fb5a42e0943d4ba1e786
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:a88e00e06fe5d27c1ac7cf80e826fdf973118f66
@@ -14772,8 +14772,8 @@ trackedFiles:
     pristine_git_object: 2ece45eb1a09feb63d8c1aafb66ac0094258c1d9
   src/openrouter/components/chatcontentvideoinput.py:
     id: c5168472818a
-    last_write_checksum: sha1:9c1a2eef643a5c8483d4019c1e90119d62ed1149
-    pristine_git_object: 04e593840cffc6d3baf6f56f5fa9b02756adcf76
+    last_write_checksum: sha1:a8ebf58cb81882a17f114f733733720cbc2f4b25
+    pristine_git_object: 4b89cc3a9800bb98499733ec3dfc6e240f71172b
   src/openrouter/components/chatdebugoptions.py:
     id: 03e05dcf9b0e
     last_write_checksum: sha1:52d89c7c7ad343bd9d1dcc84a13f4091eb3510ad
@@ -15492,8 +15492,8 @@ trackedFiles:
     pristine_git_object: 708dfac62530c5fcd29f6bb0be113dc34fd24718
   src/openrouter/components/easyinputmessage.py:
     id: 72619a312585
-    last_write_checksum: sha1:de4715bc5203ac09fa7625b9fd4169ee46b18d6b
-    pristine_git_object: e84beeaac97eda40d6047c54737a847a2f1d3dc0
+    last_write_checksum: sha1:3b6f6a8e8bde236806e904df22d008cf680ac01e
+    pristine_git_object: 07f782157b5d24ff7898c726ecccbcac4f994e52
   src/openrouter/components/edgenetworktimeoutresponseerrordata.py:
     id: dc53aae5b171
     last_write_checksum: sha1:44373dac3bf06bd752f0c54122949a024f70d3b5
@@ -16056,8 +16056,8 @@ trackedFiles:
     pristine_git_object: c8c1ca668c23e80ebb2eb044dd47a2975c8d9915
   src/openrouter/components/inputmessageitem.py:
     id: 6c5260d62714
-    last_write_checksum: sha1:6175ff6121c1242625526271776ec963c8d5679c
-    pristine_git_object: ad21e98411d620316989cca4be17afc8cf04565a
+    last_write_checksum: sha1:2e88a0b8136fa48c8acd105690631ce115fcf1a4
+    pristine_git_object: 2d778f1716b137c29f4c1d18466604b3863749b6
   src/openrouter/components/inputmodality.py:
     id: ffa999fb401a
     last_write_checksum: sha1:da607c1deed71fcc11d880b7cebe92471e2ec5d4
@@ -16076,8 +16076,8 @@ trackedFiles:
     pristine_git_object: e158c324c67f548aa82a06e7dd15c6c3bbe9bcd9
   src/openrouter/components/inputvideo.py:
     id: d262affd6f7e
-    last_write_checksum: sha1:010c449ce057f80339201a10ba78ff8800860a52
-    pristine_git_object: a81da55a974fa6ccb730e53d01778f2c0ac31df8
+    last_write_checksum: sha1:97acf32b09d86d434b16e30c8a2b67ed81a7592a
+    pristine_git_object: 886d15c11c99e22f46c64be4bab316f166196c51
   src/openrouter/components/instructtype.py:
     id: 411acdbfeb84
     last_write_checksum: sha1:6cc1744db62a53dfa1425c8cab508f5538cd3d50
@@ -16108,8 +16108,8 @@ trackedFiles:
     pristine_git_object: 38a7bf71a9b45b3f38d0aaad567a97996f80401e
   src/openrouter/components/legacy_chatcontentvideoinput.py:
     id: 27b3187afed4
-    last_write_checksum: sha1:a83e888c857c9269b706f2334cda2a0a4a0359a1
-    pristine_git_object: 0e7afcaa9c47ce1a6b15a90b9419aaa406c51079
+    last_write_checksum: sha1:c0d4afabeac26d217d179fefe2b7beef6547f4ce
+    pristine_git_object: bdcb8a3cb0ccdcd14691e74e229e0d434b4d9352
   src/openrouter/components/legacy_websearchservertool.py:
     id: 8b28b05b8756
     last_write_checksum: sha1:836aad0599c138591236b7fc863dd9fa86f70d12
@@ -25142,4 +25142,4 @@ examples:
         "500":
           application/json: {"error": {"code": 500, "message": "Internal Server Error"}}
 examplesVersion: 1.0.2
-releaseNotes: "## Python SDK Changes:\n* `open_router.alpha.decisions.create()`: \n  *  `request.provider.ignore[].union(ProviderName)` **Changed** (Breaking ⚠️)\n* `open_router.alpha.extractions.create()`: \n  *  `request.provider.ignore[].union(ProviderName)` **Changed** (Breaking ⚠️)\n* `open_router.tts.create_speech()`: \n  *  `request.provider.ignore[].union(ProviderName)` **Changed** (Breaking ⚠️)\n* `open_router.tts.create_speech_job()`: \n  *  `request.provider.ignore[].union(ProviderName)` **Changed** (Breaking ⚠️)\n* `open_router.stt.create_transcription()`: \n  *  `request.provider.ignore[].union(ProviderName)` **Changed** (Breaking ⚠️)\n* `open_router.batch.create_batches()`: \n  *  `request.provider.only[].union(ProviderName)` **Changed** (Breaking ⚠️)\n* `open_router.decisions.create()`: \n  *  `request.provider.ignore[].union(ProviderName)` **Changed** (Breaking ⚠️)\n* `open_router.embeddings.generate()`: \n  *  `request.provider.ignore[].union(ProviderName)` **Changed** (Breaking ⚠️)\n* `open_router.endpoints.list_zdr_endpoints()`:  `response.data[].provider_name` **Changed** (Breaking ⚠️)\n* `open_router.endpoints.list()`:  `response.data.endpoints[].provider_name` **Changed** (Breaking ⚠️)\n* `open_router.generations.get_generation()`:  `response.data.provider_responses[].provider_name` **Changed** (Breaking ⚠️)\n* `open_router.images.create_job()`: \n  *  `request.provider.ignore[].union(ProviderName)` **Changed** (Breaking ⚠️)\n* `open_router.presets.create_presets_chat_completions()`: \n  *  `request.provider.ignore[].union(ProviderName)` **Changed** (Breaking ⚠️)\n* `open_router.presets.create_presets_messages()`: \n  *  `request.provider.ignore[].union(ProviderName)` **Changed** (Breaking ⚠️)\n* `open_router.presets.create_presets_responses()`: \n  *  `request.provider.ignore[].union(ProviderName)` **Changed** (Breaking ⚠️)\n* `open_router.rerank.rerank()`: \n  *  `request.provider.ignore[].union(ProviderName)` **Changed** (Breaking ⚠️)\n* `open_router.system_one.create()`: \n  *  `request.provider.ignore[].union(ProviderName)` **Changed** (Breaking ⚠️)\n* `open_router.video_generation.generate()`: \n  *  `request.provider.ignore[].union(ProviderName)` **Changed** (Breaking ⚠️)\n"
+releaseNotes: "## Python SDK Changes:\n* `open_router.presets.create_presets_chat_completions()`: \n  *  `request.messages[].union(user).content.union(Array<ChatContentItems>)[]` **Changed**\n* `open_router.presets.create_presets_responses()`: \n  *  `request.input.union(Array<>)[].union(InputMessageItem).content[].union(input_video)` **Changed**\n"
