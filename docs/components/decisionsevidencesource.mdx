@@ -2,14 +2,15 @@
 title: "DecisionsEvidenceSource"
 ---
 
-A range within the input text at the given message and path.
+A text range located by a path (optionally relative to a message) or by a message and block pair.
 
 
 ## Fields
 
-| Field                                                              | Type                                                               | Required                                                           | Description                                                        |
-| ------------------------------------------------------------------ | ------------------------------------------------------------------ | ------------------------------------------------------------------ | ------------------------------------------------------------------ |
-| `end`                                                              | *int*                                                              | ✔️                                                 | N/A                                                                |
-| `message`                                                          | *int*                                                              | ✔️                                                 | Zero-based message index in the input.                             |
-| `path`                                                             | List[[components.Path](../components/path.mdx)]                     | ✔️                                                 | Field names and array indices from the message to the source text. |
-| `start`                                                            | *int*                                                              | ✔️                                                 | N/A                                                                |
+| Field                                                                                        | Type                                                                                         | Required                                                                                     | Description                                                                                  |
+| -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `block`                                                                                      | *Optional[int]*                                                                              | ➖                                                                           | Zero-based content block index within the specified message.                                 |
+| `end`                                                                                        | *int*                                                                                        | ✔️                                                                           | N/A                                                                                          |
+| `message`                                                                                    | *Optional[int]*                                                                              | ➖                                                                           | Zero-based message index in the input.                                                       |
+| `path`                                                                                       | List[[components.Path](../components/path.mdx)]                                               | ➖                                                                           | Field names and array indices from state, or from the specified message, to the source text. |
+| `start`                                                                                      | *int*                                                                                        | ✔️                                                                           | N/A                                                                                          |
