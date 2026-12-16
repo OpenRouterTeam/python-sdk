@@ -1,0 +1,15 @@
+---
+title: "DecisionsEvidenceSource"
+---
+
+A range within the input text at the given message and path.
+
+
+## Fields
+
+| Field                                                              | Type                                                               | Required                                                           | Description                                                        |
+| ------------------------------------------------------------------ | ------------------------------------------------------------------ | ------------------------------------------------------------------ | ------------------------------------------------------------------ |
+| `end`                                                              | *int*                                                              | ✔️                                                 | N/A                                                                |
+| `message`                                                          | *int*                                                              | ✔️                                                 | Zero-based message index in the input.                             |
+| `path`                                                             | List[[components.Path](../components/path.mdx)]                     | ✔️                                                 | Field names and array indices from the message to the source text. |
+| `start`                                                            | *int*                                                              | ✔️                                                 | N/A                                                                |

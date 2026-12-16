@@ -81,8 +81,8 @@ DecisionsV1ResponseAnswersTypedDict = TypeAliasType(
     "DecisionsV1ResponseAnswersTypedDict",
     Union[
         DecisionsRefusalAnswerTypedDict,
-        DecisionsNoulAnswerTypedDict,
         DecisionsBoxAnswerTypedDict,
+        DecisionsNoulAnswerTypedDict,
         DecisionsChoiceAnswerTypedDict,
         DecisionsScoreAnswerTypedDict,
         DecisionsV1ExtractTimeAnswerTypedDict,
