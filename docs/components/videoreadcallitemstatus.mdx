@@ -1,14 +1,14 @@
 ---
-title: "Modality"
+title: "VideoReadCallItemStatus"
 ---
 
 ## Example Usage
 
 ```python
-from openrouter.components import Modality
+from openrouter.components import VideoReadCallItemStatus
 
 # Open enum: unrecognized values are captured as UnrecognizedStr
-value: Modality = "text"
+value: VideoReadCallItemStatus = "in_progress"
 ```
 
 
@@ -16,6 +16,6 @@ value: Modality = "text"
 
 This is an open enum. Unrecognized values will not fail type checks.
 
-- `"text"`
-- `"image"`
-- `"audio"`
+- `"in_progress"`
+- `"completed"`
+- `"incomplete"`

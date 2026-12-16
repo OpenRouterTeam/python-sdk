@@ -61,6 +61,7 @@ from .shellservertool import ShellServerTool, ShellServerToolTypedDict
 from .storedprompttemplate import StoredPromptTemplate, StoredPromptTemplateTypedDict
 from .textextendedconfig import TextExtendedConfig, TextExtendedConfigTypedDict
 from .truncation import Truncation
+from .videoreadtool import VideoReadTool, VideoReadToolTypedDict
 from .websearchservertool import WebSearchServerTool, WebSearchServerToolTypedDict
 from functools import partial
 from openrouter.types import (
@@ -177,6 +178,7 @@ OpenResponsesResultToolUnionTypedDict = TypeAliasType(
         ClockToolTypedDict,
         ApplyPatchServerToolTypedDict,
         ShellServerToolTypedDict,
+        VideoReadToolTypedDict,
         CodeInterpreterServerToolTypedDict,
         NamespaceToolTypedDict,
         ComputerUseServerToolTypedDict,
@@ -220,6 +222,7 @@ _OPEN_RESPONSES_RESULT_TOOL_UNION_VARIANTS: dict[str, Any] = {
     "custom": CustomTool,
     "namespace": NamespaceTool,
     "clock": ClockTool,
+    "video_read": VideoReadTool,
 }
 
 
@@ -241,6 +244,7 @@ OpenResponsesResultToolUnion = Annotated[
         CustomTool,
         NamespaceTool,
         ClockTool,
+        VideoReadTool,
         UnknownOpenResponsesResultToolUnion,
     ],
     BeforeValidator(

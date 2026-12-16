@@ -46,6 +46,14 @@ from .outputitemtoolsearchcall import (
     OutputItemToolSearchCall,
     OutputItemToolSearchCallTypedDict,
 )
+from .outputitemvideometadatacall import (
+    OutputItemVideoMetadataCall,
+    OutputItemVideoMetadataCallTypedDict,
+)
+from .outputitemvideoreadcall import (
+    OutputItemVideoReadCall,
+    OutputItemVideoReadCallTypedDict,
+)
 from .outputitemwebsearchcall import (
     OutputItemWebSearchCall,
     OutputItemWebSearchCallTypedDict,
@@ -64,24 +72,26 @@ from typing_extensions import Annotated, TypeAliasType
 AlignmentResponsesRejectedTypedDict = TypeAliasType(
     "AlignmentResponsesRejectedTypedDict",
     Union[
-        ClockCallItemTypedDict,
         CurrentTimeReminderItemTypedDict,
+        ClockCallItemTypedDict,
+        ReasoningDeadlineItemTypedDict,
         OutputItemCompactionTypedDict,
         ClockCallOutputItemTypedDict,
-        ReasoningDeadlineItemTypedDict,
         OutputItemFileSearchCallTypedDict,
         OutputItemImageGenerationCallTypedDict,
+        OutputItemMcpApprovalRequestTypedDict,
         OutputItemWebSearchCallTypedDict,
         OutputItemMcpListToolsTypedDict,
-        OutputItemMcpApprovalRequestTypedDict,
         OutputItemApplyPatchCallTypedDict,
         OutputMessageTypedDict,
+        OutputItemVideoMetadataCallTypedDict,
         OutputItemReasoningTypedDict,
         OutputItemToolSearchCallTypedDict,
         OutputItemCodeInterpreterCallTypedDict,
-        OutputItemCustomToolCallTypedDict,
         OutputItemFunctionCallTypedDict,
+        OutputItemCustomToolCallTypedDict,
         OutputItemMcpCallTypedDict,
+        OutputItemVideoReadCallTypedDict,
     ],
 )
 
@@ -114,6 +124,8 @@ _ALIGNMENT_RESPONSES_REJECTED_VARIANTS: dict[str, Any] = {
     "reasoning": OutputItemReasoning,
     "reasoning_deadline": ReasoningDeadlineItem,
     "tool_search_call": OutputItemToolSearchCall,
+    "video_metadata_call": OutputItemVideoMetadataCall,
+    "video_read_call": OutputItemVideoReadCall,
     "web_search_call": OutputItemWebSearchCall,
 }
 
@@ -137,6 +149,8 @@ AlignmentResponsesRejected = Annotated[
         OutputItemReasoning,
         ReasoningDeadlineItem,
         OutputItemToolSearchCall,
+        OutputItemVideoMetadataCall,
+        OutputItemVideoReadCall,
         OutputItemWebSearchCall,
         UnknownAlignmentResponsesRejected,
     ],
