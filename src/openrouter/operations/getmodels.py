@@ -124,6 +124,7 @@ GetModelsSort = Union[
         "openness-high-to-low",
         "multilingual-high-to-low",
         "decision-high-to-low",
+        "coding-agent-high-to-low",
         "design-arena-elo-high-to-low",
     ],
     UnrecognizedStr,
@@ -265,6 +266,10 @@ class GetModelsRequestTypedDict(TypedDict):
     r"""Minimum Artificial Analysis Decision Index score (0-100); unscored models are excluded."""
     max_decision_index: NotRequired[Nullable[float]]
     r"""Maximum Artificial Analysis Decision Index score (0-100); unscored models are excluded."""
+    min_coding_agent_index: NotRequired[Nullable[float]]
+    r"""Minimum Artificial Analysis Coding Agent Index score (0-100); unscored models are excluded."""
+    max_coding_agent_index: NotRequired[Nullable[float]]
+    r"""Maximum Artificial Analysis Coding Agent Index score (0-100); unscored models are excluded."""
     min_tool_success_rate: NotRequired[Nullable[float]]
     r"""Minimum tool-calling success rate, as a fraction in [0, 1] (e.g. 0.9 = 90% of requests finishing with a tool_calls finish reason)."""
     max_tool_success_rate: NotRequired[Nullable[float]]
@@ -600,6 +605,18 @@ class GetModelsRequest(BaseModel):
     ] = UNSET
     r"""Maximum Artificial Analysis Decision Index score (0-100); unscored models are excluded."""
 
+    min_coding_agent_index: Annotated[
+        OptionalNullable[float],
+        FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
+    ] = UNSET
+    r"""Minimum Artificial Analysis Coding Agent Index score (0-100); unscored models are excluded."""
+
+    max_coding_agent_index: Annotated[
+        OptionalNullable[float],
+        FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
+    ] = UNSET
+    r"""Maximum Artificial Analysis Coding Agent Index score (0-100); unscored models are excluded."""
+
     min_tool_success_rate: Annotated[
         OptionalNullable[float],
         FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
@@ -667,6 +684,8 @@ class GetModelsRequest(BaseModel):
                 "max_multilingual_index",
                 "min_decision_index",
                 "max_decision_index",
+                "min_coding_agent_index",
+                "max_coding_agent_index",
                 "min_tool_success_rate",
                 "max_tool_success_rate",
             ]
@@ -706,6 +725,8 @@ class GetModelsRequest(BaseModel):
                 "max_multilingual_index",
                 "min_decision_index",
                 "max_decision_index",
+                "min_coding_agent_index",
+                "max_coding_agent_index",
                 "min_tool_success_rate",
                 "max_tool_success_rate",
             ]

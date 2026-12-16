@@ -4,8 +4,8 @@ from __future__ import annotations
 from datetime import datetime
 from openrouter.types import BaseModel, Nullable, UNSET_SENTINEL, UnrecognizedStr
 from pydantic import model_serializer
-from typing import List, Literal, Union
-from typing_extensions import TypedDict
+from typing import List, Literal, Optional, Union
+from typing_extensions import NotRequired, TypedDict
 
 
 CustomOriginState = Union[
@@ -362,10 +362,29 @@ class Account(BaseModel):
 
 class GoogleTypedDict(TypedDict):
     accounts: List[AccountTypedDict]
+    can_suggest_link: NotRequired[bool]
 
 
 class Google(BaseModel):
     accounts: List[Account]
+
+    can_suggest_link: Optional[bool] = None
+
+    @model_serializer(mode="wrap")
+    def serialize_model(self, handler):
+        optional_fields = set(["can_suggest_link"])
+        serialized = handler(self)
+        m = {}
+
+        for n, f in type(self).model_fields.items():
+            k = f.alias or n
+            val = serialized.get(k, serialized.get(n))
+
+            if val != UNSET_SENTINEL:
+                if val is not None or k not in optional_fields:
+                    m[k] = val
+
+        return m
 
 
 class HostRuleTypedDict(TypedDict):
