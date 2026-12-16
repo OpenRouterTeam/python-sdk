@@ -173,6 +173,7 @@ Provider = Union[
         "ollama",
         "open-inference",
         "openai",
+        "ornn",
         "parallel",
         "parasail",
         "pareto-alpha",

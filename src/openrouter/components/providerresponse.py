@@ -123,6 +123,7 @@ ProviderResponseProviderName = Union[
         "Ollama",
         "OpenAI",
         "OpenInference",
+        "Ornn",
         "Parallel",
         "Parasail",
         "ParetoAlpha",
