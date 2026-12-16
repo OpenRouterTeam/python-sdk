@@ -164,6 +164,7 @@ class ImageGenerationProviderPreferencesOptionsTypedDict(TypedDict):
     ollama: NotRequired[Dict[str, Any]]
     open_inference: NotRequired[Dict[str, Any]]
     openai: NotRequired[Dict[str, Any]]
+    ornn: NotRequired[Dict[str, Any]]
     parallel: NotRequired[Dict[str, Any]]
     parasail: NotRequired[Dict[str, Any]]
     pareto_alpha: NotRequired[Dict[str, Any]]
@@ -485,6 +486,8 @@ class ImageGenerationProviderPreferencesOptions(BaseModel):
 
     openai: Optional[Dict[str, Any]] = None
 
+    ornn: Optional[Dict[str, Any]] = None
+
     parallel: Optional[Dict[str, Any]] = None
 
     parasail: Optional[Dict[str, Any]] = None
@@ -734,6 +737,7 @@ class ImageGenerationProviderPreferencesOptions(BaseModel):
                 "ollama",
                 "open-inference",
                 "openai",
+                "ornn",
                 "parallel",
                 "parasail",
                 "pareto-alpha",
