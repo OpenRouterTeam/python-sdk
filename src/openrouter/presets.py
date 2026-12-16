@@ -1022,7 +1022,7 @@ class Presets(BaseSDK):
         max_tokens: OptionalNullable[int] = UNSET,
         metadata: Optional[Mapping[str, str]] = None,
         min_p: OptionalNullable[float] = UNSET,
-        modalities: Optional[Iterable[components.Modality]] = None,
+        modalities: Optional[Iterable[components.ChatRequestModality]] = None,
         model: Optional[str] = None,
         models: Optional[Iterable[str]] = None,
         parallel_tool_calls: OptionalNullable[bool] = UNSET,
@@ -1201,7 +1201,7 @@ class Presets(BaseSDK):
                 metadata=utils.unmarshal(metadata, Optional[Dict[str, str]]),
                 min_p=min_p,
                 modalities=utils.unmarshal(
-                    modalities, Optional[List[components.Modality]]
+                    modalities, Optional[List[components.ChatRequestModality]]
                 ),
                 model=model,
                 models=utils.unmarshal(models, Optional[List[str]]),
@@ -1402,7 +1402,7 @@ class Presets(BaseSDK):
         max_tokens: OptionalNullable[int] = UNSET,
         metadata: Optional[Mapping[str, str]] = None,
         min_p: OptionalNullable[float] = UNSET,
-        modalities: Optional[Iterable[components.Modality]] = None,
+        modalities: Optional[Iterable[components.ChatRequestModality]] = None,
         model: Optional[str] = None,
         models: Optional[Iterable[str]] = None,
         parallel_tool_calls: OptionalNullable[bool] = UNSET,
@@ -1581,7 +1581,7 @@ class Presets(BaseSDK):
                 metadata=utils.unmarshal(metadata, Optional[Dict[str, str]]),
                 min_p=min_p,
                 modalities=utils.unmarshal(
-                    modalities, Optional[List[components.Modality]]
+                    modalities, Optional[List[components.ChatRequestModality]]
                 ),
                 model=model,
                 models=utils.unmarshal(models, Optional[List[str]]),

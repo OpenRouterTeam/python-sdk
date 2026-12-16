@@ -117,6 +117,7 @@ from .switchyardrouterplugin import (
 from .textextendedconfig import TextExtendedConfig, TextExtendedConfigTypedDict
 from .toolsearchservertool import ToolSearchServerTool, ToolSearchServerToolTypedDict
 from .traceconfig import TraceConfig, TraceConfigTypedDict
+from .videoreadtool import VideoReadTool, VideoReadToolTypedDict
 from .webfetchplugin import WebFetchPlugin, WebFetchPluginTypedDict
 from .webfetchservertool import WebFetchServerTool, WebFetchServerToolTypedDict
 from .websearchplugin import WebSearchPlugin, WebSearchPluginTypedDict
@@ -420,19 +421,20 @@ ResponsesRequestToolUnionTypedDict = TypeAliasType(
         ShellServerToolTypedDict,
         SearchModelsServerToolOpenRouterTypedDict,
         WebSearchServerToolOpenRouterTypedDict,
-        McpServerToolOpenRouterTypedDict,
+        VideoReadToolTypedDict,
         CodeInterpreterServerToolTypedDict,
+        McpServerToolOpenRouterTypedDict,
         ToolSearchServerToolTypedDict,
         ShellServerToolOpenRouterTypedDict,
         BashServerToolTypedDict,
         ApplyPatchServerToolOpenRouterTypedDict,
         WebFetchServerToolTypedDict,
         ImageGenerationServerToolOpenRouterTypedDict,
-        FusionServerToolOpenRouterTypedDict,
         AdvisorServerToolOpenRouterTypedDict,
         SubagentServerToolOpenRouterTypedDict,
         DatetimeServerToolTypedDict,
         FilesServerToolTypedDict,
+        FusionServerToolOpenRouterTypedDict,
         NamespaceToolTypedDict,
         ComputerUseServerToolTypedDict,
         FileSearchServerToolTypedDict,
@@ -487,6 +489,7 @@ ResponsesRequestToolUnion = Annotated[
         Annotated[ToolSearchServerTool, Tag("openrouter:tool_search")],
         Annotated[McpServerToolOpenRouter, Tag("openrouter:mcp")],
         Annotated[ClockTool, Tag("clock")],
+        Annotated[VideoReadTool, Tag("video_read")],
     ],
     Discriminator(lambda m: get_discriminator(m, "type", "type")),
 ]

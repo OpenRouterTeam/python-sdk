@@ -74,7 +74,7 @@ from typing import Dict, List, Literal, Optional, Union
 from typing_extensions import Annotated, NotRequired, TypeAliasType, TypedDict
 
 
-Modality = Union[
+ChatRequestModality = Union[
     Literal[
         "text",
         "image",
@@ -303,7 +303,7 @@ class ChatRequestTypedDict(TypedDict):
     r"""Key-value pairs for additional object information (max 16 pairs, 64 char keys, 512 char values)"""
     min_p: NotRequired[Nullable[float]]
     r"""Minimum probability threshold relative to the most likely token. Tokens with probability below min_p * (probability of top token) are filtered out. Not all providers support this parameter."""
-    modalities: NotRequired[List[Modality]]
+    modalities: NotRequired[List[ChatRequestModality]]
     r"""Output modalities for the response. Supported values are \"text\", \"image\", and \"audio\"."""
     model: NotRequired[str]
     r"""Model to use for completion"""
@@ -403,7 +403,7 @@ class ChatRequest(BaseModel):
     min_p: OptionalNullable[float] = UNSET
     r"""Minimum probability threshold relative to the most likely token. Tokens with probability below min_p * (probability of top token) are filtered out. Not all providers support this parameter."""
 
-    modalities: Optional[List[Modality]] = None
+    modalities: Optional[List[ChatRequestModality]] = None
     r"""Output modalities for the response. Supported values are \"text\", \"image\", and \"audio\"."""
 
     model: Optional[str] = None

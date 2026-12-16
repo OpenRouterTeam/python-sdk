@@ -1,0 +1,15 @@
+---
+title: "VideoReadFrames"
+---
+
+How to sample frames: crop in source pixels first, then resize to `size`.
+
+
+## Fields
+
+| Field                                                      | Type                                                       | Required                                                   | Description                                                | Example                                                    |
+| ---------------------------------------------------------- | ---------------------------------------------------------- | ---------------------------------------------------------- | ---------------------------------------------------------- | ---------------------------------------------------------- |
+| `crop`                                                     | [OptionalNullable[components.Crop]](../components/crop.mdx) | ➖                                         | N/A                                                        |                                                            |
+| `fps`                                                      | *float*                                                    | ✔️                                         | N/A                                                        |                                                            |
+| `size`                                                     | [OptionalNullable[components.Size]](../components/size.mdx) | ➖                                         | N/A                                                        |                                                            |
+| `__pydantic_extra__`                                       | Dict[str, *Any*]                                           | ➖                                         | N/A                                                        | \{<br/>"fps": 2,<br/>"size": \{<br/>"height": 432,<br/>"width": 768<br/>}<br/>} |
