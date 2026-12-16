@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: 39b036050e396f581055184cb709b533
+  docChecksum: 26f1e0d25909c500d889da66a0add55b
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.308
-  configChecksum: e05b12f2fc6cb28eb14c4a088b6bbce8
+  releaseVersion: 1.3.309
+  configChecksum: 65c297b85f77fa5680fb365ffad3cb51
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: 75c19b0f-b744-414a-af37-5a15f826f419
-  pristine_commit_hash: ff17636e413f7625e91754ea9418e913beca7592
-  pristine_tree_hash: 9dc46df42f1a9f82b217ca64f8da53446a27d57d
+  generation_id: df90a479-2355-4e26-8321-19666b8255fe
+  pristine_commit_hash: a119f067e9ee30a9d6498dfd1a54a71fd4ddc033
+  pristine_tree_hash: 67db64674c1dae398fe1dd110965751127e3a29e
 features:
   python:
     acceptHeaders: 3.0.0
@@ -3276,8 +3276,8 @@ trackedFiles:
     pristine_git_object: 37788d9a1e4081424b86591021cbdd6cd0c55e31
   docs/components/decisionsevidence.mdx:
     id: 4d07cbc8fa0a
-    last_write_checksum: sha1:8db1e9400b11f0d8bf78df6402633f5702208c9a
-    pristine_git_object: b60933f12c1ffcef8f82899bd073c213f8fc2c0f
+    last_write_checksum: sha1:0aacc8b1be5091f5a35fda3b99dca3274821c627
+    pristine_git_object: d011e38a81b3f3ea70e0ede24f523e6c99fdce10
   docs/components/decisionsevidencesource.mdx:
     id: e72a1454e781
     last_write_checksum: sha1:0980acf1ae2484aa317c830f608237c9f7c93449
@@ -3294,6 +3294,14 @@ trackedFiles:
     id: 0efb958cec65
     last_write_checksum: sha1:20b7f72ad9922222b3e93343b38cd2fb36d6f046
     pristine_git_object: 25965bd951348fa314dd0ed345763df881df6f68
+  docs/components/decisionsnativeevidencesource.mdx:
+    id: c391c3cdab93
+    last_write_checksum: sha1:11d77a3585cce86d210a312c260cddea9d3331b0
+    pristine_git_object: 31a31293a7c7c709806c0aded5c99dc713d4d2ab
+  docs/components/decisionsnativepathsegment.mdx:
+    id: cabaa0dea077
+    last_write_checksum: sha1:914484cf30221d9390a2b32bd6c5c1a14a1af0ae
+    pristine_git_object: 5c8d5608e6fd1614e6b66580091c96e73939741e
   docs/components/decisionsnoulanswer.mdx:
     id: fbb03486d0c5
     last_write_checksum: sha1:3c63587d1ac6150fc1fad89d00f8e02282357181
@@ -13960,8 +13968,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:04e9eeedc3d5e40639ffb6e1a20d600a7495be20
-    pristine_git_object: f2729d98775267c4b80949c83202ffe50e1e3fe7
+    last_write_checksum: sha1:56265e08291169bb17aff28b9060b1dd0f4287a1
+    pristine_git_object: a87f0d0e310e5b94186820aff9188d4cb7d38677
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -13988,8 +13996,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:2ccab0a613ca692532605ea6b5441c8a60df4f86
-    pristine_git_object: 760985caab3f0d9b57b12d3a9621c24f5fc431ae
+    last_write_checksum: sha1:8ba1c902f384718ad1b846c97f1e825ead123f06
+    pristine_git_object: ee7c85c25fc7d83b40ca930b43aac3f17c5aec32
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:a88e00e06fe5d27c1ac7cf80e826fdf973118f66
@@ -14044,8 +14052,8 @@ trackedFiles:
     pristine_git_object: ad3d247954547814054c01989a2dff3d12b3e4e1
   src/openrouter/components/__init__.py:
     id: 81754e97b3f4
-    last_write_checksum: sha1:fdb23fc2b6694d5134ff086139052815b883b4e6
-    pristine_git_object: ca8ec3cdadbec293551232e94c7d08b6c1a39a69
+    last_write_checksum: sha1:7eb8d854d7ebaaf79eded252d5b8219381ce0fa4
+    pristine_git_object: 936844858c5f79c6c52edda5d680f5eb232d97de
   src/openrouter/components/aabenchmarkentry.py:
     id: e2e0f0b48c82
     last_write_checksum: sha1:89b00ca0879ec0b15748164998c2f976cb905df0
@@ -15444,8 +15452,8 @@ trackedFiles:
     pristine_git_object: 4038e5f94b02c19ac9f6d15b2ff747243cc93b0c
   src/openrouter/components/decisionsevidence.py:
     id: 81978af692c4
-    last_write_checksum: sha1:f608ac57fe5c1c1c5f40b4ea8000a7851ac725bc
-    pristine_git_object: 33803f372b114463a35b7146b6fe569413f6aff0
+    last_write_checksum: sha1:1db0733491969e1bed07c82a5ff1335eceadef09
+    pristine_git_object: ad5beb84fe351142bdc1425bd8fcb37369ca91b4
   src/openrouter/components/decisionsevidencesource.py:
     id: 0e3d1599ac59
     last_write_checksum: sha1:a48f8641aba5fba2fc1d35d3246ca3147be8b54b
@@ -15454,6 +15462,14 @@ trackedFiles:
     id: 9c3b310f6df9
     last_write_checksum: sha1:27c17513166a41d1a52cada4fbf496002d62ed5d
     pristine_git_object: 8162c0bcf821ae6652a570952af18a68181e45cf
+  src/openrouter/components/decisionsnativeevidencesource.py:
+    id: 4ec433062c5c
+    last_write_checksum: sha1:4804d500d07aef428ba92db11a44635b7ee68815
+    pristine_git_object: 469a88e2d189623bc461e30a2d43573cfc21129c
+  src/openrouter/components/decisionsnativepathsegment.py:
+    id: d01f1787e039
+    last_write_checksum: sha1:9c85f7c91d91b69a6e5ea1ef0240e6d05c04756c
+    pristine_git_object: 0f9d907a638a8f994f1bb1a2cabfacd867f5eb71
   src/openrouter/components/decisionsnoulanswer.py:
     id: 6970afd97d95
     last_write_checksum: sha1:f8b73a4e8acf596e620373c44326e6b6ae7cfe6a
@@ -25376,6 +25392,6 @@ examples:
 examplesVersion: 1.0.2
 releaseNotes: |
   ## Python SDK Changes:
-  * `open_router.alpha.decisions.create()`:  `response.answers.Map<answers>.union(noul).evidence[].sources[]` **Changed**
-  * `open_router.decisions.create()`:  `response.answers.Map<answers>.union(noul).evidence[].sources[]` **Changed**
-  * `open_router.system_one.create()`:  `response.answers.Map<answers>.union(noul).evidence[].sources[]` **Changed**
+  * `open_router.alpha.decisions.create()`:  `response.answers.Map<answers>.union(noul).evidence[].native_sources` **Added**
+  * `open_router.decisions.create()`:  `response.answers.Map<answers>.union(choice).evidence[].native_sources` **Added**
+  * `open_router.system_one.create()`:  `response.answers.Map<answers>.union(noul).evidence[].native_sources` **Added**

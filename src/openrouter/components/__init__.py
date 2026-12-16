@@ -1872,6 +1872,14 @@ if TYPE_CHECKING:
         DecisionsImageAssetType,
         DecisionsImageAssetTypedDict,
     )
+    from .decisionsnativeevidencesource import (
+        DecisionsNativeEvidenceSource,
+        DecisionsNativeEvidenceSourceTypedDict,
+    )
+    from .decisionsnativepathsegment import (
+        DecisionsNativePathSegment,
+        DecisionsNativePathSegmentTypedDict,
+    )
     from .decisionsnoulanswer import (
         DecisionsNoulAnswer,
         DecisionsNoulAnswerType,
@@ -7422,6 +7430,10 @@ __all__ = [
     "DecisionsImageAssetFormat",
     "DecisionsImageAssetType",
     "DecisionsImageAssetTypedDict",
+    "DecisionsNativeEvidenceSource",
+    "DecisionsNativeEvidenceSourceTypedDict",
+    "DecisionsNativePathSegment",
+    "DecisionsNativePathSegmentTypedDict",
     "DecisionsNoulAnswer",
     "DecisionsNoulAnswerType",
     "DecisionsNoulAnswerTypedDict",
@@ -11978,6 +11990,10 @@ _dynamic_imports: dict[str, str] = {
     "DecisionsImageAssetFormat": ".decisionsimageasset",
     "DecisionsImageAssetType": ".decisionsimageasset",
     "DecisionsImageAssetTypedDict": ".decisionsimageasset",
+    "DecisionsNativeEvidenceSource": ".decisionsnativeevidencesource",
+    "DecisionsNativeEvidenceSourceTypedDict": ".decisionsnativeevidencesource",
+    "DecisionsNativePathSegment": ".decisionsnativepathsegment",
+    "DecisionsNativePathSegmentTypedDict": ".decisionsnativepathsegment",
     "DecisionsNoulAnswer": ".decisionsnoulanswer",
     "DecisionsNoulAnswerType": ".decisionsnoulanswer",
     "DecisionsNoulAnswerTypedDict": ".decisionsnoulanswer",
