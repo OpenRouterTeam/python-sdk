@@ -329,6 +329,8 @@ class Models(BaseSDK):
         max_multilingual_index: OptionalNullable[float] = UNSET,
         min_decision_index: OptionalNullable[float] = UNSET,
         max_decision_index: OptionalNullable[float] = UNSET,
+        min_coding_agent_index: OptionalNullable[float] = UNSET,
+        max_coding_agent_index: OptionalNullable[float] = UNSET,
         min_tool_success_rate: OptionalNullable[float] = UNSET,
         max_tool_success_rate: OptionalNullable[float] = UNSET,
         retries: OptionalNullable[utils.RetryConfig] = UNSET,
@@ -395,6 +397,8 @@ class Models(BaseSDK):
         :param max_multilingual_index: Maximum Artificial Analysis Multilingual Index score (0-100); unscored models are excluded.
         :param min_decision_index: Minimum Artificial Analysis Decision Index score (0-100); unscored models are excluded.
         :param max_decision_index: Maximum Artificial Analysis Decision Index score (0-100); unscored models are excluded.
+        :param min_coding_agent_index: Minimum Artificial Analysis Coding Agent Index score (0-100); unscored models are excluded.
+        :param max_coding_agent_index: Maximum Artificial Analysis Coding Agent Index score (0-100); unscored models are excluded.
         :param min_tool_success_rate: Minimum tool-calling success rate, as a fraction in [0, 1] (e.g. 0.9 = 90% of requests finishing with a tool_calls finish reason).
         :param max_tool_success_rate: Maximum tool-calling success rate, as a fraction in [0, 1].
         :param retries: Override the default retry configuration for this method
@@ -464,6 +468,8 @@ class Models(BaseSDK):
             max_multilingual_index=max_multilingual_index,
             min_decision_index=min_decision_index,
             max_decision_index=max_decision_index,
+            min_coding_agent_index=min_coding_agent_index,
+            max_coding_agent_index=max_coding_agent_index,
             min_tool_success_rate=min_tool_success_rate,
             max_tool_success_rate=max_tool_success_rate,
         )
@@ -586,6 +592,8 @@ class Models(BaseSDK):
                 max_multilingual_index=max_multilingual_index,
                 min_decision_index=min_decision_index,
                 max_decision_index=max_decision_index,
+                min_coding_agent_index=min_coding_agent_index,
+                max_coding_agent_index=max_coding_agent_index,
                 min_tool_success_rate=min_tool_success_rate,
                 max_tool_success_rate=max_tool_success_rate,
                 retries=retries,
@@ -712,6 +720,8 @@ class Models(BaseSDK):
         max_multilingual_index: OptionalNullable[float] = UNSET,
         min_decision_index: OptionalNullable[float] = UNSET,
         max_decision_index: OptionalNullable[float] = UNSET,
+        min_coding_agent_index: OptionalNullable[float] = UNSET,
+        max_coding_agent_index: OptionalNullable[float] = UNSET,
         min_tool_success_rate: OptionalNullable[float] = UNSET,
         max_tool_success_rate: OptionalNullable[float] = UNSET,
         retries: OptionalNullable[utils.RetryConfig] = UNSET,
@@ -778,6 +788,8 @@ class Models(BaseSDK):
         :param max_multilingual_index: Maximum Artificial Analysis Multilingual Index score (0-100); unscored models are excluded.
         :param min_decision_index: Minimum Artificial Analysis Decision Index score (0-100); unscored models are excluded.
         :param max_decision_index: Maximum Artificial Analysis Decision Index score (0-100); unscored models are excluded.
+        :param min_coding_agent_index: Minimum Artificial Analysis Coding Agent Index score (0-100); unscored models are excluded.
+        :param max_coding_agent_index: Maximum Artificial Analysis Coding Agent Index score (0-100); unscored models are excluded.
         :param min_tool_success_rate: Minimum tool-calling success rate, as a fraction in [0, 1] (e.g. 0.9 = 90% of requests finishing with a tool_calls finish reason).
         :param max_tool_success_rate: Maximum tool-calling success rate, as a fraction in [0, 1].
         :param retries: Override the default retry configuration for this method
@@ -847,6 +859,8 @@ class Models(BaseSDK):
             max_multilingual_index=max_multilingual_index,
             min_decision_index=min_decision_index,
             max_decision_index=max_decision_index,
+            min_coding_agent_index=min_coding_agent_index,
+            max_coding_agent_index=max_coding_agent_index,
             min_tool_success_rate=min_tool_success_rate,
             max_tool_success_rate=max_tool_success_rate,
         )
@@ -972,6 +986,8 @@ class Models(BaseSDK):
                 max_multilingual_index=max_multilingual_index,
                 min_decision_index=min_decision_index,
                 max_decision_index=max_decision_index,
+                min_coding_agent_index=min_coding_agent_index,
+                max_coding_agent_index=max_coding_agent_index,
                 min_tool_success_rate=min_tool_success_rate,
                 max_tool_success_rate=max_tool_success_rate,
                 retries=retries,

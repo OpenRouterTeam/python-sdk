@@ -98,6 +98,7 @@ TaskType = Union[
         "cyber",
         "multilingual",
         "decision",
+        "coding-agent",
         "search",
     ],
     UnrecognizedStr,

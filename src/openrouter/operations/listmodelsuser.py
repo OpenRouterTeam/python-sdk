@@ -126,6 +126,7 @@ ListModelsUserSort = Union[
         "openness-high-to-low",
         "multilingual-high-to-low",
         "decision-high-to-low",
+        "coding-agent-high-to-low",
         "design-arena-elo-high-to-low",
     ],
     UnrecognizedStr,
