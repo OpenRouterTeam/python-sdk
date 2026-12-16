@@ -47,7 +47,7 @@ class ModelTypedDict(TypedDict):
     per_request_limits: Nullable[PerRequestLimitsTypedDict]
     r"""Per-request token limits"""
     pricing: PublicPricingTypedDict
-    r"""Pricing information for the model"""
+    r"""Pricing information for the model. A prompt and completion of \"-1\" mean the model has no fixed price of its own: routers such as openrouter/auto bill each request at the prices of the models they call."""
     supported_parameters: List[Parameter]
     r"""List of supported parameters for this model"""
     supported_voices: Nullable[List[str]]
@@ -106,7 +106,7 @@ class Model(BaseModel):
     r"""Per-request token limits"""
 
     pricing: PublicPricing
-    r"""Pricing information for the model"""
+    r"""Pricing information for the model. A prompt and completion of \"-1\" mean the model has no fixed price of its own: routers such as openrouter/auto bill each request at the prices of the models they call."""
 
     supported_parameters: List[Parameter]
     r"""List of supported parameters for this model"""
