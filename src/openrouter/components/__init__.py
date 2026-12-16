@@ -1859,6 +1859,13 @@ if TYPE_CHECKING:
         DecisionsChoiceQuestionType,
         DecisionsChoiceQuestionTypedDict,
     )
+    from .decisionsevidence import DecisionsEvidence, DecisionsEvidenceTypedDict
+    from .decisionsevidencesource import (
+        DecisionsEvidenceSource,
+        DecisionsEvidenceSourceTypedDict,
+        Path,
+        PathTypedDict,
+    )
     from .decisionsimageasset import (
         DecisionsImageAsset,
         DecisionsImageAssetFormat,
@@ -7407,6 +7414,10 @@ __all__ = [
     "DecisionsChoiceQuestionInstructionsTypedDict",
     "DecisionsChoiceQuestionType",
     "DecisionsChoiceQuestionTypedDict",
+    "DecisionsEvidence",
+    "DecisionsEvidenceSource",
+    "DecisionsEvidenceSourceTypedDict",
+    "DecisionsEvidenceTypedDict",
     "DecisionsImageAsset",
     "DecisionsImageAssetFormat",
     "DecisionsImageAssetType",
@@ -9387,6 +9398,8 @@ __all__ = [
     "PartialCoverage",
     "PartialCoverageTypedDict",
     "Partition",
+    "Path",
+    "PathTypedDict",
     "PayloadTooLargeResponseErrorData",
     "PayloadTooLargeResponseErrorDataTypedDict",
     "PaymentRequiredResponseErrorData",
@@ -11955,6 +11968,12 @@ _dynamic_imports: dict[str, str] = {
     "DecisionsChoiceQuestionInstructionsTypedDict": ".decisionschoicequestion",
     "DecisionsChoiceQuestionType": ".decisionschoicequestion",
     "DecisionsChoiceQuestionTypedDict": ".decisionschoicequestion",
+    "DecisionsEvidence": ".decisionsevidence",
+    "DecisionsEvidenceTypedDict": ".decisionsevidence",
+    "DecisionsEvidenceSource": ".decisionsevidencesource",
+    "DecisionsEvidenceSourceTypedDict": ".decisionsevidencesource",
+    "Path": ".decisionsevidencesource",
+    "PathTypedDict": ".decisionsevidencesource",
     "DecisionsImageAsset": ".decisionsimageasset",
     "DecisionsImageAssetFormat": ".decisionsimageasset",
     "DecisionsImageAssetType": ".decisionsimageasset",
