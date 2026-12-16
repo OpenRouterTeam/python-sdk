@@ -82,6 +82,7 @@ class ProviderOptionsTypedDict(TypedDict):
     infermatic: NotRequired[Dict[str, Any]]
     inflection: NotRequired[Dict[str, Any]]
     inocloud: NotRequired[Dict[str, Any]]
+    inworld: NotRequired[Dict[str, Any]]
     io_net: NotRequired[Dict[str, Any]]
     ionstream: NotRequired[Dict[str, Any]]
     juice: NotRequired[Dict[str, Any]]
@@ -357,6 +358,8 @@ class ProviderOptions(BaseModel):
     inflection: Optional[Dict[str, Any]] = None
 
     inocloud: Optional[Dict[str, Any]] = None
+
+    inworld: Optional[Dict[str, Any]] = None
 
     io_net: Annotated[Optional[Dict[str, Any]], pydantic.Field(alias="io-net")] = None
 
@@ -649,6 +652,7 @@ class ProviderOptions(BaseModel):
                 "infermatic",
                 "inflection",
                 "inocloud",
+                "inworld",
                 "io-net",
                 "ionstream",
                 "juice",
