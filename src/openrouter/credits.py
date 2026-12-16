@@ -25,7 +25,7 @@ class Credits(BaseSDK):
     ) -> operations.GetCreditsResponse:
         r"""Get remaining credits
 
-        Get total credits purchased and used for the authenticated user. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        Get total credits purchased and used for the authenticated user, along with active grant totals when present. Organization accounts require a management key or a key created by an organization admin. [API key](/docs/api-reference/authentication) required.
 
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
             This is used to track API usage per application.
@@ -150,7 +150,7 @@ class Credits(BaseSDK):
     ) -> operations.GetCreditsResponse:
         r"""Get remaining credits
 
-        Get total credits purchased and used for the authenticated user. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        Get total credits purchased and used for the authenticated user, along with active grant totals when present. Organization accounts require a management key or a key created by an organization admin. [API key](/docs/api-reference/authentication) required.
 
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
             This is used to track API usage per application.

@@ -142,6 +142,10 @@ class GetCreditsDataTypedDict(TypedDict):
     r"""Total credits purchased"""
     total_usage: float
     r"""Total credits used"""
+    grant_credits: NotRequired[float]
+    r"""Total credits across active (unexpired, non-exhausted) credit pool grants; omitted when the account has none. Grants may expire or carry model, provider, or author restrictions."""
+    grant_usage: NotRequired[float]
+    r"""Total credits used across active (unexpired, non-exhausted) credit pool grants, including pending reservations; omitted when the account has none."""
 
 
 class GetCreditsData(BaseModel):
@@ -151,14 +155,36 @@ class GetCreditsData(BaseModel):
     total_usage: float
     r"""Total credits used"""
 
+    grant_credits: Optional[float] = None
+    r"""Total credits across active (unexpired, non-exhausted) credit pool grants; omitted when the account has none. Grants may expire or carry model, provider, or author restrictions."""
+
+    grant_usage: Optional[float] = None
+    r"""Total credits used across active (unexpired, non-exhausted) credit pool grants, including pending reservations; omitted when the account has none."""
+
+    @model_serializer(mode="wrap")
+    def serialize_model(self, handler):
+        optional_fields = set(["grant_credits", "grant_usage"])
+        serialized = handler(self)
+        m = {}
+
+        for n, f in type(self).model_fields.items():
+            k = f.alias or n
+            val = serialized.get(k, serialized.get(n))
+
+            if val != UNSET_SENTINEL:
+                if val is not None or k not in optional_fields:
+                    m[k] = val
+
+        return m
+
 
 class GetCreditsResponseTypedDict(TypedDict):
-    r"""Total credits purchased and used"""
+    r"""Total credits purchased and used, plus active grant totals when present"""
 
     data: GetCreditsDataTypedDict
 
 
 class GetCreditsResponse(BaseModel):
-    r"""Total credits purchased and used"""
+    r"""Total credits purchased and used, plus active grant totals when present"""
 
     data: GetCreditsData
