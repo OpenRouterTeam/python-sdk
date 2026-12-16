@@ -9,7 +9,7 @@ from typing_extensions import NotRequired, TypedDict
 
 
 class PublicPricingTypedDict(TypedDict):
-    r"""Pricing information for the model"""
+    r"""Pricing information for the model. A prompt and completion of \"-1\" mean the model has no fixed price of its own: routers such as openrouter/auto bill each request at the prices of the models they call."""
 
     completion: str
     r"""Price in USD per token for completion (output) generation"""
@@ -46,7 +46,7 @@ class PublicPricingTypedDict(TypedDict):
 
 
 class PublicPricing(BaseModel):
-    r"""Pricing information for the model"""
+    r"""Pricing information for the model. A prompt and completion of \"-1\" mean the model has no fixed price of its own: routers such as openrouter/auto bill each request at the prices of the models they call."""
 
     completion: str
     r"""Price in USD per token for completion (output) generation"""
