@@ -1058,7 +1058,7 @@ class PrivateEndpoints(BaseSDK):
     ) -> components.PrivateEndpointResponse:
         r"""Get a private endpoint
 
-        Get one private endpoint with its upstream configuration and current pricing. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        Get one private endpoint your organization manages, with its upstream configuration and current pricing. For an endpoint your organization can route to but does not manage (`is_owner: false` in the list), returns 403 `endpoint_not_managed`. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param id: Stable identifier of the private endpoint.
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
@@ -1196,7 +1196,7 @@ class PrivateEndpoints(BaseSDK):
     ) -> components.PrivateEndpointResponse:
         r"""Get a private endpoint
 
-        Get one private endpoint with its upstream configuration and current pricing. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        Get one private endpoint your organization manages, with its upstream configuration and current pricing. For an endpoint your organization can route to but does not manage (`is_owner: false` in the list), returns 403 `endpoint_not_managed`. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param id: Stable identifier of the private endpoint.
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
