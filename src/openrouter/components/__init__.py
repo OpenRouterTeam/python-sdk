@@ -3094,6 +3094,11 @@ if TYPE_CHECKING:
         KeyBudgetScope,
         KeyBudgetTypedDict,
     )
+    from .keydatapolicy import KeyDataPolicy, KeyDataPolicyTypedDict
+    from .keydatapolicyzdrrequired import (
+        KeyDataPolicyZdrRequired,
+        KeyDataPolicyZdrRequiredTypedDict,
+    )
     from .legacy_chatcontentvideo import (
         LegacyChatContentVideo,
         LegacyChatContentVideoType,
@@ -8360,6 +8365,10 @@ __all__ = [
     "KeyBudgetResetInterval",
     "KeyBudgetScope",
     "KeyBudgetTypedDict",
+    "KeyDataPolicy",
+    "KeyDataPolicyTypedDict",
+    "KeyDataPolicyZdrRequired",
+    "KeyDataPolicyZdrRequiredTypedDict",
     "KeyTypedDict",
     "Kty",
     "LakeraInjectionProtectionMode",
@@ -12905,6 +12914,10 @@ _dynamic_imports: dict[str, str] = {
     "KeyBudgetResetInterval": ".keybudget",
     "KeyBudgetScope": ".keybudget",
     "KeyBudgetTypedDict": ".keybudget",
+    "KeyDataPolicy": ".keydatapolicy",
+    "KeyDataPolicyTypedDict": ".keydatapolicy",
+    "KeyDataPolicyZdrRequired": ".keydatapolicyzdrrequired",
+    "KeyDataPolicyZdrRequiredTypedDict": ".keydatapolicyzdrrequired",
     "LegacyChatContentVideo": ".legacy_chatcontentvideo",
     "LegacyChatContentVideoType": ".legacy_chatcontentvideo",
     "LegacyChatContentVideoTypedDict": ".legacy_chatcontentvideo",
