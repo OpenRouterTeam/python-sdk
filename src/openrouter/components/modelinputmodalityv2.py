@@ -11,6 +11,138 @@ from typing import Any, Dict, List, Literal, Optional, Union
 from typing_extensions import Annotated, NotRequired, TypeAliasType, TypedDict
 
 
+ValueEnum11 = Union[
+    Literal[
+        "png",
+        "jpg",
+        "jpeg",
+        "webp",
+        "pdf",
+    ],
+    UnrecognizedStr,
+]
+
+
+SupportedInputsType5 = Literal["enum",]
+
+
+class AssetsTypedDict(TypedDict):
+    type: SupportedInputsType5
+    values: List[ValueEnum11]
+
+
+class Assets(BaseModel):
+    type: SupportedInputsType5
+
+    values: List[ValueEnum11]
+
+
+ValueEnum12 = Union[
+    Literal[
+        "image_url",
+        "input_audio",
+        "video_url",
+        "file",
+    ],
+    UnrecognizedStr,
+]
+
+
+class MediaPartsTypedDict(TypedDict):
+    type: SupportedInputsType5
+    values: List[ValueEnum12]
+
+
+class MediaParts(BaseModel):
+    type: SupportedInputsType5
+
+    values: List[ValueEnum12]
+
+
+ValueEnum13 = Union[
+    Literal[
+        "string",
+        "object",
+        "array",
+    ],
+    UnrecognizedStr,
+]
+
+
+class ModelInputModalityV2StateTypedDict(TypedDict):
+    type: SupportedInputsType5
+    values: List[ValueEnum13]
+
+
+class ModelInputModalityV2State(BaseModel):
+    type: SupportedInputsType5
+
+    values: List[ValueEnum13]
+
+
+class ModelInputModalityV2SupportedInputs6TypedDict(TypedDict):
+    assets: NotRequired[AssetsTypedDict]
+    media_parts: NotRequired[MediaPartsTypedDict]
+    state: NotRequired[ModelInputModalityV2StateTypedDict]
+
+
+class ModelInputModalityV2SupportedInputs6(BaseModel):
+    assets: Optional[Assets] = None
+
+    media_parts: Optional[MediaParts] = None
+
+    state: Optional[ModelInputModalityV2State] = None
+
+    @model_serializer(mode="wrap")
+    def serialize_model(self, handler):
+        optional_fields = set(["assets", "media_parts", "state"])
+        serialized = handler(self)
+        m = {}
+
+        for n, f in type(self).model_fields.items():
+            k = f.alias or n
+            val = serialized.get(k, serialized.get(n))
+
+            if val != UNSET_SENTINEL:
+                if val is not None or k not in optional_fields:
+                    m[k] = val
+
+        return m
+
+
+ModelInputModalityV2TypeDecisions = Literal["decisions",]
+
+
+class ModelInputModalityV2DecisionsTypedDict(TypedDict):
+    type: ModelInputModalityV2TypeDecisions
+    passthrough_parameters: NotRequired[Dict[str, ParameterDescriptorTypedDict]]
+    supported_inputs: NotRequired[ModelInputModalityV2SupportedInputs6TypedDict]
+
+
+class ModelInputModalityV2Decisions(BaseModel):
+    type: ModelInputModalityV2TypeDecisions
+
+    passthrough_parameters: Optional[Dict[str, ParameterDescriptor]] = None
+
+    supported_inputs: Optional[ModelInputModalityV2SupportedInputs6] = None
+
+    @model_serializer(mode="wrap")
+    def serialize_model(self, handler):
+        optional_fields = set(["passthrough_parameters", "supported_inputs"])
+        serialized = handler(self)
+        m = {}
+
+        for n, f in type(self).model_fields.items():
+            k = f.alias or n
+            val = serialized.get(k, serialized.get(n))
+
+            if val != UNSET_SENTINEL:
+                if val is not None or k not in optional_fields:
+                    m[k] = val
+
+        return m
+
+
 ValueEnum9 = Union[
     Literal[
         "application/pdf",
@@ -996,6 +1128,7 @@ ModelInputModalityV2TypedDict = TypeAliasType(
         ModelInputModalityV2VideoTypedDict,
         ModelInputModalityV2AudioTypedDict,
         ModelInputModalityV2FileTypedDict,
+        ModelInputModalityV2DecisionsTypedDict,
     ],
 )
 
@@ -1016,6 +1149,7 @@ _MODEL_INPUT_MODALITY_V2_VARIANTS: dict[str, Any] = {
     "video": ModelInputModalityV2Video,
     "audio": ModelInputModalityV2Audio,
     "file": ModelInputModalityV2File,
+    "decisions": ModelInputModalityV2Decisions,
 }
 
 
@@ -1026,6 +1160,7 @@ ModelInputModalityV2 = Annotated[
         ModelInputModalityV2Video,
         ModelInputModalityV2Audio,
         ModelInputModalityV2File,
+        ModelInputModalityV2Decisions,
         UnknownModelInputModalityV2,
     ],
     BeforeValidator(
