@@ -25,6 +25,7 @@ class GuardrailModelAvailabilityPolicyConfigTypedDict(TypedDict):
     enable_free_model_training: NotRequired[Nullable[bool]]
     enable_paid_model_training: NotRequired[Nullable[bool]]
     enforce_first_party_harness_models: NotRequired[Nullable[bool]]
+    enforce_verified_zdr: NotRequired[Nullable[bool]]
     enforce_zdr: NotRequired[Nullable[bool]]
     enforce_zdr_anthropic: NotRequired[Nullable[bool]]
     enforce_zdr_google: NotRequired[Nullable[bool]]
@@ -62,6 +63,8 @@ class GuardrailModelAvailabilityPolicyConfig(BaseModel):
     enable_paid_model_training: OptionalNullable[bool] = UNSET
 
     enforce_first_party_harness_models: OptionalNullable[bool] = UNSET
+
+    enforce_verified_zdr: OptionalNullable[bool] = UNSET
 
     enforce_zdr: OptionalNullable[bool] = UNSET
 
@@ -103,6 +106,7 @@ class GuardrailModelAvailabilityPolicyConfig(BaseModel):
                 "enable_free_model_training",
                 "enable_paid_model_training",
                 "enforce_first_party_harness_models",
+                "enforce_verified_zdr",
                 "enforce_zdr",
                 "enforce_zdr_anthropic",
                 "enforce_zdr_google",
@@ -130,6 +134,7 @@ class GuardrailModelAvailabilityPolicyConfig(BaseModel):
                 "enable_free_model_training",
                 "enable_paid_model_training",
                 "enforce_first_party_harness_models",
+                "enforce_verified_zdr",
                 "enforce_zdr",
                 "enforce_zdr_anthropic",
                 "enforce_zdr_google",
