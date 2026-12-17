@@ -67,7 +67,7 @@ class CreateGuardrailRequestTypedDict(TypedDict):
     enforce_zdr_xai: NotRequired[Nullable[bool]]
     r"""Whether to enforce zero data retention for xAI models. Falls back to enforce_zdr when not provided."""
     ignored_models: NotRequired[Nullable[List[str]]]
-    r"""Array of model identifiers to exclude from routing (slug or canonical_slug accepted)"""
+    r"""Array of model identifiers to exclude from routing (slug or canonical_slug accepted). `[\"all\"]` blocks every model; `all` must be the only entry."""
     ignored_providers: NotRequired[Nullable[List[str]]]
     r"""List of provider IDs to exclude from routing"""
     include_byok_in_budgets: NotRequired[bool]
@@ -152,7 +152,7 @@ class CreateGuardrailRequest(BaseModel):
     r"""Whether to enforce zero data retention for xAI models. Falls back to enforce_zdr when not provided."""
 
     ignored_models: OptionalNullable[List[str]] = UNSET
-    r"""Array of model identifiers to exclude from routing (slug or canonical_slug accepted)"""
+    r"""Array of model identifiers to exclude from routing (slug or canonical_slug accepted). `[\"all\"]` blocks every model; `all` must be the only entry."""
 
     ignored_providers: OptionalNullable[List[str]] = UNSET
     r"""List of provider IDs to exclude from routing"""

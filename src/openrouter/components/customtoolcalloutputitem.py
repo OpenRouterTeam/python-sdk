@@ -3,6 +3,7 @@
 from __future__ import annotations
 from .inputfile import InputFile, InputFileTypedDict
 from .inputtext import InputText, InputTextTypedDict
+from .promptcachebreakpoint import PromptCacheBreakpoint, PromptCacheBreakpointTypedDict
 from openrouter.types import (
     BaseModel,
     Nullable,
@@ -32,16 +33,18 @@ CustomToolCallOutputItemOutputType = Literal["input_image",]
 
 
 class CustomToolCallOutputItemOutputInputImageTypedDict(TypedDict):
-    r"""Image input content item. Provide either an image_url (a URL or a base64 data URL) or the file_id of an uploaded image."""
+    r"""Image input content item. Provide either an image_url (a URL or a base64 data URL) or the file_id of an uploaded image. prompt_cache_breakpoint is forwarded only for image_url inputs; it is ignored when the image is sent by file_id."""
 
     detail: CustomToolCallOutputItemDetail
     type: CustomToolCallOutputItemOutputType
     file_id: NotRequired[Nullable[str]]
     image_url: NotRequired[Nullable[str]]
+    prompt_cache_breakpoint: NotRequired[Nullable[PromptCacheBreakpointTypedDict]]
+    r"""Marks an explicit prompt-cache boundary on this content block (OpenAI-style). Everything through the block carrying this marker is part of the candidate cached prefix. Supported natively by OpenAI GPT-5.6 and newer; on providers that use Anthropic-style `cache_control`, OpenRouter converts the marker to that format automatically. `ttl` (\"30m\" or \"12h\") overrides the request-level `prompt_cache_options.ttl` for this boundary; 12h writes bill at the higher cache-write rate."""
 
 
 class CustomToolCallOutputItemOutputInputImage(BaseModel):
-    r"""Image input content item. Provide either an image_url (a URL or a base64 data URL) or the file_id of an uploaded image."""
+    r"""Image input content item. Provide either an image_url (a URL or a base64 data URL) or the file_id of an uploaded image. prompt_cache_breakpoint is forwarded only for image_url inputs; it is ignored when the image is sent by file_id."""
 
     detail: CustomToolCallOutputItemDetail
 
@@ -51,10 +54,13 @@ class CustomToolCallOutputItemOutputInputImage(BaseModel):
 
     image_url: OptionalNullable[str] = UNSET
 
+    prompt_cache_breakpoint: OptionalNullable[PromptCacheBreakpoint] = UNSET
+    r"""Marks an explicit prompt-cache boundary on this content block (OpenAI-style). Everything through the block carrying this marker is part of the candidate cached prefix. Supported natively by OpenAI GPT-5.6 and newer; on providers that use Anthropic-style `cache_control`, OpenRouter converts the marker to that format automatically. `ttl` (\"30m\" or \"12h\") overrides the request-level `prompt_cache_options.ttl` for this boundary; 12h writes bill at the higher cache-write rate."""
+
     @model_serializer(mode="wrap")
     def serialize_model(self, handler):
-        optional_fields = set(["file_id", "image_url"])
-        nullable_fields = set(["file_id", "image_url"])
+        optional_fields = set(["file_id", "image_url", "prompt_cache_breakpoint"])
+        nullable_fields = set(["file_id", "image_url", "prompt_cache_breakpoint"])
         serialized = handler(self)
         m = {}
 

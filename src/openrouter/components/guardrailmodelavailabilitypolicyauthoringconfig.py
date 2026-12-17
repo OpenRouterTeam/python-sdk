@@ -32,6 +32,7 @@ class GuardrailModelAvailabilityPolicyAuthoringConfigTypedDict(TypedDict):
     enforce_zdr_other: NotRequired[Nullable[bool]]
     enforce_zdr_xai: NotRequired[Nullable[bool]]
     ignored_models: NotRequired[Nullable[List[str]]]
+    r"""Model identifiers to exclude from routing (slug or canonical_slug accepted). `[\"all\"]` blocks every model wherever this policy applies; `all` must be the only entry."""
     ignored_providers: NotRequired[Nullable[List[str]]]
     platform_banned_authors: NotRequired[Nullable[List[str]]]
     platform_banned_models: NotRequired[Nullable[List[str]]]
@@ -75,6 +76,7 @@ class GuardrailModelAvailabilityPolicyAuthoringConfig(BaseModel):
     enforce_zdr_xai: OptionalNullable[bool] = UNSET
 
     ignored_models: OptionalNullable[List[str]] = UNSET
+    r"""Model identifiers to exclude from routing (slug or canonical_slug accepted). `[\"all\"]` blocks every model wherever this policy applies; `all` must be the only entry."""
 
     ignored_providers: OptionalNullable[List[str]] = UNSET
 
