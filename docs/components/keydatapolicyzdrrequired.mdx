@@ -1,0 +1,16 @@
+---
+title: "KeyDataPolicyZdrRequired"
+---
+
+Whether this key's account settings or guardrails require Zero Data Retention for models from each lab.
+
+
+## Fields
+
+| Field                           | Type                            | Required                        | Description                     | Example                         |
+| ------------------------------- | ------------------------------- | ------------------------------- | ------------------------------- | ------------------------------- |
+| `anthropic`                     | *bool*                          | ✔️              | Anthropic models                | true                            |
+| `google`                        | *bool*                          | ✔️              | Google models                   | true                            |
+| `openai`                        | *bool*                          | ✔️              | OpenAI models                   | true                            |
+| `other`                         | *bool*                          | ✔️              | Models from every other author  | true                            |
+| `xai`                           | *bool*                          | ✔️              | SpaceXSI models (author `x-ai`) | true                            |

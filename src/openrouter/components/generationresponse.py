@@ -11,7 +11,7 @@ from openrouter.types import (
     UnrecognizedStr,
 )
 from pydantic import model_serializer
-from typing import List, Literal, Union
+from typing import Dict, List, Literal, Optional, Union
 from typing_extensions import NotRequired, TypedDict
 
 
@@ -135,6 +135,8 @@ class GenerationResponseDataTypedDict(TypedDict):
     r"""ID of the workspace this generation is attributed to. Null for accounts without workspaces. Generations created before workspace resolution existed are attributed to the account default workspace."""
     billed_duration_ms: NotRequired[Nullable[int]]
     r"""Billed duration in milliseconds for duration-metered generations, or null if not applicable"""
+    metadata: NotRequired[Dict[str, str]]
+    r"""Metadata stored on this generation: the request body `metadata` plus custom `trace` keys. Present only when the workspace has request metadata storage enabled and the generation has metadata."""
     request_id: NotRequired[Nullable[str]]
     r"""Unique identifier grouping all generations from a single API request"""
     response_cache_source_id: NotRequired[Nullable[str]]
@@ -281,6 +283,9 @@ class GenerationResponseData(BaseModel):
     billed_duration_ms: OptionalNullable[int] = UNSET
     r"""Billed duration in milliseconds for duration-metered generations, or null if not applicable"""
 
+    metadata: Optional[Dict[str, str]] = None
+    r"""Metadata stored on this generation: the request body `metadata` plus custom `trace` keys. Present only when the workspace has request metadata storage enabled and the generation has metadata."""
+
     request_id: OptionalNullable[str] = UNSET
     r"""Unique identifier grouping all generations from a single API request"""
 
@@ -304,6 +309,7 @@ class GenerationResponseData(BaseModel):
         optional_fields = set(
             [
                 "billed_duration_ms",
+                "metadata",
                 "request_id",
                 "response_cache_source_id",
                 "session_id",

@@ -5,6 +5,7 @@ from datetime import datetime
 from openrouter.components import (
     freemodeldailyrequests as components_freemodeldailyrequests,
     keybudget as components_keybudget,
+    keydatapolicy as components_keydatapolicy,
 )
 from openrouter.types import (
     BaseModel,
@@ -206,6 +207,8 @@ class GetCurrentKeyDataTypedDict(TypedDict):
     r"""External BYOK usage (in USD) for the current UTC week (Monday-Sunday)"""
     creator_user_id: Nullable[str]
     r"""The user ID of the key creator. For organization-owned keys, this is the member who created the key. For individual users, this is the user's own ID."""
+    data_policy: Nullable[components_keydatapolicy.KeyDataPolicyTypedDict]
+    r"""Zero Data Retention and training rules for requests made with this key. Null when the key cannot read guardrails: a Custom management key without the `guardrails:read` grant."""
     effective_budget: Nullable[components_keybudget.KeyBudgetTypedDict]
     free_model_daily_requests: (
         components_freemodeldailyrequests.FreeModelDailyRequestsTypedDict
@@ -268,6 +271,9 @@ class GetCurrentKeyData(BaseModel):
 
     creator_user_id: Nullable[str]
     r"""The user ID of the key creator. For organization-owned keys, this is the member who created the key. For individual users, this is the user's own ID."""
+
+    data_policy: Nullable[components_keydatapolicy.KeyDataPolicy]
+    r"""Zero Data Retention and training rules for requests made with this key. Null when the key cannot read guardrails: a Custom management key without the `guardrails:read` grant."""
 
     effective_budget: Nullable[components_keybudget.KeyBudget]
 
@@ -338,6 +344,7 @@ class GetCurrentKeyData(BaseModel):
         nullable_fields = set(
             [
                 "creator_user_id",
+                "data_policy",
                 "effective_budget",
                 "expires_at",
                 "limit",
