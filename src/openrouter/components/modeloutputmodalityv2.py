@@ -47,12 +47,12 @@ class ModelOutputModalityV2Audio(BaseModel):
         return m
 
 
-TypeDecisions = Literal["decisions",]
+ModelOutputModalityV2TypeDecisions = Literal["decisions",]
 
 
 class ModelOutputModalityV2DecisionsTypedDict(TypedDict):
     supported_parameters: Dict[str, ParameterDescriptorTypedDict]
-    type: TypeDecisions
+    type: ModelOutputModalityV2TypeDecisions
     max_choice_options: NotRequired[int]
     max_score_levels: NotRequired[int]
     passthrough_parameters: NotRequired[Dict[str, ParameterDescriptorTypedDict]]
@@ -61,7 +61,7 @@ class ModelOutputModalityV2DecisionsTypedDict(TypedDict):
 class ModelOutputModalityV2Decisions(BaseModel):
     supported_parameters: Dict[str, ParameterDescriptor]
 
-    type: TypeDecisions
+    type: ModelOutputModalityV2TypeDecisions
 
     max_choice_options: Optional[int] = None
 
