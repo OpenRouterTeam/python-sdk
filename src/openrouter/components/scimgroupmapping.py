@@ -10,9 +10,12 @@ ScimGroupMappingRole = Union[
     Literal[
         "admin",
         "member",
+        "viewer",
+        "restricted_viewer",
     ],
     UnrecognizedStr,
 ]
+r"""Workspace role granted to members of the SCIM group. `viewer` and `restricted_viewer` are coming soon and not yet available (`viewer` is read-only for the whole workspace; `restricted_viewer` is read-only for the member’s own activity)."""
 
 
 class ScimGroupMappingTypedDict(TypedDict):
@@ -20,6 +23,7 @@ class ScimGroupMappingTypedDict(TypedDict):
     id: str
     organization_id: str
     role: ScimGroupMappingRole
+    r"""Workspace role granted to members of the SCIM group. `viewer` and `restricted_viewer` are coming soon and not yet available (`viewer` is read-only for the whole workspace; `restricted_viewer` is read-only for the member’s own activity)."""
     scim_group_id: str
     updated_at: str
     workspace_id: str
@@ -33,6 +37,7 @@ class ScimGroupMapping(BaseModel):
     organization_id: str
 
     role: ScimGroupMappingRole
+    r"""Workspace role granted to members of the SCIM group. `viewer` and `restricted_viewer` are coming soon and not yet available (`viewer` is read-only for the whole workspace; `restricted_viewer` is read-only for the member’s own activity)."""
 
     scim_group_id: str
 
