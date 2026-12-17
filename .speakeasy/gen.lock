@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: 7e6880e052d37441e7ac6e249510d958
+  docChecksum: ba773b87273ed9e722490e9d43f4c2f0
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.314
-  configChecksum: c2ba22001074904b9c4e5d882d801a03
+  releaseVersion: 1.3.315
+  configChecksum: 13b9cc859db6dc129def329ceec5316f
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: 4ca8612f-a058-42e7-a4b8-c753cc216762
-  pristine_commit_hash: 3fd97cc80e0f2776c199ff526828c4ea46d0476e
-  pristine_tree_hash: 8b0076f037059f098fb1d291827f3d38985b43e8
+  generation_id: 51bc00d0-fe1b-4467-ad52-b3188002561c
+  pristine_commit_hash: a1c283174a34b1d3c1079cdd7928729d0744122c
+  pristine_tree_hash: 83b6de08d9828b4a140810693eb1c37cac32ad4d
 features:
   python:
     acceptHeaders: 3.0.0
@@ -3052,12 +3052,12 @@ trackedFiles:
     pristine_git_object: b9240ca7ac6835f581bbcd141251394208672b46
   docs/components/createscimgroupmappingrequest.mdx:
     id: 652e24fba424
-    last_write_checksum: sha1:68885a75c254af579f1503da026266da3b9646c5
-    pristine_git_object: 8dc49c3345d2266a6ef02e094617f6fe098163a2
+    last_write_checksum: sha1:b714a16052a6d3e2a7a3f41471980743285b3fc3
+    pristine_git_object: e48b92974a7baa52f49390d00de1bb5e801f3ea2
   docs/components/createscimgroupmappingrequestrole.mdx:
     id: 64eac132ca80
-    last_write_checksum: sha1:6b13026c589b184b01bee2b01555684c5ad5b424
-    pristine_git_object: f49282c436684f6846640e89c6bbfe52b3cba3b0
+    last_write_checksum: sha1:4fcbe33fa8a2e2ee91d2ebdb00dc7ffa8d41661b
+    pristine_git_object: 4f1a07087cab33ff1e18d23bb41cdb5a1b858ca1
   docs/components/createscimgroupmappingresponse.mdx:
     id: 1343f81fb7f9
     last_write_checksum: sha1:2d7d8d53a81739d44e64ee95fe74a45ed1f2a9ab
@@ -9280,12 +9280,12 @@ trackedFiles:
     pristine_git_object: d943adbbef0142cf91cb87fe6c389190c46ba965
   docs/components/scimgroupmapping.mdx:
     id: 26b9ee81ad86
-    last_write_checksum: sha1:cdaeed579426c4e71f153707fc7783c9f2771d34
-    pristine_git_object: 4900933c11a0c805f3ceca70f73540acd8eb1351
+    last_write_checksum: sha1:1524c199774214ff79537baef3007848dd3e2002
+    pristine_git_object: 946c9434d7766f8be3e01741969e2bc50ad3954f
   docs/components/scimgroupmappingrole.mdx:
     id: 0306b7b3cf78
-    last_write_checksum: sha1:93f2d7d1dc60a2b1635202d83ae9f00cc314e2e6
-    pristine_git_object: 94331ee57f8ebf2b21903d5ebda22e0faf23044a
+    last_write_checksum: sha1:8d470bb08fa3b7b4878f43c825330cf80e82aecb
+    pristine_git_object: 48d5cf1a403bfad8e1d3197dc3036cd9779dd0f3
   docs/components/scimgroupoptout.mdx:
     id: f075bce5accb
     last_write_checksum: sha1:0a30657a3baf802b9d8e587e4b80489e541f8b04
@@ -10848,12 +10848,12 @@ trackedFiles:
     pristine_git_object: d7872a5c21b4406dfc391c606b0a9818a0e4bdc7
   docs/components/updatescimgroupmappingrequest.mdx:
     id: 4318f4ed22f5
-    last_write_checksum: sha1:61c181d9a5b51e93c5b357176082b2f6a60b1dca
-    pristine_git_object: b2c97a987b1d05178ce139e3f2595659df0482a3
+    last_write_checksum: sha1:f780223f3f8646db16f537ddf8c26ac96f665cd3
+    pristine_git_object: 0a6a4689e6e7c91c81a38baa4e930f85db4e7f44
   docs/components/updatescimgroupmappingrequestrole.mdx:
     id: b41b96afd421
-    last_write_checksum: sha1:0c939415a0735e827b1e5b178f57e36a716fce25
-    pristine_git_object: 6f5f0062f163d23390cd625a82169be311e8956d
+    last_write_checksum: sha1:4938033de4b4b689736d8f70b6551187ce073337
+    pristine_git_object: d793a3c57da3c4efb5128c8b193c7839b0e6a740
   docs/components/updatescimgroupmappingresponse.mdx:
     id: 6d2a71282cce
     last_write_checksum: sha1:82e71129837f556e33466bf161704ef06fe7a0b4
@@ -13932,8 +13932,8 @@ trackedFiles:
     pristine_git_object: 2713692f889d5d3fb5450060a18cdb28334ff745
   docs/sdks/scim/README.mdx:
     id: fd6d8a91a053
-    last_write_checksum: sha1:41764afeeddbf2aee02623dd7a449d0bb98c25ce
-    pristine_git_object: 429d980619e325e2a2f86b9cafc2fc74343f7d9d
+    last_write_checksum: sha1:b023faf0a22b5d036375790854254cb6546ab503
+    pristine_git_object: 9d9757d1132d13b6eb00df4fc42b012c9c9df8fe
   docs/sdks/stt/README.mdx:
     id: 190b0dc9a5d1
     last_write_checksum: sha1:855bbe02b8316c063023eaa71ff87bdae037f684
@@ -13968,8 +13968,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:39d2b6263cf73f17e0a69c48dff79fc4a6598463
-    pristine_git_object: 8150f78054c2a6aebbbb6202b766b9ea020f0444
+    last_write_checksum: sha1:b94feb3bc1055885a381ab1d3cc1a674c47d829b
+    pristine_git_object: d79a6b3bd7c630d3e2ccb4259ad92622be91bceb
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -13996,8 +13996,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:869880861c2cedb835707c01ac2ef974601d950c
-    pristine_git_object: eb3ef32b6ca9e103ad3bc5aba807f1b3426dde91
+    last_write_checksum: sha1:c8826021c65a9c3c636fdcdbf751b6c80d1f9839
+    pristine_git_object: 46b861a54f358f3c78b84e336c43df6144bfc27a
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:a88e00e06fe5d27c1ac7cf80e826fdf973118f66
@@ -15364,8 +15364,8 @@ trackedFiles:
     pristine_git_object: 01322409c7a9668379cbdf802a87b9121ac5ec0e
   src/openrouter/components/createscimgroupmappingrequest.py:
     id: 57d83beb2d2d
-    last_write_checksum: sha1:152e425925cc126310cee52fb6a98f6187a09261
-    pristine_git_object: f451191bdf0741577c7b7a028345cbf88b82e4a6
+    last_write_checksum: sha1:decc2b7ee13cc03a8be19ef3086f87e7aed486dc
+    pristine_git_object: 1236a15800ee4dddc69a178fd5fcca0781495f93
   src/openrouter/components/createscimgroupmappingresponse.py:
     id: f8798c422360
     last_write_checksum: sha1:fe554fba7ee3924661b789491b1cc31e4517119d
@@ -17624,8 +17624,8 @@ trackedFiles:
     pristine_git_object: 4086c587a17812c5d90455b4a0bda35e5752367e
   src/openrouter/components/scimgroupmapping.py:
     id: c4d7a895a0bc
-    last_write_checksum: sha1:426befccd88107766691cff08a93741c6f388471
-    pristine_git_object: b2e0acc56568f3c0ff542ec141c761ad62ddad80
+    last_write_checksum: sha1:632c3f806d0999a418f77db753baa87a9f741fd5
+    pristine_git_object: a1db1c034d0b4feb1f0ad7ebddafadbdf548a5c0
   src/openrouter/components/scimgroupoptout.py:
     id: b362dfacc501
     last_write_checksum: sha1:d1a985dabf182d54fe5a5d586af6b83c9fce40d9
@@ -18224,8 +18224,8 @@ trackedFiles:
     pristine_git_object: 476e5977fd78bcbe15fa15169bfe8c68fe43eaf5
   src/openrouter/components/updatescimgroupmappingrequest.py:
     id: e014a151bfdd
-    last_write_checksum: sha1:cc62d7f12e168cbe7899f9d96144a480c32159e1
-    pristine_git_object: a95a4e18b7f9004cd777d93d55f9f705fb35056e
+    last_write_checksum: sha1:c9acfc5003490647509021847309cd022dfd5a94
+    pristine_git_object: 8247bec65817a1114eb0a53116e8acca1cf11013
   src/openrouter/components/updatescimgroupmappingresponse.py:
     id: 9af86345cb8d
     last_write_checksum: sha1:8d4b084302952a541df662012eb0d2f0f144a2d0
@@ -19504,8 +19504,8 @@ trackedFiles:
     pristine_git_object: 9657171612cd81ca38c0dcdec14b49eb9adbb5f9
   src/openrouter/scim.py:
     id: 351afd6b616e
-    last_write_checksum: sha1:789e68d0ec063fea0b8eb0afd6582918b8b909e7
-    pristine_git_object: c06eab04cb453a67f98177d6f1f28aa1578e9c02
+    last_write_checksum: sha1:7aceaceabbfad4ae9ab013d46e3a45c86ab807f7
+    pristine_git_object: 76b01b65f8dbb92365d9e5d94c80fabb2989d7be
   src/openrouter/sdk.py:
     id: ee9846c4c9c5
     last_write_checksum: sha1:3b3e8db60fc33f5a7357b04b284436e4e52be677
@@ -25390,4 +25390,4 @@ examples:
         "500":
           application/json: {"error": {"code": 500, "message": "Internal Server Error"}}
 examplesVersion: 1.0.2
-releaseNotes: "## Python SDK Changes:\n* `open_router.alpha.decisions.create()`:  `request.provider` **Changed**\n* `open_router.alpha.extractions.create()`:  `request.provider` **Changed**\n* `open_router.tts.create_speech()`:  `request.provider` **Changed**\n* `open_router.tts.create_speech_job()`:  `request.provider` **Changed**\n* `open_router.stt.create_transcription()`:  `request.provider` **Changed**\n* `open_router.batch.create_batches()`: \n  *  `request.provider.only[].union(ProviderName).enum(ornn)` **Added**\n* `open_router.byok.list()`: \n  *  `request.provider` **Changed**\n  *  `response.data[].provider.enum(ornn)` **Added**\n* `open_router.byok.create()`: \n  *  `request.provider.enum(ornn)` **Added**\n  *  `response.data.provider.enum(ornn)` **Added**\n* `open_router.byok.get()`:  `response.data.provider.enum(ornn)` **Added**\n* `open_router.byok.update()`:  `response.data.provider.enum(ornn)` **Added**\n* `open_router.decisions.create()`:  `request.provider` **Changed**\n* `open_router.embeddings.generate()`:  `request.provider` **Changed**\n* `open_router.endpoints.list_zdr_endpoints()`:  `response.data[].provider_name.enum(ornn)` **Added**\n* `open_router.endpoints.list()`:  `response.data.endpoints[].provider_name.enum(ornn)` **Added**\n* `open_router.generations.get_generation()`:  `response.data.provider_responses[].provider_name.enum(ornn)` **Added**\n* `open_router.images.create_job()`:  `request.provider` **Changed**\n* `open_router.presets.create_presets_chat_completions()`:  `request.provider` **Changed**\n* `open_router.presets.create_presets_messages()`:  `request.provider` **Changed**\n* `open_router.presets.create_presets_responses()`:  `request.provider` **Changed**\n* `open_router.rerank.rerank()`:  `request.provider` **Changed**\n* `open_router.system_one.create()`:  `request.provider` **Changed**\n* `open_router.video_generation.generate()`:  `request.provider` **Changed**\n"
+releaseNotes: "## Python SDK Changes:\n* `open_router.scim.list_mappings()`:  `response.data[].role` **Changed**\n* `open_router.scim.create()`: \n  *  `request.role` **Changed**\n  *  `response.data.role` **Changed**\n* `open_router.scim.read()`:  `response.data.role` **Changed**\n* `open_router.scim.update()`: \n  *  `request.role` **Changed**\n  *  `response.data.role` **Changed**\n"
