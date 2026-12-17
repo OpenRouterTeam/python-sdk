@@ -442,7 +442,7 @@ class Guardrails(BaseSDK):
         :param enforce_zdr_openai: Whether to enforce zero data retention for OpenAI models. Falls back to enforce_zdr when not provided.
         :param enforce_zdr_other: Whether to enforce zero data retention for models that are not from Anthropic, OpenAI, Google, or xAI. Falls back to enforce_zdr when not provided.
         :param enforce_zdr_xai: Whether to enforce zero data retention for xAI models. Falls back to enforce_zdr when not provided.
-        :param ignored_models: Array of model identifiers to exclude from routing (slug or canonical_slug accepted)
+        :param ignored_models: Array of model identifiers to exclude from routing (slug or canonical_slug accepted). `[\"all\"]` blocks every model; `all` must be the only entry.
         :param ignored_providers: List of provider IDs to exclude from routing
         :param include_byok_in_budgets: Whether BYOK (bring-your-own-key) inference spend counts toward this guardrail's limit_usd, in addition to OpenRouter credit spend. Defaults to false.
         :param limit_usd: Spending limit in USD. Must be provided together with `reset_interval`: a request that sets only one of the two is rejected with a 400.
@@ -691,7 +691,7 @@ class Guardrails(BaseSDK):
         :param enforce_zdr_openai: Whether to enforce zero data retention for OpenAI models. Falls back to enforce_zdr when not provided.
         :param enforce_zdr_other: Whether to enforce zero data retention for models that are not from Anthropic, OpenAI, Google, or xAI. Falls back to enforce_zdr when not provided.
         :param enforce_zdr_xai: Whether to enforce zero data retention for xAI models. Falls back to enforce_zdr when not provided.
-        :param ignored_models: Array of model identifiers to exclude from routing (slug or canonical_slug accepted)
+        :param ignored_models: Array of model identifiers to exclude from routing (slug or canonical_slug accepted). `[\"all\"]` blocks every model; `all` must be the only entry.
         :param ignored_providers: List of provider IDs to exclude from routing
         :param include_byok_in_budgets: Whether BYOK (bring-your-own-key) inference spend counts toward this guardrail's limit_usd, in addition to OpenRouter credit spend. Defaults to false.
         :param limit_usd: Spending limit in USD. Must be provided together with `reset_interval`: a request that sets only one of the two is rejected with a 400.
@@ -1492,7 +1492,7 @@ class Guardrails(BaseSDK):
         :param enforce_zdr_openai: Whether to enforce zero data retention for OpenAI models. Falls back to enforce_zdr when not provided.
         :param enforce_zdr_other: Whether to enforce zero data retention for models that are not from Anthropic, OpenAI, Google, or xAI. Falls back to enforce_zdr when not provided.
         :param enforce_zdr_xai: Whether to enforce zero data retention for xAI models. Falls back to enforce_zdr when not provided.
-        :param ignored_models: Array of model identifiers to exclude from routing (slug or canonical_slug accepted)
+        :param ignored_models: Array of model identifiers to exclude from routing (slug or canonical_slug accepted). `[\"all\"]` blocks every model; `all` must be the only entry.
         :param ignored_providers: List of provider IDs to exclude from routing
         :param include_byok_in_budgets: Whether BYOK (bring-your-own-key) inference spend counts toward this guardrail's limit_usd, in addition to OpenRouter credit spend. Omit to leave unchanged.
         :param limit_usd: New spending limit in USD
@@ -1751,7 +1751,7 @@ class Guardrails(BaseSDK):
         :param enforce_zdr_openai: Whether to enforce zero data retention for OpenAI models. Falls back to enforce_zdr when not provided.
         :param enforce_zdr_other: Whether to enforce zero data retention for models that are not from Anthropic, OpenAI, Google, or xAI. Falls back to enforce_zdr when not provided.
         :param enforce_zdr_xai: Whether to enforce zero data retention for xAI models. Falls back to enforce_zdr when not provided.
-        :param ignored_models: Array of model identifiers to exclude from routing (slug or canonical_slug accepted)
+        :param ignored_models: Array of model identifiers to exclude from routing (slug or canonical_slug accepted). `[\"all\"]` blocks every model; `all` must be the only entry.
         :param ignored_providers: List of provider IDs to exclude from routing
         :param include_byok_in_budgets: Whether BYOK (bring-your-own-key) inference spend counts toward this guardrail's limit_usd, in addition to OpenRouter credit spend. Omit to leave unchanged.
         :param limit_usd: New spending limit in USD

@@ -1262,7 +1262,7 @@ class BatchResultServerToolUseTypedDict(TypedDict):
     tool_calls_requested: NotRequired[Nullable[int]]
     r"""Total number of OpenRouter server-orchestrated tool calls the model requested, across all tool types. Provider-native tools (e.g. native web search) are not counted here."""
     web_search_requests: NotRequired[Nullable[int]]
-    r"""Number of web searches performed by server-side tools. For server-orchestrated tool calls a web search is also counted in tool_calls_requested; provider-native web search may report web_search_requests only. Do not sum the two."""
+    r"""Number of billed web searches run by server-side tools. A server-orchestrated search call that did not run (for example, refused by max_uses or the key spend limit) or that failed is not counted, so this can be lower than tool_calls_requested. For server-orchestrated tool calls a web search is also counted in tool_calls_requested; provider-native web search may report web_search_requests only. Do not sum the two."""
 
 
 class BatchResultServerToolUse(BaseModel):
@@ -1275,7 +1275,7 @@ class BatchResultServerToolUse(BaseModel):
     r"""Total number of OpenRouter server-orchestrated tool calls the model requested, across all tool types. Provider-native tools (e.g. native web search) are not counted here."""
 
     web_search_requests: OptionalNullable[int] = UNSET
-    r"""Number of web searches performed by server-side tools. For server-orchestrated tool calls a web search is also counted in tool_calls_requested; provider-native web search may report web_search_requests only. Do not sum the two."""
+    r"""Number of billed web searches run by server-side tools. A server-orchestrated search call that did not run (for example, refused by max_uses or the key spend limit) or that failed is not counted, so this can be lower than tool_calls_requested. For server-orchestrated tool calls a web search is also counted in tool_calls_requested; provider-native web search may report web_search_requests only. Do not sum the two."""
 
     @model_serializer(mode="wrap")
     def serialize_model(self, handler):
@@ -1315,7 +1315,7 @@ class BatchResultServerToolUseDetailsTypedDict(TypedDict):
     tool_calls_requested: NotRequired[Nullable[int]]
     r"""Total number of OpenRouter server-orchestrated tool calls the model requested, across all tool types. Provider-native tools (e.g. native web search) are not counted here."""
     web_search_requests: NotRequired[Nullable[int]]
-    r"""Number of web searches performed by server-side tools. For server-orchestrated tool calls a web search is also counted in tool_calls_requested; provider-native web search may report web_search_requests only. Do not sum the two."""
+    r"""Number of billed web searches run by server-side tools. A server-orchestrated search call that did not run (for example, refused by max_uses or the key spend limit) or that failed is not counted, so this can be lower than tool_calls_requested. For server-orchestrated tool calls a web search is also counted in tool_calls_requested; provider-native web search may report web_search_requests only. Do not sum the two."""
 
 
 class BatchResultServerToolUseDetails(BaseModel):
@@ -1328,7 +1328,7 @@ class BatchResultServerToolUseDetails(BaseModel):
     r"""Total number of OpenRouter server-orchestrated tool calls the model requested, across all tool types. Provider-native tools (e.g. native web search) are not counted here."""
 
     web_search_requests: OptionalNullable[int] = UNSET
-    r"""Number of web searches performed by server-side tools. For server-orchestrated tool calls a web search is also counted in tool_calls_requested; provider-native web search may report web_search_requests only. Do not sum the two."""
+    r"""Number of billed web searches run by server-side tools. A server-orchestrated search call that did not run (for example, refused by max_uses or the key spend limit) or that failed is not counted, so this can be lower than tool_calls_requested. For server-orchestrated tool calls a web search is also counted in tool_calls_requested; provider-native web search may report web_search_requests only. Do not sum the two."""
 
     @model_serializer(mode="wrap")
     def serialize_model(self, handler):
