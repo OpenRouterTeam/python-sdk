@@ -1,0 +1,13 @@
+---
+title: "ResponsesInputAudioFormat"
+---
+
+Raw PCM requires the source sample rate in Hz. Encoded containers carry their own sample rate.
+
+
+## Fields
+
+| Field                                                                                      | Type                                                                                       | Required                                                                                   | Description                                                                                |
+| ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------ |
+| `sample_rate`                                                                              | *Optional[int]*                                                                            | ➖                                                                         | Sample rate in Hz. Required only for raw PCM.                                              |
+| `type`                                                                                     | [components.ResponsesInputAudioFormatType](../components/responsesinputaudioformattype.mdx) | ✔️                                                                         | N/A                                                                                        |
