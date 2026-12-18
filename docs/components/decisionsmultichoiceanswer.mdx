@@ -1,0 +1,12 @@
+---
+title: "DecisionsMultiChoiceAnswer"
+---
+
+## Fields
+
+| Field                                                                                        | Type                                                                                         | Required                                                                                     | Description                                                                                  |
+| -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `choices`                                                                                    | List[*str*]                                                                                  | ✔️                                                                           | Every selected option key; empty when no option applies.                                     |
+| `confidence`                                                                                 | *Optional[float]*                                                                            | ➖                                                                           | The probability that `choices` is exactly the right set.                                     |
+| `probabilities`                                                                              | Dict[str, *float*]                                                                           | ➖                                                                           | The probability that each option applies, judged on its own; they need not sum to 1.         |
+| `type`                                                                                       | [components.DecisionsMultiChoiceAnswerType](../components/decisionsmultichoiceanswertype.mdx) | ✔️                                                                           | N/A                                                                                          |

@@ -7,6 +7,10 @@ from .decisionschoicequestion import (
     DecisionsChoiceQuestionTypedDict,
 )
 from .decisionsimageasset import DecisionsImageAsset, DecisionsImageAssetTypedDict
+from .decisionsmultichoicequestion import (
+    DecisionsMultiChoiceQuestion,
+    DecisionsMultiChoiceQuestionTypedDict,
+)
 from .decisionsnoulquestion import DecisionsNoulQuestion, DecisionsNoulQuestionTypedDict
 from .decisionsscorequestion import (
     DecisionsScoreQuestion,
@@ -34,21 +38,23 @@ DecisionsRequestQuestionsTypedDict = TypeAliasType(
         DecisionsNoulQuestionTypedDict,
         DecisionsChoiceQuestionTypedDict,
         DecisionsScoreQuestionTypedDict,
+        DecisionsMultiChoiceQuestionTypedDict,
     ],
 )
-r"""A Decisions question using a boolean, choice, ordered score, or image bounding-box evaluation."""
+r"""A Decisions question using a boolean, choice, multiple-choice, ordered score, or image bounding-box evaluation."""
 
 
 DecisionsRequestQuestions = Annotated[
     Union[
         Annotated[DecisionsBoxQuestion, Tag("box")],
         Annotated[DecisionsChoiceQuestion, Tag("choice")],
+        Annotated[DecisionsMultiChoiceQuestion, Tag("multi_choice")],
         Annotated[DecisionsNoulQuestion, Tag("noul")],
         Annotated[DecisionsScoreQuestion, Tag("score")],
     ],
     Discriminator(lambda m: get_discriminator(m, "type", "type")),
 ]
-r"""A Decisions question using a boolean, choice, ordered score, or image bounding-box evaluation."""
+r"""A Decisions question using a boolean, choice, multiple-choice, ordered score, or image bounding-box evaluation."""
 
 
 DecisionsRequestStateTypedDict = TypeAliasType(

@@ -6,6 +6,10 @@ from .decisionschoicequestion import (
     DecisionsChoiceQuestion,
     DecisionsChoiceQuestionTypedDict,
 )
+from .decisionsmultichoicequestion import (
+    DecisionsMultiChoiceQuestion,
+    DecisionsMultiChoiceQuestionTypedDict,
+)
 from .decisionsnoulquestion import DecisionsNoulQuestion, DecisionsNoulQuestionTypedDict
 from .decisionsscorequestion import (
     DecisionsScoreQuestion,
@@ -79,24 +83,25 @@ DecisionsV1RequestQuestionsTypedDict = TypeAliasType(
     "DecisionsV1RequestQuestionsTypedDict",
     Union[
         DecisionsBoxQuestionTypedDict,
-        DecisionsV1ExtractTimeQuestionTypedDict,
-        DecisionsV1ExtractEstimateQuestionTypedDict,
+        DecisionsV1ExtractDateQuestionTypedDict,
+        DecisionsV1ExtractDatetimeQuestionTypedDict,
         DecisionsScoreQuestionTypedDict,
         DecisionsV1PredicateQuestionTypedDict,
+        DecisionsMultiChoiceQuestionTypedDict,
         DecisionsV1ExtractTextQuestionTypedDict,
-        DecisionsV1ExtractNumberQuestionTypedDict,
         DecisionsChoiceQuestionTypedDict,
-        DecisionsV1ExtractDatetimeQuestionTypedDict,
-        DecisionsV1ExtractDateQuestionTypedDict,
-        DecisionsV1ExtractDurationQuestionTypedDict,
+        DecisionsV1ExtractNumberQuestionTypedDict,
+        DecisionsV1ExtractTimeQuestionTypedDict,
         DecisionsNoulQuestionTypedDict,
+        DecisionsV1ExtractDurationQuestionTypedDict,
+        DecisionsV1ExtractEstimateQuestionTypedDict,
         DecisionsV1MultiExtractTextQuestionTypedDict,
         DecisionsV1MultiExtractNumberQuestionTypedDict,
         DecisionsV1MultiExtractDateQuestionTypedDict,
         DecisionsV1ExtractForecastQuestionTypedDict,
     ],
 )
-r"""A typed question. `noul`, `choice`, `score` and `box` are the original Decisions questions, and `predicate` is another name for `noul`. The value types (`extract_text`, `extract_number`, `extract_date`, `extract_time`, `extract_datetime`, `extract_duration`, `extract_estimate`, `extract_forecast`) take their settings in `criteria`. `multi_extract_text`, `multi_extract_number` and `multi_extract_date` answer with several values."""
+r"""A typed question. `noul`, `choice`, `score` and `box` are the original Decisions questions, and `predicate` is another name for `noul`. `multi_choice` selects every option in `criteria` that applies, possibly none. The value types (`extract_text`, `extract_number`, `extract_date`, `extract_time`, `extract_datetime`, `extract_duration`, `extract_estimate`, `extract_forecast`) take their settings in `criteria`. `multi_extract_text`, `multi_extract_number` and `multi_extract_date` answer with several values."""
 
 
 DecisionsV1RequestQuestions = Annotated[
@@ -111,6 +116,7 @@ DecisionsV1RequestQuestions = Annotated[
         Annotated[DecisionsV1ExtractNumberQuestion, Tag("extract_number")],
         Annotated[DecisionsV1ExtractTextQuestion, Tag("extract_text")],
         Annotated[DecisionsV1ExtractTimeQuestion, Tag("extract_time")],
+        Annotated[DecisionsMultiChoiceQuestion, Tag("multi_choice")],
         Annotated[DecisionsV1MultiExtractDateQuestion, Tag("multi_extract_date")],
         Annotated[DecisionsV1MultiExtractNumberQuestion, Tag("multi_extract_number")],
         Annotated[DecisionsV1MultiExtractTextQuestion, Tag("multi_extract_text")],
@@ -120,7 +126,7 @@ DecisionsV1RequestQuestions = Annotated[
     ],
     Discriminator(lambda m: get_discriminator(m, "type", "type")),
 ]
-r"""A typed question. `noul`, `choice`, `score` and `box` are the original Decisions questions, and `predicate` is another name for `noul`. The value types (`extract_text`, `extract_number`, `extract_date`, `extract_time`, `extract_datetime`, `extract_duration`, `extract_estimate`, `extract_forecast`) take their settings in `criteria`. `multi_extract_text`, `multi_extract_number` and `multi_extract_date` answer with several values."""
+r"""A typed question. `noul`, `choice`, `score` and `box` are the original Decisions questions, and `predicate` is another name for `noul`. `multi_choice` selects every option in `criteria` that applies, possibly none. The value types (`extract_text`, `extract_number`, `extract_date`, `extract_time`, `extract_datetime`, `extract_duration`, `extract_estimate`, `extract_forecast`) take their settings in `criteria`. `multi_extract_text`, `multi_extract_number` and `multi_extract_date` answer with several values."""
 
 
 DecisionsV1RequestStateTypedDict = TypeAliasType(

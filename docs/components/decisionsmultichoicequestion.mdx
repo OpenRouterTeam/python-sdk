@@ -1,0 +1,14 @@
+---
+title: "DecisionsMultiChoiceQuestion"
+---
+
+Selects every option in `criteria` that applies, possibly none, in one pass. Answered only by endpoints that serve it natively; every other endpoint rejects it with `400` before anything is sent upstream.
+
+
+## Fields
+
+| Field                                                                                                                              | Type                                                                                                                               | Required                                                                                                                           | Description                                                                                                                        |
+| ---------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| `criteria`                                                                                                                         | Dict[str, [Nullable[components.DecisionsMultiChoiceQuestionCriteria]](../components/decisionsmultichoicequestioncriteria.mdx)]      | ✔️                                                                                                                 | N/A                                                                                                                                |
+| `instructions`                                                                                                                     | [OptionalNullable[components.DecisionsMultiChoiceQuestionInstructions]](../components/decisionsmultichoicequestioninstructions.mdx) | ➖                                                                                                                 | A plain string, or a JSON object or array of structured guidance.                                                                  |
+| `type`                                                                                                                             | [components.DecisionsMultiChoiceQuestionType](../components/decisionsmultichoicequestiontype.mdx)                                   | ✔️                                                                                                                 | N/A                                                                                                                                |
