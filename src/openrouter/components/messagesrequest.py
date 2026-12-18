@@ -1161,7 +1161,7 @@ class MessagesRequestTypedDict(TypedDict):
     r"""Fallback models to try if the primary model fails or refuses, in order. Handled by OpenRouter multi-model routing rather than Anthropic server-side fallbacks; cannot be combined with `models`. Each entry accepts only `model`. Maximum of 3 entries."""
     max_tokens: NotRequired[int]
     mcp_servers: NotRequired[List[MessagesMcpServerTypedDict]]
-    r"""MCP servers whose tools the model can call. Used only with deferred_tools: OpenRouter runs them as openrouter:mcp server tools in its own loop, so the response carries no mcp_tool_use or mcp_tool_result blocks for their calls. Without deferred_tools, entries without a connection_id are ignored."""
+    r"""MCP servers whose tools the model can call. OpenRouter runs them as openrouter:mcp server tools in its own loop, so the response carries no mcp_tool_use or mcp_tool_result blocks for their calls. Without deferred_tools, entries without a connection_id are ignored."""
     metadata: NotRequired[MessagesRequestMetadataTypedDict]
     models: NotRequired[List[str]]
     output_config: NotRequired[MessagesOutputConfigTypedDict]
@@ -1213,7 +1213,7 @@ class MessagesRequest(BaseModel):
     max_tokens: Optional[int] = None
 
     mcp_servers: Optional[List[MessagesMcpServer]] = None
-    r"""MCP servers whose tools the model can call. Used only with deferred_tools: OpenRouter runs them as openrouter:mcp server tools in its own loop, so the response carries no mcp_tool_use or mcp_tool_result blocks for their calls. Without deferred_tools, entries without a connection_id are ignored."""
+    r"""MCP servers whose tools the model can call. OpenRouter runs them as openrouter:mcp server tools in its own loop, so the response carries no mcp_tool_use or mcp_tool_result blocks for their calls. Without deferred_tools, entries without a connection_id are ignored."""
 
     metadata: Optional[MessagesRequestMetadata] = None
 
