@@ -4,6 +4,10 @@ from __future__ import annotations
 from .costdetails import CostDetails, CostDetailsTypedDict
 from .decisionsboxanswer import DecisionsBoxAnswer, DecisionsBoxAnswerTypedDict
 from .decisionschoiceanswer import DecisionsChoiceAnswer, DecisionsChoiceAnswerTypedDict
+from .decisionsmultichoiceanswer import (
+    DecisionsMultiChoiceAnswer,
+    DecisionsMultiChoiceAnswerTypedDict,
+)
 from .decisionsnoulanswer import DecisionsNoulAnswer, DecisionsNoulAnswerTypedDict
 from .decisionsrefusalanswer import (
     DecisionsRefusalAnswer,
@@ -83,12 +87,13 @@ DecisionsV1ResponseAnswersTypedDict = TypeAliasType(
         DecisionsRefusalAnswerTypedDict,
         DecisionsBoxAnswerTypedDict,
         DecisionsNoulAnswerTypedDict,
+        DecisionsMultiChoiceAnswerTypedDict,
         DecisionsChoiceAnswerTypedDict,
         DecisionsScoreAnswerTypedDict,
-        DecisionsV1ExtractTimeAnswerTypedDict,
-        DecisionsV1ExtractNumberAnswerTypedDict,
         DecisionsV1ExtractDateAnswerTypedDict,
+        DecisionsV1ExtractNumberAnswerTypedDict,
         DecisionsV1ExtractTextAnswerTypedDict,
+        DecisionsV1ExtractTimeAnswerTypedDict,
         DecisionsV1ExtractDatetimeAnswerTypedDict,
         DecisionsV1ExtractDurationAnswerTypedDict,
         DecisionsV1MultiExtractTextAnswerTypedDict,
@@ -122,6 +127,7 @@ _DECISIONS_V1_RESPONSE_ANSWERS_VARIANTS: dict[str, Any] = {
     "extract_number": DecisionsV1ExtractNumberAnswer,
     "extract_text": DecisionsV1ExtractTextAnswer,
     "extract_time": DecisionsV1ExtractTimeAnswer,
+    "multi_choice": DecisionsMultiChoiceAnswer,
     "multi_extract_date": DecisionsV1MultiExtractDateAnswer,
     "multi_extract_number": DecisionsV1MultiExtractNumberAnswer,
     "multi_extract_text": DecisionsV1MultiExtractTextAnswer,
@@ -143,6 +149,7 @@ DecisionsV1ResponseAnswers = Annotated[
         DecisionsV1ExtractNumberAnswer,
         DecisionsV1ExtractTextAnswer,
         DecisionsV1ExtractTimeAnswer,
+        DecisionsMultiChoiceAnswer,
         DecisionsV1MultiExtractDateAnswer,
         DecisionsV1MultiExtractNumberAnswer,
         DecisionsV1MultiExtractTextAnswer,

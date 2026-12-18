@@ -4,6 +4,10 @@ from __future__ import annotations
 from .costdetails import CostDetails, CostDetailsTypedDict
 from .decisionsboxanswer import DecisionsBoxAnswer, DecisionsBoxAnswerTypedDict
 from .decisionschoiceanswer import DecisionsChoiceAnswer, DecisionsChoiceAnswerTypedDict
+from .decisionsmultichoiceanswer import (
+    DecisionsMultiChoiceAnswer,
+    DecisionsMultiChoiceAnswerTypedDict,
+)
 from .decisionsnoulanswer import DecisionsNoulAnswer, DecisionsNoulAnswerTypedDict
 from .decisionsrefusalanswer import (
     DecisionsRefusalAnswer,
@@ -39,11 +43,12 @@ DecisionsResponseAnswersTypedDict = TypeAliasType(
         DecisionsRefusalAnswerTypedDict,
         DecisionsBoxAnswerTypedDict,
         DecisionsNoulAnswerTypedDict,
+        DecisionsMultiChoiceAnswerTypedDict,
         DecisionsChoiceAnswerTypedDict,
         DecisionsScoreAnswerTypedDict,
     ],
 )
-r"""A Decisions answer using a boolean, choice, score, or image bounding-box evaluation, or a refusal of that question."""
+r"""A Decisions answer using a boolean, choice, multiple-choice, score, or image bounding-box evaluation, or a refusal of that question."""
 
 
 class UnknownDecisionsResponseAnswers(BaseModel):
@@ -59,6 +64,7 @@ class UnknownDecisionsResponseAnswers(BaseModel):
 _DECISIONS_RESPONSE_ANSWERS_VARIANTS: dict[str, Any] = {
     "box": DecisionsBoxAnswer,
     "choice": DecisionsChoiceAnswer,
+    "multi_choice": DecisionsMultiChoiceAnswer,
     "noul": DecisionsNoulAnswer,
     "refusal": DecisionsRefusalAnswer,
     "score": DecisionsScoreAnswer,
@@ -69,6 +75,7 @@ DecisionsResponseAnswers = Annotated[
     Union[
         DecisionsBoxAnswer,
         DecisionsChoiceAnswer,
+        DecisionsMultiChoiceAnswer,
         DecisionsNoulAnswer,
         DecisionsRefusalAnswer,
         DecisionsScoreAnswer,
@@ -84,7 +91,7 @@ DecisionsResponseAnswers = Annotated[
         )
     ),
 ]
-r"""A Decisions answer using a boolean, choice, score, or image bounding-box evaluation, or a refusal of that question."""
+r"""A Decisions answer using a boolean, choice, multiple-choice, score, or image bounding-box evaluation, or a refusal of that question."""
 
 
 class DecisionsResponseUsageTypedDict(TypedDict):

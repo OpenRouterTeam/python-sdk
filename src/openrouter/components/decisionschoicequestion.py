@@ -13,13 +13,15 @@ from typing import Any, Dict, List, Literal, Union
 from typing_extensions import NotRequired, TypeAliasType, TypedDict
 
 
-CriteriaTypedDict = TypeAliasType(
-    "CriteriaTypedDict", Union[str, Dict[str, Any], List[Any]]
+DecisionsChoiceQuestionCriteriaTypedDict = TypeAliasType(
+    "DecisionsChoiceQuestionCriteriaTypedDict", Union[str, Dict[str, Any], List[Any]]
 )
 r"""A plain string, or a JSON object or array of structured guidance."""
 
 
-Criteria = TypeAliasType("Criteria", Union[str, Dict[str, Any], List[Any]])
+DecisionsChoiceQuestionCriteria = TypeAliasType(
+    "DecisionsChoiceQuestionCriteria", Union[str, Dict[str, Any], List[Any]]
+)
 r"""A plain string, or a JSON object or array of structured guidance."""
 
 
@@ -40,14 +42,14 @@ DecisionsChoiceQuestionType = Literal["choice",]
 
 
 class DecisionsChoiceQuestionTypedDict(TypedDict):
-    criteria: Dict[str, Nullable[CriteriaTypedDict]]
+    criteria: Dict[str, Nullable[DecisionsChoiceQuestionCriteriaTypedDict]]
     type: DecisionsChoiceQuestionType
     instructions: NotRequired[Nullable[DecisionsChoiceQuestionInstructionsTypedDict]]
     r"""A plain string, or a JSON object or array of structured guidance."""
 
 
 class DecisionsChoiceQuestion(BaseModel):
-    criteria: Dict[str, Nullable[Criteria]]
+    criteria: Dict[str, Nullable[DecisionsChoiceQuestionCriteria]]
 
     type: DecisionsChoiceQuestionType
 
