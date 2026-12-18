@@ -58,6 +58,8 @@ class WorkspaceTypedDict(TypedDict):
     r"""Whether broadcast is enabled for this workspace"""
     is_observability_io_logging_enabled: NotRequired[bool]
     r"""Whether private logging is enabled for this workspace"""
+    shadow_api_key_hash: NotRequired[Nullable[str]]
+    r"""Enterprise private beta. The API key (`hash` from `/api/v1/keys`) the workspace's shadow copies run as and bill to. Use a live key owned by this workspace, not by a member. Returned to API key readers with workspace settings access or organization-wide shadow rule and API key read access. `null` when unset or deleted."""
 
 
 class Workspace(BaseModel):
@@ -120,6 +122,9 @@ class Workspace(BaseModel):
     is_observability_io_logging_enabled: Optional[bool] = None
     r"""Whether private logging is enabled for this workspace"""
 
+    shadow_api_key_hash: OptionalNullable[str] = UNSET
+    r"""Enterprise private beta. The API key (`hash` from `/api/v1/keys`) the workspace's shadow copies run as and bill to. Use a live key owned by this workspace, not by a member. Returned to API key readers with workspace settings access or organization-wide shadow rule and API key read access. `null` when unset or deleted."""
+
     @model_serializer(mode="wrap")
     def serialize_model(self, handler):
         optional_fields = set(
@@ -135,6 +140,7 @@ class Workspace(BaseModel):
                 "is_data_discount_logging_enabled",
                 "is_observability_broadcast_enabled",
                 "is_observability_io_logging_enabled",
+                "shadow_api_key_hash",
             ]
         )
         nullable_fields = set(
@@ -146,6 +152,7 @@ class Workspace(BaseModel):
                 "description",
                 "disabled_server_tools",
                 "io_logging_api_key_ids",
+                "shadow_api_key_hash",
                 "updated_at",
             ]
         )

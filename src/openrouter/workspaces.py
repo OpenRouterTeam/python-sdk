@@ -1284,6 +1284,7 @@ class Workspaces(BaseSDK):
         is_observability_broadcast_enabled: Optional[bool] = None,
         is_observability_io_logging_enabled: Optional[bool] = None,
         name: Optional[str] = None,
+        shadow_api_key_hash: OptionalNullable[str] = UNSET,
         slug: Optional[str] = None,
         retries: OptionalNullable[utils.RetryConfig] = UNSET,
         server_url: Optional[str] = None,
@@ -1314,6 +1315,7 @@ class Workspaces(BaseSDK):
         :param is_observability_broadcast_enabled: Whether broadcast is enabled
         :param is_observability_io_logging_enabled: Whether private logging is enabled. Read-only for management keys: any value other than the stored one returns 403. Change it in the OpenRouter dashboard.
         :param name: New name for the workspace
+        :param shadow_api_key_hash: Enterprise private beta. The API key (`hash` from `/api/v1/keys`) the workspace's shadow copies run as and bill to. Use a live key owned by this workspace, not by a member. Returned to API key readers with workspace settings access or organization-wide shadow rule and API key read access. `null` when unset or deleted. Omit to keep it; `null` clears it. Changing it needs a management key granted `shadow_rules:write`. Setting one is refused in a workspace whose mode removes shadow traffic, such as HIPAA.
         :param slug: New URL-friendly slug (lowercase alphanumeric segments separated by single hyphens, no leading/trailing hyphens)
         :param retries: Override the default retry configuration for this method
         :param server_url: Override the default server URL for this method
@@ -1357,6 +1359,7 @@ class Workspaces(BaseSDK):
                 is_observability_broadcast_enabled=is_observability_broadcast_enabled,
                 is_observability_io_logging_enabled=is_observability_io_logging_enabled,
                 name=name,
+                shadow_api_key_hash=shadow_api_key_hash,
                 slug=slug,
             ),
         )
@@ -1486,6 +1489,7 @@ class Workspaces(BaseSDK):
         is_observability_broadcast_enabled: Optional[bool] = None,
         is_observability_io_logging_enabled: Optional[bool] = None,
         name: Optional[str] = None,
+        shadow_api_key_hash: OptionalNullable[str] = UNSET,
         slug: Optional[str] = None,
         retries: OptionalNullable[utils.RetryConfig] = UNSET,
         server_url: Optional[str] = None,
@@ -1516,6 +1520,7 @@ class Workspaces(BaseSDK):
         :param is_observability_broadcast_enabled: Whether broadcast is enabled
         :param is_observability_io_logging_enabled: Whether private logging is enabled. Read-only for management keys: any value other than the stored one returns 403. Change it in the OpenRouter dashboard.
         :param name: New name for the workspace
+        :param shadow_api_key_hash: Enterprise private beta. The API key (`hash` from `/api/v1/keys`) the workspace's shadow copies run as and bill to. Use a live key owned by this workspace, not by a member. Returned to API key readers with workspace settings access or organization-wide shadow rule and API key read access. `null` when unset or deleted. Omit to keep it; `null` clears it. Changing it needs a management key granted `shadow_rules:write`. Setting one is refused in a workspace whose mode removes shadow traffic, such as HIPAA.
         :param slug: New URL-friendly slug (lowercase alphanumeric segments separated by single hyphens, no leading/trailing hyphens)
         :param retries: Override the default retry configuration for this method
         :param server_url: Override the default server URL for this method
@@ -1559,6 +1564,7 @@ class Workspaces(BaseSDK):
                 is_observability_broadcast_enabled=is_observability_broadcast_enabled,
                 is_observability_io_logging_enabled=is_observability_io_logging_enabled,
                 name=name,
+                shadow_api_key_hash=shadow_api_key_hash,
                 slug=slug,
             ),
         )

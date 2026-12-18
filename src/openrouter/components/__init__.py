@@ -1753,6 +1753,10 @@ if TYPE_CHECKING:
         CreateScimSyncJobResponse,
         CreateScimSyncJobResponseTypedDict,
     )
+    from .createshadowrulerequest import (
+        CreateShadowRuleRequest,
+        CreateShadowRuleRequestTypedDict,
+    )
     from .createworkspacerequest import (
         CreateWorkspaceRequest,
         CreateWorkspaceRequestDisabledServerTool,
@@ -2254,6 +2258,10 @@ if TYPE_CHECKING:
     from .deletescimorganizationrolemappingresponse import (
         DeleteScimOrganizationRoleMappingResponse,
         DeleteScimOrganizationRoleMappingResponseTypedDict,
+    )
+    from .deleteshadowruleresponse import (
+        DeleteShadowRuleResponse,
+        DeleteShadowRuleResponseTypedDict,
     )
     from .deleteworkspacebudgetresponse import (
         DeleteWorkspaceBudgetResponse,
@@ -3220,6 +3228,16 @@ if TYPE_CHECKING:
     from .listscimorganizationrolemappingsresponse import (
         ListScimOrganizationRoleMappingsResponse,
         ListScimOrganizationRoleMappingsResponseTypedDict,
+    )
+    from .listshadowrulesresponse import (
+        ListShadowRulesResponse,
+        ListShadowRulesResponseTypedDict,
+    )
+    from .listshadowruletargetsresponse import (
+        ListShadowRuleTargetsResponse,
+        ListShadowRuleTargetsResponseData,
+        ListShadowRuleTargetsResponseDataTypedDict,
+        ListShadowRuleTargetsResponseTypedDict,
     )
     from .listtoolsresponse import (
         ListToolsResponse,
@@ -5296,6 +5314,19 @@ if TYPE_CHECKING:
         SetFilterValueTypedDict,
     )
     from .setfilteroperator import SetFilterOperator
+    from .shadowrule import ShadowRule, ShadowRuleTypedDict
+    from .shadowrulebyokkeytarget import (
+        ShadowRuleBYOKKeyTarget,
+        ShadowRuleBYOKKeyTargetTypedDict,
+    )
+    from .shadowruleendpointtarget import (
+        IneligibilityReason,
+        ShadowRuleEndpointTarget,
+        ShadowRuleEndpointTargetQuantization,
+        ShadowRuleEndpointTargetServiceTier,
+        ShadowRuleEndpointTargetTypedDict,
+    )
+    from .shadowruleresponse import ShadowRuleResponse, ShadowRuleResponseTypedDict
     from .shellcallitem import (
         ShellCallItem,
         ShellCallItemAction,
@@ -5886,6 +5917,10 @@ if TYPE_CHECKING:
     from .updatescimgrouppolicyassignmentrequest import (
         UpdateScimGroupPolicyAssignmentRequest,
         UpdateScimGroupPolicyAssignmentRequestTypedDict,
+    )
+    from .updateshadowrulerequest import (
+        UpdateShadowRuleRequest,
+        UpdateShadowRuleRequestTypedDict,
     )
     from .updateworkspacerequest import (
         UpdateWorkspaceRequest,
@@ -7387,6 +7422,8 @@ __all__ = [
     "CreateScimOrganizationRoleMappingResponseTypedDict",
     "CreateScimSyncJobResponse",
     "CreateScimSyncJobResponseTypedDict",
+    "CreateShadowRuleRequest",
+    "CreateShadowRuleRequestTypedDict",
     "CreateWorkspaceRequest",
     "CreateWorkspaceRequestDisabledServerTool",
     "CreateWorkspaceRequestTypedDict",
@@ -7740,6 +7777,8 @@ __all__ = [
     "DeleteScimGroupOptOutResponseTypedDict",
     "DeleteScimOrganizationRoleMappingResponse",
     "DeleteScimOrganizationRoleMappingResponseTypedDict",
+    "DeleteShadowRuleResponse",
+    "DeleteShadowRuleResponseTypedDict",
     "DeleteWorkspaceBudgetResponse",
     "DeleteWorkspaceBudgetResponseTypedDict",
     "DeleteWorkspaceResponse",
@@ -8307,6 +8346,7 @@ __all__ = [
     "IncompleteDetails",
     "IncompleteDetailsReason",
     "IncompleteDetailsTypedDict",
+    "IneligibilityReason",
     "Input1",
     "Input1TypedDict",
     "Input2",
@@ -8481,6 +8521,12 @@ __all__ = [
     "ListScimGroupsResponseTypedDict",
     "ListScimOrganizationRoleMappingsResponse",
     "ListScimOrganizationRoleMappingsResponseTypedDict",
+    "ListShadowRuleTargetsResponse",
+    "ListShadowRuleTargetsResponseData",
+    "ListShadowRuleTargetsResponseDataTypedDict",
+    "ListShadowRuleTargetsResponseTypedDict",
+    "ListShadowRulesResponse",
+    "ListShadowRulesResponseTypedDict",
     "ListT",
     "ListTTypedDict",
     "ListToolsResponse",
@@ -9977,6 +10023,16 @@ __all__ = [
     "SetFilterTypedDict",
     "SetFilterValue",
     "SetFilterValueTypedDict",
+    "ShadowRule",
+    "ShadowRuleBYOKKeyTarget",
+    "ShadowRuleBYOKKeyTargetTypedDict",
+    "ShadowRuleEndpointTarget",
+    "ShadowRuleEndpointTargetQuantization",
+    "ShadowRuleEndpointTargetServiceTier",
+    "ShadowRuleEndpointTargetTypedDict",
+    "ShadowRuleResponse",
+    "ShadowRuleResponseTypedDict",
+    "ShadowRuleTypedDict",
     "ShadowedBy",
     "ShellCallItem",
     "ShellCallItemAction",
@@ -10554,6 +10610,8 @@ __all__ = [
     "UpdateScimGroupMappingResponseTypedDict",
     "UpdateScimGroupPolicyAssignmentRequest",
     "UpdateScimGroupPolicyAssignmentRequestTypedDict",
+    "UpdateShadowRuleRequest",
+    "UpdateShadowRuleRequestTypedDict",
     "UpdateWorkspaceRequest",
     "UpdateWorkspaceRequestDisabledServerTool",
     "UpdateWorkspaceRequestTypedDict",
@@ -11975,6 +12033,8 @@ _dynamic_imports: dict[str, str] = {
     "CreateScimOrganizationRoleMappingResponseTypedDict": ".createscimorganizationrolemappingresponse",
     "CreateScimSyncJobResponse": ".createscimsyncjobresponse",
     "CreateScimSyncJobResponseTypedDict": ".createscimsyncjobresponse",
+    "CreateShadowRuleRequest": ".createshadowrulerequest",
+    "CreateShadowRuleRequestTypedDict": ".createshadowrulerequest",
     "CreateWorkspaceRequest": ".createworkspacerequest",
     "CreateWorkspaceRequestDisabledServerTool": ".createworkspacerequest",
     "CreateWorkspaceRequestTypedDict": ".createworkspacerequest",
@@ -12339,6 +12399,8 @@ _dynamic_imports: dict[str, str] = {
     "DeleteScimGroupOptOutResponseTypedDict": ".deletescimgroupoptoutresponse",
     "DeleteScimOrganizationRoleMappingResponse": ".deletescimorganizationrolemappingresponse",
     "DeleteScimOrganizationRoleMappingResponseTypedDict": ".deletescimorganizationrolemappingresponse",
+    "DeleteShadowRuleResponse": ".deleteshadowruleresponse",
+    "DeleteShadowRuleResponseTypedDict": ".deleteshadowruleresponse",
     "DeleteWorkspaceBudgetResponse": ".deleteworkspacebudgetresponse",
     "DeleteWorkspaceBudgetResponseTypedDict": ".deleteworkspacebudgetresponse",
     "DeleteWorkspaceResponse": ".deleteworkspaceresponse",
@@ -13051,6 +13113,12 @@ _dynamic_imports: dict[str, str] = {
     "ListScimGroupsResponseTypedDict": ".listscimgroupsresponse",
     "ListScimOrganizationRoleMappingsResponse": ".listscimorganizationrolemappingsresponse",
     "ListScimOrganizationRoleMappingsResponseTypedDict": ".listscimorganizationrolemappingsresponse",
+    "ListShadowRulesResponse": ".listshadowrulesresponse",
+    "ListShadowRulesResponseTypedDict": ".listshadowrulesresponse",
+    "ListShadowRuleTargetsResponse": ".listshadowruletargetsresponse",
+    "ListShadowRuleTargetsResponseData": ".listshadowruletargetsresponse",
+    "ListShadowRuleTargetsResponseDataTypedDict": ".listshadowruletargetsresponse",
+    "ListShadowRuleTargetsResponseTypedDict": ".listshadowruletargetsresponse",
     "ListToolsResponse": ".listtoolsresponse",
     "ListToolsResponseLinks": ".listtoolsresponse",
     "ListToolsResponseLinksTypedDict": ".listtoolsresponse",
@@ -14656,6 +14724,17 @@ _dynamic_imports: dict[str, str] = {
     "SetFilterValue": ".setfilter",
     "SetFilterValueTypedDict": ".setfilter",
     "SetFilterOperator": ".setfilteroperator",
+    "ShadowRule": ".shadowrule",
+    "ShadowRuleTypedDict": ".shadowrule",
+    "ShadowRuleBYOKKeyTarget": ".shadowrulebyokkeytarget",
+    "ShadowRuleBYOKKeyTargetTypedDict": ".shadowrulebyokkeytarget",
+    "IneligibilityReason": ".shadowruleendpointtarget",
+    "ShadowRuleEndpointTarget": ".shadowruleendpointtarget",
+    "ShadowRuleEndpointTargetQuantization": ".shadowruleendpointtarget",
+    "ShadowRuleEndpointTargetServiceTier": ".shadowruleendpointtarget",
+    "ShadowRuleEndpointTargetTypedDict": ".shadowruleendpointtarget",
+    "ShadowRuleResponse": ".shadowruleresponse",
+    "ShadowRuleResponseTypedDict": ".shadowruleresponse",
     "ShellCallItem": ".shellcallitem",
     "ShellCallItemAction": ".shellcallitem",
     "ShellCallItemActionTypedDict": ".shellcallitem",
@@ -15087,6 +15166,8 @@ _dynamic_imports: dict[str, str] = {
     "UpdateScimGroupMappingResponseTypedDict": ".updatescimgroupmappingresponse",
     "UpdateScimGroupPolicyAssignmentRequest": ".updatescimgrouppolicyassignmentrequest",
     "UpdateScimGroupPolicyAssignmentRequestTypedDict": ".updatescimgrouppolicyassignmentrequest",
+    "UpdateShadowRuleRequest": ".updateshadowrulerequest",
+    "UpdateShadowRuleRequestTypedDict": ".updateshadowrulerequest",
     "UpdateWorkspaceRequest": ".updateworkspacerequest",
     "UpdateWorkspaceRequestDisabledServerTool": ".updateworkspacerequest",
     "UpdateWorkspaceRequestTypedDict": ".updateworkspacerequest",

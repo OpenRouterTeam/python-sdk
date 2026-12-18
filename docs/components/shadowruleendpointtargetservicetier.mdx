@@ -1,0 +1,27 @@
+---
+title: "ShadowRuleEndpointTargetServiceTier"
+---
+
+The service tier the endpoint sells under, `null` for the default tier.
+
+## Example Usage
+
+```python
+from openrouter.components import ShadowRuleEndpointTargetServiceTier
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
+value: ShadowRuleEndpointTargetServiceTier = "flex"
+```
+
+
+## Values
+
+This is an open enum. Unrecognized values will not fail type checks.
+
+- `"flex"`
+- `"priority"`
+- `"ultrafast"`
+- `"fast"`
+- `"turbo"`
+- `"highspeed"`
+- `"prime"`
