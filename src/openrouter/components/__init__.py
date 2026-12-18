@@ -2833,6 +2833,12 @@ if TYPE_CHECKING:
         GuardrailPolicyAssignmentStateTypedDict,
     )
     from .imageconfig import ImageConfig, ImageConfigTypedDict
+    from .imageeditdetail import (
+        ImageEditDetail,
+        ImageEditDetailFormat,
+        ImageEditDetailType,
+        ImageEditDetailTypedDict,
+    )
     from .imageendpoint import ImageEndpoint, ImageEndpointTypedDict, InputImageRole
     from .imagegencallcompletedevent import (
         ImageGenCallCompletedEvent,
@@ -8183,6 +8189,10 @@ __all__ = [
     "Image",
     "ImageConfig",
     "ImageConfigTypedDict",
+    "ImageEditDetail",
+    "ImageEditDetailFormat",
+    "ImageEditDetailType",
+    "ImageEditDetailTypedDict",
     "ImageEndpoint",
     "ImageEndpointTypedDict",
     "ImageGenCallCompletedEvent",
@@ -12767,6 +12777,10 @@ _dynamic_imports: dict[str, str] = {
     "GuardrailPolicyAssignmentStateTypedDict": ".guardrailpolicyassignmentstate",
     "ImageConfig": ".imageconfig",
     "ImageConfigTypedDict": ".imageconfig",
+    "ImageEditDetail": ".imageeditdetail",
+    "ImageEditDetailFormat": ".imageeditdetail",
+    "ImageEditDetailType": ".imageeditdetail",
+    "ImageEditDetailTypedDict": ".imageeditdetail",
     "ImageEndpoint": ".imageendpoint",
     "ImageEndpointTypedDict": ".imageendpoint",
     "InputImageRole": ".imageendpoint",

@@ -1,0 +1,15 @@
+---
+title: "ImageEditDetail"
+---
+
+Encrypted provider state for continuing an edit of a generated image, such as OpenAI gpt-image `encrypted_edit_state` or the Gemini image `thoughtSignature`.
+
+
+## Fields
+
+| Field                                                                            | Type                                                                             | Required                                                                         | Description                                                                      |
+| -------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
+| `data`                                                                           | *str*                                                                            | ✔️                                                               | Opaque provider state. Pass it back unchanged.                                   |
+| `format_`                                                                        | [components.ImageEditDetailFormat](../components/imageeditdetailformat.mdx)       | ✔️                                                               | N/A                                                                              |
+| `id`                                                                             | *Optional[str]*                                                                  | ➖                                                               | Provider identifier of the generation the state belongs to, when it returns one. |
+| `type`                                                                           | [components.ImageEditDetailType](../components/imageeditdetailtype.mdx)           | ✔️                                                               | N/A                                                                              |
