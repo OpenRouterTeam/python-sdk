@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: b072eb64bce8d52198765ea218d26b4a
+  docChecksum: e110bd64244e6d75f640f51efee0e186
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.321
-  configChecksum: 0909c69d62bba2db29af170e294520f4
+  releaseVersion: 1.3.322
+  configChecksum: 861e9dbbc0ced0c2d884ac9644ea3c79
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: 22970a30-2803-47f4-8bf7-9f2cb8730de4
-  pristine_commit_hash: bed10e59ecdf2fa5cad77834d8e7cc55db8e1120
-  pristine_tree_hash: 2de398cdfd52b0ebc106b9bdc6e8e331dc4756b8
+  generation_id: 5fe6a04f-0b7c-41ec-b6ab-2826bf71c5a2
+  pristine_commit_hash: f000a9f18ae5605acac65e2a9add042eeb5c69c2
+  pristine_tree_hash: f9ded47e1eccb046d190c39ee970d62b35e715aa
 features:
   python:
     acceptHeaders: 3.0.0
@@ -4520,8 +4520,8 @@ trackedFiles:
     pristine_git_object: 15e95b7db7b79c3b03b08ba7c8812c06ce942e18
   docs/components/fieldt.mdx:
     id: e7b48abef959
-    last_write_checksum: sha1:e535734499fa6e4afcc05ba296d0c54f49b2388b
-    pristine_git_object: a021f257ecd8e43605e8559dd69c0c8a4fed4c99
+    last_write_checksum: sha1:b4eb317a64a89a98d8c7824a96950124d5f84c1b
+    pristine_git_object: 7dda6fa4eb675fa0acd8280d41f8f7eee3e44725
   docs/components/filecitation.mdx:
     id: 857aa356ad65
     last_write_checksum: sha1:0f94bc20e3bdadeda2c8d606795177704911b5d8
@@ -14040,8 +14040,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:fc4e3026799fe5d71bef4046ca92ee4a2373c679
-    pristine_git_object: 32816b9d4676b57a95081a5446cd28dd8ba95105
+    last_write_checksum: sha1:c64cef1e2376c33b6f6492d17af604c3f993f3b3
+    pristine_git_object: 578310a9f38fe5c1ea73ac343c69648dd6c5c0a5
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -14068,8 +14068,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:3e745d6c7517145c729ad39738ba755648ac0b6e
-    pristine_git_object: 2b493b22f0bf219e6c603cd6edd69cc113b85a2b
+    last_write_checksum: sha1:c411120a249db78b3a84233f477807da82ddfe1b
+    pristine_git_object: 2674d848ab1460808eca3ab49a8979c20764fb57
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:a88e00e06fe5d27c1ac7cf80e826fdf973118f66
@@ -16844,8 +16844,8 @@ trackedFiles:
     pristine_git_object: b7a1d2f385159ff27bde884ad290db7878ccdfb1
   src/openrouter/components/observabilityfilterrulegroup.py:
     id: f1fcf7b3732d
-    last_write_checksum: sha1:df8d2b4ab1c661e8c19011c97685084a2f20a9d3
-    pristine_git_object: 01199189262dfe9f6f74e88100e40d148cf9c452
+    last_write_checksum: sha1:f433a9d5452f3bb341c39bb61f1d31ca5bc602bc
+    pristine_git_object: 5b2dfd57b46c9b7d9fc29268c5ad5a5b6572132e
   src/openrouter/components/observabilityfilterrulesconfig.py:
     id: 98476c1c326b
     last_write_checksum: sha1:2ce6d9001db7a4fec752c3bb8898574be738ddef
@@ -25478,4 +25478,4 @@ examples:
         "500":
           application/json: {"error": {"code": 500, "message": "Internal Server Error"}}
 examplesVersion: 1.0.2
-releaseNotes: "## Python SDK Changes:\n* `open_router.alpha.decisions.create()`: \n  *  `request.questions.Map<questions>.union(multi_choice)` **Added**\n  *  `response.answers.Map<answers>.union(multi_choice)` **Added**\n* `open_router.decisions.create()`: \n  *  `request.questions.Map<questions>.union(multi_choice)` **Added**\n  *  `response.answers.Map<answers>.union(multi_choice)` **Added**\n* `open_router.system_one.create()`: \n  *  `request.questions.Map<questions>.union(multi_choice)` **Added**\n  *  `response.answers.Map<answers>.union(multi_choice)` **Added**\n"
+releaseNotes: "## Python SDK Changes:\n* `open_router.observability.list()`:  `response.data[].union(clickhouse).filter_rules.groups[].rules[].field.enum(zdr_enforced)` **Added**\n* `open_router.observability.create()`: \n  *  `request.filter_rules.groups[].rules[].field.enum(zdr_enforced)` **Added**\n  *  `response.data.union(braintrust).filter_rules.groups[].rules[].field.enum(zdr_enforced)` **Added**\n* `open_router.observability.get()`:  `response.data.union(posthog).filter_rules.groups[].rules[].field.enum(zdr_enforced)` **Added**\n* `open_router.observability.update()`: \n  *  `request.filter_rules.groups[].rules[].field.enum(zdr_enforced)` **Added**\n  *  `response.data.union(grafana).filter_rules.groups[].rules[].field.enum(zdr_enforced)` **Added**\n"
