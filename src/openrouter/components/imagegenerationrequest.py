@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 from .contentpartimage import ContentPartImage, ContentPartImageTypedDict
+from .imageeditdetail import ImageEditDetail, ImageEditDetailTypedDict
 from .imagegenerationproviderpreferences import (
     ImageGenerationProviderPreferences,
     ImageGenerationProviderPreferencesTypedDict,
@@ -153,6 +154,8 @@ class ImageGenerationRequestTypedDict(TypedDict):
     r"""Number of animation frames (2-64) when `output_format` is `gif`. Only honored by models that produce animations; each accepts its own range and rejects values outside it. Ignored otherwise."""
     frame_duration_ms: NotRequired[int]
     r"""Display time of each animation frame in milliseconds (20-2000) when `output_format` is `gif`. Ignored by models that do not produce animations."""
+    image_edit_details: NotRequired[List[ImageEditDetailTypedDict]]
+    r"""Provider edit state from a previous image response (`data[].image_edit_details`), passed back unchanged together with that image in `input_references` to continue editing it. Forwarded only to the provider named by its `format` (OpenAI gpt-image `encrypted_edit_state`, Gemini `thoughtSignature`) and ignored by other providers. For Gemini, put that image first in `input_references`."""
     input_references: NotRequired[List[ContentPartImageTypedDict]]
     r"""Reference images to guide image-to-image generation, as base64 data URLs or HTTP(S) URLs."""
     markup: NotRequired[MarkupTypedDict]
@@ -204,6 +207,9 @@ class ImageGenerationRequest(BaseModel):
 
     frame_duration_ms: Optional[int] = None
     r"""Display time of each animation frame in milliseconds (20-2000) when `output_format` is `gif`. Ignored by models that do not produce animations."""
+
+    image_edit_details: Optional[List[ImageEditDetail]] = None
+    r"""Provider edit state from a previous image response (`data[].image_edit_details`), passed back unchanged together with that image in `input_references` to continue editing it. Forwarded only to the provider named by its `format` (OpenAI gpt-image `encrypted_edit_state`, Gemini `thoughtSignature`) and ignored by other providers. For Gemini, put that image first in `input_references`."""
 
     input_references: Optional[List[ContentPartImage]] = None
     r"""Reference images to guide image-to-image generation, as base64 data URLs or HTTP(S) URLs."""
@@ -261,6 +267,7 @@ class ImageGenerationRequest(BaseModel):
                 "background",
                 "frame_count",
                 "frame_duration_ms",
+                "image_edit_details",
                 "input_references",
                 "markup",
                 "n",

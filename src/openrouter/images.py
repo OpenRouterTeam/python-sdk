@@ -24,6 +24,12 @@ class Images(BaseSDK):
         background: Optional[components.ImageGenerationRequestBackground] = None,
         frame_count: Optional[int] = None,
         frame_duration_ms: Optional[int] = None,
+        image_edit_details: Optional[
+            Union[
+                Iterable[components.ImageEditDetail],
+                Iterable[components.ImageEditDetailTypedDict],
+            ]
+        ] = None,
         input_references: Optional[
             Union[
                 Iterable[components.ContentPartImage],
@@ -75,6 +81,7 @@ class Images(BaseSDK):
         :param background: Background treatment. `transparent` requires an output_format that supports alpha (png or webp).
         :param frame_count: Number of animation frames (2-64) when `output_format` is `gif`. Only honored by models that produce animations; each accepts its own range and rejects values outside it. Ignored otherwise.
         :param frame_duration_ms: Display time of each animation frame in milliseconds (20-2000) when `output_format` is `gif`. Ignored by models that do not produce animations.
+        :param image_edit_details: Provider edit state from a previous image response (`data[].image_edit_details`), passed back unchanged together with that image in `input_references` to continue editing it. Forwarded only to the provider named by its `format` (OpenAI gpt-image `encrypted_edit_state`, Gemini `thoughtSignature`) and ignored by other providers. For Gemini, put that image first in `input_references`.
         :param input_references: Reference images to guide image-to-image generation, as base64 data URLs or HTTP(S) URLs.
         :param markup: A transparent PNG overlay (arrows, circles, annotations) with the same dimensions as the first reference image, as a base64 data URL or HTTP(S) URL, guiding where an edit applies. Image-to-image requests only; honored by models with markup-guided editing (OpenAI gpt-image-2.6) and ignored otherwise.
         :param n: Upper bound on the number of images to generate (1-10). Providers may return fewer images, and providers that only support single-image generation reject n > 1.
@@ -109,6 +116,12 @@ class Images(BaseSDK):
         background: Optional[components.ImageGenerationRequestBackground] = None,
         frame_count: Optional[int] = None,
         frame_duration_ms: Optional[int] = None,
+        image_edit_details: Optional[
+            Union[
+                Iterable[components.ImageEditDetail],
+                Iterable[components.ImageEditDetailTypedDict],
+            ]
+        ] = None,
         input_references: Optional[
             Union[
                 Iterable[components.ContentPartImage],
@@ -160,6 +173,7 @@ class Images(BaseSDK):
         :param background: Background treatment. `transparent` requires an output_format that supports alpha (png or webp).
         :param frame_count: Number of animation frames (2-64) when `output_format` is `gif`. Only honored by models that produce animations; each accepts its own range and rejects values outside it. Ignored otherwise.
         :param frame_duration_ms: Display time of each animation frame in milliseconds (20-2000) when `output_format` is `gif`. Ignored by models that do not produce animations.
+        :param image_edit_details: Provider edit state from a previous image response (`data[].image_edit_details`), passed back unchanged together with that image in `input_references` to continue editing it. Forwarded only to the provider named by its `format` (OpenAI gpt-image `encrypted_edit_state`, Gemini `thoughtSignature`) and ignored by other providers. For Gemini, put that image first in `input_references`.
         :param input_references: Reference images to guide image-to-image generation, as base64 data URLs or HTTP(S) URLs.
         :param markup: A transparent PNG overlay (arrows, circles, annotations) with the same dimensions as the first reference image, as a base64 data URL or HTTP(S) URL, guiding where an edit applies. Image-to-image requests only; honored by models with markup-guided editing (OpenAI gpt-image-2.6) and ignored otherwise.
         :param n: Upper bound on the number of images to generate (1-10). Providers may return fewer images, and providers that only support single-image generation reject n > 1.
@@ -194,6 +208,12 @@ class Images(BaseSDK):
         background: Optional[components.ImageGenerationRequestBackground] = None,
         frame_count: Optional[int] = None,
         frame_duration_ms: Optional[int] = None,
+        image_edit_details: Optional[
+            Union[
+                Iterable[components.ImageEditDetail],
+                Iterable[components.ImageEditDetailTypedDict],
+            ]
+        ] = None,
         input_references: Optional[
             Union[
                 Iterable[components.ContentPartImage],
@@ -248,6 +268,7 @@ class Images(BaseSDK):
         :param background: Background treatment. `transparent` requires an output_format that supports alpha (png or webp).
         :param frame_count: Number of animation frames (2-64) when `output_format` is `gif`. Only honored by models that produce animations; each accepts its own range and rejects values outside it. Ignored otherwise.
         :param frame_duration_ms: Display time of each animation frame in milliseconds (20-2000) when `output_format` is `gif`. Ignored by models that do not produce animations.
+        :param image_edit_details: Provider edit state from a previous image response (`data[].image_edit_details`), passed back unchanged together with that image in `input_references` to continue editing it. Forwarded only to the provider named by its `format` (OpenAI gpt-image `encrypted_edit_state`, Gemini `thoughtSignature`) and ignored by other providers. For Gemini, put that image first in `input_references`.
         :param input_references: Reference images to guide image-to-image generation, as base64 data URLs or HTTP(S) URLs.
         :param markup: A transparent PNG overlay (arrows, circles, annotations) with the same dimensions as the first reference image, as a base64 data URL or HTTP(S) URL, guiding where an edit applies. Image-to-image requests only; honored by models with markup-guided editing (OpenAI gpt-image-2.6) and ignored otherwise.
         :param n: Upper bound on the number of images to generate (1-10). Providers may return fewer images, and providers that only support single-image generation reject n > 1.
@@ -281,6 +302,12 @@ class Images(BaseSDK):
         background: Optional[components.ImageGenerationRequestBackground] = None,
         frame_count: Optional[int] = None,
         frame_duration_ms: Optional[int] = None,
+        image_edit_details: Optional[
+            Union[
+                Iterable[components.ImageEditDetail],
+                Iterable[components.ImageEditDetailTypedDict],
+            ]
+        ] = None,
         input_references: Optional[
             Union[
                 Iterable[components.ContentPartImage],
@@ -335,6 +362,7 @@ class Images(BaseSDK):
         :param background: Background treatment. `transparent` requires an output_format that supports alpha (png or webp).
         :param frame_count: Number of animation frames (2-64) when `output_format` is `gif`. Only honored by models that produce animations; each accepts its own range and rejects values outside it. Ignored otherwise.
         :param frame_duration_ms: Display time of each animation frame in milliseconds (20-2000) when `output_format` is `gif`. Ignored by models that do not produce animations.
+        :param image_edit_details: Provider edit state from a previous image response (`data[].image_edit_details`), passed back unchanged together with that image in `input_references` to continue editing it. Forwarded only to the provider named by its `format` (OpenAI gpt-image `encrypted_edit_state`, Gemini `thoughtSignature`) and ignored by other providers. For Gemini, put that image first in `input_references`.
         :param input_references: Reference images to guide image-to-image generation, as base64 data URLs or HTTP(S) URLs.
         :param markup: A transparent PNG overlay (arrows, circles, annotations) with the same dimensions as the first reference image, as a base64 data URL or HTTP(S) URL, guiding where an edit applies. Image-to-image requests only; honored by models with markup-guided editing (OpenAI gpt-image-2.6) and ignored otherwise.
         :param n: Upper bound on the number of images to generate (1-10). Providers may return fewer images, and providers that only support single-image generation reject n > 1.
@@ -375,6 +403,9 @@ class Images(BaseSDK):
                 background=background,
                 frame_count=frame_count,
                 frame_duration_ms=frame_duration_ms,
+                image_edit_details=utils.get_pydantic_model(
+                    image_edit_details, Optional[List[components.ImageEditDetail]]
+                ),
                 input_references=utils.get_pydantic_model(
                     input_references, Optional[List[components.ContentPartImage]]
                 ),
@@ -583,6 +614,12 @@ class Images(BaseSDK):
         background: Optional[components.ImageGenerationRequestBackground] = None,
         frame_count: Optional[int] = None,
         frame_duration_ms: Optional[int] = None,
+        image_edit_details: Optional[
+            Union[
+                Iterable[components.ImageEditDetail],
+                Iterable[components.ImageEditDetailTypedDict],
+            ]
+        ] = None,
         input_references: Optional[
             Union[
                 Iterable[components.ContentPartImage],
@@ -634,6 +671,7 @@ class Images(BaseSDK):
         :param background: Background treatment. `transparent` requires an output_format that supports alpha (png or webp).
         :param frame_count: Number of animation frames (2-64) when `output_format` is `gif`. Only honored by models that produce animations; each accepts its own range and rejects values outside it. Ignored otherwise.
         :param frame_duration_ms: Display time of each animation frame in milliseconds (20-2000) when `output_format` is `gif`. Ignored by models that do not produce animations.
+        :param image_edit_details: Provider edit state from a previous image response (`data[].image_edit_details`), passed back unchanged together with that image in `input_references` to continue editing it. Forwarded only to the provider named by its `format` (OpenAI gpt-image `encrypted_edit_state`, Gemini `thoughtSignature`) and ignored by other providers. For Gemini, put that image first in `input_references`.
         :param input_references: Reference images to guide image-to-image generation, as base64 data URLs or HTTP(S) URLs.
         :param markup: A transparent PNG overlay (arrows, circles, annotations) with the same dimensions as the first reference image, as a base64 data URL or HTTP(S) URL, guiding where an edit applies. Image-to-image requests only; honored by models with markup-guided editing (OpenAI gpt-image-2.6) and ignored otherwise.
         :param n: Upper bound on the number of images to generate (1-10). Providers may return fewer images, and providers that only support single-image generation reject n > 1.
@@ -668,6 +706,12 @@ class Images(BaseSDK):
         background: Optional[components.ImageGenerationRequestBackground] = None,
         frame_count: Optional[int] = None,
         frame_duration_ms: Optional[int] = None,
+        image_edit_details: Optional[
+            Union[
+                Iterable[components.ImageEditDetail],
+                Iterable[components.ImageEditDetailTypedDict],
+            ]
+        ] = None,
         input_references: Optional[
             Union[
                 Iterable[components.ContentPartImage],
@@ -719,6 +763,7 @@ class Images(BaseSDK):
         :param background: Background treatment. `transparent` requires an output_format that supports alpha (png or webp).
         :param frame_count: Number of animation frames (2-64) when `output_format` is `gif`. Only honored by models that produce animations; each accepts its own range and rejects values outside it. Ignored otherwise.
         :param frame_duration_ms: Display time of each animation frame in milliseconds (20-2000) when `output_format` is `gif`. Ignored by models that do not produce animations.
+        :param image_edit_details: Provider edit state from a previous image response (`data[].image_edit_details`), passed back unchanged together with that image in `input_references` to continue editing it. Forwarded only to the provider named by its `format` (OpenAI gpt-image `encrypted_edit_state`, Gemini `thoughtSignature`) and ignored by other providers. For Gemini, put that image first in `input_references`.
         :param input_references: Reference images to guide image-to-image generation, as base64 data URLs or HTTP(S) URLs.
         :param markup: A transparent PNG overlay (arrows, circles, annotations) with the same dimensions as the first reference image, as a base64 data URL or HTTP(S) URL, guiding where an edit applies. Image-to-image requests only; honored by models with markup-guided editing (OpenAI gpt-image-2.6) and ignored otherwise.
         :param n: Upper bound on the number of images to generate (1-10). Providers may return fewer images, and providers that only support single-image generation reject n > 1.
@@ -753,6 +798,12 @@ class Images(BaseSDK):
         background: Optional[components.ImageGenerationRequestBackground] = None,
         frame_count: Optional[int] = None,
         frame_duration_ms: Optional[int] = None,
+        image_edit_details: Optional[
+            Union[
+                Iterable[components.ImageEditDetail],
+                Iterable[components.ImageEditDetailTypedDict],
+            ]
+        ] = None,
         input_references: Optional[
             Union[
                 Iterable[components.ContentPartImage],
@@ -807,6 +858,7 @@ class Images(BaseSDK):
         :param background: Background treatment. `transparent` requires an output_format that supports alpha (png or webp).
         :param frame_count: Number of animation frames (2-64) when `output_format` is `gif`. Only honored by models that produce animations; each accepts its own range and rejects values outside it. Ignored otherwise.
         :param frame_duration_ms: Display time of each animation frame in milliseconds (20-2000) when `output_format` is `gif`. Ignored by models that do not produce animations.
+        :param image_edit_details: Provider edit state from a previous image response (`data[].image_edit_details`), passed back unchanged together with that image in `input_references` to continue editing it. Forwarded only to the provider named by its `format` (OpenAI gpt-image `encrypted_edit_state`, Gemini `thoughtSignature`) and ignored by other providers. For Gemini, put that image first in `input_references`.
         :param input_references: Reference images to guide image-to-image generation, as base64 data URLs or HTTP(S) URLs.
         :param markup: A transparent PNG overlay (arrows, circles, annotations) with the same dimensions as the first reference image, as a base64 data URL or HTTP(S) URL, guiding where an edit applies. Image-to-image requests only; honored by models with markup-guided editing (OpenAI gpt-image-2.6) and ignored otherwise.
         :param n: Upper bound on the number of images to generate (1-10). Providers may return fewer images, and providers that only support single-image generation reject n > 1.
@@ -840,6 +892,12 @@ class Images(BaseSDK):
         background: Optional[components.ImageGenerationRequestBackground] = None,
         frame_count: Optional[int] = None,
         frame_duration_ms: Optional[int] = None,
+        image_edit_details: Optional[
+            Union[
+                Iterable[components.ImageEditDetail],
+                Iterable[components.ImageEditDetailTypedDict],
+            ]
+        ] = None,
         input_references: Optional[
             Union[
                 Iterable[components.ContentPartImage],
@@ -894,6 +952,7 @@ class Images(BaseSDK):
         :param background: Background treatment. `transparent` requires an output_format that supports alpha (png or webp).
         :param frame_count: Number of animation frames (2-64) when `output_format` is `gif`. Only honored by models that produce animations; each accepts its own range and rejects values outside it. Ignored otherwise.
         :param frame_duration_ms: Display time of each animation frame in milliseconds (20-2000) when `output_format` is `gif`. Ignored by models that do not produce animations.
+        :param image_edit_details: Provider edit state from a previous image response (`data[].image_edit_details`), passed back unchanged together with that image in `input_references` to continue editing it. Forwarded only to the provider named by its `format` (OpenAI gpt-image `encrypted_edit_state`, Gemini `thoughtSignature`) and ignored by other providers. For Gemini, put that image first in `input_references`.
         :param input_references: Reference images to guide image-to-image generation, as base64 data URLs or HTTP(S) URLs.
         :param markup: A transparent PNG overlay (arrows, circles, annotations) with the same dimensions as the first reference image, as a base64 data URL or HTTP(S) URL, guiding where an edit applies. Image-to-image requests only; honored by models with markup-guided editing (OpenAI gpt-image-2.6) and ignored otherwise.
         :param n: Upper bound on the number of images to generate (1-10). Providers may return fewer images, and providers that only support single-image generation reject n > 1.
@@ -934,6 +993,9 @@ class Images(BaseSDK):
                 background=background,
                 frame_count=frame_count,
                 frame_duration_ms=frame_duration_ms,
+                image_edit_details=utils.get_pydantic_model(
+                    image_edit_details, Optional[List[components.ImageEditDetail]]
+                ),
                 input_references=utils.get_pydantic_model(
                     input_references, Optional[List[components.ContentPartImage]]
                 ),
@@ -1141,6 +1203,12 @@ class Images(BaseSDK):
         background: Optional[components.ImageGenerationRequestBackground] = None,
         frame_count: Optional[int] = None,
         frame_duration_ms: Optional[int] = None,
+        image_edit_details: Optional[
+            Union[
+                Iterable[components.ImageEditDetail],
+                Iterable[components.ImageEditDetailTypedDict],
+            ]
+        ] = None,
         input_references: Optional[
             Union[
                 Iterable[components.ContentPartImage],
@@ -1192,6 +1260,7 @@ class Images(BaseSDK):
         :param background: Background treatment. `transparent` requires an output_format that supports alpha (png or webp).
         :param frame_count: Number of animation frames (2-64) when `output_format` is `gif`. Only honored by models that produce animations; each accepts its own range and rejects values outside it. Ignored otherwise.
         :param frame_duration_ms: Display time of each animation frame in milliseconds (20-2000) when `output_format` is `gif`. Ignored by models that do not produce animations.
+        :param image_edit_details: Provider edit state from a previous image response (`data[].image_edit_details`), passed back unchanged together with that image in `input_references` to continue editing it. Forwarded only to the provider named by its `format` (OpenAI gpt-image `encrypted_edit_state`, Gemini `thoughtSignature`) and ignored by other providers. For Gemini, put that image first in `input_references`.
         :param input_references: Reference images to guide image-to-image generation, as base64 data URLs or HTTP(S) URLs.
         :param markup: A transparent PNG overlay (arrows, circles, annotations) with the same dimensions as the first reference image, as a base64 data URL or HTTP(S) URL, guiding where an edit applies. Image-to-image requests only; honored by models with markup-guided editing (OpenAI gpt-image-2.6) and ignored otherwise.
         :param n: Upper bound on the number of images to generate (1-10). Providers may return fewer images, and providers that only support single-image generation reject n > 1.
@@ -1232,6 +1301,9 @@ class Images(BaseSDK):
                 background=background,
                 frame_count=frame_count,
                 frame_duration_ms=frame_duration_ms,
+                image_edit_details=utils.get_pydantic_model(
+                    image_edit_details, Optional[List[components.ImageEditDetail]]
+                ),
                 input_references=utils.get_pydantic_model(
                     input_references, Optional[List[components.ContentPartImage]]
                 ),
@@ -1398,6 +1470,12 @@ class Images(BaseSDK):
         background: Optional[components.ImageGenerationRequestBackground] = None,
         frame_count: Optional[int] = None,
         frame_duration_ms: Optional[int] = None,
+        image_edit_details: Optional[
+            Union[
+                Iterable[components.ImageEditDetail],
+                Iterable[components.ImageEditDetailTypedDict],
+            ]
+        ] = None,
         input_references: Optional[
             Union[
                 Iterable[components.ContentPartImage],
@@ -1449,6 +1527,7 @@ class Images(BaseSDK):
         :param background: Background treatment. `transparent` requires an output_format that supports alpha (png or webp).
         :param frame_count: Number of animation frames (2-64) when `output_format` is `gif`. Only honored by models that produce animations; each accepts its own range and rejects values outside it. Ignored otherwise.
         :param frame_duration_ms: Display time of each animation frame in milliseconds (20-2000) when `output_format` is `gif`. Ignored by models that do not produce animations.
+        :param image_edit_details: Provider edit state from a previous image response (`data[].image_edit_details`), passed back unchanged together with that image in `input_references` to continue editing it. Forwarded only to the provider named by its `format` (OpenAI gpt-image `encrypted_edit_state`, Gemini `thoughtSignature`) and ignored by other providers. For Gemini, put that image first in `input_references`.
         :param input_references: Reference images to guide image-to-image generation, as base64 data URLs or HTTP(S) URLs.
         :param markup: A transparent PNG overlay (arrows, circles, annotations) with the same dimensions as the first reference image, as a base64 data URL or HTTP(S) URL, guiding where an edit applies. Image-to-image requests only; honored by models with markup-guided editing (OpenAI gpt-image-2.6) and ignored otherwise.
         :param n: Upper bound on the number of images to generate (1-10). Providers may return fewer images, and providers that only support single-image generation reject n > 1.
@@ -1489,6 +1568,9 @@ class Images(BaseSDK):
                 background=background,
                 frame_count=frame_count,
                 frame_duration_ms=frame_duration_ms,
+                image_edit_details=utils.get_pydantic_model(
+                    image_edit_details, Optional[List[components.ImageEditDetail]]
+                ),
                 input_references=utils.get_pydantic_model(
                     input_references, Optional[List[components.ContentPartImage]]
                 ),
