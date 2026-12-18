@@ -50,6 +50,7 @@ if TYPE_CHECKING:
     from openrouter.rerank import Rerank
     from openrouter.responses import Responses
     from openrouter.scim import Scim
+    from openrouter.shadow_routing import ShadowRouting
     from openrouter.stt import STT
     from openrouter.systemone import SystemOne
     from openrouter.tools import Tools
@@ -130,6 +131,8 @@ class OpenRouter(BaseSDK):
     beta: "Beta"
     provider_routing: "ProviderRouting"
     r"""Manage provider routing configurations for a workspace. Configure provider order, traffic splits, and request override rules. Authenticate with a management key. Enterprise private beta feature."""
+    shadow_routing: "ShadowRouting"
+    r"""Copy sampled workspace traffic to a pinned endpoint or BYOK key. Enterprise private beta. Requires an organization management key with shadow rule, private endpoint and BYOK access."""
     scim: "Scim"
     r"""Management endpoints for SCIM group-to-workspace mappings, authenticated with a management key. These are not the SCIM 2.0 connector endpoints for your identity provider. In your identity provider, enter the SCIM endpoint URL shown when you enable provisioning under Settings > Members > SCIM Mappings. See https://openrouter.ai/docs/guides/features/scim-mappings#set-up-provisioning."""
     system_one: "SystemOne"
@@ -178,6 +181,7 @@ class OpenRouter(BaseSDK):
         "responses": ("openrouter.responses", "Responses"),
         "beta": ("openrouter.beta", "Beta"),
         "provider_routing": ("openrouter.provider_routing", "ProviderRouting"),
+        "shadow_routing": ("openrouter.shadow_routing", "ShadowRouting"),
         "scim": ("openrouter.scim", "Scim"),
         "system_one": ("openrouter.systemone", "SystemOne"),
         "tools": ("openrouter.tools", "Tools"),

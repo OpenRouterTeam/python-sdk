@@ -359,6 +359,12 @@ if TYPE_CHECKING:
         CreateScimSyncJobResponse,
         CreateScimSyncJobResponseTypedDict,
     )
+    from .createshadowrule import (
+        CreateShadowRuleGlobals,
+        CreateShadowRuleGlobalsTypedDict,
+        CreateShadowRuleRequest,
+        CreateShadowRuleRequestTypedDict,
+    )
     from .createsystemone import (
         CreateSystemoneGlobals,
         CreateSystemoneGlobalsTypedDict,
@@ -513,6 +519,12 @@ if TYPE_CHECKING:
         DeleteScimOrganizationRoleMappingGlobalsTypedDict,
         DeleteScimOrganizationRoleMappingRequest,
         DeleteScimOrganizationRoleMappingRequestTypedDict,
+    )
+    from .deleteshadowrule import (
+        DeleteShadowRuleGlobals,
+        DeleteShadowRuleGlobalsTypedDict,
+        DeleteShadowRuleRequest,
+        DeleteShadowRuleRequestTypedDict,
     )
     from .deletevaultsecret import (
         DeleteVaultSecretGlobals,
@@ -848,6 +860,12 @@ if TYPE_CHECKING:
         GetSessionCostResponse,
         GetSessionCostResponseTypedDict,
         TurnRange,
+    )
+    from .getshadowrule import (
+        GetShadowRuleGlobals,
+        GetShadowRuleGlobalsTypedDict,
+        GetShadowRuleRequest,
+        GetShadowRuleRequestTypedDict,
     )
     from .getspeechmodel import (
         GetSpeechModelGlobals,
@@ -1254,6 +1272,18 @@ if TYPE_CHECKING:
         ListScimOrganizationRoleMappingsRequest,
         ListScimOrganizationRoleMappingsRequestTypedDict,
     )
+    from .listshadowrules import (
+        ListShadowRulesGlobals,
+        ListShadowRulesGlobalsTypedDict,
+        ListShadowRulesRequest,
+        ListShadowRulesRequestTypedDict,
+    )
+    from .listshadowruletargets import (
+        ListShadowRuleTargetsGlobals,
+        ListShadowRuleTargetsGlobalsTypedDict,
+        ListShadowRuleTargetsRequest,
+        ListShadowRuleTargetsRequestTypedDict,
+    )
     from .listspeechmodels import (
         ListSpeechModelsGlobals,
         ListSpeechModelsGlobalsTypedDict,
@@ -1494,6 +1524,12 @@ if TYPE_CHECKING:
         UpdateScimGroupPolicyAssignmentGlobalsTypedDict,
         UpdateScimGroupPolicyAssignmentRequest,
         UpdateScimGroupPolicyAssignmentRequestTypedDict,
+    )
+    from .updateshadowrule import (
+        UpdateShadowRuleGlobals,
+        UpdateShadowRuleGlobalsTypedDict,
+        UpdateShadowRuleRequest,
+        UpdateShadowRuleRequestTypedDict,
     )
     from .updateworkspace import (
         UpdateWorkspaceGlobals,
@@ -1771,6 +1807,10 @@ __all__ = [
     "CreateScimSyncJobRequestTypedDict",
     "CreateScimSyncJobResponse",
     "CreateScimSyncJobResponseTypedDict",
+    "CreateShadowRuleGlobals",
+    "CreateShadowRuleGlobalsTypedDict",
+    "CreateShadowRuleRequest",
+    "CreateShadowRuleRequestTypedDict",
     "CreateSystemoneGlobals",
     "CreateSystemoneGlobalsTypedDict",
     "CreateSystemoneRequest",
@@ -1875,6 +1915,10 @@ __all__ = [
     "DeleteScimOrganizationRoleMappingGlobalsTypedDict",
     "DeleteScimOrganizationRoleMappingRequest",
     "DeleteScimOrganizationRoleMappingRequestTypedDict",
+    "DeleteShadowRuleGlobals",
+    "DeleteShadowRuleGlobalsTypedDict",
+    "DeleteShadowRuleRequest",
+    "DeleteShadowRuleRequestTypedDict",
     "DeleteVaultSecretGlobals",
     "DeleteVaultSecretGlobalsTypedDict",
     "DeleteVaultSecretRequest",
@@ -2112,6 +2156,10 @@ __all__ = [
     "GetSessionCostRequestTypedDict",
     "GetSessionCostResponse",
     "GetSessionCostResponseTypedDict",
+    "GetShadowRuleGlobals",
+    "GetShadowRuleGlobalsTypedDict",
+    "GetShadowRuleRequest",
+    "GetShadowRuleRequestTypedDict",
     "GetSpeechModelGlobals",
     "GetSpeechModelGlobalsTypedDict",
     "GetSpeechModelRequest",
@@ -2415,6 +2463,14 @@ __all__ = [
     "ListScimOrganizationRoleMappingsGlobalsTypedDict",
     "ListScimOrganizationRoleMappingsRequest",
     "ListScimOrganizationRoleMappingsRequestTypedDict",
+    "ListShadowRuleTargetsGlobals",
+    "ListShadowRuleTargetsGlobalsTypedDict",
+    "ListShadowRuleTargetsRequest",
+    "ListShadowRuleTargetsRequestTypedDict",
+    "ListShadowRulesGlobals",
+    "ListShadowRulesGlobalsTypedDict",
+    "ListShadowRulesRequest",
+    "ListShadowRulesRequestTypedDict",
     "ListSpeechModelsGlobals",
     "ListSpeechModelsGlobalsTypedDict",
     "ListSpeechModelsRequest",
@@ -2612,6 +2668,10 @@ __all__ = [
     "UpdateScimGroupPolicyAssignmentGlobalsTypedDict",
     "UpdateScimGroupPolicyAssignmentRequest",
     "UpdateScimGroupPolicyAssignmentRequestTypedDict",
+    "UpdateShadowRuleGlobals",
+    "UpdateShadowRuleGlobalsTypedDict",
+    "UpdateShadowRuleRequest",
+    "UpdateShadowRuleRequestTypedDict",
     "UpdateWorkspaceGlobals",
     "UpdateWorkspaceGlobalsTypedDict",
     "UpdateWorkspaceRequest",
@@ -2904,6 +2964,10 @@ _dynamic_imports: dict[str, str] = {
     "CreateScimSyncJobRequestTypedDict": ".createscimsyncjob",
     "CreateScimSyncJobResponse": ".createscimsyncjob",
     "CreateScimSyncJobResponseTypedDict": ".createscimsyncjob",
+    "CreateShadowRuleGlobals": ".createshadowrule",
+    "CreateShadowRuleGlobalsTypedDict": ".createshadowrule",
+    "CreateShadowRuleRequest": ".createshadowrule",
+    "CreateShadowRuleRequestTypedDict": ".createshadowrule",
     "CreateSystemoneGlobals": ".createsystemone",
     "CreateSystemoneGlobalsTypedDict": ".createsystemone",
     "CreateSystemoneRequest": ".createsystemone",
@@ -3011,6 +3075,10 @@ _dynamic_imports: dict[str, str] = {
     "DeleteScimOrganizationRoleMappingGlobalsTypedDict": ".deletescimorganizationrolemapping",
     "DeleteScimOrganizationRoleMappingRequest": ".deletescimorganizationrolemapping",
     "DeleteScimOrganizationRoleMappingRequestTypedDict": ".deletescimorganizationrolemapping",
+    "DeleteShadowRuleGlobals": ".deleteshadowrule",
+    "DeleteShadowRuleGlobalsTypedDict": ".deleteshadowrule",
+    "DeleteShadowRuleRequest": ".deleteshadowrule",
+    "DeleteShadowRuleRequestTypedDict": ".deleteshadowrule",
     "DeleteVaultSecretGlobals": ".deletevaultsecret",
     "DeleteVaultSecretGlobalsTypedDict": ".deletevaultsecret",
     "DeleteVaultSecretRequest": ".deletevaultsecret",
@@ -3258,6 +3326,10 @@ _dynamic_imports: dict[str, str] = {
     "GetSessionCostResponse": ".getsessioncost",
     "GetSessionCostResponseTypedDict": ".getsessioncost",
     "TurnRange": ".getsessioncost",
+    "GetShadowRuleGlobals": ".getshadowrule",
+    "GetShadowRuleGlobalsTypedDict": ".getshadowrule",
+    "GetShadowRuleRequest": ".getshadowrule",
+    "GetShadowRuleRequestTypedDict": ".getshadowrule",
     "GetSpeechModelGlobals": ".getspeechmodel",
     "GetSpeechModelGlobalsTypedDict": ".getspeechmodel",
     "GetSpeechModelRequest": ".getspeechmodel",
@@ -3557,6 +3629,14 @@ _dynamic_imports: dict[str, str] = {
     "ListScimOrganizationRoleMappingsGlobalsTypedDict": ".listscimorganizationrolemappings",
     "ListScimOrganizationRoleMappingsRequest": ".listscimorganizationrolemappings",
     "ListScimOrganizationRoleMappingsRequestTypedDict": ".listscimorganizationrolemappings",
+    "ListShadowRulesGlobals": ".listshadowrules",
+    "ListShadowRulesGlobalsTypedDict": ".listshadowrules",
+    "ListShadowRulesRequest": ".listshadowrules",
+    "ListShadowRulesRequestTypedDict": ".listshadowrules",
+    "ListShadowRuleTargetsGlobals": ".listshadowruletargets",
+    "ListShadowRuleTargetsGlobalsTypedDict": ".listshadowruletargets",
+    "ListShadowRuleTargetsRequest": ".listshadowruletargets",
+    "ListShadowRuleTargetsRequestTypedDict": ".listshadowruletargets",
     "ListSpeechModelsGlobals": ".listspeechmodels",
     "ListSpeechModelsGlobalsTypedDict": ".listspeechmodels",
     "ListSpeechModelsRequest": ".listspeechmodels",
@@ -3732,6 +3812,10 @@ _dynamic_imports: dict[str, str] = {
     "UpdateScimGroupPolicyAssignmentGlobalsTypedDict": ".updatescimgrouppolicyassignment",
     "UpdateScimGroupPolicyAssignmentRequest": ".updatescimgrouppolicyassignment",
     "UpdateScimGroupPolicyAssignmentRequestTypedDict": ".updatescimgrouppolicyassignment",
+    "UpdateShadowRuleGlobals": ".updateshadowrule",
+    "UpdateShadowRuleGlobalsTypedDict": ".updateshadowrule",
+    "UpdateShadowRuleRequest": ".updateshadowrule",
+    "UpdateShadowRuleRequestTypedDict": ".updateshadowrule",
     "UpdateWorkspaceGlobals": ".updateworkspace",
     "UpdateWorkspaceGlobalsTypedDict": ".updateworkspace",
     "UpdateWorkspaceRequest": ".updateworkspace",

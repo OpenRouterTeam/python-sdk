@@ -1,0 +1,13 @@
+---
+title: "ListShadowRuleTargetsResponseData"
+---
+
+The targets the workspace rules may pin.
+
+
+## Fields
+
+| Field                                                                                                                                              | Type                                                                                                                                               | Required                                                                                                                                           | Description                                                                                                                                        |
+| -------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `byok_keys`                                                                                                                                        | List[[components.ShadowRuleBYOKKeyTarget](../components/shadowrulebyokkeytarget.mdx)]                                                               | ✔️                                                                                                                                 | BYOK credentials usable in the workspace whose allowed lists admit the workspace shadow key.                                                       |
+| `endpoints`                                                                                                                                        | List[[components.ShadowRuleEndpointTarget](../components/shadowruleendpointtarget.mdx)]                                                             | ✔️                                                                                                                                 | Private endpoints granted to your organization, public endpoints serving `model` when given, and public endpoints the workspace rules already pin. |

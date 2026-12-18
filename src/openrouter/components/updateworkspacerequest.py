@@ -64,6 +64,8 @@ class UpdateWorkspaceRequestTypedDict(TypedDict):
     r"""Whether private logging is enabled. Read-only for management keys: any value other than the stored one returns 403. Change it in the OpenRouter dashboard."""
     name: NotRequired[str]
     r"""New name for the workspace"""
+    shadow_api_key_hash: NotRequired[Nullable[str]]
+    r"""Enterprise private beta. The API key (`hash` from `/api/v1/keys`) the workspace's shadow copies run as and bill to. Use a live key owned by this workspace, not by a member. Returned to API key readers with workspace settings access or organization-wide shadow rule and API key read access. `null` when unset or deleted. Omit to keep it; `null` clears it. Changing it needs a management key granted `shadow_rules:write`. Setting one is refused in a workspace whose mode removes shadow traffic, such as HIPAA."""
     slug: NotRequired[str]
     r"""New URL-friendly slug (lowercase alphanumeric segments separated by single hyphens, no leading/trailing hyphens)"""
 
@@ -106,6 +108,9 @@ class UpdateWorkspaceRequest(BaseModel):
     name: Optional[str] = None
     r"""New name for the workspace"""
 
+    shadow_api_key_hash: OptionalNullable[str] = UNSET
+    r"""Enterprise private beta. The API key (`hash` from `/api/v1/keys`) the workspace's shadow copies run as and bill to. Use a live key owned by this workspace, not by a member. Returned to API key readers with workspace settings access or organization-wide shadow rule and API key read access. `null` when unset or deleted. Omit to keep it; `null` clears it. Changing it needs a management key granted `shadow_rules:write`. Setting one is refused in a workspace whose mode removes shadow traffic, such as HIPAA."""
+
     slug: Optional[str] = None
     r"""New URL-friendly slug (lowercase alphanumeric segments separated by single hyphens, no leading/trailing hyphens)"""
 
@@ -125,6 +130,7 @@ class UpdateWorkspaceRequest(BaseModel):
                 "is_observability_broadcast_enabled",
                 "is_observability_io_logging_enabled",
                 "name",
+                "shadow_api_key_hash",
                 "slug",
             ]
         )
@@ -136,6 +142,7 @@ class UpdateWorkspaceRequest(BaseModel):
                 "description",
                 "disabled_server_tools",
                 "io_logging_api_key_ids",
+                "shadow_api_key_hash",
             ]
         )
         serialized = handler(self)

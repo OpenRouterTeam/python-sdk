@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: 3da5a1793d9a263f3fb41f5a1162d58a
+  docChecksum: 72fcc7cce3184de9379cac95b536fa5e
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.325
-  configChecksum: b480e77585f04d7f4b7ce36056d741cf
+  releaseVersion: 1.3.326
+  configChecksum: ddaf533e808f2d9698177a98854a3c68
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: 7cc42d55-e951-4500-bfc6-256d440cd088
-  pristine_commit_hash: f000d452365a9632ca9d3426fc04ad6535b0bf2c
-  pristine_tree_hash: c04abcd9f4d28b8525836ed9cacf9ea04bdc59ee
+  generation_id: 3f6cb4ef-9bb8-4a40-8286-ceda1e8b47b7
+  pristine_commit_hash: 32f9f540a955f249d1695cdb30c735e17be21a2a
+  pristine_tree_hash: 5a386e7c1c99ceb5bf22cd6b795da4509c8a9824
 features:
   python:
     acceptHeaders: 3.0.0
@@ -3082,6 +3082,10 @@ trackedFiles:
     id: 1845762e5b3a
     last_write_checksum: sha1:9b0d0a33536dd94795426293ba9944a9c86d90f3
     pristine_git_object: 560595f84a8136a4605af8cc09ae21f9f616512a
+  docs/components/createshadowrulerequest.mdx:
+    id: ddda66142bef
+    last_write_checksum: sha1:a7bc302978ae9bed04abcc03a91ecd5b748f2a92
+    pristine_git_object: 6bb259e90a4e841b044150f4dca9c9fc4f5267c7
   docs/components/createworkspacerequest.mdx:
     id: ea85d6684017
     last_write_checksum: sha1:482adf949f456ef110f8ed145091aa800c5927af
@@ -3942,6 +3946,10 @@ trackedFiles:
     id: 59cf6895ca6e
     last_write_checksum: sha1:b7be0cd69d0c9e70bd86771a9a877f5f9cdabe33
     pristine_git_object: 2130a12205287adf1938b8ed4e3add549fd5e7c9
+  docs/components/deleteshadowruleresponse.mdx:
+    id: 23d4204b2fc3
+    last_write_checksum: sha1:94f36222929044e28456ca550e64cc7d09e6e15e
+    pristine_git_object: 2a8eee324dd8902b6d1c20e07c98f6978dfc444e
   docs/components/deleteworkspacebudgetresponse.mdx:
     id: 438cab4d21cf
     last_write_checksum: sha1:6691731218680ca9247965dfe64f8c77ab22c128
@@ -5342,6 +5350,10 @@ trackedFiles:
     id: 6a1c5cd23ea5
     last_write_checksum: sha1:742f6953cb893c8a5b62f3815c050f9aafe1a6fb
     pristine_git_object: f3a28f781a12321556806b811dcd13ef39f1fc99
+  docs/components/ineligibilityreason.mdx:
+    id: b9cfe80bfef4
+    last_write_checksum: sha1:78bc36798f4e386de6994d514b9887a266e3a360
+    pristine_git_object: 7fdd69e0ba41d7647492e1054fcd8b7d3bd56319
   docs/components/input1.mdx:
     id: d94dc7f66d38
     last_write_checksum: sha1:1a7d9a891b6d8f1ade0192a3e60946280dd96e1d
@@ -5782,6 +5794,18 @@ trackedFiles:
     id: 5cc1137cb802
     last_write_checksum: sha1:16c95b8c3c5b6bb2a7a29f721e922751dfa73710
     pristine_git_object: a67adcd91658ca410abe2d355e0178dd9a549e1a
+  docs/components/listshadowrulesresponse.mdx:
+    id: f21fd4d44ad2
+    last_write_checksum: sha1:b2c1fb13476849a4bff4dd02d3518b482f717ce1
+    pristine_git_object: ae3feb90fb1e910376fe55179cc384ad403fda24
+  docs/components/listshadowruletargetsresponse.mdx:
+    id: 263fae73c251
+    last_write_checksum: sha1:de8ac50274e833ce32f0be6e430162ecc2ab0290
+    pristine_git_object: 9e8839916c1844439e1b8da4ac9fa3eed5f6d42a
+  docs/components/listshadowruletargetsresponsedata.mdx:
+    id: be4063c0c4f7
+    last_write_checksum: sha1:03f90a7bec9102ade611f5fcc73516c9216b5582
+    pristine_git_object: aa7058ec6eaf0496db1dc51510ce4a320f0146fc
   docs/components/listt.mdx:
     id: a03901a91eb3
     last_write_checksum: sha1:8f7f9dbe991b0e021efeb8c65258d23c3a1565c4
@@ -9534,6 +9558,30 @@ trackedFiles:
     id: d9b334d895bf
     last_write_checksum: sha1:fc573e646e802d34cacbc9ded956e89c22eddea1
     pristine_git_object: eae75cdc41a74ece5326cd5c0fda384b0d5cab1a
+  docs/components/shadowrule.mdx:
+    id: 76db027acc44
+    last_write_checksum: sha1:67c3113543644cabdfca9904b65acee179a91857
+    pristine_git_object: d3844f71279a0c2228d269feddbd3eef68146a82
+  docs/components/shadowrulebyokkeytarget.mdx:
+    id: 32c60f4e3593
+    last_write_checksum: sha1:4e37e4a732cae0906736ed751622b116cc4ee432
+    pristine_git_object: 96df3f26ad449d399f934b0950a9946d8bbacfc7
+  docs/components/shadowruleendpointtarget.mdx:
+    id: f748f27b9dae
+    last_write_checksum: sha1:7a294f7c65d6bce9c6498646fa3dbf202528a3e1
+    pristine_git_object: fa20220856ec60dada97b396d35649231a13c7f4
+  docs/components/shadowruleendpointtargetquantization.mdx:
+    id: de617d230282
+    last_write_checksum: sha1:3f1a2c4a02eef31ab20e670955a9db77db168127
+    pristine_git_object: e5c2f5c05b7d8146d0a80d1dafb1fbbcffda9bca
+  docs/components/shadowruleendpointtargetservicetier.mdx:
+    id: 7bf7c4a4ca6e
+    last_write_checksum: sha1:f6c6754f1057638c96cbe4bed76c94a93d717a7d
+    pristine_git_object: eca65bed59ab29c588ef4f9d9143dd5f0f1ccf9c
+  docs/components/shadowruleresponse.mdx:
+    id: 18b66fa70875
+    last_write_checksum: sha1:9d899b44ed3bb11b282d571aceb2a9166b0c9eaa
+    pristine_git_object: 5c31576896acdb0bfd570603fb89389f97f2b188
   docs/components/shellcallitem.mdx:
     id: 172eabd6add3
     last_write_checksum: sha1:e5efef6077ae6712940c8ee7938e2f9dfd6f76ab
@@ -10934,10 +10982,14 @@ trackedFiles:
     id: 25bf9961d319
     last_write_checksum: sha1:2216fb9a20b9701967f0f1750d5bc877be87a07e
     pristine_git_object: 734dc377af7715e2f676a5378370a881f705f4cc
+  docs/components/updateshadowrulerequest.mdx:
+    id: ece62affa3d8
+    last_write_checksum: sha1:99c5427b668a87d9be9eebe35177c665edae8524
+    pristine_git_object: e444a0475d89064a9a236a45996e8286c4610626
   docs/components/updateworkspacerequest.mdx:
     id: 9870d016bf28
-    last_write_checksum: sha1:85289e517c0f13eb380743d462268fc187a092d3
-    pristine_git_object: 6cfecd76c6c1e779f8e4262e93bb926f8037c49c
+    last_write_checksum: sha1:abaea9d86c5238957c42208806fe97acd44a9782
+    pristine_git_object: e58091375e597903e39eaf3ac2a76374f69d714b
   docs/components/updateworkspacerequestdisabledservertool.mdx:
     id: 47cabb4adf1a
     last_write_checksum: sha1:6e1590e629a17f91e9a91844a8e54ea5deec5da1
@@ -11408,8 +11460,8 @@ trackedFiles:
     pristine_git_object: e8a689098106c445424b89fe5baa348824f3a36c
   docs/components/workspace.mdx:
     id: eea9c32d09c4
-    last_write_checksum: sha1:5501eda6b9b3ce111697f8b2ec05775981e82cd3
-    pristine_git_object: 57ab560cd6513193d228e0020f60dbdbd71fc349
+    last_write_checksum: sha1:335901d2fa38dd964deaee9b434826f146a3f4a9
+    pristine_git_object: 2983ed9eb7fdd6430387c010fc4a777f52ef777f
   docs/components/workspaceapikeytagpolicy.mdx:
     id: 87b77d8c96ea
     last_write_checksum: sha1:304669a848893c7eb8ad3d89774da587205dc858
@@ -12062,6 +12114,14 @@ trackedFiles:
     id: 56c7ec9966fa
     last_write_checksum: sha1:9e32c325af137d2078e907336dcdceea135fc7e1
     pristine_git_object: c6bf2a00ef453ca32cc45e289cde054b9df96a0b
+  docs/operations/createshadowruleglobals.mdx:
+    id: 4e32e8c762c1
+    last_write_checksum: sha1:6ecfc2acaae7bc2ab0d249a0721a2824f7ebef17
+    pristine_git_object: 910768d004b963235a143e39ab9151f694f5dc04
+  docs/operations/createshadowrulerequest.mdx:
+    id: 922938d57848
+    last_write_checksum: sha1:0425b3187ad300af451ffea033e01df8e53c223a
+    pristine_git_object: dc15ee935bfc4d2480c54f6db8e30b7f022e450b
   docs/operations/createsystemoneglobals.mdx:
     id: 41c14f5ceed1
     last_write_checksum: sha1:b908cb3c1299360b7e87f7d582c7f4983fa605e6
@@ -12274,6 +12334,14 @@ trackedFiles:
     id: 8960d6fe1bcf
     last_write_checksum: sha1:abd9867ea24a080af8daf49e37b9888fca1814f6
     pristine_git_object: 1642ce63d67fbcc0d8ac0bc1a106bb246fd820e4
+  docs/operations/deleteshadowruleglobals.mdx:
+    id: 5f63d9c9d44b
+    last_write_checksum: sha1:4b0d90fe6b7b22d59aaf4e4d0f7c7ea0fdf96876
+    pristine_git_object: 998ec7671d24303cf8f53c12072624d534b7e72d
+  docs/operations/deleteshadowrulerequest.mdx:
+    id: 00ccae78d356
+    last_write_checksum: sha1:31237800ffcfebe08b1382075b18f543866f0aa2
+    pristine_git_object: a4938078a780b64cf753e950ac1005ea44961d30
   docs/operations/deletevaultsecretglobals.mdx:
     id: 445d5e528646
     last_write_checksum: sha1:41edb6f0eb6391a4ba48c584132b2bbc5537732d
@@ -12774,6 +12842,14 @@ trackedFiles:
     id: 2a527f1c393c
     last_write_checksum: sha1:9559722741ca45824a4c91bf523dfa2b75d9f1f3
     pristine_git_object: f29108d61e7461346daeee8acf9bb26f52115312
+  docs/operations/getshadowruleglobals.mdx:
+    id: 051b00519a80
+    last_write_checksum: sha1:0ad3d461f22a90c5401cece5a746a9b6d29d7d0d
+    pristine_git_object: 8973ee18b7e09c8b461fe17c6031fb8a5b6a1d53
+  docs/operations/getshadowrulerequest.mdx:
+    id: b082274962fd
+    last_write_checksum: sha1:0b37562030962f675ab92d558038da299ef8b0ec
+    pristine_git_object: 1cc5fbd4a003ab4741e1a697491151e2628c1c42
   docs/operations/getspeechmodelglobals.mdx:
     id: df6202f24875
     last_write_checksum: sha1:f05e15e0dde0409ac9b54e369276439a18a4cccd
@@ -13390,6 +13466,22 @@ trackedFiles:
     id: 3bf3c1c8e52f
     last_write_checksum: sha1:bec7c2cc58dff31bc02fca957061a48a32ec54ef
     pristine_git_object: 8a217b31248d19e0a02149f7d139ea28f8cab659
+  docs/operations/listshadowrulesglobals.mdx:
+    id: d6b7077e19d8
+    last_write_checksum: sha1:e1e8f2b4d2fc8211404fc1f8ab1674c3b859ec88
+    pristine_git_object: c6e9fd8ee0e8be6080033f87fe91575f246c5173
+  docs/operations/listshadowrulesrequest.mdx:
+    id: 1f33711176da
+    last_write_checksum: sha1:f4d72d24feb1631d39394f9b2e9b8f68b830056b
+    pristine_git_object: 1129af232ec5f2968d56e8509896a4a847f4e358
+  docs/operations/listshadowruletargetsglobals.mdx:
+    id: 328675bcf7e7
+    last_write_checksum: sha1:7e8bfa44c7d72c0e92fc800fd635e6d56659f08f
+    pristine_git_object: 5756a426b30a9c3d7932071a8ba16ebaf001471f
+  docs/operations/listshadowruletargetsrequest.mdx:
+    id: 697b6e6b922b
+    last_write_checksum: sha1:b5f6147598ecd28fd02681a3f4304456c363c6f2
+    pristine_git_object: d9ad9e934a700cf0787d08722616a441035086af
   docs/operations/listspeechmodelsglobals.mdx:
     id: c02b33cf5aa4
     last_write_checksum: sha1:43394566d6cd00506e365b341210d677b7e76292
@@ -13822,6 +13914,14 @@ trackedFiles:
     id: f1ba87aa14e0
     last_write_checksum: sha1:55e184badd0e4baad083afcdb42ac525ed4c09f5
     pristine_git_object: 6be96ee1f9b1754403aa45157c5d37b36e17abf3
+  docs/operations/updateshadowruleglobals.mdx:
+    id: 88e98939efd7
+    last_write_checksum: sha1:df414b6cd2e88178382d3b9d009e200a38575e6c
+    pristine_git_object: b72a2976e2dfe377d4477dfbb1f11d5337ce7a59
+  docs/operations/updateshadowrulerequest.mdx:
+    id: a2589b8c8b79
+    last_write_checksum: sha1:814e86167c3c3fa34fab52abdad716291ff6df9b
+    pristine_git_object: b2debac5ffb2cbcd16964679bb93d164f1058a72
   docs/operations/updateworkspaceglobals.mdx:
     id: 053b3b5bb1eb
     last_write_checksum: sha1:5e76e6301f4ab80559f5d5d3728bc7c280effa37
@@ -14018,6 +14118,10 @@ trackedFiles:
     id: fd6d8a91a053
     last_write_checksum: sha1:b023faf0a22b5d036375790854254cb6546ab503
     pristine_git_object: 9d9757d1132d13b6eb00df4fc42b012c9c9df8fe
+  docs/sdks/shadowrouting/README.mdx:
+    id: 9ae73c5e314f
+    last_write_checksum: sha1:407671180f67c7595368e0c9094e17ea0e010edd
+    pristine_git_object: e6ae3581b3802af16276d985658d36e7960b1f9f
   docs/sdks/stt/README.mdx:
     id: 190b0dc9a5d1
     last_write_checksum: sha1:855bbe02b8316c063023eaa71ff87bdae037f684
@@ -14044,16 +14148,16 @@ trackedFiles:
     pristine_git_object: d5bb1c00d8f8b3ec1a7af200a3a8dde3e546857d
   docs/sdks/workspaces/README.mdx:
     id: 0c75d023ef6b
-    last_write_checksum: sha1:5fc911b352941327b09e6c26d4256fdfb9e78b67
-    pristine_git_object: c0ab5073a0a0ec054532d28c9f99b36a981eb367
+    last_write_checksum: sha1:37a49d88b9e40bf47b9ef11865cc723ae6a27671
+    pristine_git_object: 41411d84d5a11c1195cf36e4e66d4b9692066bcd
   py.typed:
     id: 258c3ed47ae4
     last_write_checksum: sha1:8efc425ffe830805ffcc0f3055871bdcdc542c60
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:b30ce4ea1209e42cf386eb0c32e7ddc8cd439fc7
-    pristine_git_object: a3db97067a98bde22ff59a9cfdcad70b9ff2a08c
+    last_write_checksum: sha1:e41bdd7b97482c7c328f22cf9de54cd7974d7be7
+    pristine_git_object: eeedec6ed0606a8e3797e42cc8b06b6dd9988150
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -14080,8 +14184,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:f24026292e07fa47224dba68710cfd7a1d00ef28
-    pristine_git_object: 8228ba198d472548949846a5ebe36f710f69924a
+    last_write_checksum: sha1:f109332a22875c8b37e85c26e5445db43ac64cae
+    pristine_git_object: e27f42180ed4a918b510785c6544d3719857f92c
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:a88e00e06fe5d27c1ac7cf80e826fdf973118f66
@@ -14136,8 +14240,8 @@ trackedFiles:
     pristine_git_object: ad3d247954547814054c01989a2dff3d12b3e4e1
   src/openrouter/components/__init__.py:
     id: 81754e97b3f4
-    last_write_checksum: sha1:d8a9c907cdd42f3287937b936557bec1a341d666
-    pristine_git_object: 17d851718cfdfe6ba05ac8a1ae86d199a93770fb
+    last_write_checksum: sha1:18790b6d974695c351c553bdc341f0d2b664f02f
+    pristine_git_object: 16929a608924db5604bcadc15ee45f8612f1e47c
   src/openrouter/components/aabenchmarkentry.py:
     id: e2e0f0b48c82
     last_write_checksum: sha1:57fe329677086f8b01da4a0acc866df4a55a4909
@@ -15466,6 +15570,10 @@ trackedFiles:
     id: 5dada6452185
     last_write_checksum: sha1:f3533b148f303fb26ac595a97269f66405faf416
     pristine_git_object: 3a03248b4aa36f469420c5602df4f5d21a36dd68
+  src/openrouter/components/createshadowrulerequest.py:
+    id: 6fdc1c5118cf
+    last_write_checksum: sha1:49e87f6d9d380ae5e865de625b3390280886c6e4
+    pristine_git_object: 32eccc5a734260cb1ffe4e1dd15d8810e9fcea60
   src/openrouter/components/createworkspacerequest.py:
     id: 3785d9b207c2
     last_write_checksum: sha1:d7bfd1848fe4e078e2577eb26926fd8f999a8e72
@@ -15766,6 +15874,10 @@ trackedFiles:
     id: f2aed926989f
     last_write_checksum: sha1:6c2e5fd638a763dccec050ccfdfcc234e85e5531
     pristine_git_object: 2d79f7929a493e465b1996f1f41ea9d91ff4c285
+  src/openrouter/components/deleteshadowruleresponse.py:
+    id: 50c4438c9cc7
+    last_write_checksum: sha1:87e995cbbec33c59421906020b6b5aac79f13b06
+    pristine_git_object: 8405393e6c47c4920fc8d8e1a837cd34fcf160d0
   src/openrouter/components/deleteworkspacebudgetresponse.py:
     id: f9b733ad07c1
     last_write_checksum: sha1:9bbbb1e27113d3ccebf7adf47b6554acf6139cb2
@@ -16502,6 +16614,14 @@ trackedFiles:
     id: 6050509c75e4
     last_write_checksum: sha1:681d6df6358471583ab2e6131a6f1a950a0036f9
     pristine_git_object: b2868c8ffdf8614005ca441d8a707eacd3e1d6fd
+  src/openrouter/components/listshadowrulesresponse.py:
+    id: ee762bb94d04
+    last_write_checksum: sha1:48bc0e1224255fe0e9b79cccd124fa45bd34c48a
+    pristine_git_object: 114912422bace086d5dd806b01d4d39ecf2d8633
+  src/openrouter/components/listshadowruletargetsresponse.py:
+    id: f6fb3a80200d
+    last_write_checksum: sha1:b6988d991f6061ebfdc68a95e7eff8c31e09d0d8
+    pristine_git_object: 3619faeadf8450730f2a9153b42324d47618969d
   src/openrouter/components/listtoolsresponse.py:
     id: 55d1f4305b3a
     last_write_checksum: sha1:688d9f42382bb250f0e49449bd1437deca731ada
@@ -17834,6 +17954,22 @@ trackedFiles:
     id: fb4f07b1c742
     last_write_checksum: sha1:fbac51c67a2b128197c0604c3dae15bc90e7e327
     pristine_git_object: d3a2534833ad0d4007c0793344c74b0ab4df9c0d
+  src/openrouter/components/shadowrule.py:
+    id: 73be6df0ba28
+    last_write_checksum: sha1:36740710552811d049ed91122f80f1b7a3bd4f31
+    pristine_git_object: 8ac281be3e7338432a35e65f49c67edd3480f52b
+  src/openrouter/components/shadowrulebyokkeytarget.py:
+    id: c42657023dc5
+    last_write_checksum: sha1:cea43a9e045fc6b42853b4cd8c967557371d01ae
+    pristine_git_object: 1de5f0d2d36fad3b0b0945d338ed40548199f67f
+  src/openrouter/components/shadowruleendpointtarget.py:
+    id: 808091a604ff
+    last_write_checksum: sha1:94b446aabd163da6df14e3845ba4a95849eb9661
+    pristine_git_object: 6b9e898aaa9f222fbc418ee0e06cd87dce25a722
+  src/openrouter/components/shadowruleresponse.py:
+    id: 659e68b0642f
+    last_write_checksum: sha1:967503ec62ba8a3261cc2ee0a42c613658a9c990
+    pristine_git_object: 6899a06e3e279c359588a5f5df582696cba2c2a8
   src/openrouter/components/shellcallitem.py:
     id: 0b3b4f503413
     last_write_checksum: sha1:a38ef2249c5b8a7e20f61bac58c0816c4b76fc47
@@ -18338,10 +18474,14 @@ trackedFiles:
     id: ad693ce289a3
     last_write_checksum: sha1:a3b03b3dce6386eb4612a42c49ef72cc2813474b
     pristine_git_object: dacce9792d87e598b1d6fc67db246d6edb3335bc
+  src/openrouter/components/updateshadowrulerequest.py:
+    id: 5012ffc52706
+    last_write_checksum: sha1:9e61c7a9ec65718166f3c8abb0c4f18b70035756
+    pristine_git_object: 4665214b8448ad8a0e539f803210865914ebc5a1
   src/openrouter/components/updateworkspacerequest.py:
     id: 78d86b3b0a63
-    last_write_checksum: sha1:b79110c45e2911b591c2d6c393364ab3c2854423
-    pristine_git_object: 0e41580201a86d693bc45782162e493d49cf1dec
+    last_write_checksum: sha1:4fc3603bf53ee51548ba2e32886a617b78622545
+    pristine_git_object: 55b9af393bee525fb184a1c66bb2c3cfec9790d7
   src/openrouter/components/updateworkspaceresponse.py:
     id: 46253fa9690a
     last_write_checksum: sha1:4708e7e4cbfddc34ffc9ed4808a88bb5b4a61ebf
@@ -18536,8 +18676,8 @@ trackedFiles:
     pristine_git_object: fda00ebca117e6d3accc21c5252351f77cf34692
   src/openrouter/components/workspace.py:
     id: 682282304bd8
-    last_write_checksum: sha1:51471d72135e1b52f1d2308fe209f141bbdd652f
-    pristine_git_object: 7af773d3f89fe911a997cc3b67bda5ca0106e324
+    last_write_checksum: sha1:2cf1a3361b47cfe090bc99bc40ddfcface9af74c
+    pristine_git_object: dedb21370a2859d9e434266575c9ea382d64290a
   src/openrouter/components/workspaceapikeytagpolicy.py:
     id: c5876167d85e
     last_write_checksum: sha1:a003ad5de5f681d00bbb2557222799a56b321c35
@@ -18756,8 +18896,8 @@ trackedFiles:
     pristine_git_object: 86578b5ee60e9cdd270e99cc80be87f4fa63f6d6
   src/openrouter/operations/__init__.py:
     id: 9afcea1e7161
-    last_write_checksum: sha1:674ecee940065af1b513d45fbcbaa9a61d02d87f
-    pristine_git_object: 5c0720f6ae6b9c2b35d780721fe8e3cae1c8123e
+    last_write_checksum: sha1:e363e24fdffe117da854ee45a4e154c31d6d4504
+    pristine_git_object: a0b09fd5173b6c27566da149f7cbe718276eee6b
   src/openrouter/operations/activateprivateendpoint.py:
     id: 3b39eec5d66f
     last_write_checksum: sha1:9406e6b3d38c82895fd795f637702ef579cc6d36
@@ -18938,6 +19078,10 @@ trackedFiles:
     id: 6e34c289d71d
     last_write_checksum: sha1:3395583f3df63ed55df668d1172a9fbe507a47f0
     pristine_git_object: bafc88732217831ec34ae960b8711e2587640ba9
+  src/openrouter/operations/createshadowrule.py:
+    id: bf1905ac0993
+    last_write_checksum: sha1:d89a6259654fac73ca95cd8c8e4aca50ab1a6bda
+    pristine_git_object: a5084083e5cbbc78e14d4b67f87fd1288759bdf6
   src/openrouter/operations/createsystemone.py:
     id: 3f135b32567e
     last_write_checksum: sha1:7afb0a0fdf95fb8c6987c3e43fd6796e63e749ec
@@ -19034,6 +19178,10 @@ trackedFiles:
     id: e621cae89d21
     last_write_checksum: sha1:887a1f34d14f39a82c520d20c037536a481145af
     pristine_git_object: a115d277d8e01a33dfb9ba7a2fab1c7ad2ab508f
+  src/openrouter/operations/deleteshadowrule.py:
+    id: b493a855af22
+    last_write_checksum: sha1:02c9c2fd87c7b46cce6eb41aa4e2dfccfd616011
+    pristine_git_object: 2700a6288a126eaafc85715330fb560986847466
   src/openrouter/operations/deletevaultsecret.py:
     id: 1a7a4e95df3d
     last_write_checksum: sha1:5e63aac783c783de8171d4d4b35d11a77867f151
@@ -19210,6 +19358,10 @@ trackedFiles:
     id: d01a691a6603
     last_write_checksum: sha1:aa6af6b0570292ca32e27400e4278ce0b21b3bce
     pristine_git_object: 7a5e3e1cf09fcd3ac3a50b8f5790a1d6f35e5381
+  src/openrouter/operations/getshadowrule.py:
+    id: 8939b85dd27f
+    last_write_checksum: sha1:a7c36ffcf8437cef0c015e4977564b43d63a391e
+    pristine_git_object: 4cddbb730626605937dd90ad9164c20ef5f88533
   src/openrouter/operations/getspeechmodel.py:
     id: ac45380d02d5
     last_write_checksum: sha1:f59076274a0038fc6f51327949724e992aef6ec3
@@ -19422,6 +19574,14 @@ trackedFiles:
     id: 6cdaed4d22b4
     last_write_checksum: sha1:496b0d10bdd36dffe74b65c99386d05bad423e9b
     pristine_git_object: 686972a89aed1cdb71542d189d10fc946464acbd
+  src/openrouter/operations/listshadowrules.py:
+    id: 1160cddbc6ec
+    last_write_checksum: sha1:2c1f1739ab9defd4aa77d6b54ddf60f2c738cd3e
+    pristine_git_object: c63f089e2b1e28898c249c3c552f7c03620a7a16
+  src/openrouter/operations/listshadowruletargets.py:
+    id: a03e11a70ffb
+    last_write_checksum: sha1:1a4a948513329431243de860c0ba173f6f50cb09
+    pristine_git_object: 3937ac861a3e4ea8dd565d30edc25eaa618f57be
   src/openrouter/operations/listspeechmodels.py:
     id: bf5b66c7f12a
     last_write_checksum: sha1:8c47519eff2a15a328928ab86f2f831b32754dbd
@@ -19554,6 +19714,10 @@ trackedFiles:
     id: 151c2009b762
     last_write_checksum: sha1:0c5476d434a4e1a54eff938d2bfe45af303d34ea
     pristine_git_object: 945a6a5244b4cf8764c752bd082747d5d415aba5
+  src/openrouter/operations/updateshadowrule.py:
+    id: 2344bb4eaa08
+    last_write_checksum: sha1:e483662d0a3a35087be32956ddf3ec4ec3a0b1d6
+    pristine_git_object: 4e9c261758f5f79903acb51b672603b731b8e8d8
   src/openrouter/operations/updateworkspace.py:
     id: 2e9960985cbc
     last_write_checksum: sha1:0b74790d6673ca8bb8c203d97c5a6ce8128a16df
@@ -19612,12 +19776,16 @@ trackedFiles:
     pristine_git_object: 76b01b65f8dbb92365d9e5d94c80fabb2989d7be
   src/openrouter/sdk.py:
     id: ee9846c4c9c5
-    last_write_checksum: sha1:3b3e8db60fc33f5a7357b04b284436e4e52be677
-    pristine_git_object: 1a7ba4d579056d9fb5b5e3d77955813a952d2258
+    last_write_checksum: sha1:d52fd6be00f9db2de5cb579e83a4d555a427d8aa
+    pristine_git_object: 1e7c3b4f96ec61ec2cf65b4d5085d9a0dcbc4f3c
   src/openrouter/sdkconfiguration.py:
     id: 55773bb98d7c
     last_write_checksum: sha1:c01826125c31a8b8bc99d9d679782c8758fae001
     pristine_git_object: 26433165a0b1c25d7bd3115b9b129b18f2dc9387
+  src/openrouter/shadow_routing.py:
+    id: c381a97e5600
+    last_write_checksum: sha1:f55c990f0df344e86146bdc422bc48b33ac13cf2
+    pristine_git_object: b9b145885900e92ac8c72740afbdbd49787349fc
   src/openrouter/stt.py:
     id: fc0c2f669423
     last_write_checksum: sha1:0b0c6b3a133c67fd9d72abbfb20024561b9c8e40
@@ -19732,8 +19900,8 @@ trackedFiles:
     pristine_git_object: a51e6a883aae01c1d00ba33848eea21bd0b5284a
   src/openrouter/workspaces.py:
     id: cd6c533b1802
-    last_write_checksum: sha1:5f208a11cc2f5f3f7f0fd1e38d60195b593fd028
-    pristine_git_object: e9d30fac7e23e8a44ec29445861b71cfd2eb7137
+    last_write_checksum: sha1:dd16047da1260939fcbd63339a529c996882cb14
+    pristine_git_object: 164b948d38b669678ac3eb5ac0fcaadfaf898cd7
 examples:
   createResponses:
     speakeasy-default-create-responses:
@@ -25493,11 +25661,118 @@ examples:
           application/json: {"error": {"code": 404, "message": "Resource not found"}}
         "500":
           application/json: {"error": {"code": 500, "message": "Internal Server Error"}}
+  listShadowRules:
+    speakeasy-default-list-shadow-rules:
+      parameters:
+        query:
+          workspace_id: "550e8400-e29b-41d4-a716-446655440000"
+      responses:
+        "200":
+          application/json: {"data": [{"created_at": "2026-10-21T10:30:00.000Z", "enabled": true, "id": "019a3b2c-1d4e-7f60-8a9b-0c1d2e3f4a5b", "sample_percent": 10, "source_model": "anthropic/claude-opus-5.5-20260921", "target_byok_key_id": null, "target_endpoint_id": "7f1e2d3c-4b5a-4c6d-8e7f-901234567890", "target_model": null, "updated_at": "2026-10-21T10:30:00.000Z", "workspace_id": "550e8400-e29b-41d4-a716-446655440000"}]}
+        "400":
+          application/json: {"error": {"code": 400, "message": "Invalid request parameters"}}
+        "401":
+          application/json: {"error": {"code": 401, "message": "Missing Authentication header"}}
+        "403":
+          application/json: {"error": {"code": 403, "message": "Only management keys can perform this operation"}}
+        "404":
+          application/json: {"error": {"code": 404, "message": "Resource not found"}}
+        "500":
+          application/json: {"error": {"code": 500, "message": "Internal Server Error"}}
+  createShadowRule:
+    speakeasy-default-create-shadow-rule:
+      requestBody:
+        application/json: {"enabled": true, "source_model": "anthropic/claude-opus-5.5-20260921", "target_byok_key_id": null, "target_endpoint_id": "7f1e2d3c-4b5a-4c6d-8e7f-901234567890", "target_model": null, "workspace_id": "550e8400-e29b-41d4-a716-446655440000"}
+      responses:
+        "201":
+          application/json: {"data": {"created_at": "2026-10-21T10:30:00.000Z", "enabled": true, "id": "019a3b2c-1d4e-7f60-8a9b-0c1d2e3f4a5b", "sample_percent": 10, "source_model": "anthropic/claude-opus-5.5-20260921", "target_byok_key_id": null, "target_endpoint_id": "7f1e2d3c-4b5a-4c6d-8e7f-901234567890", "target_model": null, "updated_at": "2026-10-21T10:30:00.000Z", "workspace_id": "550e8400-e29b-41d4-a716-446655440000"}}
+        "400":
+          application/json: {"error": {"code": 400, "message": "Invalid request parameters"}}
+        "401":
+          application/json: {"error": {"code": 401, "message": "Missing Authentication header"}}
+        "403":
+          application/json: {"error": {"code": 403, "message": "Only management keys can perform this operation"}}
+        "404":
+          application/json: {"error": {"code": 404, "message": "Resource not found"}}
+        "409":
+          application/json: {"error": {"code": 409, "message": "Resource conflict. Please try again later."}}
+        "500":
+          application/json: {"error": {"code": 500, "message": "Internal Server Error"}}
+  deleteShadowRule:
+    speakeasy-default-delete-shadow-rule:
+      parameters:
+        path:
+          id: "019a3b2c-1d4e-7f60-8a9b-0c1d2e3f4a5b"
+      responses:
+        "200":
+          application/json: {"deleted": true}
+        "400":
+          application/json: {"error": {"code": 400, "message": "Invalid request parameters"}}
+        "401":
+          application/json: {"error": {"code": 401, "message": "Missing Authentication header"}}
+        "403":
+          application/json: {"error": {"code": 403, "message": "Only management keys can perform this operation"}}
+        "404":
+          application/json: {"error": {"code": 404, "message": "Resource not found"}}
+        "500":
+          application/json: {"error": {"code": 500, "message": "Internal Server Error"}}
+  getShadowRule:
+    speakeasy-default-get-shadow-rule:
+      parameters:
+        path:
+          id: "019a3b2c-1d4e-7f60-8a9b-0c1d2e3f4a5b"
+      responses:
+        "200":
+          application/json: {"data": {"created_at": "2026-10-21T10:30:00.000Z", "enabled": true, "id": "019a3b2c-1d4e-7f60-8a9b-0c1d2e3f4a5b", "sample_percent": 10, "source_model": "anthropic/claude-opus-5.5-20260921", "target_byok_key_id": null, "target_endpoint_id": "7f1e2d3c-4b5a-4c6d-8e7f-901234567890", "target_model": null, "updated_at": "2026-10-21T10:30:00.000Z", "workspace_id": "550e8400-e29b-41d4-a716-446655440000"}}
+        "400":
+          application/json: {"error": {"code": 400, "message": "Invalid request parameters"}}
+        "401":
+          application/json: {"error": {"code": 401, "message": "Missing Authentication header"}}
+        "403":
+          application/json: {"error": {"code": 403, "message": "Only management keys can perform this operation"}}
+        "404":
+          application/json: {"error": {"code": 404, "message": "Resource not found"}}
+        "500":
+          application/json: {"error": {"code": 500, "message": "Internal Server Error"}}
+  updateShadowRule:
+    speakeasy-default-update-shadow-rule:
+      parameters:
+        path:
+          id: "019a3b2c-1d4e-7f60-8a9b-0c1d2e3f4a5b"
+      requestBody:
+        application/json: {}
+      responses:
+        "200":
+          application/json: {"data": {"created_at": "2026-10-21T10:30:00.000Z", "enabled": true, "id": "019a3b2c-1d4e-7f60-8a9b-0c1d2e3f4a5b", "sample_percent": 10, "source_model": "anthropic/claude-opus-5.5-20260921", "target_byok_key_id": null, "target_endpoint_id": "7f1e2d3c-4b5a-4c6d-8e7f-901234567890", "target_model": null, "updated_at": "2026-10-21T10:30:00.000Z", "workspace_id": "550e8400-e29b-41d4-a716-446655440000"}}
+        "400":
+          application/json: {"error": {"code": 400, "message": "Invalid request parameters"}}
+        "401":
+          application/json: {"error": {"code": 401, "message": "Missing Authentication header"}}
+        "403":
+          application/json: {"error": {"code": 403, "message": "Only management keys can perform this operation"}}
+        "404":
+          application/json: {"error": {"code": 404, "message": "Resource not found"}}
+        "409":
+          application/json: {"error": {"code": 409, "message": "Resource conflict. Please try again later."}}
+        "500":
+          application/json: {"error": {"code": 500, "message": "Internal Server Error"}}
+  listShadowRuleTargets:
+    speakeasy-default-list-shadow-rule-targets:
+      parameters:
+        query:
+          workspace_id: "550e8400-e29b-41d4-a716-446655440000"
+      responses:
+        "200":
+          application/json: {"data": {"byok_keys": [{"allowed_models": null, "id": "3f2b9c1e-5d6a-4e7b-9c8d-0a1b2c3d4e5f", "name": "Production Anthropic Key"}], "endpoints": [{"id": "7f1e2d3c-4b5a-4c6d-8e7f-901234567890", "ineligibility_reasons": [], "is_draft": false, "is_private": true, "model": "anthropic/claude-opus-5.5-20260921", "provider_name": "Anthropic", "provider_region": null, "quantization": null, "service_tier": null}]}}
+        "400":
+          application/json: {"error": {"code": 400, "message": "Invalid request parameters"}}
+        "401":
+          application/json: {"error": {"code": 401, "message": "Missing Authentication header"}}
+        "403":
+          application/json: {"error": {"code": 403, "message": "Only management keys can perform this operation"}}
+        "404":
+          application/json: {"error": {"code": 404, "message": "Resource not found"}}
+        "500":
+          application/json: {"error": {"code": 500, "message": "Internal Server Error"}}
 examplesVersion: 1.0.2
-releaseNotes: |
-  ## Python SDK Changes:
-  * `open_router.batch.create_batches()`:  `response.results[].response.body.union(BatchImageGenerationResponse).data[].image_edit_details` **Added**
-  * `open_router.batch.get_batches()`:  `response.results[].response.body.union(BatchImageGenerationResponse).data[].image_edit_details` **Added**
-  * `open_router.batch.cancel()`:  `response.results[].response.body.union(BatchImageGenerationResponse).data[].image_edit_details` **Added**
-  * `open_router.batch.get_results()`:  `response.data[].response.body.union(BatchImageGenerationResponse).data[].image_edit_details` **Added**
-  * `open_router.images.create_job()`:  `request.image_edit_details` **Added**
+releaseNotes: "## Python SDK Changes:\n* `open_router.shadow_routing.list()`: **Added**\n* `open_router.shadow_routing.create()`: **Added**\n* `open_router.shadow_routing.delete()`: **Added**\n* `open_router.shadow_routing.get()`: **Added**\n* `open_router.shadow_routing.update()`: **Added**\n* `open_router.shadow_routing.list_targets()`: **Added**\n* `open_router.workspaces.list()`:  `response.data[].shadow_api_key_hash` **Added**\n* `open_router.workspaces.create()`:  `response.data.shadow_api_key_hash` **Added**\n* `open_router.workspaces.get()`:  `response.data.shadow_api_key_hash` **Added**\n* `open_router.workspaces.update()`: \n  *  `request.shadow_api_key_hash` **Added**\n  *  `response.data.shadow_api_key_hash` **Added**\n"
