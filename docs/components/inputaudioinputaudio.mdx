@@ -2,9 +2,13 @@
 title: "InputAudioInputAudio"
 ---
 
+Base64 audio with its container format or raw PCM sample rate.
+
+
 ## Fields
 
 | Field                                                            | Type                                                             | Required                                                         | Description                                                      |
 | ---------------------------------------------------------------- | ---------------------------------------------------------------- | ---------------------------------------------------------------- | ---------------------------------------------------------------- |
 | `data`                                                           | *str*                                                            | ✔️                                               | N/A                                                              |
 | `format_`                                                        | [components.InputAudioFormat](../components/inputaudioformat.mdx) | ✔️                                               | N/A                                                              |
+| `sample_rate`                                                    | *Optional[Any]*                                                  | ➖                                               | Sample rate in Hz. Required only for raw PCM.                    |

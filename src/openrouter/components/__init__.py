@@ -5176,6 +5176,11 @@ if TYPE_CHECKING:
         ResponsesContextManagement,
         ResponsesContextManagementTypedDict,
     )
+    from .responsesinputaudioformat import (
+        ResponsesInputAudioFormat,
+        ResponsesInputAudioFormatType,
+        ResponsesInputAudioFormatTypedDict,
+    )
     from .responsesinputtransformation import (
         ResponsesInputTransformation,
         ResponsesInputTransformationTypedDict,
@@ -9883,6 +9888,9 @@ __all__ = [
     "ResponsesBadRequestResponseErrorDataTypedDict",
     "ResponsesContextManagement",
     "ResponsesContextManagementTypedDict",
+    "ResponsesInputAudioFormat",
+    "ResponsesInputAudioFormatType",
+    "ResponsesInputAudioFormatTypedDict",
     "ResponsesInputTransformation",
     "ResponsesInputTransformationTypedDict",
     "ResponsesRequest",
@@ -14620,6 +14628,9 @@ _dynamic_imports: dict[str, str] = {
     "ResponsesBadRequestResponseErrorDataTypedDict": ".responsesbadrequestresponseerrordata",
     "ResponsesContextManagement": ".responsescontextmanagement",
     "ResponsesContextManagementTypedDict": ".responsescontextmanagement",
+    "ResponsesInputAudioFormat": ".responsesinputaudioformat",
+    "ResponsesInputAudioFormatType": ".responsesinputaudioformat",
+    "ResponsesInputAudioFormatTypedDict": ".responsesinputaudioformat",
     "ResponsesInputTransformation": ".responsesinputtransformation",
     "ResponsesInputTransformationTypedDict": ".responsesinputtransformation",
     "ReasoningConfig": ".responsesrequest",
