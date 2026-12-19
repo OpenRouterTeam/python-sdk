@@ -4874,6 +4874,11 @@ if TYPE_CHECKING:
         PromptCacheOptionsMode,
         PromptCacheOptionsTypedDict,
     )
+    from .promptcacheoptionsecho import (
+        PromptCacheOptionsEcho,
+        PromptCacheOptionsEchoMode,
+        PromptCacheOptionsEchoTypedDict,
+    )
     from .promptinjectionscanscope import PromptInjectionScanScope
     from .providername import ProviderName
     from .provideroptions import ProviderOptions, ProviderOptionsTypedDict
@@ -9652,6 +9657,9 @@ __all__ = [
     "PromptCacheBreakpointMode",
     "PromptCacheBreakpointTypedDict",
     "PromptCacheOptions",
+    "PromptCacheOptionsEcho",
+    "PromptCacheOptionsEchoMode",
+    "PromptCacheOptionsEchoTypedDict",
     "PromptCacheOptionsMode",
     "PromptCacheOptionsTypedDict",
     "PromptInjectionScanScope",
@@ -14389,6 +14397,9 @@ _dynamic_imports: dict[str, str] = {
     "PromptCacheOptions": ".promptcacheoptions",
     "PromptCacheOptionsMode": ".promptcacheoptions",
     "PromptCacheOptionsTypedDict": ".promptcacheoptions",
+    "PromptCacheOptionsEcho": ".promptcacheoptionsecho",
+    "PromptCacheOptionsEchoMode": ".promptcacheoptionsecho",
+    "PromptCacheOptionsEchoTypedDict": ".promptcacheoptionsecho",
     "PromptInjectionScanScope": ".promptinjectionscanscope",
     "ProviderName": ".providername",
     "ProviderOptions": ".provideroptions",

@@ -6,10 +6,15 @@ title: "PromptCacheOptionsMode"
 
 ```python
 from openrouter.components import PromptCacheOptionsMode
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
 value: PromptCacheOptionsMode = "explicit"
 ```
 
 
 ## Values
 
+This is an open enum. Unrecognized values will not fail type checks.
+
 - `"explicit"`
+- `"implicit"`

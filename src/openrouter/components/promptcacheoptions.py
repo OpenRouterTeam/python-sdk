@@ -7,33 +7,40 @@ from openrouter.types import (
     OptionalNullable,
     UNSET,
     UNSET_SENTINEL,
+    UnrecognizedStr,
 )
 from pydantic import model_serializer
-from typing import Literal
+from typing import Literal, Union
 from typing_extensions import NotRequired, TypedDict
 
 
-PromptCacheOptionsMode = Literal["explicit",]
+PromptCacheOptionsMode = Union[
+    Literal[
+        "explicit",
+        "implicit",
+    ],
+    UnrecognizedStr,
+]
 
 
 class PromptCacheOptionsTypedDict(TypedDict):
-    r"""Request-level prompt-cache controls. `mode: \"explicit\"` disables OpenAI-managed breakpoints so only blocks marked with `prompt_cache_breakpoint` are cached. `ttl` sets the minimum cache lifetime for every breakpoint the request writes: \"30m\" (default) or \"12h\" (billed at the higher 12h cache-write rate). Only supported by OpenAI GPT-5.6 and newer."""
+    r"""Request-level prompt-cache controls. `mode` defaults to \"implicit\", where OpenAI places an automatic breakpoint in addition to blocks marked with `prompt_cache_breakpoint`. `mode: \"explicit\"` disables OpenAI-managed breakpoints so only marked blocks are cached. `ttl` sets the minimum cache lifetime for every breakpoint the request writes, in either mode: \"30m\" (default) or \"12h\" (billed at the higher 12h cache-write rate). Only supported by OpenAI GPT-5.6 and newer."""
 
-    mode: PromptCacheOptionsMode
+    mode: NotRequired[Nullable[PromptCacheOptionsMode]]
     ttl: NotRequired[Nullable[str]]
 
 
 class PromptCacheOptions(BaseModel):
-    r"""Request-level prompt-cache controls. `mode: \"explicit\"` disables OpenAI-managed breakpoints so only blocks marked with `prompt_cache_breakpoint` are cached. `ttl` sets the minimum cache lifetime for every breakpoint the request writes: \"30m\" (default) or \"12h\" (billed at the higher 12h cache-write rate). Only supported by OpenAI GPT-5.6 and newer."""
+    r"""Request-level prompt-cache controls. `mode` defaults to \"implicit\", where OpenAI places an automatic breakpoint in addition to blocks marked with `prompt_cache_breakpoint`. `mode: \"explicit\"` disables OpenAI-managed breakpoints so only marked blocks are cached. `ttl` sets the minimum cache lifetime for every breakpoint the request writes, in either mode: \"30m\" (default) or \"12h\" (billed at the higher 12h cache-write rate). Only supported by OpenAI GPT-5.6 and newer."""
 
-    mode: PromptCacheOptionsMode
+    mode: OptionalNullable[PromptCacheOptionsMode] = UNSET
 
     ttl: OptionalNullable[str] = UNSET
 
     @model_serializer(mode="wrap")
     def serialize_model(self, handler):
-        optional_fields = set(["ttl"])
-        nullable_fields = set(["ttl"])
+        optional_fields = set(["mode", "ttl"])
+        nullable_fields = set(["mode", "ttl"])
         serialized = handler(self)
         m = {}
 
