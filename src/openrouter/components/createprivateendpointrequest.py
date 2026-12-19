@@ -56,7 +56,7 @@ class CreatePrivateEndpointRequestTypedDict(TypedDict):
     declared_zdr: NotRequired[Nullable[bool]]
     r"""Attest that this deployment retains no prompt or completion data."""
     pricing: NotRequired[PrivateEndpointPricingTypedDict]
-    r"""Negotiated per-token rates reported for requests routed to this endpoint."""
+    r"""Negotiated per-token rates reported for requests routed to this endpoint. If you create an endpoint without `pricing`, `prompt` and `completion` default to 0, and Activity, Logs, and Broadcast exports report $0 cost for its requests."""
     settings: NotRequired[UpdatePrivateEndpointSettingsRequestTypedDict]
     r"""Capabilities and limits to set over the ones copied from the public endpoint for this model and provider (or from the model). Omitted fields keep the copied values."""
 
@@ -89,7 +89,7 @@ class CreatePrivateEndpointRequest(BaseModel):
     r"""Attest that this deployment retains no prompt or completion data."""
 
     pricing: Optional[PrivateEndpointPricing] = None
-    r"""Negotiated per-token rates reported for requests routed to this endpoint."""
+    r"""Negotiated per-token rates reported for requests routed to this endpoint. If you create an endpoint without `pricing`, `prompt` and `completion` default to 0, and Activity, Logs, and Broadcast exports report $0 cost for its requests."""
 
     settings: Optional[UpdatePrivateEndpointSettingsRequest] = None
     r"""Capabilities and limits to set over the ones copied from the public endpoint for this model and provider (or from the model). Omitted fields keep the copied values."""

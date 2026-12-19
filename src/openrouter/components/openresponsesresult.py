@@ -51,7 +51,10 @@ from .preview_websearchservertool import (
     PreviewWebSearchServerTool,
     PreviewWebSearchServerToolTypedDict,
 )
-from .promptcacheoptions import PromptCacheOptions, PromptCacheOptionsTypedDict
+from .promptcacheoptionsecho import (
+    PromptCacheOptionsEcho,
+    PromptCacheOptionsEchoTypedDict,
+)
 from .responsesinputtransformation import (
     ResponsesInputTransformation,
     ResponsesInputTransformationTypedDict,
@@ -498,8 +501,8 @@ class OpenResponsesResultTypedDict(TypedDict):
     previous_response_id: NotRequired[Nullable[str]]
     prompt: NotRequired[Nullable[StoredPromptTemplateTypedDict]]
     prompt_cache_key: NotRequired[Nullable[str]]
-    prompt_cache_options: NotRequired[Nullable[PromptCacheOptionsTypedDict]]
-    r"""Request-level prompt-cache controls. `mode: \"explicit\"` disables OpenAI-managed breakpoints so only blocks marked with `prompt_cache_breakpoint` are cached. `ttl` sets the minimum cache lifetime for every breakpoint the request writes: \"30m\" (default) or \"12h\" (billed at the higher 12h cache-write rate). Only supported by OpenAI GPT-5.6 and newer."""
+    prompt_cache_options: NotRequired[Nullable[PromptCacheOptionsEchoTypedDict]]
+    r"""The request's `prompt_cache_options` when it set `mode: \"explicit\"`. Null when the request omitted `prompt_cache_options` or used implicit mode."""
     reasoning: NotRequired[Nullable[BaseReasoningConfigTypedDict]]
     safety_identifier: NotRequired[Nullable[str]]
     service_tier: NotRequired[Nullable[str]]
@@ -579,8 +582,8 @@ class OpenResponsesResult(BaseModel):
 
     prompt_cache_key: OptionalNullable[str] = UNSET
 
-    prompt_cache_options: OptionalNullable[PromptCacheOptions] = UNSET
-    r"""Request-level prompt-cache controls. `mode: \"explicit\"` disables OpenAI-managed breakpoints so only blocks marked with `prompt_cache_breakpoint` are cached. `ttl` sets the minimum cache lifetime for every breakpoint the request writes: \"30m\" (default) or \"12h\" (billed at the higher 12h cache-write rate). Only supported by OpenAI GPT-5.6 and newer."""
+    prompt_cache_options: OptionalNullable[PromptCacheOptionsEcho] = UNSET
+    r"""The request's `prompt_cache_options` when it set `mode: \"explicit\"`. Null when the request omitted `prompt_cache_options` or used implicit mode."""
 
     reasoning: OptionalNullable[BaseReasoningConfig] = UNSET
 

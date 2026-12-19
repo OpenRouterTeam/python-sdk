@@ -337,7 +337,7 @@ class PrivateEndpoints(BaseSDK):
         :param declared_parameters: Parameters the upstream supports beyond the tested ones. Replaces the earlier declaration; tested and catalog-inherited parameters stay. Order and repeated names are ignored, but the list holds at most as many entries as there are declarable parameters, repeats included. `tool_choice` requires `tools` to be in this list or already on the endpoint and tested, listed by the catalog, or not declared by you. A catalog listing does not add `tools` to an endpoint that lacks it.
         :param declared_region: Attest where this deployment processes data.
         :param declared_zdr: Attest that this deployment retains no prompt or completion data.
-        :param pricing: Negotiated per-token rates reported for requests routed to this endpoint.
+        :param pricing: Negotiated per-token rates reported for requests routed to this endpoint. If you create an endpoint without `pricing`, `prompt` and `completion` default to 0, and Activity, Logs, and Broadcast exports report $0 cost for its requests.
         :param settings: Capabilities and limits to set over the ones copied from the public endpoint for this model and provider (or from the model). Omitted fields keep the copied values.
         :param retries: Override the default retry configuration for this method
         :param server_url: Override the default server URL for this method
@@ -558,7 +558,7 @@ class PrivateEndpoints(BaseSDK):
         :param declared_parameters: Parameters the upstream supports beyond the tested ones. Replaces the earlier declaration; tested and catalog-inherited parameters stay. Order and repeated names are ignored, but the list holds at most as many entries as there are declarable parameters, repeats included. `tool_choice` requires `tools` to be in this list or already on the endpoint and tested, listed by the catalog, or not declared by you. A catalog listing does not add `tools` to an endpoint that lacks it.
         :param declared_region: Attest where this deployment processes data.
         :param declared_zdr: Attest that this deployment retains no prompt or completion data.
-        :param pricing: Negotiated per-token rates reported for requests routed to this endpoint.
+        :param pricing: Negotiated per-token rates reported for requests routed to this endpoint. If you create an endpoint without `pricing`, `prompt` and `completion` default to 0, and Activity, Logs, and Broadcast exports report $0 cost for its requests.
         :param settings: Capabilities and limits to set over the ones copied from the public endpoint for this model and provider (or from the model). Omitted fields keep the copied values.
         :param retries: Override the default retry configuration for this method
         :param server_url: Override the default server URL for this method

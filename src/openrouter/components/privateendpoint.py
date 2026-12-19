@@ -41,7 +41,7 @@ class PrivateEndpointTypedDict(TypedDict):
     model_slug: Nullable[str]
     r"""Public model slug, or `null` when the model is no longer listed."""
     pricing: PrivateEndpointPricingTypedDict
-    r"""Negotiated per-token rates reported for requests routed to this endpoint."""
+    r"""Negotiated per-token rates reported for requests routed to this endpoint. If you create an endpoint without `pricing`, `prompt` and `completion` default to 0, and Activity, Logs, and Broadcast exports report $0 cost for its requests."""
     provider_name: str
     r"""Display name of the upstream provider."""
     provider_slug: Nullable[str]
@@ -84,7 +84,7 @@ class PrivateEndpoint(BaseModel):
     r"""Public model slug, or `null` when the model is no longer listed."""
 
     pricing: PrivateEndpointPricing
-    r"""Negotiated per-token rates reported for requests routed to this endpoint."""
+    r"""Negotiated per-token rates reported for requests routed to this endpoint. If you create an endpoint without `pricing`, `prompt` and `completion` default to 0, and Activity, Logs, and Broadcast exports report $0 cost for its requests."""
 
     provider_name: str
     r"""Display name of the upstream provider."""

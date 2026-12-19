@@ -8,7 +8,7 @@ from typing_extensions import NotRequired, TypedDict
 
 
 class PrivateEndpointPricingTypedDict(TypedDict):
-    r"""Negotiated per-token rates reported for requests routed to this endpoint."""
+    r"""Negotiated per-token rates reported for requests routed to this endpoint. If you create an endpoint without `pricing`, `prompt` and `completion` default to 0, and Activity, Logs, and Broadcast exports report $0 cost for its requests."""
 
     completion: str
     r"""USD per completion token, as a decimal string."""
@@ -21,7 +21,7 @@ class PrivateEndpointPricingTypedDict(TypedDict):
 
 
 class PrivateEndpointPricing(BaseModel):
-    r"""Negotiated per-token rates reported for requests routed to this endpoint."""
+    r"""Negotiated per-token rates reported for requests routed to this endpoint. If you create an endpoint without `pricing`, `prompt` and `completion` default to 0, and Activity, Logs, and Broadcast exports report $0 cost for its requests."""
 
     completion: str
     r"""USD per completion token, as a decimal string."""
