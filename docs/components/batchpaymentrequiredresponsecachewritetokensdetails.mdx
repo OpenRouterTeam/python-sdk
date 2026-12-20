@@ -1,0 +1,13 @@
+---
+title: "BatchPaymentRequiredResponseCacheWriteTokensDetails"
+---
+
+Breakdown of cache_write_tokens by cache TTL. Only returned when the provider bills cache writes by TTL.
+
+
+## Fields
+
+| Field                                            | Type                                             | Required                                         | Description                                      |
+| ------------------------------------------------ | ------------------------------------------------ | ------------------------------------------------ | ------------------------------------------------ |
+| `ttl_12h_tokens`                                 | *OptionalNullable[int]*                          | ➖                               | Cache-write tokens written with a 12-hour TTL.   |
+| `ttl_30m_tokens`                                 | *OptionalNullable[int]*                          | ➖                               | Cache-write tokens written with a 30-minute TTL. |

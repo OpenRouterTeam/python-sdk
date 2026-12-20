@@ -845,6 +845,8 @@ if TYPE_CHECKING:
     from .batchinputreference import BatchInputReference, BatchInputReferenceTypedDict
     from .batchlistitem import (
         BatchListItem,
+        BatchListItemCacheWriteTokensDetails,
+        BatchListItemCacheWriteTokensDetailsTypedDict,
         BatchListItemCompletionTokensDetails,
         BatchListItemCompletionTokensDetailsTypedDict,
         BatchListItemCompletionWindow,
@@ -870,6 +872,8 @@ if TYPE_CHECKING:
     from .batchliststatus import BatchListStatus
     from .batchobject import (
         BatchObject,
+        BatchObjectCacheWriteTokensDetails,
+        BatchObjectCacheWriteTokensDetailsTypedDict,
         BatchObjectCompletionTokensDetails,
         BatchObjectCompletionTokensDetailsTypedDict,
         BatchObjectCompletionWindow,
@@ -892,6 +896,8 @@ if TYPE_CHECKING:
         BatchOutputReferenceTypedDict,
     )
     from .batchpaymentrequiredresponse_error import (
+        BatchPaymentRequiredResponseCacheWriteTokensDetails,
+        BatchPaymentRequiredResponseCacheWriteTokensDetailsTypedDict,
         BatchPaymentRequiredResponseCompletionTokensDetails,
         BatchPaymentRequiredResponseCompletionTokensDetailsTypedDict,
         BatchPaymentRequiredResponseCompletionWindow,
@@ -924,6 +930,8 @@ if TYPE_CHECKING:
         AudioPcm2TypedDict,
         AudioTypedDict,
         BatchResult,
+        BatchResultCacheWriteTokensDetails,
+        BatchResultCacheWriteTokensDetailsTypedDict,
         BatchResultCompletionTokensDetails,
         BatchResultCompletionTokensDetailsTypedDict,
         BatchResultContent,
@@ -1113,6 +1121,10 @@ if TYPE_CHECKING:
     )
     from .byokkey import BYOKKey, BYOKKeyDeclaredRegion, BYOKKeyTypedDict
     from .byokproviderslug import BYOKProviderSlug
+    from .cachewritetokensdetails import (
+        CacheWriteTokensDetails,
+        CacheWriteTokensDetailsTypedDict,
+    )
     from .capabilitydescriptor import (
         CapabilityDescriptor,
         CapabilityDescriptorTypedDict,
@@ -2964,6 +2976,8 @@ if TYPE_CHECKING:
     from .imagegenerationstatus import ImageGenerationStatus
     from .imagegenerationusage import (
         ImageGenerationUsage,
+        ImageGenerationUsageCacheWriteTokensDetails,
+        ImageGenerationUsageCacheWriteTokensDetailsTypedDict,
         ImageGenerationUsageCompletionTokensDetails,
         ImageGenerationUsageCompletionTokensDetailsTypedDict,
         ImageGenerationUsagePromptTokensDetails,
@@ -6790,6 +6804,8 @@ __all__ = [
     "BatchInputReference",
     "BatchInputReferenceTypedDict",
     "BatchListItem",
+    "BatchListItemCacheWriteTokensDetails",
+    "BatchListItemCacheWriteTokensDetailsTypedDict",
     "BatchListItemCompletionTokensDetails",
     "BatchListItemCompletionTokensDetailsTypedDict",
     "BatchListItemCompletionWindow",
@@ -6811,6 +6827,8 @@ __all__ = [
     "BatchListResponseTypedDict",
     "BatchListStatus",
     "BatchObject",
+    "BatchObjectCacheWriteTokensDetails",
+    "BatchObjectCacheWriteTokensDetailsTypedDict",
     "BatchObjectCompletionTokensDetails",
     "BatchObjectCompletionTokensDetailsTypedDict",
     "BatchObjectCompletionWindow",
@@ -6829,6 +6847,8 @@ __all__ = [
     "BatchObjectUsageTypedDict",
     "BatchOutputReference",
     "BatchOutputReferenceTypedDict",
+    "BatchPaymentRequiredResponseCacheWriteTokensDetails",
+    "BatchPaymentRequiredResponseCacheWriteTokensDetailsTypedDict",
     "BatchPaymentRequiredResponseCompletionTokensDetails",
     "BatchPaymentRequiredResponseCompletionTokensDetailsTypedDict",
     "BatchPaymentRequiredResponseCompletionWindow",
@@ -6849,6 +6869,8 @@ __all__ = [
     "BatchProviderPreferencesOnlyTypedDict",
     "BatchProviderPreferencesTypedDict",
     "BatchResult",
+    "BatchResultCacheWriteTokensDetails",
+    "BatchResultCacheWriteTokensDetailsTypedDict",
     "BatchResultCompletionTokensDetails",
     "BatchResultCompletionTokensDetailsTypedDict",
     "BatchResultContent",
@@ -6967,6 +6989,8 @@ __all__ = [
     "BulkUnassignMembersResponse",
     "BulkUnassignMembersResponseTypedDict",
     "By",
+    "CacheWriteTokensDetails",
+    "CacheWriteTokensDetailsTypedDict",
     "CapabilityDescriptor",
     "CapabilityDescriptorTypedDict",
     "CapacityGuardrailPolicy",
@@ -8328,6 +8352,8 @@ __all__ = [
     "ImageGenerationStatus",
     "ImageGenerationTypedDict",
     "ImageGenerationUsage",
+    "ImageGenerationUsageCacheWriteTokensDetails",
+    "ImageGenerationUsageCacheWriteTokensDetailsTypedDict",
     "ImageGenerationUsageCompletionTokensDetails",
     "ImageGenerationUsageCompletionTokensDetailsTypedDict",
     "ImageGenerationUsagePromptTokensDetails",
@@ -11400,6 +11426,8 @@ _dynamic_imports: dict[str, str] = {
     "BatchInputReference": ".batchinputreference",
     "BatchInputReferenceTypedDict": ".batchinputreference",
     "BatchListItem": ".batchlistitem",
+    "BatchListItemCacheWriteTokensDetails": ".batchlistitem",
+    "BatchListItemCacheWriteTokensDetailsTypedDict": ".batchlistitem",
     "BatchListItemCompletionTokensDetails": ".batchlistitem",
     "BatchListItemCompletionTokensDetailsTypedDict": ".batchlistitem",
     "BatchListItemCompletionWindow": ".batchlistitem",
@@ -11421,6 +11449,8 @@ _dynamic_imports: dict[str, str] = {
     "BatchListResponseTypedDict": ".batchlistresponse",
     "BatchListStatus": ".batchliststatus",
     "BatchObject": ".batchobject",
+    "BatchObjectCacheWriteTokensDetails": ".batchobject",
+    "BatchObjectCacheWriteTokensDetailsTypedDict": ".batchobject",
     "BatchObjectCompletionTokensDetails": ".batchobject",
     "BatchObjectCompletionTokensDetailsTypedDict": ".batchobject",
     "BatchObjectCompletionWindow": ".batchobject",
@@ -11439,6 +11469,8 @@ _dynamic_imports: dict[str, str] = {
     "BatchObjectUsageTypedDict": ".batchobject",
     "BatchOutputReference": ".batchoutputreference",
     "BatchOutputReferenceTypedDict": ".batchoutputreference",
+    "BatchPaymentRequiredResponseCacheWriteTokensDetails": ".batchpaymentrequiredresponse_error",
+    "BatchPaymentRequiredResponseCacheWriteTokensDetailsTypedDict": ".batchpaymentrequiredresponse_error",
     "BatchPaymentRequiredResponseCompletionTokensDetails": ".batchpaymentrequiredresponse_error",
     "BatchPaymentRequiredResponseCompletionTokensDetailsTypedDict": ".batchpaymentrequiredresponse_error",
     "BatchPaymentRequiredResponseCompletionWindow": ".batchpaymentrequiredresponse_error",
@@ -11467,6 +11499,8 @@ _dynamic_imports: dict[str, str] = {
     "AudioPcm2TypedDict": ".batchresult",
     "AudioTypedDict": ".batchresult",
     "BatchResult": ".batchresult",
+    "BatchResultCacheWriteTokensDetails": ".batchresult",
+    "BatchResultCacheWriteTokensDetailsTypedDict": ".batchresult",
     "BatchResultCompletionTokensDetails": ".batchresult",
     "BatchResultCompletionTokensDetailsTypedDict": ".batchresult",
     "BatchResultContent": ".batchresult",
@@ -11613,6 +11647,8 @@ _dynamic_imports: dict[str, str] = {
     "BYOKKeyDeclaredRegion": ".byokkey",
     "BYOKKeyTypedDict": ".byokkey",
     "BYOKProviderSlug": ".byokproviderslug",
+    "CacheWriteTokensDetails": ".cachewritetokensdetails",
+    "CacheWriteTokensDetailsTypedDict": ".cachewritetokensdetails",
     "CapabilityDescriptor": ".capabilitydescriptor",
     "CapabilityDescriptorTypedDict": ".capabilitydescriptor",
     "UnknownCapabilityDescriptor": ".capabilitydescriptor",
@@ -12944,6 +12980,8 @@ _dynamic_imports: dict[str, str] = {
     "ImageGenerationServerToolConfigUnionTypedDict": ".imagegenerationservertoolconfig_union",
     "ImageGenerationStatus": ".imagegenerationstatus",
     "ImageGenerationUsage": ".imagegenerationusage",
+    "ImageGenerationUsageCacheWriteTokensDetails": ".imagegenerationusage",
+    "ImageGenerationUsageCacheWriteTokensDetailsTypedDict": ".imagegenerationusage",
     "ImageGenerationUsageCompletionTokensDetails": ".imagegenerationusage",
     "ImageGenerationUsageCompletionTokensDetailsTypedDict": ".imagegenerationusage",
     "ImageGenerationUsagePromptTokensDetails": ".imagegenerationusage",
