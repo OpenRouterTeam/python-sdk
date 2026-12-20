@@ -1,0 +1,22 @@
+---
+title: "CreditPurchaseStatus"
+---
+
+## Example Usage
+
+```python
+from openrouter.components import CreditPurchaseStatus
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
+value: CreditPurchaseStatus = "awaiting_payment"
+```
+
+
+## Values
+
+This is an open enum. Unrecognized values will not fail type checks.
+
+- `"awaiting_payment"`
+- `"processing"`
+- `"credited"`
+- `"failed"`

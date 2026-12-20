@@ -40,6 +40,14 @@ if TYPE_CHECKING:
         CreatePrivateEndpointValidationFailedResponseError,
         CreatePrivateEndpointValidationFailedResponseErrorData,
     )
+    from .creditpurchasepaymentrequired_error import (
+        CreditPurchasePaymentRequiredError,
+        CreditPurchasePaymentRequiredErrorData,
+    )
+    from .creditpurchaseunavailableresponse_error import (
+        CreditPurchaseUnavailableResponseError,
+        CreditPurchaseUnavailableResponseErrorData,
+    )
     from .edgenetworktimeoutresponse_error import (
         EdgeNetworkTimeoutResponseError,
         EdgeNetworkTimeoutResponseErrorData,
@@ -118,6 +126,10 @@ __all__ = [
     "ConflictUnion",
     "CreatePrivateEndpointValidationFailedResponseError",
     "CreatePrivateEndpointValidationFailedResponseErrorData",
+    "CreditPurchasePaymentRequiredError",
+    "CreditPurchasePaymentRequiredErrorData",
+    "CreditPurchaseUnavailableResponseError",
+    "CreditPurchaseUnavailableResponseErrorData",
     "EdgeNetworkTimeoutResponseError",
     "EdgeNetworkTimeoutResponseErrorData",
     "ForbiddenResponseError",
@@ -187,6 +199,10 @@ _dynamic_imports: dict[str, str] = {
     "UnprocessableEntityUnion": ".createprivateendpoint",
     "CreatePrivateEndpointValidationFailedResponseError": ".createprivateendpointvalidationfailedresponse_error",
     "CreatePrivateEndpointValidationFailedResponseErrorData": ".createprivateendpointvalidationfailedresponse_error",
+    "CreditPurchasePaymentRequiredError": ".creditpurchasepaymentrequired_error",
+    "CreditPurchasePaymentRequiredErrorData": ".creditpurchasepaymentrequired_error",
+    "CreditPurchaseUnavailableResponseError": ".creditpurchaseunavailableresponse_error",
+    "CreditPurchaseUnavailableResponseErrorData": ".creditpurchaseunavailableresponse_error",
     "EdgeNetworkTimeoutResponseError": ".edgenetworktimeoutresponse_error",
     "EdgeNetworkTimeoutResponseErrorData": ".edgenetworktimeoutresponse_error",
     "ForbiddenResponseError": ".forbiddenresponse_error",

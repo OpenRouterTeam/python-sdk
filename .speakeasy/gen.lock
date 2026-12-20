@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: 1cda274fc2d6608289ba96cc4ac7fdda
+  docChecksum: 5a6129def3ee376d02e90712351cc507
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.330
-  configChecksum: d79f8006ee3a870b51d710e8353bc7df
+  releaseVersion: 1.3.331
+  configChecksum: 477d88aa1178b9ab90630054f55a03a4
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: 2a65bb4f-0c13-40bd-af1c-8b03cac24166
-  pristine_commit_hash: 13bb034208172fd91a44f2b88dd8548acbaab3e7
-  pristine_tree_hash: 1f637655b4025e0775da3e8257e6bdb7397548af
+  generation_id: 1a30d644-1c17-47f6-8b32-3358654d5508
+  pristine_commit_hash: faf7acd6d7f664e586109ee7d2149bbd2ef3b4b2
+  pristine_tree_hash: 3e5dda26b9cacc8ba5faa9180269b9a7b92eb04f
 features:
   python:
     acceptHeaders: 3.0.0
@@ -3010,6 +3010,10 @@ trackedFiles:
     id: 18c828e8caf2
     last_write_checksum: sha1:15864c889443f988ce08115750422bd75e13d9a5
     pristine_git_object: 0e35826a6a7b996ab920dd470c120b3b8a6dc448
+  docs/components/createcreditpurchaserequest.mdx:
+    id: da7f8c231afd
+    last_write_checksum: sha1:6a60435201f6fa7ccb9c0ad025acc5a147351377
+    pristine_git_object: ed5f737d84f47e91771cfb95c0be9e4258806bbe
   docs/components/createexternaluserrequest.mdx:
     id: 10d107b37a9d
     last_write_checksum: sha1:63b57c9a55541e5ee9089220f70546c255d14f1c
@@ -3118,6 +3122,22 @@ trackedFiles:
     id: ee0c0ca3257e
     last_write_checksum: sha1:1acb9763bc3b8a97f694659561d0663b6f30cabf
     pristine_git_object: 4d6aaa938ec8be99727aa61cdfb7934bb35525b8
+  docs/components/creditpurchase.mdx:
+    id: 3c8e439bc73c
+    last_write_checksum: sha1:90de6930d55e20929401c4aaef12381b1e34fc61
+    pristine_git_object: 5e7a6c00d6622418bbdb8cdca208bd1514995985
+  docs/components/creditpurchaseresponse.mdx:
+    id: 3362f68dc469
+    last_write_checksum: sha1:2b20f870350ab29224f81e4557ee99c5dc940edc
+    pristine_git_object: f16c826c6475c34eaee2f66d2f61757ee0f042d0
+  docs/components/creditpurchasestatus.mdx:
+    id: 1fe8ab0ac276
+    last_write_checksum: sha1:4254634c0d751c662a29f4b4b1ac49622c090924
+    pristine_git_object: ee33100c2cc2c781ac0b92e009ca6a04fbdb48c6
+  docs/components/creditpurchaseunavailableresponseerror.mdx:
+    id: 3479e033bcc8
+    last_write_checksum: sha1:4afbbe7133537f1bd2fddd5d8ac594103499a342
+    pristine_git_object: bc40d8cb4b83951f204166e18d32e9ebac820e34
   docs/components/criterion.mdx:
     id: 1d364d0a735b
     last_write_checksum: sha1:5dd8cb9246af97470192d2aeab60b219ce29332e
@@ -6522,6 +6542,10 @@ trackedFiles:
     id: d9ad3a882dfc
     last_write_checksum: sha1:9220a0b7a07fccd4ff9dd98a6b82c0bb31783831
     pristine_git_object: 4fba1ef93184539b3ab5253a781b3cfd78bf68df
+  docs/components/metadata.mdx:
+    id: dd0229c90947
+    last_write_checksum: sha1:ca107570e2c501f8759c6fb598a5a9185f0575f2
+    pristine_git_object: 38bced300c7b2aa5487b19a1d8a91b5b1bc7c282
   docs/components/metadatalevel.mdx:
     id: f564e5e9a7d3
     last_write_checksum: sha1:e51f09243a346926c426f53b07865f5ed145511d
@@ -11566,6 +11590,14 @@ trackedFiles:
     id: f831a0a69a77
     last_write_checksum: sha1:5c6b87ba2e04f852a24e4fdd4208db478dbca86c
     pristine_git_object: 8e59dcc60e4629d9499856def1cfcbd118845206
+  docs/errors/creditpurchasepaymentrequirederror.mdx:
+    id: 309af0ac1bf5
+    last_write_checksum: sha1:1f234d7084df4dc59f77d267376a10b18c7335a9
+    pristine_git_object: 0cb14d7637f07db48becbc868d44bd4c1bc3bb74
+  docs/errors/creditpurchaseunavailableresponseerror.mdx:
+    id: e02e4a669c98
+    last_write_checksum: sha1:25a67a02fff613358c88f15bd428e42058ccb9b2
+    pristine_git_object: b1e0f477274c3fdd97888a11c3927429024f6ce5
   docs/errors/edgenetworktimeoutresponseerror.mdx:
     id: 203457916ba1
     last_write_checksum: sha1:d6b622991595b6e291699eff70ee909243204122
@@ -11910,6 +11942,22 @@ trackedFiles:
     id: 64271518d523
     last_write_checksum: sha1:4ef34a7fed7831125438acf8d2df2bcff656eb37
     pristine_git_object: 8949678782138a5bba9681118642f314bb70f636
+  docs/operations/createcreditspurchasesglobals.mdx:
+    id: 465cf7bed923
+    last_write_checksum: sha1:a656549d954d7fd9b9f966e784876a740ad93a1d
+    pristine_git_object: 3ea88e1559ee26dc736f81d7f05bc357b76b55c2
+  docs/operations/createcreditspurchasesrequest.mdx:
+    id: 535251c0b630
+    last_write_checksum: sha1:e6624cc094b17827fc753f4c95c0fc0aa4d66f01
+    pristine_git_object: e6cba6904fe41f3f2e710164fd8aa0dfb6152697
+  docs/operations/createcreditspurchasesresponse.mdx:
+    id: 150c8c18ff36
+    last_write_checksum: sha1:d548ffa158f7b8a25ef64d60b7c88a39ea0ab185
+    pristine_git_object: e5eb9b741297db023bd8bdfc3676e018cbb12cfa
+  docs/operations/createcreditspurchasessecurity.mdx:
+    id: 99b4b3638aa1
+    last_write_checksum: sha1:e400cd29b9aaca9045fb2c8f70d955c2301f891a
+    pristine_git_object: d306a5a618fb026bedb5399d41207148c023dde1
   docs/operations/createdecisionsglobals.mdx:
     id: b8a8f9f99144
     last_write_checksum: sha1:924c9a4ae7ac7e634d27a2ae42652d4bedb8dd13
@@ -12618,6 +12666,14 @@ trackedFiles:
     id: 727fad4bbdcd
     last_write_checksum: sha1:adff785b7c557c48b793c4c36d2f1b0843858b7c
     pristine_git_object: 9e4b2bd5c678e1bfd0cb344ec90d1ce64700e638
+  docs/operations/getcreditpurchasessetupguideglobals.mdx:
+    id: c22de10a770e
+    last_write_checksum: sha1:d85c239851d2d086d1c38fbafdb337293c7c2749
+    pristine_git_object: 5aecd48634b4b799c3be4e29206310d1c3ecd747
+  docs/operations/getcreditpurchasessetupguiderequest.mdx:
+    id: 6d343749c813
+    last_write_checksum: sha1:bc29bdba460c1717eb8073cc259ecf0881fe0219
+    pristine_git_object: 0d9a89237536d9f8c73221a9042a7870e58af1ff
   docs/operations/getcreditsdata.mdx:
     id: 24936b7229aa
     last_write_checksum: sha1:7aeb0f2371a810cd68413ef0a708a5722c1369f8
@@ -13082,6 +13138,34 @@ trackedFiles:
     id: 54073da72503
     last_write_checksum: sha1:80c94643c1306116fdd2069614dc4b63bc75ff8b
     pristine_git_object: 0be55b6db3088f83f153451eef4e9ff8f445faba
+  docs/operations/listcreditspurchasesglobals.mdx:
+    id: a72bf4397416
+    last_write_checksum: sha1:3949689d8ad2aa47ac9d4516f24761ef990b5094
+    pristine_git_object: 638593847287a70bd1af2fbc2a38d359a44769bd
+  docs/operations/listcreditspurchasesrequest.mdx:
+    id: a7fa1441bd46
+    last_write_checksum: sha1:aec0440bf7786f0d43280c19ba5cf586a38dcd40
+    pristine_git_object: ba30b1d4a512c3477de107204db031b23aff08a8
+  docs/operations/listcreditspurchasessecurity.mdx:
+    id: c7615a36d0fa
+    last_write_checksum: sha1:9fe0c70131cf7e99c03ea33bb1b8bf5330d07dcb
+    pristine_git_object: 501ad54a9ffc038ec8ea29fa2c0381ad2c558c2b
+  docs/operations/listcreditspurchasessetupglobals.mdx:
+    id: 02440eb3c6b9
+    last_write_checksum: sha1:0d676d81cc0f27f8a2d6453152e0a00d6a240a3d
+    pristine_git_object: dc0ef05f01ecb58d2cd22c39d815076843fd466a
+  docs/operations/listcreditspurchasessetuprequest.mdx:
+    id: e6d818377e01
+    last_write_checksum: sha1:72e316f4dd35fd64f0bfe26d5e23187182971aea
+    pristine_git_object: c6c2cbd6b7b07f81c2b61d585054e3e81ea9f66d
+  docs/operations/listcreditspurchasesskillmdglobals.mdx:
+    id: 2813d6d6dd20
+    last_write_checksum: sha1:a47408a6d54a6ce822ef6e862486911754e62673
+    pristine_git_object: b6a6318a78842d6327b88138420f3682834b39d7
+  docs/operations/listcreditspurchasesskillmdrequest.mdx:
+    id: 432630ada1b6
+    last_write_checksum: sha1:525e1d3571448d3c55f33845e31168530d625536
+    pristine_git_object: ce8ba146f313097e74c8a012ae9b57f6ada9b791
   docs/operations/listdata.mdx:
     id: 949d8d9f5ac7
     last_write_checksum: sha1:604be3c0ccfcb7b6628afe03225a16730956d11e
@@ -14064,8 +14148,8 @@ trackedFiles:
     pristine_git_object: 6e78385af560c821cd7670e757d08bada88647b6
   docs/sdks/credits/README.mdx:
     id: 2ba51de8de3f
-    last_write_checksum: sha1:c2b03f421d97f8f6edc4ced9111fe003e6222851
-    pristine_git_object: 92d3458908c8fb9b2179d355a5b151829b6a207b
+    last_write_checksum: sha1:36bb9abde8c34c2a7b4ecefb8f30afd173bbc19f
+    pristine_git_object: b610d652647e42201db5ea11fc3bb8d8d2cc339d
   docs/sdks/datasets/README.mdx:
     id: 15e5ab0183de
     last_write_checksum: sha1:9abd85d051d2829c107a9a00bdc66338b5aaa724
@@ -14196,8 +14280,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:3f4c5f7614cc4d4543b0388e8cf88aff5c1a8612
-    pristine_git_object: 17edfa57b3509b585e7908ce2f5b74acbd2faacc
+    last_write_checksum: sha1:e68486261d3c9d7534fd89c3913992ac01fc6e1a
+    pristine_git_object: 3257c4c3de03ea8b2c4f301cab04e7baae16d46c
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -14224,8 +14308,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:4f303e999e37843ba46835846ac0250a6446c89c
-    pristine_git_object: 2185d956059dc2235ed33529aa48c5489ede7d70
+    last_write_checksum: sha1:4db61f8c0421831f4433cc89410313a11340a7b2
+    pristine_git_object: 46ea13a4ee72092fc1eef0d8b6676ef00e3042fc
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:a88e00e06fe5d27c1ac7cf80e826fdf973118f66
@@ -14280,8 +14364,8 @@ trackedFiles:
     pristine_git_object: ad3d247954547814054c01989a2dff3d12b3e4e1
   src/openrouter/components/__init__.py:
     id: 81754e97b3f4
-    last_write_checksum: sha1:84e657c5658801af5938c46d7903436c84dbcf49
-    pristine_git_object: 9fa8d8794c058d72ac041e63fdb99b10bd338747
+    last_write_checksum: sha1:3527aead62d273060d17010dd8e437fe01542577
+    pristine_git_object: 857a90d4b2c3e698e4a83dc59b4a9ebc3c8d6765
   src/openrouter/components/aabenchmarkentry.py:
     id: e2e0f0b48c82
     last_write_checksum: sha1:57fe329677086f8b01da4a0acc866df4a55a4909
@@ -15550,6 +15634,10 @@ trackedFiles:
     id: b1885e7ca14b
     last_write_checksum: sha1:9d5d180cc25c7261ab424674adeedfd8fc013da5
     pristine_git_object: c85918bd0652f52123c656ad59d11c7231a04697
+  src/openrouter/components/createcreditpurchaserequest.py:
+    id: ccd61c99ad91
+    last_write_checksum: sha1:5146b2167d9443c2f6f97ea927b639256fd8beef
+    pristine_git_object: 39f04412412ec22eb13bf7110b1ddaf4720eada5
   src/openrouter/components/createexternaluserrequest.py:
     id: 34c26d8d246d
     last_write_checksum: sha1:5e1419d56df9bbb0003fa01bec9e19657f6ab1ae
@@ -15626,6 +15714,18 @@ trackedFiles:
     id: 986d9ff993c1
     last_write_checksum: sha1:7e9028b437a9e33a7541ba222cf01e6629f5c74d
     pristine_git_object: 54c7b43902b4c72a43cf4ea1fa965edbdecb5304
+  src/openrouter/components/creditpurchase.py:
+    id: 0ee51ded4ecb
+    last_write_checksum: sha1:ac138bd44eb20bc52ab736ceaf02628b4df0f753
+    pristine_git_object: ce795f4333007902435df454204e10bd5f88bbac
+  src/openrouter/components/creditpurchaseresponse.py:
+    id: 4a050f04e5e0
+    last_write_checksum: sha1:4d8937e095789707d9f4c836d1aff5b0dbb543e2
+    pristine_git_object: b5868d42bcad58b851c262eef6b6eec099f258b9
+  src/openrouter/components/creditpurchaseunavailableresponse_error.py:
+    id: 5aaf153fce21
+    last_write_checksum: sha1:2a1bbeb687113e2717116c414cebe8d86b1ec9d8
+    pristine_git_object: 810458af1eeb3b7e2cb4e0db9086e1a756e5874c
   src/openrouter/components/currenttimereminderitem.py:
     id: 8a0b6d95350f
     last_write_checksum: sha1:aab3409427f126db00ab27018e14886534c51e21
@@ -18756,8 +18856,8 @@ trackedFiles:
     pristine_git_object: 55c0e653069a33dbd4a5763b79b889df5dd7e8d3
   src/openrouter/credits.py:
     id: cdc961937101
-    last_write_checksum: sha1:2710146909d99763018ac66476c17a75b1309d14
-    pristine_git_object: 79c2a22fb32b2a74682610f789805dc756f169f6
+    last_write_checksum: sha1:088f90e43c0cd60986bb3370c4d78fde4adfe436
+    pristine_git_object: 354e467da2f3ec9dd4f6893fd0c9546b0695b187
   src/openrouter/datasets.py:
     id: 2378f80d1d6a
     last_write_checksum: sha1:7bc2854b9c08b1e50d69b1e94fca80859ca0a0ac
@@ -18776,8 +18876,8 @@ trackedFiles:
     pristine_git_object: 6597bc3d049c7cfcd9c192be377926a10174a5f3
   src/openrouter/errors/__init__.py:
     id: 366154d0d60a
-    last_write_checksum: sha1:6fafacd44c5292a1e912f303f772489ddcf2d58b
-    pristine_git_object: 1c1e5eda3c2004a0f165cf3752117523a44ec1bb
+    last_write_checksum: sha1:e177931cd4974e87b1441e3c422214e7d4d60abc
+    pristine_git_object: ed0ce8c1b4c5d99c37898eb6728823d30d664e19
   src/openrouter/errors/badgatewayresponse_error.py:
     id: 818c3605ce23
     last_write_checksum: sha1:f0307bff4a47f950c514d7d47de5690cac871bbb
@@ -18810,6 +18910,14 @@ trackedFiles:
     id: 12cf6c010e76
     last_write_checksum: sha1:ed554486f175f167ce42b0c097379bf9d4efff7c
     pristine_git_object: ec41f38f8faeb0c553e52ba651f7875ae9583ef9
+  src/openrouter/errors/creditpurchasepaymentrequired_error.py:
+    id: 7f02a74e1194
+    last_write_checksum: sha1:b84dafe7d451d7ab866b2a66b84c377afb8a62c9
+    pristine_git_object: bbd726c9ffb51bdd5267f9892f73799b792ccc83
+  src/openrouter/errors/creditpurchaseunavailableresponse_error.py:
+    id: a51a0b1b1ae2
+    last_write_checksum: sha1:0b8bcb8bde46747755fdd3afc69f31d52a1d44e8
+    pristine_git_object: 590bc52bf304a7efdccd39c56786686784ae01ca
   src/openrouter/errors/edgenetworktimeoutresponse_error.py:
     id: 2a740d29452a
     last_write_checksum: sha1:e8d9e63398fd03823e74e41ef7db8be0a40e91aa
@@ -18948,8 +19056,8 @@ trackedFiles:
     pristine_git_object: 86578b5ee60e9cdd270e99cc80be87f4fa63f6d6
   src/openrouter/operations/__init__.py:
     id: 9afcea1e7161
-    last_write_checksum: sha1:e363e24fdffe117da854ee45a4e154c31d6d4504
-    pristine_git_object: a0b09fd5173b6c27566da149f7cbe718276eee6b
+    last_write_checksum: sha1:5d5b75874e11c3a9f75618d9a0cdfac215a8aa5f
+    pristine_git_object: c4b78cc8bfb4d7997ac0bafb58d67b9a0b005bf7
   src/openrouter/operations/activateprivateendpoint.py:
     id: 3b39eec5d66f
     last_write_checksum: sha1:9406e6b3d38c82895fd795f637702ef579cc6d36
@@ -19046,6 +19154,10 @@ trackedFiles:
     id: 9028e232d5b3
     last_write_checksum: sha1:008719425f10fc7af01b07bc80ff57f875b6c0b2
     pristine_git_object: c34b9ff0ce3f9eb993bc7b99bd3a5bbfc24296f6
+  src/openrouter/operations/createcreditspurchases.py:
+    id: 0b3e22541d8b
+    last_write_checksum: sha1:09d9558ae0e1b8b70d352870e452f2b9ef1a6413
+    pristine_git_object: 464e9cd70e907e87f30ec268ec467dffe6dcef6f
   src/openrouter/operations/createdecisions.py:
     id: c2c0a122d4ee
     last_write_checksum: sha1:023883b0434d51a51f7ef4c2838bf857f23be177
@@ -19310,6 +19422,10 @@ trackedFiles:
     id: 7b8249f30861
     last_write_checksum: sha1:d0993761976ab52e86456926d0823e7a9585af5a
     pristine_git_object: 2457627bcc5a9871b202cabfdf98d24711db1032
+  src/openrouter/operations/getcreditpurchasessetupguide.py:
+    id: bafef614c7e3
+    last_write_checksum: sha1:3f49bfa2fd9ae63e7444b1a7982e1b8bfff287d3
+    pristine_git_object: c5ce0fdccba9a0ffc97b239c5736a5e312c68aa3
   src/openrouter/operations/getcredits.py:
     id: 83155df53da5
     last_write_checksum: sha1:378439cce1caaa094d992c5d007f455b8469424d
@@ -19482,6 +19598,18 @@ trackedFiles:
     id: 7a30b9291c76
     last_write_checksum: sha1:937c9fb30fd651d28793340285b3389518b26d96
     pristine_git_object: 66670139b6cee0fe41d3aeac9ad1be9671f2b501
+  src/openrouter/operations/listcreditspurchases.py:
+    id: 914097c987e8
+    last_write_checksum: sha1:adf546ef5143d5f1c34aa83d83db322188004664
+    pristine_git_object: 06ce18b90887d00a23283dda2d0919d0683b1eb7
+  src/openrouter/operations/listcreditspurchasessetup.py:
+    id: c7cfe7efce84
+    last_write_checksum: sha1:d31cd0cc568b732485c2cb8b43221f7306d4b653
+    pristine_git_object: a04245c2df9aad7668403ff8a6a09561d1ab1c8d
+  src/openrouter/operations/listcreditspurchasesskill_md.py:
+    id: 3eb1083e779d
+    last_write_checksum: sha1:c77661ab4971037699fd9b62f781e889736461bd
+    pristine_git_object: 60942acbfa1a49929191ace32c4636cb2607a94a
   src/openrouter/operations/listembeddingsmodels.py:
     id: bf749a1f23d6
     last_write_checksum: sha1:e7d73cc16cdb10bf4b6ca61eebd7cc7996605a7a
@@ -25830,12 +25958,76 @@ examples:
           application/json: {"error": {"code": 404, "message": "Resource not found"}}
         "500":
           application/json: {"error": {"code": 500, "message": "Internal Server Error"}}
+  getCreditPurchasesSetupGuide:
+    speakeasy-default-get-credit-purchases-setup-guide:
+      responses:
+        "200":
+          text/markdown: "<value>"
+  createCreditsPurchases:
+    speakeasy-default-create-credits-purchases:
+      parameters:
+        header:
+          idempotency-key: "6f1f7f0e-2b1a-4f57-9a43-3c1f6f3e8b0d"
+      requestBody:
+        application/json: {"credit_amount_usd": "25.00"}
+      responses:
+        "202":
+          application/json: {"data": {"created_at": "1719892288142", "credit_amount_usd": "<value>", "failure_reason": "<value>", "id": "<id>", "network": "<value>", "platform_fee_usd": "<value>", "protocol": "<value>", "status": "credited", "total_charged_usd": "<value>"}}
+        "400":
+          application/json: {"error": {"code": 400, "message": "Invalid request parameters"}}
+        "401":
+          application/json: {"error": {"code": 401, "message": "Missing Authentication header"}}
+        "402":
+          application/problem+json: {"setup": "https://openrouter.ai/api/v1/credits/purchases/setup", "status": 539.86, "title": "<value>", "type": "https://paymentauth.org/problems/payment-required"}
+        "403":
+          application/json: {"error": {"code": 403, "message": "Only management keys can perform this operation"}}
+        "404":
+          application/json: {"error": {"code": 404, "message": "Resource not found"}}
+        "409":
+          application/json: {"error": {"code": 409, "message": "Resource conflict. Please try again later."}}
+        "429":
+          application/json: {"error": {"code": 429, "message": "Rate limit exceeded"}}
+        "500":
+          application/json: {"error": {"code": 500, "message": "Internal Server Error"}}
+        "503":
+          application/json: {"error": {"code": 503, "message": "The payment transfer could not be confirmed; poll the purchase before retrying"}}
+  listCreditsPurchases:
+    speakeasy-default-list-credits-purchases:
+      parameters:
+        path:
+          id: "<id>"
+      responses:
+        "200":
+          application/json: {"data": {"created_at": "1725146341012", "credit_amount_usd": "<value>", "failure_reason": "<value>", "id": "<id>", "network": "<value>", "platform_fee_usd": "<value>", "protocol": "<value>", "status": "awaiting_payment", "total_charged_usd": "<value>"}}
+        "400":
+          application/json: {"error": {"code": 400, "message": "Invalid request parameters"}}
+        "401":
+          application/json: {"error": {"code": 401, "message": "Missing Authentication header"}}
+        "403":
+          application/json: {"error": {"code": 403, "message": "Only management keys can perform this operation"}}
+        "404":
+          application/json: {"error": {"code": 404, "message": "Resource not found"}}
+        "429":
+          application/json: {"error": {"code": 429, "message": "Rate limit exceeded"}}
+        "500":
+          application/json: {"error": {"code": 500, "message": "Internal Server Error"}}
+        "503":
+          application/json: {"error": {"code": 503, "message": "Service temporarily unavailable"}}
+  listCreditsPurchasesSetup:
+    speakeasy-default-list-credits-purchases-setup:
+      responses:
+        "200":
+          text/markdown: "<value>"
+  listCreditsPurchasesSKILL.md:
+    speakeasy-default-list-credits-purchases-SKILL-md:
+      responses:
+        "200":
+          text/markdown: "<value>"
 examplesVersion: 1.0.2
 releaseNotes: |
   ## Python SDK Changes:
-  * `open_router.analytics.get_analytics_meta()`:  `error.status[429]` **Added**
-  * `open_router.analytics.query_analytics()`:  `error.status[429]` **Added**
-  * `open_router.batch.create_batches()`:  `response.results[].response.body.union(OpenResponsesResult).warnings` **Added**
-  * `open_router.batch.get_batches()`:  `response.results[].response.body.union(OpenResponsesResult).warnings` **Added**
-  * `open_router.batch.cancel()`:  `response.results[].response.body.union(OpenResponsesResult).warnings` **Added**
-  * `open_router.batch.get_results()`:  `response.data[].response.body.union(OpenResponsesResult).warnings` **Added**
+  * `open_router.credits.get_credit_purchases_setup_guide()`: **Added**
+  * `open_router.credits.create_credits_purchases()`: **Added**
+  * `open_router.credits.list_credits_purchases()`: **Added**
+  * `open_router.credits.list_credits_purchases_setup()`: **Added**
+  * `open_router.credits.list_credits_purchases_skill.md()`: **Added**
