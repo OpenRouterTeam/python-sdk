@@ -1693,6 +1693,10 @@ if TYPE_CHECKING:
         CreateCapacityGuardrailPolicyRequestPolicyType,
         CreateCapacityGuardrailPolicyRequestTypedDict,
     )
+    from .createcreditpurchaserequest import (
+        CreateCreditPurchaseRequest,
+        CreateCreditPurchaseRequestTypedDict,
+    )
     from .createexternaluserrequest import (
         CreateExternalUserRequest,
         CreateExternalUserRequestTypedDict,
@@ -1777,6 +1781,21 @@ if TYPE_CHECKING:
     from .createworkspaceresponse import (
         CreateWorkspaceResponse,
         CreateWorkspaceResponseTypedDict,
+    )
+    from .creditpurchase import (
+        CreditPurchase,
+        CreditPurchaseStatus,
+        CreditPurchaseTypedDict,
+    )
+    from .creditpurchaseresponse import (
+        CreditPurchaseResponse,
+        CreditPurchaseResponseTypedDict,
+    )
+    from .creditpurchaseunavailableresponse_error import (
+        CreditPurchaseUnavailableResponseError,
+        CreditPurchaseUnavailableResponseErrorTypedDict,
+        Metadata,
+        MetadataTypedDict,
     )
     from .currenttimereminderitem import (
         CurrentTimeReminderItem,
@@ -7416,6 +7435,8 @@ __all__ = [
     "CreateCapacityGuardrailPolicyRequest",
     "CreateCapacityGuardrailPolicyRequestPolicyType",
     "CreateCapacityGuardrailPolicyRequestTypedDict",
+    "CreateCreditPurchaseRequest",
+    "CreateCreditPurchaseRequestTypedDict",
     "CreateExternalUserRequest",
     "CreateExternalUserRequestTypedDict",
     "CreateGuardrailRequest",
@@ -7463,6 +7484,13 @@ __all__ = [
     "CreateWorkspaceRequestTypedDict",
     "CreateWorkspaceResponse",
     "CreateWorkspaceResponseTypedDict",
+    "CreditPurchase",
+    "CreditPurchaseResponse",
+    "CreditPurchaseResponseTypedDict",
+    "CreditPurchaseStatus",
+    "CreditPurchaseTypedDict",
+    "CreditPurchaseUnavailableResponseError",
+    "CreditPurchaseUnavailableResponseErrorTypedDict",
     "Criterion",
     "CriterionTypedDict",
     "Crop",
@@ -8839,7 +8867,9 @@ __all__ = [
     "MessagesToolSearchToolSearchResult",
     "MessagesToolSearchToolSearchResultType",
     "MessagesToolSearchToolSearchResultTypedDict",
+    "Metadata",
     "MetadataLevel",
+    "MetadataTypedDict",
     "MismatchBehavior",
     "Mode",
     "ModeAuto",
@@ -12045,6 +12075,8 @@ _dynamic_imports: dict[str, str] = {
     "CreateCapacityGuardrailPolicyRequest": ".createcapacityguardrailpolicyrequest",
     "CreateCapacityGuardrailPolicyRequestPolicyType": ".createcapacityguardrailpolicyrequest",
     "CreateCapacityGuardrailPolicyRequestTypedDict": ".createcapacityguardrailpolicyrequest",
+    "CreateCreditPurchaseRequest": ".createcreditpurchaserequest",
+    "CreateCreditPurchaseRequestTypedDict": ".createcreditpurchaserequest",
     "CreateExternalUserRequest": ".createexternaluserrequest",
     "CreateExternalUserRequestTypedDict": ".createexternaluserrequest",
     "CreateGuardrailRequest": ".createguardrailrequest",
@@ -12092,6 +12124,15 @@ _dynamic_imports: dict[str, str] = {
     "CreateWorkspaceRequestTypedDict": ".createworkspacerequest",
     "CreateWorkspaceResponse": ".createworkspaceresponse",
     "CreateWorkspaceResponseTypedDict": ".createworkspaceresponse",
+    "CreditPurchase": ".creditpurchase",
+    "CreditPurchaseStatus": ".creditpurchase",
+    "CreditPurchaseTypedDict": ".creditpurchase",
+    "CreditPurchaseResponse": ".creditpurchaseresponse",
+    "CreditPurchaseResponseTypedDict": ".creditpurchaseresponse",
+    "CreditPurchaseUnavailableResponseError": ".creditpurchaseunavailableresponse_error",
+    "CreditPurchaseUnavailableResponseErrorTypedDict": ".creditpurchaseunavailableresponse_error",
+    "Metadata": ".creditpurchaseunavailableresponse_error",
+    "MetadataTypedDict": ".creditpurchaseunavailableresponse_error",
     "CurrentTimeReminderItem": ".currenttimereminderitem",
     "CurrentTimeReminderItemType": ".currenttimereminderitem",
     "CurrentTimeReminderItemTypedDict": ".currenttimereminderitem",
