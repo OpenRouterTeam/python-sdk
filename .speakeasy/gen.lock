@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: 8f2398c9909f789a576ea298277ade37
+  docChecksum: 1cda274fc2d6608289ba96cc4ac7fdda
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.329
-  configChecksum: f2321a31436cf7b83788afa80ecad3f4
+  releaseVersion: 1.3.330
+  configChecksum: d79f8006ee3a870b51d710e8353bc7df
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: b01013e2-308c-48a1-9e01-54e533724394
-  pristine_commit_hash: 17283d76b93188b4130610a035b4573957b4a2ca
-  pristine_tree_hash: 0a39604487b5873e1376de83a5ecea76f8004377
+  generation_id: 2a65bb4f-0c13-40bd-af1c-8b03cac24166
+  pristine_commit_hash: 13bb034208172fd91a44f2b88dd8548acbaab3e7
+  pristine_tree_hash: 1f637655b4025e0775da3e8257e6bdb7397548af
 features:
   python:
     acceptHeaders: 3.0.0
@@ -7420,8 +7420,8 @@ trackedFiles:
     pristine_git_object: 09effe2d3fe45536c8b0aa0f23c02ce19b15f62c
   docs/components/openresponsesresult.mdx:
     id: d0fed85674d2
-    last_write_checksum: sha1:7f885a8c2eafb8f6669659e3b6c740d3e170b447
-    pristine_git_object: dc78085984aa45629d5af1223055bbdbd8d3d2eb
+    last_write_checksum: sha1:0ed0e08f5b0a3ae21a3628996716cc321227aadc
+    pristine_git_object: 4b7f7bd190c0a0779a631cb05163afd683ec1990
   docs/components/openresponsesresultaccessprograms.mdx:
     id: 8bdc604d9577
     last_write_checksum: sha1:e5af38fcce3b2ccabc68b0b963f244618c10fafa
@@ -14024,8 +14024,8 @@ trackedFiles:
     pristine_git_object: 8230fbf1f29c2e5c00622ad580a698ee6f87f52f
   docs/sdks/analytics/README.mdx:
     id: 281aa5320be1
-    last_write_checksum: sha1:984e85cd55b6d94519639d6edde6f78f9f718c2d
-    pristine_git_object: 3c7aefdd34ebdbf5464fbf2158f1ce55128f59f2
+    last_write_checksum: sha1:097316f59b83bf0b8c8964e47132ae81c7a70c8d
+    pristine_git_object: f28de05e8a881a4b83b31451046dc129211ddc10
   docs/sdks/apikeys/README.mdx:
     id: 27fcaae1c346
     last_write_checksum: sha1:d741b9dff1c02f27d07f5cedbf288c26c9bf79e5
@@ -14196,8 +14196,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:b1caca682da4356e150661e9ddb637ca40e13cc0
-    pristine_git_object: 170dcc2e970d998639d18acfc2aa670de56f08ec
+    last_write_checksum: sha1:3f4c5f7614cc4d4543b0388e8cf88aff5c1a8612
+    pristine_git_object: 17edfa57b3509b585e7908ce2f5b74acbd2faacc
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -14224,8 +14224,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:a1fd8d10f645ea8dfb2ed8c5ddec8a89447863ba
-    pristine_git_object: a80145f9d01d594c97b1233ee35a289b55023e8f
+    last_write_checksum: sha1:4f303e999e37843ba46835846ac0250a6446c89c
+    pristine_git_object: 2185d956059dc2235ed33529aa48c5489ede7d70
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:a88e00e06fe5d27c1ac7cf80e826fdf973118f66
@@ -14236,8 +14236,8 @@ trackedFiles:
     pristine_git_object: 1f33453b1683cff8c936336d96c6a4e9e334206c
   src/openrouter/analytics.py:
     id: cb406b5aaabb
-    last_write_checksum: sha1:b92ff072820c0c81cf99ea1968ea9aaf40386581
-    pristine_git_object: b4b86a4ab759e2d1419565bb7aa9b81f5ca34672
+    last_write_checksum: sha1:aaf0f653e337c04573112d44b2ea3797b5c67189
+    pristine_git_object: c89b9a9d83a538f836ae7b35f57dbaefbc75e8b0
   src/openrouter/api_key_tags.py:
     id: 850d99a47746
     last_write_checksum: sha1:30da8f78ee929e6ad366f1d3fa8469ad19c74d67
@@ -17156,8 +17156,8 @@ trackedFiles:
     pristine_git_object: 08d990d8cc07b7928158fc55784cd9d613f4c58b
   src/openrouter/components/openresponsesresult.py:
     id: 78f7e33b19e6
-    last_write_checksum: sha1:b0a2905112543302bdb3eb4c79af298c482f24ca
-    pristine_git_object: f5145bf3345ebaaaca9af80a545cd9d13306a122
+    last_write_checksum: sha1:849c070f736d12f67bf4a85b502b2190139fd6af
+    pristine_git_object: 17951d8ad0044c3b0d43ce0e24dd3a128a518be5
   src/openrouter/components/openrouterfile.py:
     id: df1961bcb130
     last_write_checksum: sha1:1a9a1b1e640f4d0ef78ce0caa160b5ab342f02cc
@@ -20821,6 +20821,8 @@ examples:
           application/json: {"error": {"code": 403, "message": "Only management keys can perform this operation"}}
         "500":
           application/json: {"error": {"code": 500, "message": "Internal Server Error"}}
+        "429":
+          application/json: {"error": {"code": 429, "message": "Rate limit exceeded"}}
   queryAnalytics:
     speakeasy-default-query-analytics:
       requestBody:
@@ -20838,6 +20840,8 @@ examples:
           application/json: {"error": {"code": 408, "message": "Operation timed out. Please try again later."}}
         "500":
           application/json: {"error": {"code": 500, "message": "Internal Server Error"}}
+        "429":
+          application/json: {"error": {"code": 429, "message": "Rate limit exceeded"}}
   createAudioSpeech:
     speakeasy-default-create-audio-speech:
       requestBody:
@@ -25827,4 +25831,11 @@ examples:
         "500":
           application/json: {"error": {"code": 500, "message": "Internal Server Error"}}
 examplesVersion: 1.0.2
-releaseNotes: "## Python SDK Changes:\n* `open_router.batch.list()`:  `response.data[].usage.prompt_tokens_details.cache_write_tokens_details` **Added**\n* `open_router.batch.create_batches()`:  `response` **Changed**\n* `open_router.batch.get_batches()`: \n  *  `response` **Changed**\n  *  `error.usage.prompt_tokens_details.cache_write_tokens_details` **Added**\n* `open_router.batch.cancel()`:  `response` **Changed**\n* `open_router.batch.get_results()`: \n  *  `response.data[].response.body` **Changed**\n  *  `error.usage.prompt_tokens_details.cache_write_tokens_details` **Added**\n* `open_router.images.create_job()`:  `response.usage.prompt_tokens_details.cache_write_tokens_details` **Added**\n* `open_router.images.get_job()`:  `response.usage.prompt_tokens_details.cache_write_tokens_details` **Added**\n"
+releaseNotes: |
+  ## Python SDK Changes:
+  * `open_router.analytics.get_analytics_meta()`:  `error.status[429]` **Added**
+  * `open_router.analytics.query_analytics()`:  `error.status[429]` **Added**
+  * `open_router.batch.create_batches()`:  `response.results[].response.body.union(OpenResponsesResult).warnings` **Added**
+  * `open_router.batch.get_batches()`:  `response.results[].response.body.union(OpenResponsesResult).warnings` **Added**
+  * `open_router.batch.cancel()`:  `response.results[].response.body.union(OpenResponsesResult).warnings` **Added**
+  * `open_router.batch.get_results()`:  `response.data[].response.body.union(OpenResponsesResult).warnings` **Added**

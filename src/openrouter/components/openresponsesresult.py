@@ -534,6 +534,8 @@ class OpenResponsesResultTypedDict(TypedDict):
     openrouter_metadata: NotRequired[OpenRouterMetadataTypedDict]
     safeguard_results: NotRequired[List[OpenResponsesResultSafeguardResultTypedDict]]
     r"""The safeguard verdict for each client tool call of this response: OpenRouter Armor's, or the provider's own server-side safeguard results when it evaluated them. Present whenever a safeguard evaluated the response (even when nothing was flagged). Independent of the `openrouter_metadata` opt-in."""
+    warnings: NotRequired[List[str]]
+    r"""Notices about how OpenRouter served the request, e.g. a 12h prompt cache setting that was not applied because the provider does not support 12h. Absent when there are none."""
 
 
 class OpenResponsesResult(BaseModel):
@@ -631,6 +633,9 @@ class OpenResponsesResult(BaseModel):
     safeguard_results: Optional[List[OpenResponsesResultSafeguardResult]] = None
     r"""The safeguard verdict for each client tool call of this response: OpenRouter Armor's, or the provider's own server-side safeguard results when it evaluated them. Present whenever a safeguard evaluated the response (even when nothing was flagged). Independent of the `openrouter_metadata` opt-in."""
 
+    warnings: Optional[List[str]] = None
+    r"""Notices about how OpenRouter served the request, e.g. a 12h prompt cache setting that was not applied because the provider does not support 12h. Absent when there are none."""
+
     @model_serializer(mode="wrap")
     def serialize_model(self, handler):
         optional_fields = set(
@@ -658,6 +663,7 @@ class OpenResponsesResult(BaseModel):
                 "input_transformations",
                 "openrouter_metadata",
                 "safeguard_results",
+                "warnings",
             ]
         )
         nullable_fields = set(
