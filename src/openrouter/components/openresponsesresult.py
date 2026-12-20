@@ -11,6 +11,10 @@ from .applypatchservertool import ApplyPatchServerTool, ApplyPatchServerToolType
 from .armorsafeguardresult import ArmorSafeguardResult, ArmorSafeguardResultTypedDict
 from .baseinputs_union import BaseInputsUnion, BaseInputsUnionTypedDict
 from .basereasoningconfig import BaseReasoningConfig, BaseReasoningConfigTypedDict
+from .cachewritetokensdetails import (
+    CacheWriteTokensDetails,
+    CacheWriteTokensDetailsTypedDict,
+)
 from .clocktool import ClockTool, ClockToolTypedDict
 from .codeinterpreterservertool import (
     CodeInterpreterServerTool,
@@ -265,6 +269,8 @@ OpenResponsesResultToolUnion = Annotated[
 class InputTokensDetailsTypedDict(TypedDict):
     cached_tokens: int
     cache_write_tokens: NotRequired[Nullable[int]]
+    cache_write_tokens_details: NotRequired[Nullable[CacheWriteTokensDetailsTypedDict]]
+    r"""Breakdown of `cache_write_tokens` by cache TTL. Only returned when the provider bills cache writes by TTL."""
 
 
 class InputTokensDetails(BaseModel):
@@ -272,10 +278,13 @@ class InputTokensDetails(BaseModel):
 
     cache_write_tokens: OptionalNullable[int] = UNSET
 
+    cache_write_tokens_details: OptionalNullable[CacheWriteTokensDetails] = UNSET
+    r"""Breakdown of `cache_write_tokens` by cache TTL. Only returned when the provider bills cache writes by TTL."""
+
     @model_serializer(mode="wrap")
     def serialize_model(self, handler):
-        optional_fields = set(["cache_write_tokens"])
-        nullable_fields = set(["cache_write_tokens"])
+        optional_fields = set(["cache_write_tokens", "cache_write_tokens_details"])
+        nullable_fields = set(["cache_write_tokens", "cache_write_tokens_details"])
         serialized = handler(self)
         m = {}
 

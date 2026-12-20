@@ -68,6 +68,50 @@ class ImageGenerationUsageCompletionTokensDetails(BaseModel):
         return m
 
 
+class ImageGenerationUsageCacheWriteTokensDetailsTypedDict(TypedDict):
+    r"""Breakdown of cache_write_tokens by cache TTL. Only returned when the provider bills cache writes by TTL."""
+
+    ttl_12h_tokens: NotRequired[Nullable[int]]
+    r"""Cache-write tokens written with a 12-hour TTL."""
+    ttl_30m_tokens: NotRequired[Nullable[int]]
+    r"""Cache-write tokens written with a 30-minute TTL."""
+
+
+class ImageGenerationUsageCacheWriteTokensDetails(BaseModel):
+    r"""Breakdown of cache_write_tokens by cache TTL. Only returned when the provider bills cache writes by TTL."""
+
+    ttl_12h_tokens: OptionalNullable[int] = UNSET
+    r"""Cache-write tokens written with a 12-hour TTL."""
+
+    ttl_30m_tokens: OptionalNullable[int] = UNSET
+    r"""Cache-write tokens written with a 30-minute TTL."""
+
+    @model_serializer(mode="wrap")
+    def serialize_model(self, handler):
+        optional_fields = set(["ttl_12h_tokens", "ttl_30m_tokens"])
+        nullable_fields = set(["ttl_12h_tokens", "ttl_30m_tokens"])
+        serialized = handler(self)
+        m = {}
+
+        for n, f in type(self).model_fields.items():
+            k = f.alias or n
+            val = serialized.get(k, serialized.get(n))
+            is_nullable_and_explicitly_set = (
+                k in nullable_fields
+                and (self.__pydantic_fields_set__.intersection({n}))  # pylint: disable=no-member
+            )
+
+            if val != UNSET_SENTINEL:
+                if (
+                    val is not None
+                    or k not in optional_fields
+                    or is_nullable_and_explicitly_set
+                ):
+                    m[k] = val
+
+        return m
+
+
 class ImageGenerationUsagePromptTokensDetailsTypedDict(TypedDict):
     r"""Breakdown of tokens used in the prompt."""
 
@@ -75,6 +119,10 @@ class ImageGenerationUsagePromptTokensDetailsTypedDict(TypedDict):
     r"""Tokens used for input audio."""
     cache_write_tokens: NotRequired[Nullable[int]]
     r"""Tokens written to cache. Only returned for models with explicit caching and cache write pricing."""
+    cache_write_tokens_details: NotRequired[
+        Nullable[ImageGenerationUsageCacheWriteTokensDetailsTypedDict]
+    ]
+    r"""Breakdown of cache_write_tokens by cache TTL. Only returned when the provider bills cache writes by TTL."""
     cached_tokens: NotRequired[Nullable[int]]
     r"""Tokens cached by the endpoint."""
     file_tokens: NotRequired[Nullable[int]]
@@ -92,6 +140,11 @@ class ImageGenerationUsagePromptTokensDetails(BaseModel):
     cache_write_tokens: OptionalNullable[int] = UNSET
     r"""Tokens written to cache. Only returned for models with explicit caching and cache write pricing."""
 
+    cache_write_tokens_details: OptionalNullable[
+        ImageGenerationUsageCacheWriteTokensDetails
+    ] = UNSET
+    r"""Breakdown of cache_write_tokens by cache TTL. Only returned when the provider bills cache writes by TTL."""
+
     cached_tokens: OptionalNullable[int] = UNSET
     r"""Tokens cached by the endpoint."""
 
@@ -107,6 +160,7 @@ class ImageGenerationUsagePromptTokensDetails(BaseModel):
             [
                 "audio_tokens",
                 "cache_write_tokens",
+                "cache_write_tokens_details",
                 "cached_tokens",
                 "file_tokens",
                 "video_tokens",
@@ -116,6 +170,7 @@ class ImageGenerationUsagePromptTokensDetails(BaseModel):
             [
                 "audio_tokens",
                 "cache_write_tokens",
+                "cache_write_tokens_details",
                 "cached_tokens",
                 "file_tokens",
                 "video_tokens",

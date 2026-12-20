@@ -194,7 +194,7 @@ class GetKeyDataTypedDict(TypedDict):
     created_at: str
     r"""ISO 8601 timestamp of when the API key was created"""
     creator_user_id: Nullable[str]
-    r"""The user ID of the key creator. For organization-owned keys, this is the member who created the key. For individual users, this is the user's own ID."""
+    r"""The user ID of the key creator. For organization-owned keys, this is the member who owns the key, or null for a workspace-owned key. It is also null when the management key lacks permission to view organization or workspace members, so null alone does not mean the key is workspace-owned. For individual users, this is the user's own ID."""
     disabled: bool
     r"""Whether the API key is disabled"""
     external_user: Nullable[str]
@@ -252,7 +252,7 @@ class GetKeyData(BaseModel):
     r"""ISO 8601 timestamp of when the API key was created"""
 
     creator_user_id: Nullable[str]
-    r"""The user ID of the key creator. For organization-owned keys, this is the member who created the key. For individual users, this is the user's own ID."""
+    r"""The user ID of the key creator. For organization-owned keys, this is the member who owns the key, or null for a workspace-owned key. It is also null when the management key lacks permission to view organization or workspace members, so null alone does not mean the key is workspace-owned. For individual users, this is the user's own ID."""
 
     disabled: bool
     r"""Whether the API key is disabled"""

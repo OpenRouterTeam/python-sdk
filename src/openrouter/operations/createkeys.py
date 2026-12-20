@@ -146,7 +146,7 @@ class CreateKeysRequestBodyTypedDict(TypedDict):
     name: str
     r"""Name for the new API key"""
     creator_user_id: NotRequired[Nullable[str]]
-    r"""Optional user ID of the key creator. Only meaningful for organization-owned keys where a specific member is creating the key. A workspace-scoped management key may only name a member of its own workspace."""
+    r"""Optional user ID of the organization member who owns the key. Omit it or set it to null to create a workspace-owned key that belongs to the workspace instead of a member. The member must belong to the organization, and a workspace-scoped management key may only name a member of its own workspace."""
     expires_at: NotRequired[Nullable[datetime]]
     r"""Optional ISO 8601 UTC expiration timestamp. Must include seconds (YYYY-MM-DDTHH:MM:SSZ; fractional seconds allowed); minute-precision timestamps are rejected."""
     external: NotRequired[ExternalTypedDict]
@@ -168,7 +168,7 @@ class CreateKeysRequestBody(BaseModel):
     r"""Name for the new API key"""
 
     creator_user_id: OptionalNullable[str] = UNSET
-    r"""Optional user ID of the key creator. Only meaningful for organization-owned keys where a specific member is creating the key. A workspace-scoped management key may only name a member of its own workspace."""
+    r"""Optional user ID of the organization member who owns the key. Omit it or set it to null to create a workspace-owned key that belongs to the workspace instead of a member. The member must belong to the organization, and a workspace-scoped management key may only name a member of its own workspace."""
 
     expires_at: OptionalNullable[datetime] = UNSET
     r"""Optional ISO 8601 UTC expiration timestamp. Must include seconds (YYYY-MM-DDTHH:MM:SSZ; fractional seconds allowed); minute-precision timestamps are rejected."""
@@ -341,7 +341,7 @@ class CreateKeysDataTypedDict(TypedDict):
     created_at: str
     r"""ISO 8601 timestamp of when the API key was created"""
     creator_user_id: Nullable[str]
-    r"""The user ID of the key creator. For organization-owned keys, this is the member who created the key. For individual users, this is the user's own ID."""
+    r"""The user ID of the key creator. For organization-owned keys, this is the member who owns the key, or null for a workspace-owned key. It is also null when the management key lacks permission to view organization or workspace members, so null alone does not mean the key is workspace-owned. For individual users, this is the user's own ID."""
     disabled: bool
     r"""Whether the API key is disabled"""
     external_user: Nullable[str]
@@ -399,7 +399,7 @@ class CreateKeysData(BaseModel):
     r"""ISO 8601 timestamp of when the API key was created"""
 
     creator_user_id: Nullable[str]
-    r"""The user ID of the key creator. For organization-owned keys, this is the member who created the key. For individual users, this is the user's own ID."""
+    r"""The user ID of the key creator. For organization-owned keys, this is the member who owns the key, or null for a workspace-owned key. It is also null when the management key lacks permission to view organization or workspace members, so null alone does not mean the key is workspace-owned. For individual users, this is the user's own ID."""
 
     disabled: bool
     r"""Whether the API key is disabled"""
