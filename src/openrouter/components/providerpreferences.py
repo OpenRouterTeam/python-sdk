@@ -121,13 +121,13 @@ ProviderPreferencesOrder = TypeAliasType(
 ProviderPreferencesSortTypedDict = TypeAliasType(
     "ProviderPreferencesSortTypedDict", Union[ProviderSortConfigTypedDict, ProviderSort]
 )
-r"""The sorting strategy to use for this request, if \"order\" is not specified. When set, no load balancing is performed."""
+r"""The sorting strategy to use for this request, if \"order\" is not specified. With partition \"none\", no load balancing is performed; otherwise \"price\", \"latency\" and \"throughput\" keep load balancing but prioritize the endpoints that do best on that attribute."""
 
 
 ProviderPreferencesSort = TypeAliasType(
     "ProviderPreferencesSort", Union[ProviderSortConfig, ProviderSort]
 )
-r"""The sorting strategy to use for this request, if \"order\" is not specified. When set, no load balancing is performed."""
+r"""The sorting strategy to use for this request, if \"order\" is not specified. With partition \"none\", no load balancing is performed; otherwise \"price\", \"latency\" and \"throughput\" keep load balancing but prioritize the endpoints that do best on that attribute."""
 
 
 class ProviderPreferencesTypedDict(TypedDict):
@@ -166,7 +166,7 @@ class ProviderPreferencesTypedDict(TypedDict):
     require_parameters: NotRequired[Nullable[bool]]
     r"""Whether to filter providers to only those that support the parameters you've provided. If this setting is omitted or set to false, then providers will receive only the parameters they support, and ignore the rest."""
     sort: NotRequired[Nullable[ProviderPreferencesSortTypedDict]]
-    r"""The sorting strategy to use for this request, if \"order\" is not specified. When set, no load balancing is performed."""
+    r"""The sorting strategy to use for this request, if \"order\" is not specified. With partition \"none\", no load balancing is performed; otherwise \"price\", \"latency\" and \"throughput\" keep load balancing but prioritize the endpoints that do best on that attribute."""
     tee: NotRequired[Nullable[bool]]
     r"""Whether to restrict routing to TEE endpoints, where the request is encrypted to a key held inside the provider enclave. When true, only TEE endpoints will be used."""
     zdr: NotRequired[Nullable[bool]]
@@ -221,7 +221,7 @@ class ProviderPreferences(BaseModel):
     r"""Whether to filter providers to only those that support the parameters you've provided. If this setting is omitted or set to false, then providers will receive only the parameters they support, and ignore the rest."""
 
     sort: OptionalNullable[ProviderPreferencesSort] = UNSET
-    r"""The sorting strategy to use for this request, if \"order\" is not specified. When set, no load balancing is performed."""
+    r"""The sorting strategy to use for this request, if \"order\" is not specified. With partition \"none\", no load balancing is performed; otherwise \"price\", \"latency\" and \"throughput\" keep load balancing but prioritize the endpoints that do best on that attribute."""
 
     tee: OptionalNullable[bool] = UNSET
     r"""Whether to restrict routing to TEE endpoints, where the request is encrypted to a key held inside the provider enclave. When true, only TEE endpoints will be used."""
