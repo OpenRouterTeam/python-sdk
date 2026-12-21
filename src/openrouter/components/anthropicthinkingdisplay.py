@@ -10,6 +10,7 @@ AnthropicThinkingDisplay = Union[
         "summarized",
         "omitted",
         "updates",
+        "titles",
     ],
     UnrecognizedStr,
 ]

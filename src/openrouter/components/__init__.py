@@ -390,6 +390,11 @@ if TYPE_CHECKING:
         AnthropicMessageUsageIterationType,
         AnthropicMessageUsageIterationTypedDict,
     )
+    from .anthropicondemandcompaction import (
+        AnthropicOnDemandCompaction,
+        AnthropicOnDemandCompactionType,
+        AnthropicOnDemandCompactionTypedDict,
+    )
     from .anthropicoutputeffort import AnthropicOutputEffort
     from .anthropicoutputtokensdetails import (
         AnthropicOutputTokensDetails,
@@ -6522,6 +6527,9 @@ __all__ = [
     "AnthropicMessageUsageIteration",
     "AnthropicMessageUsageIterationType",
     "AnthropicMessageUsageIterationTypedDict",
+    "AnthropicOnDemandCompaction",
+    "AnthropicOnDemandCompactionType",
+    "AnthropicOnDemandCompactionTypedDict",
     "AnthropicOutputEffort",
     "AnthropicOutputTokensDetails",
     "AnthropicOutputTokensDetailsTypedDict",
@@ -11136,6 +11144,9 @@ _dynamic_imports: dict[str, str] = {
     "AnthropicMessageUsageIteration": ".anthropicmessageusageiteration",
     "AnthropicMessageUsageIterationType": ".anthropicmessageusageiteration",
     "AnthropicMessageUsageIterationTypedDict": ".anthropicmessageusageiteration",
+    "AnthropicOnDemandCompaction": ".anthropicondemandcompaction",
+    "AnthropicOnDemandCompactionType": ".anthropicondemandcompaction",
+    "AnthropicOnDemandCompactionTypedDict": ".anthropicondemandcompaction",
     "AnthropicOutputEffort": ".anthropicoutputeffort",
     "AnthropicOutputTokensDetails": ".anthropicoutputtokensdetails",
     "AnthropicOutputTokensDetailsTypedDict": ".anthropicoutputtokensdetails",
