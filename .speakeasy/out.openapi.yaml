@@ -7972,6 +7972,7 @@ components:
         - 'ai21'
         - 'aion-labs'
         - 'akashml'
+        - 'alchemy'
         - 'alibaba'
         - 'amazon-bedrock'
         - 'amazon-bedrock/claude-on-aws'
@@ -24925,6 +24926,7 @@ components:
                 - 'AkashML'
                 - 'AI21'
                 - 'AionLabs'
+                - 'Alchemy'
                 - 'Alibaba'
                 - 'Ambient'
                 - 'Ant Digital'
@@ -35716,6 +35718,7 @@ components:
         - 'AkashML'
         - 'AI21'
         - 'AionLabs'
+        - 'Alchemy'
         - 'Alibaba'
         - 'Ambient'
         - 'Ant Digital'
@@ -35869,6 +35872,9 @@ components:
           additionalProperties: {}
           type: 'object'
         akashml:
+          additionalProperties: {}
+          type: 'object'
+        alchemy:
           additionalProperties: {}
           type: 'object'
         alibaba:
@@ -36592,6 +36598,7 @@ components:
             - 'AkashML'
             - 'AI21'
             - 'AionLabs'
+            - 'Alchemy'
             - 'Alibaba'
             - 'Ambient'
             - 'Ant Digital'
@@ -51724,6 +51731,7 @@ paths:
               - 'ai21'
               - 'aion-labs'
               - 'akashml'
+              - 'alchemy'
               - 'alibaba'
               - 'amazon-bedrock'
               - 'amazon-bedrock/claude-on-aws'
