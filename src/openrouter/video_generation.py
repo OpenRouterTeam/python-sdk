@@ -63,7 +63,7 @@ class VideoGeneration(BaseSDK):
     ) -> components.VideoGenerationResponse:
         r"""Submit a video generation request
 
-        Submits a video generation request and returns a polling URL to check status
+        Submits a video generation request and returns a polling URL. An identical retry within 24 hours of acceptance returns the original 202 receipt, not current job status. An in-progress submission returns 409 for up to 15 minutes; an unresolved outcome then returns 503 for the rest of the claim window (24 hours from the pending deadline). Reusing a key with a different valid request returns 422.
 
         :param model:
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
@@ -227,11 +227,21 @@ class VideoGeneration(BaseSDK):
                 errors.NotFoundResponseErrorData, http_res
             )
             raise errors.NotFoundResponseError(response_data, http_res)
+        if utils.match_response(http_res, "409", "application/json"):
+            response_data = unmarshal_json_response(
+                errors.ConflictResponseErrorData, http_res
+            )
+            raise errors.ConflictResponseError(response_data, http_res)
         if utils.match_response(http_res, "413", "application/json"):
             response_data = unmarshal_json_response(
                 errors.PayloadTooLargeResponseErrorData, http_res
             )
             raise errors.PayloadTooLargeResponseError(response_data, http_res)
+        if utils.match_response(http_res, "422", "application/json"):
+            response_data = unmarshal_json_response(
+                errors.UnprocessableEntityResponseErrorData, http_res
+            )
+            raise errors.UnprocessableEntityResponseError(response_data, http_res)
         if utils.match_response(http_res, "429", "application/json"):
             response_data = unmarshal_json_response(
                 errors.TooManyRequestsResponseErrorData, http_res
@@ -315,7 +325,7 @@ class VideoGeneration(BaseSDK):
     ) -> components.VideoGenerationResponse:
         r"""Submit a video generation request
 
-        Submits a video generation request and returns a polling URL to check status
+        Submits a video generation request and returns a polling URL. An identical retry within 24 hours of acceptance returns the original 202 receipt, not current job status. An in-progress submission returns 409 for up to 15 minutes; an unresolved outcome then returns 503 for the rest of the claim window (24 hours from the pending deadline). Reusing a key with a different valid request returns 422.
 
         :param model:
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
@@ -479,11 +489,21 @@ class VideoGeneration(BaseSDK):
                 errors.NotFoundResponseErrorData, http_res
             )
             raise errors.NotFoundResponseError(response_data, http_res)
+        if utils.match_response(http_res, "409", "application/json"):
+            response_data = unmarshal_json_response(
+                errors.ConflictResponseErrorData, http_res
+            )
+            raise errors.ConflictResponseError(response_data, http_res)
         if utils.match_response(http_res, "413", "application/json"):
             response_data = unmarshal_json_response(
                 errors.PayloadTooLargeResponseErrorData, http_res
             )
             raise errors.PayloadTooLargeResponseError(response_data, http_res)
+        if utils.match_response(http_res, "422", "application/json"):
+            response_data = unmarshal_json_response(
+                errors.UnprocessableEntityResponseErrorData, http_res
+            )
+            raise errors.UnprocessableEntityResponseError(response_data, http_res)
         if utils.match_response(http_res, "429", "application/json"):
             response_data = unmarshal_json_response(
                 errors.TooManyRequestsResponseErrorData, http_res
