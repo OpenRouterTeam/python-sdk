@@ -6,10 +6,10 @@ from typing_extensions import TypeAliasType
 
 
 ImageGenerationServerToolConfigUnionTypedDict = TypeAliasType(
-    "ImageGenerationServerToolConfigUnionTypedDict", Union[str, float, List[Any]]
+    "ImageGenerationServerToolConfigUnionTypedDict", Union[str, float, bool, List[Any]]
 )
 
 
 ImageGenerationServerToolConfigUnion = TypeAliasType(
-    "ImageGenerationServerToolConfigUnion", Union[str, float, List[Any]]
+    "ImageGenerationServerToolConfigUnion", Union[str, float, bool, List[Any]]
 )

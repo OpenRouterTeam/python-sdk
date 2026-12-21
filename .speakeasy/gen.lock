@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: 82babc8e6adc25a2437bcbdf06d71178
+  docChecksum: 2c7b72f9e70ad237b76fe5317f24f5dc
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.335
-  configChecksum: b9e0aabbac7a959b9098cb7344f1799d
+  releaseVersion: 1.3.336
+  configChecksum: 02160da4fd5b35c44ad605e0e891aefa
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: 084a9615-b9f2-4e2c-baec-794d5c04ad82
-  pristine_commit_hash: 7d68a60f427feb20b0f2531715cbbd98ac010d06
-  pristine_tree_hash: f69220f65781ad06698e1d274c049c3f7a531ebb
+  generation_id: e671db71-9a23-4ab6-be21-807833720ece
+  pristine_commit_hash: ea69706ecb34ddb28ded6ff4410cf67ed736b121
+  pristine_tree_hash: a60980b3894f632e6f3de0f5084bf02d6a99a326
 features:
   python:
     acceptHeaders: 3.0.0
@@ -5100,8 +5100,8 @@ trackedFiles:
     pristine_git_object: b81f18892362130982ff8cca94468ad68ee7b892
   docs/components/imageconfig.mdx:
     id: 455a9f530ea8
-    last_write_checksum: sha1:b163b8b8e90a6011cc0d64a26febb459045f6019
-    pristine_git_object: a470ef90ddcfdf10de7f040ffc8aee37d634306d
+    last_write_checksum: sha1:b2271e42c00bf38e5c3ae3709ec1ab01998d753a
+    pristine_git_object: 942778541aaabb095a615b1619e465bc3e555d8a
   docs/components/imageeditdetail.mdx:
     id: 2e5fdf60ea1d
     last_write_checksum: sha1:ea410107d3c6b3a46b720068dbb15648f25560bf
@@ -5276,8 +5276,8 @@ trackedFiles:
     pristine_git_object: 98866172dc47edb9dcf2ccf65bfcaf2006573fb9
   docs/components/imagegenerationservertoolconfigunion.mdx:
     id: 9c9b67c84754
-    last_write_checksum: sha1:fe7cb74c64e24ae90fd2bb0b25448611bc091139
-    pristine_git_object: 42cf7a758734065b3323fa848eac7daf4991e5f0
+    last_write_checksum: sha1:05cd71cffb34091e53c7768c039a3ac7ff632b67
+    pristine_git_object: 0d3a7b0f7be7a1388f2a7818e950b27189b04a24
   docs/components/imagegenerationservertoolopenrouter.mdx:
     id: 589f9a433e7e
     last_write_checksum: sha1:b2fea53960e3c9c331fe5fc96e963e4072683a1b
@@ -14288,8 +14288,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:e46dd93e29730f6d1adccc04a4004b0658da54ed
-    pristine_git_object: 50f23e1c3b5a4a692cb0daf0ba68f90ca0fd9f18
+    last_write_checksum: sha1:a9d9fdd32ccc47af3fe8bee806d6065c1151a90e
+    pristine_git_object: 0e4e3be1fd4e3fcd29e362be88ac9bd42dd4a235
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -14316,8 +14316,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:cc4feb4ad0eb98a59e41dc33ac198d96068ba5d7
-    pristine_git_object: 6dde5fed2c1c7b5abebada0d17a4bf3f410eef67
+    last_write_checksum: sha1:c3eaf30c3eefc5a5653f6df21098dbd10427a806
+    pristine_git_object: 7eafa74fe2715a1007630829b6d7964cae12cd5f
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:a88e00e06fe5d27c1ac7cf80e826fdf973118f66
@@ -16460,8 +16460,8 @@ trackedFiles:
     pristine_git_object: 4b8ecd29e1c4b4956e907730e5dce7efb4de396b
   src/openrouter/components/imageconfig.py:
     id: 674f6eca2929
-    last_write_checksum: sha1:184975ccbb32091fb1c60723c6bbb3abb51d11bd
-    pristine_git_object: 62c61b3a14000361f8a47e6f7aafb53cbdedc081
+    last_write_checksum: sha1:22e77035604b74ac5887bf289cb717dc176e7290
+    pristine_git_object: 14810f50c096479e860343c495ad77d7630d9f65
   src/openrouter/components/imageeditdetail.py:
     id: fbcf97563a42
     last_write_checksum: sha1:b6685227c8c3f237884acdce0d3498787af9f86f
@@ -16540,8 +16540,8 @@ trackedFiles:
     pristine_git_object: b6c060e27c189d97849d70a3f3c6747ec5bd6c22
   src/openrouter/components/imagegenerationservertoolconfig_union.py:
     id: d1c630a1476a
-    last_write_checksum: sha1:a22b416940108c002ffa31baa5705d6032d0987d
-    pristine_git_object: 29300b7717748705c8a63a96a7711c843095f6b3
+    last_write_checksum: sha1:68df0befdc7360ceb5c62fafdf5527388bae153f
+    pristine_git_object: 876dbf2dfade60fe536eca9e23142e71c32d455d
   src/openrouter/components/imagegenerationstatus.py:
     id: f257690edb46
     last_write_checksum: sha1:8ae33e94dc42144f3269a65834ed7d59aeab3c69
@@ -26054,4 +26054,4 @@ examples:
         "200":
           text/markdown: "<value>"
 examplesVersion: 1.0.2
-releaseNotes: "## Python SDK Changes:\n* `open_router.alpha.decisions.create()`:  `request.provider` **Changed**\n* `open_router.alpha.extractions.create()`:  `request.provider` **Changed**\n* `open_router.tts.create_speech()`:  `request.provider` **Changed**\n* `open_router.tts.create_speech_job()`:  `request.provider` **Changed**\n* `open_router.stt.create_transcription()`:  `request.provider` **Changed**\n* `open_router.batch.create_batches()`: \n  *  `request.provider.only[].union(ProviderName).enum(alchemy)` **Added**\n* `open_router.byok.list()`: \n  *  `request.provider` **Changed**\n  *  `response.data[].provider.enum(alchemy)` **Added**\n* `open_router.byok.create()`: \n  *  `request.provider.enum(alchemy)` **Added**\n  *  `response.data.provider.enum(alchemy)` **Added**\n* `open_router.byok.get()`:  `response.data.provider.enum(alchemy)` **Added**\n* `open_router.byok.update()`:  `response.data.provider.enum(alchemy)` **Added**\n* `open_router.decisions.create()`:  `request.provider` **Changed**\n* `open_router.embeddings.generate()`:  `request.provider` **Changed**\n* `open_router.endpoints.list_zdr_endpoints()`:  `response.data[].provider_name.enum(alchemy)` **Added**\n* `open_router.endpoints.list()`:  `response.data.endpoints[].provider_name.enum(alchemy)` **Added**\n* `open_router.generations.get_generation()`:  `response.data.provider_responses[].provider_name.enum(alchemy)` **Added**\n* `open_router.images.create_job()`:  `request.provider` **Changed**\n* `open_router.presets.create_presets_chat_completions()`:  `request.provider` **Changed**\n* `open_router.presets.create_presets_messages()`:  `request.provider` **Changed**\n* `open_router.presets.create_presets_responses()`:  `request.provider` **Changed**\n* `open_router.rerank.rerank()`:  `request.provider` **Changed**\n* `open_router.system_one.create()`:  `request.provider` **Changed**\n* `open_router.video_generation.generate()`:  `request.provider` **Changed**\n"
+releaseNotes: "## Python SDK Changes:\n* `open_router.presets.create_presets_chat_completions()`:  `request` **Changed**\n* `open_router.presets.create_presets_messages()`: \n  *  `request.tools[].union(ImageGenerationServerTool_OpenRouter).parameters.additional_properties.Map<ImageGenerationServerToolConfig>.union(boolean)` **Added**\n* `open_router.presets.create_presets_responses()`:  `request` **Changed**\n"
