@@ -37,6 +37,7 @@ CodeEnum = Union[
         "data_residency_mismatch",
         "flex_unavailable",
         "permission_denied",
+        "schema_enforcement_failed",
     ],
     UnrecognizedStr,
 ]

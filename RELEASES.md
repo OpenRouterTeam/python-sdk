@@ -6090,3 +6090,13 @@ Based on:
 - [python v1.3.332] .
 ### Releases
 - [PyPI v1.3.332] https://pypi.org/project/openrouter/1.3.332 - .
+
+## 2026-12-21 14:13:05
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.803.2 (2.950.13) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [python v1.3.333] .
+### Releases
+- [PyPI v1.3.333] https://pypi.org/project/openrouter/1.3.333 - .
