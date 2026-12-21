@@ -12,6 +12,7 @@ FinishReason = Union[
         "tool_calls",
         "content_filter",
         "function_call",
+        "error",
     ],
     UnrecognizedStr,
 ]

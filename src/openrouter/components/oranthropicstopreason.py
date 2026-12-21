@@ -15,6 +15,7 @@ ORAnthropicStopReason = Union[
         "pause_turn",
         "refusal",
         "compaction",
+        "schema_enforcement_failed",
     ],
     UnrecognizedStr,
 ]

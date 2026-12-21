@@ -16910,6 +16910,7 @@ components:
         - 'tool_calls'
         - 'content_filter'
         - 'function_call'
+        - 'error'
       example: 'stop'
       type: 'string'
       x-speakeasy-unknown-values: allow
@@ -31037,6 +31038,7 @@ components:
             - 'data_residency_mismatch'
             - 'flex_unavailable'
             - 'permission_denied'
+            - 'schema_enforcement_failed'
           title: 'CodeEnum'
           type: 'string'
           x-speakeasy-unknown-values: allow
@@ -31678,6 +31680,7 @@ components:
         - 'pause_turn'
         - 'refusal'
         - 'compaction'
+        - 'schema_enforcement_failed'
         - null
       example: 'end_turn'
       type:
@@ -38368,6 +38371,7 @@ components:
             - 'data_residency_mismatch'
             - 'flex_unavailable'
             - 'permission_denied'
+            - 'schema_enforcement_failed'
           type: 'string'
           x-speakeasy-unknown-values: allow
         message:
