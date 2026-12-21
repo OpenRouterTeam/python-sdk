@@ -12,6 +12,7 @@ ProviderName = Union[
         "AkashML",
         "AI21",
         "AionLabs",
+        "Alchemy",
         "Alibaba",
         "Ambient",
         "Ant Digital",

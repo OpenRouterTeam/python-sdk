@@ -87,6 +87,7 @@ Provider = Union[
         "ai21",
         "aion-labs",
         "akashml",
+        "alchemy",
         "alibaba",
         "amazon-bedrock",
         "amazon-bedrock/claude-on-aws",

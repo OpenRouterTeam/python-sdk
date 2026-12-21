@@ -79,6 +79,7 @@ class VideoGenerationRequestOptionsTypedDict(TypedDict):
     ai21: NotRequired[Dict[str, Any]]
     aion_labs: NotRequired[Dict[str, Any]]
     akashml: NotRequired[Dict[str, Any]]
+    alchemy: NotRequired[Dict[str, Any]]
     alibaba: NotRequired[Dict[str, Any]]
     amazon_bedrock: NotRequired[Dict[str, Any]]
     amazon_bedrock_claude_on_aws: NotRequired[Dict[str, Any]]
@@ -257,6 +258,8 @@ class VideoGenerationRequestOptions(BaseModel):
     ] = None
 
     akashml: Optional[Dict[str, Any]] = None
+
+    alchemy: Optional[Dict[str, Any]] = None
 
     alibaba: Optional[Dict[str, Any]] = None
 
@@ -652,6 +655,7 @@ class VideoGenerationRequestOptions(BaseModel):
                 "ai21",
                 "aion-labs",
                 "akashml",
+                "alchemy",
                 "alibaba",
                 "amazon-bedrock",
                 "amazon-bedrock/claude-on-aws",
