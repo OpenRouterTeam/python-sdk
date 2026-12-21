@@ -1763,6 +1763,12 @@ class Presets(BaseSDK):
                 components.AnthropicCacheControlDirectiveTypedDict,
             ]
         ] = None,
+        compaction: Optional[
+            Union[
+                components.AnthropicOnDemandCompaction,
+                components.AnthropicOnDemandCompactionTypedDict,
+            ]
+        ] = None,
         context_management: OptionalNullable[
             Union[
                 components.MessagesRequestContextManagement,
@@ -1872,6 +1878,7 @@ class Presets(BaseSDK):
 
         :param workspace_id: Workspace to act in. Also accepted as a `workspace_id` field in a JSON request body. Defaults to the key's workspace for a key limited to one workspace, otherwise to the account's default workspace.
         :param cache_control: Enable automatic prompt caching. When set at the top level, the system automatically applies cache breakpoints to the last cacheable block in the request. When set on an individual content block, it marks an explicit cache breakpoint; block-level markers also work on OpenAI models that support explicit prompt caching — OpenRouter converts them to the provider's native format.
+        :param compaction: Return a signed summary of the conversation for replay in a later request.
         :param context_management:
         :param deferred_tools: Opt-in versioned router-level deferred-tool protocol. Replay assistant reasoning unchanged on continuation. The portable profile needs the catalog unchanged across a continuation; the universal profile accepts a changed catalog and, with `announce_catalog_changes`, tells the model about it.
         :param fallbacks: Fallback models to try if the primary model fails or refuses, in order. Handled by OpenRouter multi-model routing rather than Anthropic server-side fallbacks; cannot be combined with `models`. Each entry accepts only `model`. Maximum of 3 entries.
@@ -1922,6 +1929,9 @@ class Presets(BaseSDK):
             messages_request=components.MessagesRequest(
                 cache_control=utils.get_pydantic_model(
                     cache_control, Optional[components.AnthropicCacheControlDirective]
+                ),
+                compaction=utils.get_pydantic_model(
+                    compaction, Optional[components.AnthropicOnDemandCompaction]
                 ),
                 context_management=utils.get_pydantic_model(
                     context_management,
@@ -2112,6 +2122,12 @@ class Presets(BaseSDK):
                 components.AnthropicCacheControlDirectiveTypedDict,
             ]
         ] = None,
+        compaction: Optional[
+            Union[
+                components.AnthropicOnDemandCompaction,
+                components.AnthropicOnDemandCompactionTypedDict,
+            ]
+        ] = None,
         context_management: OptionalNullable[
             Union[
                 components.MessagesRequestContextManagement,
@@ -2221,6 +2237,7 @@ class Presets(BaseSDK):
 
         :param workspace_id: Workspace to act in. Also accepted as a `workspace_id` field in a JSON request body. Defaults to the key's workspace for a key limited to one workspace, otherwise to the account's default workspace.
         :param cache_control: Enable automatic prompt caching. When set at the top level, the system automatically applies cache breakpoints to the last cacheable block in the request. When set on an individual content block, it marks an explicit cache breakpoint; block-level markers also work on OpenAI models that support explicit prompt caching — OpenRouter converts them to the provider's native format.
+        :param compaction: Return a signed summary of the conversation for replay in a later request.
         :param context_management:
         :param deferred_tools: Opt-in versioned router-level deferred-tool protocol. Replay assistant reasoning unchanged on continuation. The portable profile needs the catalog unchanged across a continuation; the universal profile accepts a changed catalog and, with `announce_catalog_changes`, tells the model about it.
         :param fallbacks: Fallback models to try if the primary model fails or refuses, in order. Handled by OpenRouter multi-model routing rather than Anthropic server-side fallbacks; cannot be combined with `models`. Each entry accepts only `model`. Maximum of 3 entries.
@@ -2271,6 +2288,9 @@ class Presets(BaseSDK):
             messages_request=components.MessagesRequest(
                 cache_control=utils.get_pydantic_model(
                     cache_control, Optional[components.AnthropicCacheControlDirective]
+                ),
+                compaction=utils.get_pydantic_model(
+                    compaction, Optional[components.AnthropicOnDemandCompaction]
                 ),
                 context_management=utils.get_pydantic_model(
                     context_management,

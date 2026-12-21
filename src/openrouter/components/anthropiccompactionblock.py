@@ -9,7 +9,7 @@ from openrouter.types import (
     UNSET_SENTINEL,
 )
 from pydantic import model_serializer
-from typing import Literal
+from typing import Literal, Optional
 from typing_extensions import NotRequired, TypedDict
 
 
@@ -20,6 +20,7 @@ class AnthropicCompactionBlockTypedDict(TypedDict):
     content: Nullable[str]
     type: AnthropicCompactionBlockType
     encrypted_content: NotRequired[Nullable[str]]
+    signature: NotRequired[str]
 
 
 class AnthropicCompactionBlock(BaseModel):
@@ -29,9 +30,11 @@ class AnthropicCompactionBlock(BaseModel):
 
     encrypted_content: OptionalNullable[str] = UNSET
 
+    signature: Optional[str] = None
+
     @model_serializer(mode="wrap")
     def serialize_model(self, handler):
-        optional_fields = set(["encrypted_content"])
+        optional_fields = set(["encrypted_content", "signature"])
         nullable_fields = set(["content", "encrypted_content"])
         serialized = handler(self)
         m = {}

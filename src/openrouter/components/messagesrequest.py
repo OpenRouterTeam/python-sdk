@@ -15,6 +15,10 @@ from .anthropicinputtokenstrigger import (
     AnthropicInputTokensTrigger,
     AnthropicInputTokensTriggerTypedDict,
 )
+from .anthropicondemandcompaction import (
+    AnthropicOnDemandCompaction,
+    AnthropicOnDemandCompactionTypedDict,
+)
 from .anthropicsafeguard import AnthropicSafeguard, AnthropicSafeguardTypedDict
 from .anthropictextblockparam import (
     AnthropicTextBlockParam,
@@ -1154,6 +1158,8 @@ class MessagesRequestTypedDict(TypedDict):
     model: str
     cache_control: NotRequired[AnthropicCacheControlDirectiveTypedDict]
     r"""Enable automatic prompt caching. When set at the top level, the system automatically applies cache breakpoints to the last cacheable block in the request. When set on an individual content block, it marks an explicit cache breakpoint; block-level markers also work on OpenAI models that support explicit prompt caching — OpenRouter converts them to the provider's native format."""
+    compaction: NotRequired[AnthropicOnDemandCompactionTypedDict]
+    r"""Return a signed summary of the conversation for replay in a later request."""
     context_management: NotRequired[Nullable[MessagesRequestContextManagementTypedDict]]
     deferred_tools: NotRequired[DeferredToolsControlTypedDict]
     r"""Opt-in versioned router-level deferred-tool protocol. Replay assistant reasoning unchanged on continuation. The portable profile needs the catalog unchanged across a continuation; the universal profile accepts a changed catalog and, with `announce_catalog_changes`, tells the model about it."""
@@ -1201,6 +1207,9 @@ class MessagesRequest(BaseModel):
 
     cache_control: Optional[AnthropicCacheControlDirective] = None
     r"""Enable automatic prompt caching. When set at the top level, the system automatically applies cache breakpoints to the last cacheable block in the request. When set on an individual content block, it marks an explicit cache breakpoint; block-level markers also work on OpenAI models that support explicit prompt caching — OpenRouter converts them to the provider's native format."""
+
+    compaction: Optional[AnthropicOnDemandCompaction] = None
+    r"""Return a signed summary of the conversation for replay in a later request."""
 
     context_management: OptionalNullable[MessagesRequestContextManagement] = UNSET
 
@@ -1269,6 +1278,7 @@ class MessagesRequest(BaseModel):
         optional_fields = set(
             [
                 "cache_control",
+                "compaction",
                 "context_management",
                 "deferred_tools",
                 "fallbacks",
