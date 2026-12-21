@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: 5a6129def3ee376d02e90712351cc507
+  docChecksum: a06a60cad06ca3f7f8caac7de3dd4b9d
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.331
-  configChecksum: 477d88aa1178b9ab90630054f55a03a4
+  releaseVersion: 1.3.332
+  configChecksum: 36d533944da59e1e7f59acabb5441bc1
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: 1a30d644-1c17-47f6-8b32-3358654d5508
-  pristine_commit_hash: faf7acd6d7f664e586109ee7d2149bbd2ef3b4b2
-  pristine_tree_hash: 3e5dda26b9cacc8ba5faa9180269b9a7b92eb04f
+  generation_id: 36d50fe2-54ab-4f3c-a774-5236e0e499de
+  pristine_commit_hash: 558ffee763c991b6ee3c9f2d83921a88dd893a5b
+  pristine_tree_hash: 4c77166a9339edb5e7e27383a9329f525a4ddbe5
 features:
   python:
     acceptHeaders: 3.0.0
@@ -14192,8 +14192,8 @@ trackedFiles:
     pristine_git_object: b6c2fb77c5ee93ccca997d47b671db54f73cd88b
   docs/sdks/images/README.mdx:
     id: 534a6c102c4f
-    last_write_checksum: sha1:cc99410077e374e308b1591727fa7c3d90a9a3a2
-    pristine_git_object: 700a680533d5bba9745dddf28c34d8853e95aa9e
+    last_write_checksum: sha1:4acd476ca48d226740a3715b8826b7767809e4e9
+    pristine_git_object: f3aeb003afc299ea4056d4bf43cd18d13fe019c3
   docs/sdks/models/README.mdx:
     id: 58f1ca464e0b
     last_write_checksum: sha1:3d997cc53217a6c1c7e469b13b9012a64b4f9952
@@ -14260,16 +14260,16 @@ trackedFiles:
     pristine_git_object: bcbe30fccceb97caa3a0e170038245dcc7f1e540
   docs/sdks/tts/README.mdx:
     id: cd1132543884
-    last_write_checksum: sha1:500ac446d741c72db728877a48de20ccf5ee3b92
-    pristine_git_object: 616a35537f3ae1265ce331553f70773b24381195
+    last_write_checksum: sha1:1dda48ac38200a8eaf7554856382b71457e24364
+    pristine_git_object: 1770c4bee068e2aaecdd14ef32d1c111ec1efa0e
   docs/sdks/vault/README.mdx:
     id: 3738c6722acd
     last_write_checksum: sha1:f3c2802d70212c77030912c3b4cc3b2dfa81efc2
     pristine_git_object: b2e37b17beebf6ac291f42abb6c6086bf3d42184
   docs/sdks/videogeneration/README.mdx:
     id: 9a8fa04c3872
-    last_write_checksum: sha1:04249d33ce919b6941a0b6ff7a1cdab6a503f7cc
-    pristine_git_object: d5bb1c00d8f8b3ec1a7af200a3a8dde3e546857d
+    last_write_checksum: sha1:38c6890719794abb3b74c2bf8d050158ab2252a6
+    pristine_git_object: 4785d51e4b681d8eb507ea8f260582067e16e7c6
   docs/sdks/workspaces/README.mdx:
     id: 0c75d023ef6b
     last_write_checksum: sha1:37a49d88b9e40bf47b9ef11865cc723ae6a27671
@@ -14280,8 +14280,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:e68486261d3c9d7534fd89c3913992ac01fc6e1a
-    pristine_git_object: 3257c4c3de03ea8b2c4f301cab04e7baae16d46c
+    last_write_checksum: sha1:b4bac939faed9a5da09e9b623b29bf52c8595129
+    pristine_git_object: 53db7bc9ec08333f803478159f9d5626eaa07cb0
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -14308,8 +14308,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:4db61f8c0421831f4433cc89410313a11340a7b2
-    pristine_git_object: 46ea13a4ee72092fc1eef0d8b6676ef00e3042fc
+    last_write_checksum: sha1:810437713133b73c45494ea2cc15b62b367df569
+    pristine_git_object: cefe5eab799902313e9dfc59b85a22730daef9e3
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:a88e00e06fe5d27c1ac7cf80e826fdf973118f66
@@ -19028,8 +19028,8 @@ trackedFiles:
     pristine_git_object: 89560b566073785535643e694c112bedbd3db13d
   src/openrouter/images.py:
     id: c4d7adf63ae0
-    last_write_checksum: sha1:011ab3fc45d6cd45aa05c3f2a2a18f3a9b4814ad
-    pristine_git_object: 0f79fe55119cb406f9474f9a64009cc7c34bfeaf
+    last_write_checksum: sha1:b8611465f8f6dbecadcccebcd833a7e9352b48f1
+    pristine_git_object: dd26aa135044f1d51134a15ae4b44ce2b7443a6d
   src/openrouter/models/__init__.py:
     id: ed73b93abb3f
     last_write_checksum: sha1:932a790ae66ccd7d7022b39c659bcf72a664ebea
@@ -19980,8 +19980,8 @@ trackedFiles:
     pristine_git_object: 701fa8597ff85f41a60736ade55fcb32f9ec7125
   src/openrouter/tts.py:
     id: 5055d4b95f1d
-    last_write_checksum: sha1:d46530c002bfa584fc5ca719a2e6caa962dbe74a
-    pristine_git_object: 9f9632ad8220229fe46fe1fad3169836549ecc8e
+    last_write_checksum: sha1:43d74988b2836ef9ba5bea692079bec74b31ebbc
+    pristine_git_object: b64128a060fda4dcc0d0882df09d64e28bc5e7fc
   src/openrouter/types/__init__.py:
     id: 5eab536205b7
     last_write_checksum: sha1:f9ad14217f832e74f594285960125add50324be9
@@ -20076,8 +20076,8 @@ trackedFiles:
     pristine_git_object: 3429fa5a885bdc559d867ef68f5954a674efa02a
   src/openrouter/video_generation.py:
     id: d0a90c1b8efe
-    last_write_checksum: sha1:707a364d8602a64bacaa2abfe5ba70423a644e20
-    pristine_git_object: a51e6a883aae01c1d00ba33848eea21bd0b5284a
+    last_write_checksum: sha1:1a91e4040bd231a15d1b367712fe7adbaf72154a
+    pristine_git_object: cde68c6dd15e7c51a9e836fc510e4c84c9ee4dbc
   src/openrouter/workspaces.py:
     id: cd6c533b1802
     last_write_checksum: sha1:dd16047da1260939fcbd63339a529c996882cb14
@@ -20886,6 +20886,10 @@ examples:
           application/json: {"error": {"code": 499, "message": "The request was cancelled."}}
         "503":
           application/json: {"error": {"code": 503, "message": "Service temporarily unavailable"}}
+        "409":
+          application/json: {"error": {"code": 409, "message": "Resource conflict. Please try again later."}}
+        "422":
+          application/json: {"error": {"code": 422, "message": "Invalid argument"}}
   getVideos:
     speakeasy-default-get-videos:
       parameters:
@@ -25573,6 +25577,12 @@ examples:
           application/json: {"error": {"code": 524, "message": "Request timed out. Please try again later."}}
         "529":
           application/json: {"error": {"code": 529, "message": "Provider returned error"}}
+        "409":
+          application/json: {"error": {"code": 409, "message": "Resource conflict. Please try again later."}}
+        "422":
+          application/json: {"error": {"code": 422, "message": "Invalid argument"}}
+        "503":
+          application/json: {"error": {"code": 503, "message": "Service temporarily unavailable"}}
   listImagesJobs:
     speakeasy-default-list-images-jobs:
       parameters:
@@ -25610,6 +25620,14 @@ examples:
           application/json: {"error": {"code": 500, "message": "Internal Server Error"}}
         "404":
           application/json: {"error": {"code": 404, "message": "Resource not found"}}
+        "409":
+          application/json: {"error": {"code": 409, "message": "Resource conflict. Please try again later."}}
+        "413":
+          application/json: {"error": {"code": 413, "message": "Request payload too large"}}
+        "422":
+          application/json: {"error": {"code": 422, "message": "Invalid argument"}}
+        "503":
+          application/json: {"error": {"code": 503, "message": "Service temporarily unavailable"}}
   listAudioSpeechJobs:
     speakeasy-default-list-audio-speech-jobs:
       parameters:
@@ -26026,8 +26044,6 @@ examples:
 examplesVersion: 1.0.2
 releaseNotes: |
   ## Python SDK Changes:
-  * `open_router.credits.get_credit_purchases_setup_guide()`: **Added**
-  * `open_router.credits.create_credits_purchases()`: **Added**
-  * `open_router.credits.list_credits_purchases()`: **Added**
-  * `open_router.credits.list_credits_purchases_setup()`: **Added**
-  * `open_router.credits.list_credits_purchases_skill.md()`: **Added**
+  * `open_router.tts.create_speech_job()`:  `error` **Changed**
+  * `open_router.images.create_job()`:  `error` **Changed**
+  * `open_router.video_generation.generate()`:  `error` **Changed**
