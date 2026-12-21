@@ -3486,7 +3486,7 @@ class Workspaces(BaseSDK):
 
         :param workspace_ref: The workspace ID (UUID) or slug
         :param interval: Budget reset interval. Use \"lifetime\" for a one-time budget that never resets.
-        :param limit_usd: Spending limit in USD. Must be at least 0.000001 and less than 1000000.
+        :param limit_usd: Spending limit in USD. Must be at least 0.000001 and less than 100000000.
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
             This is used to track API usage per application.
 
@@ -3644,7 +3644,7 @@ class Workspaces(BaseSDK):
 
         :param workspace_ref: The workspace ID (UUID) or slug
         :param interval: Budget reset interval. Use \"lifetime\" for a one-time budget that never resets.
-        :param limit_usd: Spending limit in USD. Must be at least 0.000001 and less than 1000000.
+        :param limit_usd: Spending limit in USD. Must be at least 0.000001 and less than 100000000.
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
             This is used to track API usage per application.
 
