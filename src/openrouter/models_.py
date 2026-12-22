@@ -365,7 +365,7 @@ class Models(BaseSDK):
         :param model_authors: Filter models by the organization that created the model. Comma-separated list of author slugs.
         :param providers: Filter models by hosting provider. Comma-separated list of provider names.
         :param distillable: Filter by distillation capability. \"true\" returns only distillable models, \"false\" excludes them.
-        :param zdr: When set to \"true\", return only models with zero data retention endpoints.
+        :param zdr: Filter to models with zero data retention endpoints. \"true\" includes Safety Retention endpoints, which may keep safety-flagged prompts for abuse monitoring; \"strict\" excludes them. Combined with `region`, a single endpoint must be both ZDR and in that region.
         :param region: Filter to models with endpoints in the given data region (\"eu\" or \"us\").
         :param min_output_price: Minimum completion (output) price in $/M tokens.
         :param max_output_price: Maximum completion (output) price in $/M tokens.
@@ -756,7 +756,7 @@ class Models(BaseSDK):
         :param model_authors: Filter models by the organization that created the model. Comma-separated list of author slugs.
         :param providers: Filter models by hosting provider. Comma-separated list of provider names.
         :param distillable: Filter by distillation capability. \"true\" returns only distillable models, \"false\" excludes them.
-        :param zdr: When set to \"true\", return only models with zero data retention endpoints.
+        :param zdr: Filter to models with zero data retention endpoints. \"true\" includes Safety Retention endpoints, which may keep safety-flagged prompts for abuse monitoring; \"strict\" excludes them. Combined with `region`, a single endpoint must be both ZDR and in that region.
         :param region: Filter to models with endpoints in the given data region (\"eu\" or \"us\").
         :param min_output_price: Minimum completion (output) price in $/M tokens.
         :param max_output_price: Maximum completion (output) price in $/M tokens.

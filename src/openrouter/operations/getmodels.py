@@ -142,8 +142,14 @@ Distillable = Union[
 r"""Filter by distillation capability. \"true\" returns only distillable models, \"false\" excludes them."""
 
 
-Zdr = Literal["true",]
-r"""When set to \"true\", return only models with zero data retention endpoints."""
+Zdr = Union[
+    Literal[
+        "true",
+        "strict",
+    ],
+    UnrecognizedStr,
+]
+r"""Filter to models with zero data retention endpoints. \"true\" includes Safety Retention endpoints, which may keep safety-flagged prompts for abuse monitoring; \"strict\" excludes them. Combined with `region`, a single endpoint must be both ZDR and in that region."""
 
 
 Region = Union[
@@ -203,7 +209,7 @@ class GetModelsRequestTypedDict(TypedDict):
     distillable: NotRequired[Distillable]
     r"""Filter by distillation capability. \"true\" returns only distillable models, \"false\" excludes them."""
     zdr: NotRequired[Zdr]
-    r"""When set to \"true\", return only models with zero data retention endpoints."""
+    r"""Filter to models with zero data retention endpoints. \"true\" includes Safety Retention endpoints, which may keep safety-flagged prompts for abuse monitoring; \"strict\" excludes them. Combined with `region`, a single endpoint must be both ZDR and in that region."""
     region: NotRequired[Region]
     r"""Filter to models with endpoints in the given data region (\"eu\" or \"us\")."""
     min_output_price: NotRequired[Nullable[float]]
@@ -405,7 +411,7 @@ class GetModelsRequest(BaseModel):
         Optional[Zdr],
         FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
     ] = None
-    r"""When set to \"true\", return only models with zero data retention endpoints."""
+    r"""Filter to models with zero data retention endpoints. \"true\" includes Safety Retention endpoints, which may keep safety-flagged prompts for abuse monitoring; \"strict\" excludes them. Combined with `region`, a single endpoint must be both ZDR and in that region."""
 
     region: Annotated[
         Optional[Region],
