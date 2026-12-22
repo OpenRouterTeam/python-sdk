@@ -786,14 +786,61 @@ MaxContentSizeBytesUnit1 = Union[
 
 
 class MaxContentSizeBytes1TypedDict(TypedDict):
+    r"""Largest accepted size of each decoded image"""
+
     value: int
     unit: NotRequired[MaxContentSizeBytesUnit1]
 
 
 class MaxContentSizeBytes1(BaseModel):
+    r"""Largest accepted size of each decoded image"""
+
     value: int
 
     unit: Optional[MaxContentSizeBytesUnit1] = None
+
+    @model_serializer(mode="wrap")
+    def serialize_model(self, handler):
+        optional_fields = set(["unit"])
+        serialized = handler(self)
+        m = {}
+
+        for n, f in type(self).model_fields.items():
+            k = f.alias or n
+            val = serialized.get(k, serialized.get(n))
+
+            if val != UNSET_SENTINEL:
+                if val is not None or k not in optional_fields:
+                    m[k] = val
+
+        return m
+
+
+MaxTotalContentSizeBytesUnit = Union[
+    Literal[
+        "second",
+        "pixel",
+        "byte",
+        "token",
+        "character",
+    ],
+    UnrecognizedStr,
+]
+
+
+class MaxTotalContentSizeBytesTypedDict(TypedDict):
+    r"""Largest accepted combined size of all decoded images in one request"""
+
+    value: int
+    unit: NotRequired[MaxTotalContentSizeBytesUnit]
+
+
+class MaxTotalContentSizeBytes(BaseModel):
+    r"""Largest accepted combined size of all decoded images in one request"""
+
+    value: int
+
+    unit: Optional[MaxTotalContentSizeBytesUnit] = None
 
     @model_serializer(mode="wrap")
     def serialize_model(self, handler):
@@ -881,6 +928,43 @@ class ModelInputModalityV2Role(BaseModel):
     values: List[ValueEnum3]
 
 
+class SideLengthTypedDict(TypedDict):
+    r"""Accepted width and height of each image; both sides must be in range"""
+
+    type: SupportedInputsTypeInteger1
+    max: NotRequired[int]
+    min: NotRequired[int]
+    unit: NotRequired[UnitInteger1]
+
+
+class SideLength(BaseModel):
+    r"""Accepted width and height of each image; both sides must be in range"""
+
+    type: SupportedInputsTypeInteger1
+
+    max: Optional[int] = None
+
+    min: Optional[int] = None
+
+    unit: Optional[UnitInteger1] = None
+
+    @model_serializer(mode="wrap")
+    def serialize_model(self, handler):
+        optional_fields = set(["max", "min", "unit"])
+        serialized = handler(self)
+        m = {}
+
+        for n, f in type(self).model_fields.items():
+            k = f.alias or n
+            val = serialized.get(k, serialized.get(n))
+
+            if val != UNSET_SENTINEL:
+                if val is not None or k not in optional_fields:
+                    m[k] = val
+
+        return m
+
+
 ValueEnum4 = Union[
     Literal[
         "url",
@@ -905,8 +989,13 @@ class ModelInputModalityV2SupportedInputs2TypedDict(TypedDict):
     detail_levels: NotRequired[DetailLevelsTypedDict]
     formats: NotRequired[ModelInputModalityV2Formats1TypedDict]
     max_content_size_bytes: NotRequired[MaxContentSizeBytes1TypedDict]
+    r"""Largest accepted size of each decoded image"""
+    max_total_content_size_bytes: NotRequired[MaxTotalContentSizeBytesTypedDict]
+    r"""Largest accepted combined size of all decoded images in one request"""
     references: NotRequired[ModelInputModalityV2References1TypedDict]
     role: NotRequired[ModelInputModalityV2RoleTypedDict]
+    side_length: NotRequired[SideLengthTypedDict]
+    r"""Accepted width and height of each image; both sides must be in range"""
     sources: NotRequired[Sources1TypedDict]
 
 
@@ -916,10 +1005,17 @@ class ModelInputModalityV2SupportedInputs2(BaseModel):
     formats: Optional[ModelInputModalityV2Formats1] = None
 
     max_content_size_bytes: Optional[MaxContentSizeBytes1] = None
+    r"""Largest accepted size of each decoded image"""
+
+    max_total_content_size_bytes: Optional[MaxTotalContentSizeBytes] = None
+    r"""Largest accepted combined size of all decoded images in one request"""
 
     references: Optional[ModelInputModalityV2References1] = None
 
     role: Optional[ModelInputModalityV2Role] = None
+
+    side_length: Optional[SideLength] = None
+    r"""Accepted width and height of each image; both sides must be in range"""
 
     sources: Optional[Sources1] = None
 
@@ -930,8 +1026,10 @@ class ModelInputModalityV2SupportedInputs2(BaseModel):
                 "detail_levels",
                 "formats",
                 "max_content_size_bytes",
+                "max_total_content_size_bytes",
                 "references",
                 "role",
+                "side_length",
                 "sources",
             ]
         )
