@@ -10,20 +10,21 @@ CreateScimOrganizationRoleMappingRequestRole = Union[
     Literal[
         "admin",
         "member",
+        "viewer",
     ],
     UnrecognizedStr,
 ]
-r"""Organization role granted to members of the mapped SCIM group."""
+r"""Organization role granted to members of the mapped SCIM group. `viewer` grants read-only organization access and is available only to organizations with viewer roles enabled; other organizations receive a 400 error."""
 
 
 class CreateScimOrganizationRoleMappingRequestTypedDict(TypedDict):
     role: CreateScimOrganizationRoleMappingRequestRole
-    r"""Organization role granted to members of the mapped SCIM group."""
+    r"""Organization role granted to members of the mapped SCIM group. `viewer` grants read-only organization access and is available only to organizations with viewer roles enabled; other organizations receive a 400 error."""
     scim_group_id: str
 
 
 class CreateScimOrganizationRoleMappingRequest(BaseModel):
     role: CreateScimOrganizationRoleMappingRequestRole
-    r"""Organization role granted to members of the mapped SCIM group."""
+    r"""Organization role granted to members of the mapped SCIM group. `viewer` grants read-only organization access and is available only to organizations with viewer roles enabled; other organizations receive a 400 error."""
 
     scim_group_id: str
