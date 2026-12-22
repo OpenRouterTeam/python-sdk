@@ -1444,6 +1444,12 @@ if TYPE_CHECKING:
         SubmitGenerationFeedbackRequest,
         SubmitGenerationFeedbackRequestTypedDict,
     )
+    from .submitproductfeedback import (
+        SubmitProductFeedbackGlobals,
+        SubmitProductFeedbackGlobalsTypedDict,
+        SubmitProductFeedbackRequest,
+        SubmitProductFeedbackRequestTypedDict,
+    )
     from .updateaccountpolicy import (
         UpdateAccountPolicyGlobals,
         UpdateAccountPolicyGlobalsTypedDict,
@@ -2640,6 +2646,10 @@ __all__ = [
     "SubmitGenerationFeedbackGlobalsTypedDict",
     "SubmitGenerationFeedbackRequest",
     "SubmitGenerationFeedbackRequestTypedDict",
+    "SubmitProductFeedbackGlobals",
+    "SubmitProductFeedbackGlobalsTypedDict",
+    "SubmitProductFeedbackRequest",
+    "SubmitProductFeedbackRequestTypedDict",
     "TaskType",
     "TimeRange",
     "TimeRangeTypedDict",
@@ -3817,6 +3827,10 @@ _dynamic_imports: dict[str, str] = {
     "SubmitGenerationFeedbackGlobalsTypedDict": ".submitgenerationfeedback",
     "SubmitGenerationFeedbackRequest": ".submitgenerationfeedback",
     "SubmitGenerationFeedbackRequestTypedDict": ".submitgenerationfeedback",
+    "SubmitProductFeedbackGlobals": ".submitproductfeedback",
+    "SubmitProductFeedbackGlobalsTypedDict": ".submitproductfeedback",
+    "SubmitProductFeedbackRequest": ".submitproductfeedback",
+    "SubmitProductFeedbackRequestTypedDict": ".submitproductfeedback",
     "UpdateAccountPolicyGlobals": ".updateaccountpolicy",
     "UpdateAccountPolicyGlobalsTypedDict": ".updateaccountpolicy",
     "UpdateAccountPolicyRequest": ".updateaccountpolicy",

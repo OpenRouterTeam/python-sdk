@@ -33,6 +33,7 @@ if TYPE_CHECKING:
     from openrouter.embeddings import Embeddings
     from openrouter.endpoints import Endpoints
     from openrouter.externalusers import ExternalUsers
+    from openrouter.feedback import Feedback
     from openrouter.files import Files
     from openrouter.generations import Generations
     from openrouter.guardrail_policies import GuardrailPolicies
@@ -98,6 +99,8 @@ class OpenRouter(BaseSDK):
     endpoints: "Endpoints"
     r"""Endpoint information"""
     external_users: "ExternalUsers"
+    feedback: "Feedback"
+    r"""Submit product feedback about OpenRouter."""
     files: "Files"
     r"""Files endpoints"""
     generations: "Generations"
@@ -164,6 +167,7 @@ class OpenRouter(BaseSDK):
         "embeddings": ("openrouter.embeddings", "Embeddings"),
         "endpoints": ("openrouter.endpoints", "Endpoints"),
         "external_users": ("openrouter.externalusers", "ExternalUsers"),
+        "feedback": ("openrouter.feedback", "Feedback"),
         "files": ("openrouter.files", "Files"),
         "generations": ("openrouter.generations", "Generations"),
         "guardrails": ("openrouter.guardrails", "Guardrails"),
