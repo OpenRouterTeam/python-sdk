@@ -169,6 +169,8 @@ SpeechRequestResponseFormat = Union[
         "mp3",
         "pcm",
         "wav",
+        "opus",
+        "flac",
     ],
     UnrecognizedStr,
 ]

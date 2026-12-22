@@ -41194,6 +41194,8 @@ components:
             - 'mp3'
             - 'pcm'
             - 'wav'
+            - 'opus'
+            - 'flac'
           example: 'pcm'
           type: 'string'
           x-speakeasy-unknown-values: allow
