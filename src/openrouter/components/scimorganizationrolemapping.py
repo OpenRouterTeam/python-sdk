@@ -11,10 +11,11 @@ ScimOrganizationRoleMappingRole = Union[
     Literal[
         "admin",
         "member",
+        "viewer",
     ],
     UnrecognizedStr,
 ]
-r"""Organization role granted to members of the mapped SCIM group."""
+r"""Organization role granted to members of the mapped SCIM group. `viewer` grants read-only organization access and is available only to organizations with viewer roles enabled; other organizations receive a 400 error."""
 
 
 class ScimOrganizationRoleMappingTypedDict(TypedDict):
@@ -23,7 +24,7 @@ class ScimOrganizationRoleMappingTypedDict(TypedDict):
     precedence: int
     r"""Resolution order when a user is in several mapped groups; lower wins."""
     role: ScimOrganizationRoleMappingRole
-    r"""Organization role granted to members of the mapped SCIM group."""
+    r"""Organization role granted to members of the mapped SCIM group. `viewer` grants read-only organization access and is available only to organizations with viewer roles enabled; other organizations receive a 400 error."""
     scim_group_display_name: str
     scim_group_id: Nullable[str]
     r"""ID of the SCIM group (from `GET /scim/groups`). `null` when the identity provider group has not been synced yet."""
@@ -39,7 +40,7 @@ class ScimOrganizationRoleMapping(BaseModel):
     r"""Resolution order when a user is in several mapped groups; lower wins."""
 
     role: ScimOrganizationRoleMappingRole
-    r"""Organization role granted to members of the mapped SCIM group."""
+    r"""Organization role granted to members of the mapped SCIM group. `viewer` grants read-only organization access and is available only to organizations with viewer roles enabled; other organizations receive a 400 error."""
 
     scim_group_display_name: str
 
