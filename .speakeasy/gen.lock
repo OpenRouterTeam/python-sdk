@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: 0a282a4804315b83c96f96e35435920c
+  docChecksum: 85ea6831ead8f28f31db2f0e4edb00f4
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.340
-  configChecksum: 654304c1794fbafe8712184af2b1559d
+  releaseVersion: 1.3.341
+  configChecksum: 08ed5e8f38b35f16c163b763b1acbcae
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: 01204ffe-dde5-4cb8-b6cc-0ef507cfecd5
-  pristine_commit_hash: 875cb58ebec2f68ac605d7d258501fcfc0ad9efb
-  pristine_tree_hash: dfd5d2059afadd4fb3acf821ddfac6233e7cbee6
+  generation_id: 85b51ccc-8f30-46b6-918e-ea30d03ae0cf
+  pristine_commit_hash: 08894a4de849b03afe473d18631966637290f98e
+  pristine_tree_hash: 825414f0d0f21992d2c2f7daabb3d26d9ed75726
 features:
   python:
     acceptHeaders: 3.0.0
@@ -11336,8 +11336,8 @@ trackedFiles:
     pristine_git_object: 050aab049bb847e511ea272a5d238d7e64e6f137
   docs/components/videogenerationresponse.mdx:
     id: 3a932213188e
-    last_write_checksum: sha1:78521fc9af86ee9dab3d2255917b84033290facf
-    pristine_git_object: 6b2a43ef9ac3f966469d68bfb22a7e5d89075bff
+    last_write_checksum: sha1:3b357bc77675cdb1215e014934e6505317dbddf2
+    pristine_git_object: a68f82a93a176e23d43f89a1a5e8989c48e7136a
   docs/components/videogenerationresponsestatus.mdx:
     id: 637442fde0ff
     last_write_checksum: sha1:9368ca45d569e511e5faf18118efd7e3341473a7
@@ -14364,8 +14364,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:e96136d19c0f7cd80727db7ac52df3889c6242cb
-    pristine_git_object: 24a3c967a048ef792243710e293701a9af8ffcbf
+    last_write_checksum: sha1:49d1cbe61b29d8c878d8959e20bbf0e786b8cce3
+    pristine_git_object: 51d6a034ca0cdbc7be11aca6e281832fafd44ebf
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -14392,8 +14392,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:df57ed7d22d3e77a487ecbf2c9add164231b9dcf
-    pristine_git_object: 27dbfe1d2301e12d1c110088971386eb2dbde05e
+    last_write_checksum: sha1:4b0aff8fcf9624c20d581487519a0c276acd4bb2
+    pristine_git_object: 389554ef5461389c03c3b189ff0055fdcbefb64e
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:a88e00e06fe5d27c1ac7cf80e826fdf973118f66
@@ -18812,8 +18812,8 @@ trackedFiles:
     pristine_git_object: 0c226da59305c3ee561a7fe1d5cda0bf20adc765
   src/openrouter/components/videogenerationresponse.py:
     id: 541f1321b072
-    last_write_checksum: sha1:ade64d372a44e23b6a0237ba2a5a860d6868e72a
-    pristine_git_object: 2df3f41913e30e3b6b730bcbe9cbb66792839226
+    last_write_checksum: sha1:f25a1e6f589a3bb0789ff5c518d394ff91136899
+    pristine_git_object: e4feac8834ae7177d072f7c2cd36155378ef1e9f
   src/openrouter/components/videogenerationusage.py:
     id: dded36eba597
     last_write_checksum: sha1:a19d286bfda3ca9a373128c5118f3e6715060470
@@ -26185,6 +26185,3 @@ examples:
         "503":
           application/json: {"error": {"code": 503, "message": "Service temporarily unavailable"}}
 examplesVersion: 1.0.2
-releaseNotes: |
-  ## Python SDK Changes:
-  * `open_router.feedback.submit_product_feedback()`: **Added**
