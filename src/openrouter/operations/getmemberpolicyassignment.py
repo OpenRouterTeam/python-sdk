@@ -87,14 +87,14 @@ GetMemberPolicyAssignmentPolicyType = Union[
     ],
     UnrecognizedStr,
 ]
-r"""Policy type the assignment is read or changed for. `rate_limit` is an Enterprise private beta feature."""
+r"""Policy type the assignment is read or changed for. `rate_limit` requires capacity policy access, which is included with the Enterprise plan."""
 
 
 class GetMemberPolicyAssignmentRequestTypedDict(TypedDict):
     member_id: str
     r"""Organization member user ID"""
     policy_type: GetMemberPolicyAssignmentPolicyType
-    r"""Policy type the assignment is read or changed for. `rate_limit` is an Enterprise private beta feature."""
+    r"""Policy type the assignment is read or changed for. `rate_limit` requires capacity policy access, which is included with the Enterprise plan."""
     http_referer: NotRequired[str]
     r"""The app identifier should be your app's URL and is used as the primary identifier for rankings.
     This is used to track API usage per application.
@@ -122,7 +122,7 @@ class GetMemberPolicyAssignmentRequest(BaseModel):
         GetMemberPolicyAssignmentPolicyType,
         FieldMetadata(query=QueryParamMetadata(style="form", explode=True)),
     ]
-    r"""Policy type the assignment is read or changed for. `rate_limit` is an Enterprise private beta feature."""
+    r"""Policy type the assignment is read or changed for. `rate_limit` requires capacity policy access, which is included with the Enterprise plan."""
 
     http_referer: Annotated[
         Optional[str],
