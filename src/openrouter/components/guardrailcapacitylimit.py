@@ -6,15 +6,21 @@ from typing import List, Literal, Union
 from typing_extensions import TypeAliasType, TypedDict
 
 
-ModelsEnum = Literal["all",]
+GuardrailCapacityLimitModelsEnum = Literal["all",]
 r"""Apply this limit to every model."""
 
 
-ModelsTypedDict = TypeAliasType("ModelsTypedDict", Union[ModelsEnum, List[str]])
+GuardrailCapacityLimitModelsUnionTypedDict = TypeAliasType(
+    "GuardrailCapacityLimitModelsUnionTypedDict",
+    Union[GuardrailCapacityLimitModelsEnum, List[str]],
+)
 r"""Either `\"all\"` to cover every model or a non-empty list of exact model slugs."""
 
 
-Models = TypeAliasType("Models", Union[ModelsEnum, List[str]])
+GuardrailCapacityLimitModelsUnion = TypeAliasType(
+    "GuardrailCapacityLimitModelsUnion",
+    Union[GuardrailCapacityLimitModelsEnum, List[str]],
+)
 r"""Either `\"all\"` to cover every model or a non-empty list of exact model slugs."""
 
 
@@ -31,7 +37,7 @@ r"""Rate-limit unit: per-minute tokens (`tokens`) or requests (`requests`)."""
 class GuardrailCapacityLimitTypedDict(TypedDict):
     limit: int
     r"""Bucket capacity and per-minute refill rate."""
-    models: ModelsTypedDict
+    models: GuardrailCapacityLimitModelsUnionTypedDict
     r"""Either `\"all\"` to cover every model or a non-empty list of exact model slugs."""
     unit: GuardrailCapacityLimitUnit
     r"""Rate-limit unit: per-minute tokens (`tokens`) or requests (`requests`)."""
@@ -41,7 +47,7 @@ class GuardrailCapacityLimit(BaseModel):
     limit: int
     r"""Bucket capacity and per-minute refill rate."""
 
-    models: Models
+    models: GuardrailCapacityLimitModelsUnion
     r"""Either `\"all\"` to cover every model or a non-empty list of exact model slugs."""
 
     unit: GuardrailCapacityLimitUnit

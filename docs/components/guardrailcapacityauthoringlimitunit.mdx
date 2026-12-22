@@ -1,0 +1,22 @@
+---
+title: "GuardrailCapacityAuthoringLimitUnit"
+---
+
+Rate-limit unit: per-minute tokens (`tokens`) or requests (`requests`).
+
+## Example Usage
+
+```python
+from openrouter.components import GuardrailCapacityAuthoringLimitUnit
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
+value: GuardrailCapacityAuthoringLimitUnit = "tokens"
+```
+
+
+## Values
+
+This is an open enum. Unrecognized values will not fail type checks.
+
+- `"tokens"`
+- `"requests"`

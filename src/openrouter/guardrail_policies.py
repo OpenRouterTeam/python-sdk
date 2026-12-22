@@ -6122,8 +6122,8 @@ class GuardrailPolicies(BaseSDK):
         self,
         *,
         config: Union[
-            components.GuardrailCapacityPolicyConfig,
-            components.GuardrailCapacityPolicyConfigTypedDict,
+            components.GuardrailCapacityPolicyAuthoringConfig,
+            components.GuardrailCapacityPolicyAuthoringConfigTypedDict,
         ],
         name: str,
         policy_type: components.CreateCapacityGuardrailPolicyRequestPolicyType,
@@ -6185,7 +6185,7 @@ class GuardrailPolicies(BaseSDK):
             create_capacity_guardrail_policy_request=components.CreateCapacityGuardrailPolicyRequest(
                 api_key_hashes=utils.unmarshal(api_key_hashes, Optional[List[str]]),
                 config=utils.get_pydantic_model(
-                    config, components.GuardrailCapacityPolicyConfig
+                    config, components.GuardrailCapacityPolicyAuthoringConfig
                 ),
                 is_workspace_default=is_workspace_default,
                 member_ids=utils.unmarshal(member_ids, Optional[List[str]]),
@@ -6312,8 +6312,8 @@ class GuardrailPolicies(BaseSDK):
         self,
         *,
         config: Union[
-            components.GuardrailCapacityPolicyConfig,
-            components.GuardrailCapacityPolicyConfigTypedDict,
+            components.GuardrailCapacityPolicyAuthoringConfig,
+            components.GuardrailCapacityPolicyAuthoringConfigTypedDict,
         ],
         name: str,
         policy_type: components.CreateCapacityGuardrailPolicyRequestPolicyType,
@@ -6375,7 +6375,7 @@ class GuardrailPolicies(BaseSDK):
             create_capacity_guardrail_policy_request=components.CreateCapacityGuardrailPolicyRequest(
                 api_key_hashes=utils.unmarshal(api_key_hashes, Optional[List[str]]),
                 config=utils.get_pydantic_model(
-                    config, components.GuardrailCapacityPolicyConfig
+                    config, components.GuardrailCapacityPolicyAuthoringConfig
                 ),
                 is_workspace_default=is_workspace_default,
                 member_ids=utils.unmarshal(member_ids, Optional[List[str]]),
@@ -7085,8 +7085,8 @@ class GuardrailPolicies(BaseSDK):
         *,
         id: str,
         config: Union[
-            components.GuardrailCapacityPolicyConfig,
-            components.GuardrailCapacityPolicyConfigTypedDict,
+            components.GuardrailCapacityPolicyAuthoringConfig,
+            components.GuardrailCapacityPolicyAuthoringConfigTypedDict,
         ],
         name: str,
         workspace_id: str,
@@ -7146,7 +7146,7 @@ class GuardrailPolicies(BaseSDK):
             update_capacity_guardrail_policy_request=components.UpdateCapacityGuardrailPolicyRequest(
                 api_key_hashes=utils.unmarshal(api_key_hashes, Optional[List[str]]),
                 config=utils.get_pydantic_model(
-                    config, components.GuardrailCapacityPolicyConfig
+                    config, components.GuardrailCapacityPolicyAuthoringConfig
                 ),
                 is_workspace_default=is_workspace_default,
                 member_ids=utils.unmarshal(member_ids, Optional[List[str]]),
@@ -7272,8 +7272,8 @@ class GuardrailPolicies(BaseSDK):
         *,
         id: str,
         config: Union[
-            components.GuardrailCapacityPolicyConfig,
-            components.GuardrailCapacityPolicyConfigTypedDict,
+            components.GuardrailCapacityPolicyAuthoringConfig,
+            components.GuardrailCapacityPolicyAuthoringConfigTypedDict,
         ],
         name: str,
         workspace_id: str,
@@ -7333,7 +7333,7 @@ class GuardrailPolicies(BaseSDK):
             update_capacity_guardrail_policy_request=components.UpdateCapacityGuardrailPolicyRequest(
                 api_key_hashes=utils.unmarshal(api_key_hashes, Optional[List[str]]),
                 config=utils.get_pydantic_model(
-                    config, components.GuardrailCapacityPolicyConfig
+                    config, components.GuardrailCapacityPolicyAuthoringConfig
                 ),
                 is_workspace_default=is_workspace_default,
                 member_ids=utils.unmarshal(member_ids, Optional[List[str]]),
