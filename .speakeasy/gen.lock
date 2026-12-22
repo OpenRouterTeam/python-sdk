@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: 0b0b90e39e1440a838555ef70f046ed4
+  docChecksum: d84a729570e7bbbca727c25410141d47
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.347
-  configChecksum: a287194b886ebcfaacd8b03d28000689
+  releaseVersion: 1.3.348
+  configChecksum: 4a4e75e9eafbdc1220c892f95374f2ce
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: 289fee60-d596-4955-86b2-af43fdbd1816
-  pristine_commit_hash: f22e07a93c7f7f1c16a3d38783f251e5b9182e88
-  pristine_tree_hash: 5fbdb8f4d8467515e8d9bc51d6a35f3accc21177
+  generation_id: 720a5a2b-5b13-4d20-9437-5b277f626b90
+  pristine_commit_hash: 2e040065f3ad416eb279579fc659f67118121fd4
+  pristine_tree_hash: 7d7b3ceb0f0f11fff26a9f11845eb44c1e6ee458
 features:
   python:
     acceptHeaders: 3.0.0
@@ -2016,12 +2016,12 @@ trackedFiles:
     pristine_git_object: f48cd9f2d8f491aa8a1f7027e44f92df2e24a30c
   docs/components/changeguardrailpolicyassignmentrequest.mdx:
     id: 35619bc1d436
-    last_write_checksum: sha1:dce3b4caeb33d5e0b08d339660187449471d1281
-    pristine_git_object: 9c081d3ff5875a3ec59c06af4cc8a6ca90f0dfb1
+    last_write_checksum: sha1:c20793cb3db9c27333cf90358864c8bf08499c72
+    pristine_git_object: 2ba3ada22bcdc82c8c8889d348ac3294e6af26af
   docs/components/changeguardrailpolicyassignmentrequestpolicytype.mdx:
     id: a42946d02f73
-    last_write_checksum: sha1:cf7a7b52268c4ed6d84fb95e547080218e8c26d2
-    pristine_git_object: 8c5277335b88104cba9687759fa230ea3ca61114
+    last_write_checksum: sha1:45d94fdb5e9288524a44469ab14877fe0cf3db48
+    pristine_git_object: 2e2e8ab3913043fdf7631f66ed6e5eb6f991bdc5
   docs/components/changeguardrailpolicyassignmentresponse.mdx:
     id: 6247bb0da7f3
     last_write_checksum: sha1:8b01abf315c7d2ae600685862cda689c6410d8c8
@@ -9524,12 +9524,12 @@ trackedFiles:
     pristine_git_object: 7bdd0f21288890b966d2dddd7c914af17344f686
   docs/components/scimgrouppolicyassignment.mdx:
     id: 32b8adc5b2a7
-    last_write_checksum: sha1:c92ae6822241ff41861a2d57644f32c1080cbacf
-    pristine_git_object: 085b6dd7f2c278ed1696609d6e44304626238353
+    last_write_checksum: sha1:fab6892059d942677845a3958e40a22f09a2be71
+    pristine_git_object: 5bf846783fbef732f6ba5e01038415e2e061a803
   docs/components/scimgrouppolicyassignmentresponse.mdx:
     id: e1f15352b10e
-    last_write_checksum: sha1:e7452851e07301481da2578eb16475bfed4e0d31
-    pristine_git_object: d970421d75d2679994e4ef7fdec71e2e6e5e539d
+    last_write_checksum: sha1:d3f28652ef504d6acd7ae47748394206d9446562
+    pristine_git_object: 55795f18efbd440922309bc13734c9b8fab817ad
   docs/components/scimorganizationrolemapping.mdx:
     id: a75fc1832d1c
     last_write_checksum: sha1:f385012a4ee7650d66903ec3070c5bfef4389c2f
@@ -12648,12 +12648,12 @@ trackedFiles:
     pristine_git_object: f121aa621a1f904558a33f1150b750a37a0bce23
   docs/operations/getapikeypolicyassignmentpolicytype.mdx:
     id: 5df18d0bbbd6
-    last_write_checksum: sha1:a302da54b2e89ba2ecfcd750d2c3ad503ae637ac
-    pristine_git_object: 265a605e9d5b4a450c1a0c72d186bc58c72aa9f8
+    last_write_checksum: sha1:8cb4b1468437e2f9894410329b6e3b8150a8cbaf
+    pristine_git_object: c28e3dac68fa2edfc5d0ce77f3af13649d11e33a
   docs/operations/getapikeypolicyassignmentrequest.mdx:
     id: 6c6b7de2c3e6
-    last_write_checksum: sha1:83d9505bcda61e80800cb4de48c3b67995a1ad1f
-    pristine_git_object: b0cf5a26f4a725d2d5d854c5cdee8cd331dd1d9c
+    last_write_checksum: sha1:32f2191d5a1903883329f92d9cc6d4906a42a8cf
+    pristine_git_object: 6ee94113b2ce9597716a72f39a6b6cc49f0c4eaa
   docs/operations/getapikeytagglobals.mdx:
     id: 98de293efe47
     last_write_checksum: sha1:14c01373db2c1a8d619604239d3f56cf3fc4a290
@@ -12852,12 +12852,12 @@ trackedFiles:
     pristine_git_object: bbd9115cd5f46c61058f4677467de27a35fbe9de
   docs/operations/getmemberpolicyassignmentpolicytype.mdx:
     id: 78fec48fd5d2
-    last_write_checksum: sha1:43774964e24fcab7105ef289863753d8f7d02b96
-    pristine_git_object: 625d9014e03215ba74f9e6cc0a8f6dcd9de72825
+    last_write_checksum: sha1:6fe97b6a01b3e667c2cabfa663b1437fa7fa11be
+    pristine_git_object: af9878e5cab396a022cf0de6c94396f41d958826
   docs/operations/getmemberpolicyassignmentrequest.mdx:
     id: cb85e9c92abf
-    last_write_checksum: sha1:103d1e0609bab2b7202c67e836103b35471a6e26
-    pristine_git_object: 7435ebd74a0e87deb5cd50c6913f9f18569a4258
+    last_write_checksum: sha1:368b74db6decd4014e59b99253d3a65f360785e4
+    pristine_git_object: 4d1ea9be5eb4811a924b20e6dee0cf222db1184b
   docs/operations/getmodelavailabilitypolicyglobals.mdx:
     id: f44e22466764
     last_write_checksum: sha1:536f206e900238aecd1ac9b6b063df383b72091b
@@ -14272,8 +14272,8 @@ trackedFiles:
     pristine_git_object: b97f909e07aa5c873c63de47a74b3f71387c9c90
   docs/sdks/guardrailpolicies/README.mdx:
     id: 0e5ed6ce5965
-    last_write_checksum: sha1:2cbdaa34d51d6733f0bb165499b1dfa3d46136fb
-    pristine_git_object: d2d830c9fc93a710dfa011c5d8a70a615e395695
+    last_write_checksum: sha1:bef89ff0ea8a2a9688148a3c5396788ceee58e58
+    pristine_git_object: 0b6d430796de96693c3a05acd3408cd4588c6159
   docs/sdks/guardrails/README.mdx:
     id: a0cd4218b8fa
     last_write_checksum: sha1:23858e848a7af8da1bd35f660013e06f51532fe9
@@ -14368,8 +14368,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:f05678d1804875eb47b70d5233683b5c6271d0f2
-    pristine_git_object: 9b9b0e43e8caf79aec813bf45201f9fb340dfb96
+    last_write_checksum: sha1:67a5815073ed201d90bc08c6143448fe0c297ab8
+    pristine_git_object: acaac92a20467e2573d753a8e71122d21f5b3efb
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -14396,8 +14396,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:ddd7a1803e1b350a97aa34a5baabbc288fe64bd2
-    pristine_git_object: e9538ab9881a92b81c5f5a42a2f605084995b766
+    last_write_checksum: sha1:366eb4c8b1f391bd194acad6eae428de4e48c120
+    pristine_git_object: 744ce255a2258705b6cdd3789449929ef9add755
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:a88e00e06fe5d27c1ac7cf80e826fdf973118f66
@@ -15300,8 +15300,8 @@ trackedFiles:
     pristine_git_object: 9b1f2d0b07b4692d677f2d178acef2aa38d98845
   src/openrouter/components/changeguardrailpolicyassignmentrequest.py:
     id: e74dfdf48a81
-    last_write_checksum: sha1:78985d52b53086aa0b2ecdbcbfac5a2e48e86d5a
-    pristine_git_object: 374cd02eff701d892ac2d15b235646156720354e
+    last_write_checksum: sha1:97d2bb9b5cb5626af053e724bc3b1a9a610ec683
+    pristine_git_object: e6984dd959e7cab7575d694785e165a170832ce9
   src/openrouter/components/changeguardrailpolicyassignmentresponse.py:
     id: 8ea6504bed9d
     last_write_checksum: sha1:5b15572ac8f586bf9a3e2c806f196edb02ded7a9
@@ -18128,12 +18128,12 @@ trackedFiles:
     pristine_git_object: 7666d4d046ada750789c03958961e07b07259d03
   src/openrouter/components/scimgrouppolicyassignment.py:
     id: "126971218647"
-    last_write_checksum: sha1:dd0128543aeb383ed4cf39391b7148bea96df79b
-    pristine_git_object: bfca210d3659a0018da721e33f169c82f98bf28e
+    last_write_checksum: sha1:323e3892f2b77ff16734eaf37f08d52a1c1b15a6
+    pristine_git_object: 2f3c796bcee64707b7f0a61635f16e1a33f4cbae
   src/openrouter/components/scimgrouppolicyassignmentresponse.py:
     id: c167cfb4eaab
-    last_write_checksum: sha1:ed1f184be79c3976fa6e26fd10fcfac49605c9e6
-    pristine_git_object: 622f17c8fc53758a8ece6134ddc18d2d3405a5c8
+    last_write_checksum: sha1:972ab0533c5f5f22d3c50bafc1e97136fdd922bb
+    pristine_git_object: 10a0fa544f2216bc287625238b0fac162670555e
   src/openrouter/components/scimorganizationrolemapping.py:
     id: 81f2e9224676
     last_write_checksum: sha1:f7c633afdb6634cb999b4a0dcd46b51e1cc8e6ff
@@ -19144,8 +19144,8 @@ trackedFiles:
     pristine_git_object: 69ac0a0b89943e2530fc1b400d585f88b8cfbf43
   src/openrouter/guardrail_policies.py:
     id: 0505548eb66e
-    last_write_checksum: sha1:357f272084a1c4759843f7cb986675219699fbfc
-    pristine_git_object: 20ef9f3d9d5da7a9d060338c6f6964b758a9f993
+    last_write_checksum: sha1:d60b5a534bb0d374a8dc529fda6a3e6e6915dd05
+    pristine_git_object: 62bd7fa258f06d160ceebdeb4c17ad7db1fadb82
   src/openrouter/guardrails.py:
     id: 705839f34e66
     last_write_checksum: sha1:2ce150ca037259304719ebe5b7203839d88d0334
@@ -19512,8 +19512,8 @@ trackedFiles:
     pristine_git_object: d4b717427347a5183eff59d470945a183af4607d
   src/openrouter/operations/getapikeypolicyassignment.py:
     id: ad6711113aec
-    last_write_checksum: sha1:7e2eaa9a94d5e1cd461a1327bc672b6d43a7495f
-    pristine_git_object: 04efaec186ca20ec0cb857bf34f7ceceafbd5112
+    last_write_checksum: sha1:e51cffc0388d4a40e7e787351a1e9de34e7bd0f1
+    pristine_git_object: 25644a8a9ea4ab50b6433af2ddf7be26fedff57f
   src/openrouter/operations/getapikeytag.py:
     id: edb93e97cd5d
     last_write_checksum: sha1:3f78984b715908588ef80d52c6d033ee90cb0349
@@ -19588,8 +19588,8 @@ trackedFiles:
     pristine_git_object: aaf078988a2f39f67130e8f9780a444a291a8e08
   src/openrouter/operations/getmemberpolicyassignment.py:
     id: d2e2fd55dd30
-    last_write_checksum: sha1:f19fb1a222e7c9157b4e907582367b9c01905038
-    pristine_git_object: 3541f16bd471bcff3c9f369b231ba51cd3da0086
+    last_write_checksum: sha1:143ab6b45f520a703616d1094b509268d93db915
+    pristine_git_object: 299a2c2d3c618ccd5bfcc727eae4be5a46138186
   src/openrouter/operations/getmodel.py:
     id: 90c926cd726f
     last_write_checksum: sha1:3ba2f12410841c49e329821b8eaec5f87d5882c1
@@ -26193,6 +26193,3 @@ examples:
         "503":
           application/json: {"error": {"code": 503, "message": "Service temporarily unavailable"}}
 examplesVersion: 1.0.2
-releaseNotes: |
-  ## Python SDK Changes:
-  * `open_router.models.list()`:  `request.zdr` **Changed**

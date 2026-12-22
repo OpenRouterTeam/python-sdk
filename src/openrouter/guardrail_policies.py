@@ -1309,7 +1309,7 @@ class GuardrailPolicies(BaseSDK):
         Get the policies of one type that apply to an API key in a workspace. Requires a management key with write access. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param hash: API key hash
-        :param policy_type: Policy type the assignment is read or changed for. `rate_limit` is an Enterprise private beta feature.
+        :param policy_type: Policy type the assignment is read or changed for. `rate_limit` requires capacity policy access, which is included with the Enterprise plan.
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
             This is used to track API usage per application.
 
@@ -1455,7 +1455,7 @@ class GuardrailPolicies(BaseSDK):
         Get the policies of one type that apply to an API key in a workspace. Requires a management key with write access. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param hash: API key hash
-        :param policy_type: Policy type the assignment is read or changed for. `rate_limit` is an Enterprise private beta feature.
+        :param policy_type: Policy type the assignment is read or changed for. `rate_limit` requires capacity policy access, which is included with the Enterprise plan.
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
             This is used to track API usage per application.
 
@@ -1610,7 +1610,7 @@ class GuardrailPolicies(BaseSDK):
         :param assigned: `true` assigns the policy to the subject, `false` removes it
         :param expected_assignment:
         :param policy_id: Policy ID
-        :param policy_type: Policy type the assignment is read or changed for. `rate_limit` is an Enterprise private beta feature.
+        :param policy_type: Policy type the assignment is read or changed for. `rate_limit` requires capacity policy access, which is included with the Enterprise plan.
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
             This is used to track API usage per application.
 
@@ -1784,7 +1784,7 @@ class GuardrailPolicies(BaseSDK):
         :param assigned: `true` assigns the policy to the subject, `false` removes it
         :param expected_assignment:
         :param policy_id: Policy ID
-        :param policy_type: Policy type the assignment is read or changed for. `rate_limit` is an Enterprise private beta feature.
+        :param policy_type: Policy type the assignment is read or changed for. `rate_limit` requires capacity policy access, which is included with the Enterprise plan.
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
             This is used to track API usage per application.
 
@@ -1949,7 +1949,7 @@ class GuardrailPolicies(BaseSDK):
         Get the policies of one type that apply to a member in a workspace. Requires a management key with write access. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param member_id: Organization member user ID
-        :param policy_type: Policy type the assignment is read or changed for. `rate_limit` is an Enterprise private beta feature.
+        :param policy_type: Policy type the assignment is read or changed for. `rate_limit` requires capacity policy access, which is included with the Enterprise plan.
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
             This is used to track API usage per application.
 
@@ -2095,7 +2095,7 @@ class GuardrailPolicies(BaseSDK):
         Get the policies of one type that apply to a member in a workspace. Requires a management key with write access. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param member_id: Organization member user ID
-        :param policy_type: Policy type the assignment is read or changed for. `rate_limit` is an Enterprise private beta feature.
+        :param policy_type: Policy type the assignment is read or changed for. `rate_limit` requires capacity policy access, which is included with the Enterprise plan.
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
             This is used to track API usage per application.
 
@@ -2250,7 +2250,7 @@ class GuardrailPolicies(BaseSDK):
         :param assigned: `true` assigns the policy to the subject, `false` removes it
         :param expected_assignment:
         :param policy_id: Policy ID
-        :param policy_type: Policy type the assignment is read or changed for. `rate_limit` is an Enterprise private beta feature.
+        :param policy_type: Policy type the assignment is read or changed for. `rate_limit` requires capacity policy access, which is included with the Enterprise plan.
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
             This is used to track API usage per application.
 
@@ -2424,7 +2424,7 @@ class GuardrailPolicies(BaseSDK):
         :param assigned: `true` assigns the policy to the subject, `false` removes it
         :param expected_assignment:
         :param policy_id: Policy ID
-        :param policy_type: Policy type the assignment is read or changed for. `rate_limit` is an Enterprise private beta feature.
+        :param policy_type: Policy type the assignment is read or changed for. `rate_limit` requires capacity policy access, which is included with the Enterprise plan.
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
             This is used to track API usage per application.
 
@@ -5777,7 +5777,7 @@ class GuardrailPolicies(BaseSDK):
     ) -> Optional[operations.ListCapacityPoliciesResponse]:
         r"""List capacity policies
 
-        List the capacity policies in a workspace. Enterprise private beta feature: organizations without access receive 403. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        List the capacity policies in a workspace. Requires capacity policy access, which is included with the Enterprise plan: organizations without access receive 403. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
             This is used to track API usage per application.
@@ -5954,7 +5954,7 @@ class GuardrailPolicies(BaseSDK):
     ) -> Optional[operations.ListCapacityPoliciesResponse]:
         r"""List capacity policies
 
-        List the capacity policies in a workspace. Enterprise private beta feature: organizations without access receive 403. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        List the capacity policies in a workspace. Requires capacity policy access, which is included with the Enterprise plan: organizations without access receive 403. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
             This is used to track API usage per application.
@@ -6144,7 +6144,7 @@ class GuardrailPolicies(BaseSDK):
     ) -> components.CapacityGuardrailPolicyResponse:
         r"""Create a capacity policy
 
-        Create a capacity policy in a workspace. Enterprise private beta feature: organizations without access receive 403. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        Create a capacity policy in a workspace. Requires capacity policy access, which is included with the Enterprise plan: organizations without access receive 403. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param config:
         :param name: Policy name
@@ -6334,7 +6334,7 @@ class GuardrailPolicies(BaseSDK):
     ) -> components.CapacityGuardrailPolicyResponse:
         r"""Create a capacity policy
 
-        Create a capacity policy in a workspace. Enterprise private beta feature: organizations without access receive 403. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        Create a capacity policy in a workspace. Requires capacity policy access, which is included with the Enterprise plan: organizations without access receive 403. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param config:
         :param name: Policy name
@@ -6513,7 +6513,7 @@ class GuardrailPolicies(BaseSDK):
     ) -> components.DeleteGuardrailPolicyResponse:
         r"""Delete a capacity policy
 
-        Delete a capacity policy. Enterprise private beta feature: organizations without access receive 403. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        Delete a capacity policy. Requires capacity policy access, which is included with the Enterprise plan: organizations without access receive 403. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param id: Policy ID
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
@@ -6661,7 +6661,7 @@ class GuardrailPolicies(BaseSDK):
     ) -> components.DeleteGuardrailPolicyResponse:
         r"""Delete a capacity policy
 
-        Delete a capacity policy. Enterprise private beta feature: organizations without access receive 403. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        Delete a capacity policy. Requires capacity policy access, which is included with the Enterprise plan: organizations without access receive 403. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param id: Policy ID
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
@@ -6809,7 +6809,7 @@ class GuardrailPolicies(BaseSDK):
     ) -> components.CapacityGuardrailPolicyDetailResponse:
         r"""Get a capacity policy
 
-        Get a capacity policy with its member and API key assignments. Enterprise private beta feature: organizations without access receive 403. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        Get a capacity policy with its member and API key assignments. Requires capacity policy access, which is included with the Enterprise plan: organizations without access receive 403. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param id: Policy ID
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
@@ -6952,7 +6952,7 @@ class GuardrailPolicies(BaseSDK):
     ) -> components.CapacityGuardrailPolicyDetailResponse:
         r"""Get a capacity policy
 
-        Get a capacity policy with its member and API key assignments. Enterprise private beta feature: organizations without access receive 403. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        Get a capacity policy with its member and API key assignments. Requires capacity policy access, which is included with the Enterprise plan: organizations without access receive 403. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param id: Policy ID
         :param http_referer: The app identifier should be your app's URL and is used as the primary identifier for rankings.
@@ -7105,7 +7105,7 @@ class GuardrailPolicies(BaseSDK):
     ) -> components.CapacityGuardrailPolicyResponse:
         r"""Update a capacity policy
 
-        Replace a capacity policy's name and config, and optionally its assignments. Enterprise private beta feature: organizations without access receive 403. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        Replace a capacity policy's name and config, and optionally its assignments. Requires capacity policy access, which is included with the Enterprise plan: organizations without access receive 403. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param id: Policy ID
         :param config:
@@ -7292,7 +7292,7 @@ class GuardrailPolicies(BaseSDK):
     ) -> components.CapacityGuardrailPolicyResponse:
         r"""Update a capacity policy
 
-        Replace a capacity policy's name and config, and optionally its assignments. Enterprise private beta feature: organizations without access receive 403. [Management key](/docs/guides/overview/auth/management-api-keys) required.
+        Replace a capacity policy's name and config, and optionally its assignments. Requires capacity policy access, which is included with the Enterprise plan: organizations without access receive 403. [Management key](/docs/guides/overview/auth/management-api-keys) required.
 
         :param id: Policy ID
         :param config:
