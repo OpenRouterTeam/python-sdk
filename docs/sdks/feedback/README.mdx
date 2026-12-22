@@ -1,0 +1,74 @@
+---
+title: "Feedback"
+description: "Submit product feedback about OpenRouter."
+---
+
+## Overview
+
+Submit product feedback about OpenRouter.
+
+### Available Operations
+
+* [submit_product_feedback](#submit_product_feedback) - Submit product feedback
+
+## submit_product_feedback
+
+Send feedback about OpenRouter. No API key is required. You can include a personal API key to associate the report with your account. HIPAA workspaces are not supported. Do not include personal data, patient information, or secrets. If you retry the same report, reuse its `submission_id`.
+
+### Example Usage
+
+```python
+from openrouter import OpenRouter
+import os
+
+
+with OpenRouter(
+    http_referer="<value>",
+    x_open_router_title="<value>",
+    x_open_router_categories="<value>",
+    api_key=os.getenv("OPENROUTER_API_KEY", ""),
+) as open_router:
+
+    res = open_router.feedback.submit_product_feedback(details="I expected a filter in settings.", impact="worked_around", summary="Missing filter", type_="friction", source="api")
+
+    # Handle response
+    print(res)
+
+```
+
+### Parameters
+
+| Parameter                                                                                                                                                  | Type                                                                                                                                                       | Required                                                                                                                                                   | Description                                                                                                                                                |
+| ---------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `details`                                                                                                                                                  | *str*                                                                                                                                                      | ✔️                                                                                                                                         | Explain what happened without including secrets or personal data. Placeholders such as "test" or "n/a" are rejected. Up to 2180 characters after trimming. |
+| `impact`                                                                                                                                                   | [components.Impact](../../components/impact.mdx)                                                                                                            | ✔️                                                                                                                                         | N/A                                                                                                                                                        |
+| `summary`                                                                                                                                                  | *str*                                                                                                                                                      | ✔️                                                                                                                                         | Summarize your feedback. Placeholders such as "test" or "n/a" are rejected. Up to 300 characters after trimming.                                           |
+| `type`                                                                                                                                                     | [components.ProductFeedbackRequestType](../../components/productfeedbackrequesttype.mdx)                                                                    | ✔️                                                                                                                                         | N/A                                                                                                                                                        |
+| `http_referer`                                                                                                                                             | *Optional[str]*                                                                                                                                            | ➖                                                                                                                                         | The app identifier should be your app's URL and is used as the primary identifier for rankings.<br/>This is used to track API usage per application.<br/>  |
+| `x_open_router_title`                                                                                                                                      | *Optional[str]*                                                                                                                                            | ➖                                                                                                                                         | The app display name allows you to customize how your app appears in OpenRouter's dashboard.<br/>                                                          |
+| `x_open_router_categories`                                                                                                                                 | *Optional[str]*                                                                                                                                            | ➖                                                                                                                                         | Comma-separated list of app categories (e.g. "cli-agent,cloud-agent"). Used for marketplace rankings.<br/>                                                 |
+| `actual`                                                                                                                                                   | *Optional[str]*                                                                                                                                            | ➖                                                                                                                                         | What happened instead. Up to 500 characters after trimming.                                                                                                |
+| `expected`                                                                                                                                                 | *Optional[str]*                                                                                                                                            | ➖                                                                                                                                         | What you expected to happen. Up to 500 characters after trimming.                                                                                          |
+| `other_type`                                                                                                                                               | *Optional[str]*                                                                                                                                            | ➖                                                                                                                                         | A custom category of one to three whitespace-separated words after trimming. Up to 40 characters after trimming.                                           |
+| `source`                                                                                                                                                   | [Optional[components.ProductFeedbackRequestSource]](../../components/productfeedbackrequestsource.mdx)                                                      | ➖                                                                                                                                         | The surface the feedback came from; defaults to api.                                                                                                       |
+| `submission_id`                                                                                                                                            | *Optional[str]*                                                                                                                                            | ➖                                                                                                                                         | Idempotency UUID                                                                                                                                           |
+| `task`                                                                                                                                                     | *Optional[str]*                                                                                                                                            | ➖                                                                                                                                         | What you were trying to do. Up to 300 characters after trimming.                                                                                           |
+| `tool`                                                                                                                                                     | *Optional[str]*                                                                                                                                            | ➖                                                                                                                                         | A tool name or API path, up to 120 characters after trimming.                                                                                              |
+| `topic`                                                                                                                                                    | *Optional[str]*                                                                                                                                            | ➖                                                                                                                                         | Use ori for Ori feedback. Other or omitted topics go to general product review.                                                                            |
+| `retries`                                                                                                                                                  | [Optional[utils.RetryConfig]](../../models/utils/retryconfig.mdx)                                                                                           | ➖                                                                                                                                         | Configuration to override the default retry behavior of the client.                                                                                        |
+
+### Response
+
+**[components.ProductFeedbackReceipt](../../components/productfeedbackreceipt.mdx)**
+
+### Errors
+
+| Error Type                             | Status Code                            | Content Type                           |
+| -------------------------------------- | -------------------------------------- | -------------------------------------- |
+| errors.ProductFeedbackBadRequestError  | 400                                    | application/json                       |
+| errors.UnauthorizedResponseError       | 401                                    | application/json                       |
+| errors.ForbiddenResponseError          | 403                                    | application/json                       |
+| errors.PayloadTooLargeResponseError    | 413                                    | application/json                       |
+| errors.TooManyRequestsResponseError    | 429                                    | application/json                       |
+| errors.ServiceUnavailableResponseError | 503                                    | application/json                       |
+| errors.OpenRouterDefaultError          | 4XX, 5XX                               | \*/\*                                  |

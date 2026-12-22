@@ -1,0 +1,23 @@
+---
+title: "ProductFeedbackRequestSource"
+---
+
+The surface the feedback came from; defaults to api.
+
+## Example Usage
+
+```python
+from openrouter.components import ProductFeedbackRequestSource
+
+# Open enum: unrecognized values are captured as UnrecognizedStr
+value: ProductFeedbackRequestSource = "api"
+```
+
+
+## Values
+
+This is an open enum. Unrecognized values will not fail type checks.
+
+- `"api"`
+- `"ori"`
+- `"web"`

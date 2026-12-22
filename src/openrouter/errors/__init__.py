@@ -77,6 +77,10 @@ if TYPE_CHECKING:
         PaymentRequiredResponseError,
         PaymentRequiredResponseErrorData,
     )
+    from .productfeedbackbadrequest_error import (
+        ProductFeedbackBadRequestError,
+        ProductFeedbackBadRequestErrorData,
+    )
     from .provideroverloadedresponse_error import (
         ProviderOverloadedResponseError,
         ProviderOverloadedResponseErrorData,
@@ -155,6 +159,8 @@ __all__ = [
     "PayloadTooLargeResponseErrorData",
     "PaymentRequiredResponseError",
     "PaymentRequiredResponseErrorData",
+    "ProductFeedbackBadRequestError",
+    "ProductFeedbackBadRequestErrorData",
     "ProviderOverloadedResponseError",
     "ProviderOverloadedResponseErrorData",
     "RequestTimeoutResponseError",
@@ -223,6 +229,8 @@ _dynamic_imports: dict[str, str] = {
     "PayloadTooLargeResponseErrorData": ".payloadtoolargeresponse_error",
     "PaymentRequiredResponseError": ".paymentrequiredresponse_error",
     "PaymentRequiredResponseErrorData": ".paymentrequiredresponse_error",
+    "ProductFeedbackBadRequestError": ".productfeedbackbadrequest_error",
+    "ProductFeedbackBadRequestErrorData": ".productfeedbackbadrequest_error",
     "ProviderOverloadedResponseError": ".provideroverloadedresponse_error",
     "ProviderOverloadedResponseErrorData": ".provideroverloadedresponse_error",
     "RequestTimeoutResponseError": ".requesttimeoutresponse_error",
