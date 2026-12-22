@@ -10,7 +10,7 @@ from typing import List, Literal, Union
 from typing_extensions import TypedDict
 
 
-BucketBy = Union[
+GuardrailCapacityPolicyConfigBucketBy = Union[
     Literal[
         "workspace",
         "member",
@@ -22,14 +22,14 @@ BucketBy = Union[
 
 
 class GuardrailCapacityPolicyConfigTypedDict(TypedDict):
-    bucket_by: List[BucketBy]
+    bucket_by: List[GuardrailCapacityPolicyConfigBucketBy]
     r"""Distinct dimensions defining each rate-limit bucket. Must include `member` or `api_key` and end with `model`."""
     limits: List[GuardrailCapacityLimitTypedDict]
     r"""One or more per-minute token or request limits (up to 200 entries and 200 listed models total)."""
 
 
 class GuardrailCapacityPolicyConfig(BaseModel):
-    bucket_by: List[BucketBy]
+    bucket_by: List[GuardrailCapacityPolicyConfigBucketBy]
     r"""Distinct dimensions defining each rate-limit bucket. Must include `member` or `api_key` and end with `model`."""
 
     limits: List[GuardrailCapacityLimit]

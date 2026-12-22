@@ -5,6 +5,7 @@ from .decisions import Decisions, DecisionsTypedDict
 from .embeddings import Embeddings, EmbeddingsTypedDict
 from .extractions import Extractions, ExtractionsTypedDict
 from .imagegeneration import ImageGeneration, ImageGenerationTypedDict
+from .realtime import Realtime, RealtimeTypedDict
 from .rerank import Rerank, RerankTypedDict
 from .stt import STT, STTTypedDict
 from .textgeneration import TextGeneration, TextGenerationTypedDict
@@ -27,6 +28,7 @@ class PerfLast30mByWorkloadTypedDict(TypedDict):
     embeddings: NotRequired[EmbeddingsTypedDict]
     extractions: NotRequired[ExtractionsTypedDict]
     image_generation: NotRequired[ImageGenerationTypedDict]
+    realtime: NotRequired[RealtimeTypedDict]
     rerank: NotRequired[RerankTypedDict]
     stt: NotRequired[STTTypedDict]
     text_generation: NotRequired[TextGenerationTypedDict]
@@ -50,6 +52,8 @@ class PerfLast30mByWorkload(BaseModel):
 
     image_generation: Optional[ImageGeneration] = None
 
+    realtime: Optional[Realtime] = None
+
     rerank: Optional[Rerank] = None
 
     stt: Optional[STT] = None
@@ -71,6 +75,7 @@ class PerfLast30mByWorkload(BaseModel):
                 "embeddings",
                 "extractions",
                 "image_generation",
+                "realtime",
                 "rerank",
                 "stt",
                 "text_generation",

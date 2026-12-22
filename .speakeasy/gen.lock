@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: 9c4a8fe7ac79ecfa7fdd8c2184ccf001
+  docChecksum: 3f58221ca77708ebbcd4048f92389831
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.338
-  configChecksum: 90a913170c16004874326baaf649ddf8
+  releaseVersion: 1.3.339
+  configChecksum: e5a61000ef45c0e35fb3d6e4c8aa748c
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: 635b3484-1723-4c53-b899-e1cbe5af7b76
-  pristine_commit_hash: d65ba132e7f6fa75921e40e9766dd6d2c8abaefe
-  pristine_tree_hash: 6e9c1314f0c3ac18eb8abf445fbcc07a11cb51d1
+  generation_id: aaf5ef52-d6c9-419d-9e8b-2281fe0777dd
+  pristine_commit_hash: eeeb647b41a85bb5e5ae879f215500a689d02af5
+  pristine_tree_hash: 7eacc35a9dc8dafcbbbb4eeaecfd13f61a261fba
 features:
   python:
     acceptHeaders: 3.0.0
@@ -1838,10 +1838,6 @@ trackedFiles:
     id: 3d683799f3f6
     last_write_checksum: sha1:5809eec8a5a3ac96b49952f5345d606d50c0fef4
     pristine_git_object: 4af2fa1e8e4e4e2c8eb2b3a0c83aa0a2efde22f4
-  docs/components/bucketby.mdx:
-    id: f5edb4f2f5e3
-    last_write_checksum: sha1:90e2cb7ab5750a1c61f15e2047960b4fc5a79534
-    pristine_git_object: b5a655a71767a66313782ae46e2c834ccc1f67c9
   docs/components/budgetaccountguardrailpolicy.mdx:
     id: f12fc1785329
     last_write_checksum: sha1:4a1d120ed38f9df85ba862b69fd546c9264c98a5
@@ -3012,8 +3008,8 @@ trackedFiles:
     pristine_git_object: 07d71200222c22066ca9f8421c65ba883a53c75e
   docs/components/createcapacityguardrailpolicyrequest.mdx:
     id: 2d90d40fb6af
-    last_write_checksum: sha1:36cfb73b790d402cf6eff5d16464d0572ed90806
-    pristine_git_object: 39b53eece946c537dc2df0a974c55a2c37462bb8
+    last_write_checksum: sha1:89a59302c5e09f11b1cc87ebcc4cf9cb1db59690
+    pristine_git_object: 52d0f9304dd43969dc9019bae3cf3ac221ec86e7
   docs/components/createcapacityguardrailpolicyrequestpolicytype.mdx:
     id: 18c828e8caf2
     last_write_checksum: sha1:15864c889443f988ce08115750422bd75e13d9a5
@@ -5030,18 +5026,54 @@ trackedFiles:
     id: b9c0d87291e1
     last_write_checksum: sha1:677beb165b68038d3eb146c2266b3b99070f8ef2
     pristine_git_object: c917b922587526da555a91f4132a97b843ac5b1c
+  docs/components/guardrailcapacityauthoringlimit.mdx:
+    id: c0adf300fe93
+    last_write_checksum: sha1:7aaefaa7ce7c55efaa969e49986ea54f43bcf2d3
+    pristine_git_object: 525667553c9f461010c80a331ccad0ee45632d01
+  docs/components/guardrailcapacityauthoringlimitmodelsenum.mdx:
+    id: 6af1407cceac
+    last_write_checksum: sha1:fe4521bb730cdea83496d1ebe3f2638e047158c7
+    pristine_git_object: 1dee6396047cf80950df6ad1d01ca44ef3f9baa1
+  docs/components/guardrailcapacityauthoringlimitmodelsunion.mdx:
+    id: d5c739375ecb
+    last_write_checksum: sha1:b4a7a05d6fb658d0ec582272ecdc720ccdcc1c39
+    pristine_git_object: 4600bc8f7d65adad7040ea329396f639bfc41ee9
+  docs/components/guardrailcapacityauthoringlimitunit.mdx:
+    id: fab6b228d52e
+    last_write_checksum: sha1:67556574770ccbe9a80e935925ac8ca3ac69a575
+    pristine_git_object: 15528ee2abf0e12b302aad2647db20c78e39fe21
   docs/components/guardrailcapacitylimit.mdx:
     id: 70f846cbd512
-    last_write_checksum: sha1:25125786e0769400a674a43c0000db7f070bc4f8
-    pristine_git_object: ee43d7b5edcbe28bd4b3bbc717cff3892c0a076e
+    last_write_checksum: sha1:db8acbd182116d07f667c627839072dc6ce7ad35
+    pristine_git_object: 69a9647f998e3bde13d60c9096d5394ceb60c1a6
+  docs/components/guardrailcapacitylimitmodelsenum.mdx:
+    id: b6eac7cb71a7
+    last_write_checksum: sha1:0798f278f4abb34a0dbcbda240d42654c216b0d7
+    pristine_git_object: 4ee13b066268c8eb5df6aa7a9aaa279db5113291
+  docs/components/guardrailcapacitylimitmodelsunion.mdx:
+    id: e292a842b18f
+    last_write_checksum: sha1:32007f4b80958e93f00b0ba647cb81ad77a984ec
+    pristine_git_object: c552538ba5c21759a37642ecef52d4256936fbd5
   docs/components/guardrailcapacitylimitunit.mdx:
     id: 8113fe870b4e
     last_write_checksum: sha1:89dac90c530fa328beca348409a0f63bcb0907c2
     pristine_git_object: 44b2dd0f5876272c0c82b2f972ce659801d7b4cd
+  docs/components/guardrailcapacitypolicyauthoringconfig.mdx:
+    id: 9da7d42d4c94
+    last_write_checksum: sha1:6c0f318d9d73b1af3e40b92562a59a7f3ea56ecf
+    pristine_git_object: af81effa760302e05a1d19f6e17da68e8457a51b
+  docs/components/guardrailcapacitypolicyauthoringconfigbucketby.mdx:
+    id: 4a61180f0cd2
+    last_write_checksum: sha1:1f05c712d72e23c3db0e2add87c91aba24a326bc
+    pristine_git_object: 8b5e02b1ac6fd13a7035c9b8383c247969ad225f
   docs/components/guardrailcapacitypolicyconfig.mdx:
     id: 88523761486c
-    last_write_checksum: sha1:124b94a8a3189726315556007a6e02dee57fce2b
-    pristine_git_object: 05f33e5dc13f37426395e0a9e8c7f8d97cb1fd8c
+    last_write_checksum: sha1:001c4581b5c10881ed71877a087c63fdc9bacc54
+    pristine_git_object: 3b54f5a5bacd21210f070ff19354cb50bc7a1a78
+  docs/components/guardrailcapacitypolicyconfigbucketby.mdx:
+    id: 8215752c0258
+    last_write_checksum: sha1:9fb52c57388ca0517ec3572f0706242b54004bd4
+    pristine_git_object: ee2d26a0dc8a5260d7f30bef69fc0d6216d5c350
   docs/components/guardraildataregion.mdx:
     id: d3be2a48aa20
     last_write_checksum: sha1:81f1c0b515e1c1c13432cae9910ce77cb9991507
@@ -6842,10 +6874,6 @@ trackedFiles:
     id: 5a9393d9fc35
     last_write_checksum: sha1:412f627b858de153e9bc63a13ffdd6fac504b743
     pristine_git_object: 7cb46e891097bc5af52ac1923bbab4fe46b7c938
-  docs/components/models.mdx:
-    id: 052f0dc2e3ac
-    last_write_checksum: sha1:e972c52f3ffea48c0b717bcec5674d7e775c409a
-    pristine_git_object: 75a480527deb7ae393623774c78cb39c53c886af
   docs/components/modelscountresponse.mdx:
     id: 74d50ecbad3f
     last_write_checksum: sha1:cc73eaa2f5a36c3e77a44dab530ea32df47f7dc2
@@ -6854,10 +6882,6 @@ trackedFiles:
     id: c0ff644852aa
     last_write_checksum: sha1:176dadedc04de9ca8a5607bc98e19e92bf6bd8a8
     pristine_git_object: 52bceffe48675ef6541d938077ed1cf29951d246
-  docs/components/modelsenum.mdx:
-    id: 557a9290cf05
-    last_write_checksum: sha1:f070b51a0add95c347290d7cd24c261074a4c3ef
-    pristine_git_object: 7742af54717325df1b2688d638b1cc1e02ecd66c
   docs/components/modelslistresponse.mdx:
     id: 1880eae9f45e
     last_write_checksum: sha1:f61479ead8219eb014b67198c8e9635d131c20be
@@ -8468,8 +8492,8 @@ trackedFiles:
     pristine_git_object: fac1d15bc23e564fcd59b68b219d529aa7c73754
   docs/components/perflast30mbyworkload.mdx:
     id: bdcf1999b086
-    last_write_checksum: sha1:b8e6b58d8fcfeb33381a43fff7840334fb56026b
-    pristine_git_object: 0e8b54676fac6288da091a19bd5100c06b277eb1
+    last_write_checksum: sha1:4aa4bbe9cf4f9eeb4924cd83bea34d6062c14ae3
+    pristine_git_object: aca959b66d924b381e3d44e0ccc8590cfd52d8b1
   docs/components/perrequestlimits.mdx:
     id: a503880c4645
     last_write_checksum: sha1:f038145f0a077c2365411be7f10e24ef5d01dbf3
@@ -9086,6 +9110,10 @@ trackedFiles:
     id: eaa8d80ab494
     last_write_checksum: sha1:bbbb3e65009b88844d7a925929dc1d5e86aa2a3a
     pristine_git_object: 60cd43ecd647adcb50df7e60df6323600ed2336b
+  docs/components/realtime.mdx:
+    id: 3b2bf5061964
+    last_write_checksum: sha1:ad92bf5d5914bde9916ffbdfa45c8a1427b71143
+    pristine_git_object: 0446ba35402ab213b5189f005566de01a61d66b2
   docs/components/reasoningconfig.mdx:
     id: e5500b541923
     last_write_checksum: sha1:64e91f3622d74f8b1c346a2f282229f0503eb1da
@@ -10880,8 +10908,8 @@ trackedFiles:
     pristine_git_object: 97f998f8db004d2e7eec0ff5d54cb3c775e66163
   docs/components/updatecapacityguardrailpolicyrequest.mdx:
     id: c0e15b48df86
-    last_write_checksum: sha1:311088c6aa77486d72b802eefc577cee6ee64482
-    pristine_git_object: 34058327f64bde91c25dca69407f95479c897a2b
+    last_write_checksum: sha1:de056be2f623037e76f0b8fc62c5da197aa585ba
+    pristine_git_object: 32a1ca2ada14fbdcfd6198873adcadf5b52a59db
   docs/components/updateexternaluserrequest.mdx:
     id: 3b80312f3719
     last_write_checksum: sha1:2c9010b5358fd8ab666786d35133b4cc09ac9a9c
@@ -14192,8 +14220,8 @@ trackedFiles:
     pristine_git_object: b97f909e07aa5c873c63de47a74b3f71387c9c90
   docs/sdks/guardrailpolicies/README.mdx:
     id: 0e5ed6ce5965
-    last_write_checksum: sha1:44f876ed3a2045b17df04accb1ccb5719ef3cd52
-    pristine_git_object: aa4b8b39823f899e95e63697b5bb9fdfe15c647e
+    last_write_checksum: sha1:cf79c00d42e29ae401f24d9969fef2772bffcda7
+    pristine_git_object: 9853168736ea1c9d9bf53b365d6ebb2510e09065
   docs/sdks/guardrails/README.mdx:
     id: a0cd4218b8fa
     last_write_checksum: sha1:23858e848a7af8da1bd35f660013e06f51532fe9
@@ -14288,8 +14316,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:de55a7e20d65438e09a11d18d67cc8d12f807815
-    pristine_git_object: 0bde27131c0cfcc96c997ba0266a422d35d00abb
+    last_write_checksum: sha1:e73b3273744bbfd0cc8d70d2bde6eb33e6fb8d42
+    pristine_git_object: 1eb6dbd891a77239a81b9d4db03059652828b51f
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -14316,8 +14344,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:9af7bb3beba6860ad6a2d147c9604bc37a4755b0
-    pristine_git_object: 9e3a5324bfca4a3ffdf447cb8807b6c6bd70fd47
+    last_write_checksum: sha1:04425d201af6b7e981ed449c61a414f835da7a73
+    pristine_git_object: b3a5766c1283351ef4cd037655939e8637194c4b
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:a88e00e06fe5d27c1ac7cf80e826fdf973118f66
@@ -14372,8 +14400,8 @@ trackedFiles:
     pristine_git_object: ad3d247954547814054c01989a2dff3d12b3e4e1
   src/openrouter/components/__init__.py:
     id: 81754e97b3f4
-    last_write_checksum: sha1:01c0bc5bd091e895bd469925b394fab99949c82e
-    pristine_git_object: a3b106e873f67a87f4c929e901213f6863f5ef76
+    last_write_checksum: sha1:b4ded22f53bf57be2472f3996c0983530d2dc16c
+    pristine_git_object: e0c89757aa2917da963cf0bdda1dbbda974297d5
   src/openrouter/components/aabenchmarkentry.py:
     id: e2e0f0b48c82
     last_write_checksum: sha1:57fe329677086f8b01da4a0acc866df4a55a4909
@@ -15644,8 +15672,8 @@ trackedFiles:
     pristine_git_object: fcfd9d646f216fdbb715cbbaefa4382d75750b79
   src/openrouter/components/createcapacityguardrailpolicyrequest.py:
     id: b1885e7ca14b
-    last_write_checksum: sha1:9d5d180cc25c7261ab424674adeedfd8fc013da5
-    pristine_git_object: c85918bd0652f52123c656ad59d11c7231a04697
+    last_write_checksum: sha1:18b8102688843d7561b994e5e9efa5dba9a48f87
+    pristine_git_object: 83d1efb01d6a3efbfe95a85cab11e08552b6a7a7
   src/openrouter/components/createcreditpurchaserequest.py:
     id: ccd61c99ad91
     last_write_checksum: sha1:5146b2167d9443c2f6f97ea927b639256fd8beef
@@ -16422,14 +16450,22 @@ trackedFiles:
     id: 13d0e65aeceb
     last_write_checksum: sha1:a13ef57ba40e95632f3d334ac740e77be1407a99
     pristine_git_object: 27c2ff9a34c5fd9bcc9308beb50a5fc1afad1aa5
+  src/openrouter/components/guardrailcapacityauthoringlimit.py:
+    id: 1511251f9ac9
+    last_write_checksum: sha1:68fbf8f3b28d3132b34d87f23f53d69b8403cb00
+    pristine_git_object: 57031e726984b9d493ce51ec5b016f54cfb18479
   src/openrouter/components/guardrailcapacitylimit.py:
     id: de5d2460313c
-    last_write_checksum: sha1:6a2352a7fd4deb10b1bf3fca19884664029d533f
-    pristine_git_object: 099d10914fbce92b58da1a15f00f8e3a2a51b768
+    last_write_checksum: sha1:ffedc26d4192e8214ebf1d5c29636a36a3cfeeae
+    pristine_git_object: eb5da23d581775ec01ae1cbb48a1cc7b66eb06d9
+  src/openrouter/components/guardrailcapacitypolicyauthoringconfig.py:
+    id: cab89833438c
+    last_write_checksum: sha1:6b50a3f8701c73da4fc4598ea216fe5eeee7410a
+    pristine_git_object: 6a60e7b80f507b7c24f1f368327376c18efb7283
   src/openrouter/components/guardrailcapacitypolicyconfig.py:
     id: 1e512046b512
-    last_write_checksum: sha1:a515693bda80584f63da346d2ecfcb16b2843147
-    pristine_git_object: 4da8dfb2ddf74b6371ee67eec532083cc853a2fa
+    last_write_checksum: sha1:054b16cc7dfe265e8ce06172cdeecc52435eb8b7
+    pristine_git_object: 903ac09716b3fed7793ebb712c5dbae2ff32a2e6
   src/openrouter/components/guardraildataregion.py:
     id: 16c31f1446b2
     last_write_checksum: sha1:52b5622a7c93a30219108f033ab0e3fbb3a396f7
@@ -17584,8 +17620,8 @@ trackedFiles:
     pristine_git_object: d4fad42e2a9de3a69093e54375086c2e23854ee0
   src/openrouter/components/perflast30mbyworkload.py:
     id: c577beb06381
-    last_write_checksum: sha1:1420739d3b6c507546282f6fdf6e86845e64a0fb
-    pristine_git_object: 893194075496f4e758e950e38f465740950582a2
+    last_write_checksum: sha1:2a528f78ee53666da5c87ae365f337922f67b40a
+    pristine_git_object: e88f749fa30d15cae6ad695dc1b12d7bc64364c9
   src/openrouter/components/perrequestlimits.py:
     id: 5a170d7d1f2e
     last_write_checksum: sha1:9b269bd87a1f704a0f0fa731da57cb35bc960674
@@ -17850,6 +17886,10 @@ trackedFiles:
     id: dcdb3308ad5d
     last_write_checksum: sha1:e7c0e4a022ad6aedd4ed21bbc0eb0160b1dae70a
     pristine_git_object: 9adc8e68c6993b0490e8d14e1d2c0f15694dde97
+  src/openrouter/components/realtime.py:
+    id: 3a9b4cb46067
+    last_write_checksum: sha1:37dfba42b7c8a319d89022988e3fd98484b6e304
+    pristine_git_object: 367d74678309b55c85e3135cd75fb66226dbb6c9
   src/openrouter/components/reasoningcontext.py:
     id: 39d2491701d9
     last_write_checksum: sha1:91e931a7ef777351be84e50d342fe635b0e1d8be
@@ -18572,8 +18612,8 @@ trackedFiles:
     pristine_git_object: a3664695c9722c531f7694851da76e51c2efe4fb
   src/openrouter/components/updatecapacityguardrailpolicyrequest.py:
     id: ad7fa246ff8d
-    last_write_checksum: sha1:ee35b57e0da0030b5b8aacaf79f145b86a06debd
-    pristine_git_object: 423c3c4b2a1e94766e5eb8c53376e8bce2a19e1a
+    last_write_checksum: sha1:61432251707d990ffdad61a08767655f4c4e86eb
+    pristine_git_object: ef73aa4e44aac6cbb6cbdc7c6d1fd4959d0200fd
   src/openrouter/components/updateexternaluserrequest.py:
     id: 3ddaf4647482
     last_write_checksum: sha1:2d9f0b3094152252c7c2699d84aa75ecc84ce974
@@ -19028,8 +19068,8 @@ trackedFiles:
     pristine_git_object: 69ac0a0b89943e2530fc1b400d585f88b8cfbf43
   src/openrouter/guardrail_policies.py:
     id: 0505548eb66e
-    last_write_checksum: sha1:155b3d06fe7d6b4decdb55a69c5085ec243ccd2b
-    pristine_git_object: 586a8095da03d5562f15d70fd3d4db02698a3b16
+    last_write_checksum: sha1:41d8ad9e592f50777df13871c92fdffa05637483
+    pristine_git_object: 3bf50042bbfacff2245223be8b6e36de14119870
   src/openrouter/guardrails.py:
     id: 705839f34e66
     last_write_checksum: sha1:2ce150ca037259304719ebe5b7203839d88d0334
@@ -26054,3 +26094,7 @@ examples:
         "200":
           text/markdown: "<value>"
 examplesVersion: 1.0.2
+releaseNotes: |
+  ## Python SDK Changes:
+  * `open_router.endpoints.list_zdr_endpoints()`:  `response.data[].perf_last_30m_by_workload.realtime` **Added**
+  * `open_router.endpoints.list()`:  `response.data.endpoints[].perf_last_30m_by_workload.realtime` **Added**
