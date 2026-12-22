@@ -28,6 +28,7 @@
       "sdks/endpoints/README",
       "sdks/externalusers/README",
       "sdks/extractions/README",
+      "sdks/feedback/README",
       "sdks/files/README",
       "sdks/generations/README",
       "sdks/guardrailpolicies/README",
