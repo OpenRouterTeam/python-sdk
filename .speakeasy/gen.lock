@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: 0c9eb5ced2fb30dd856aa0e26dfa1267
+  docChecksum: 79aa9595459c03789cbea37f1ce3dab1
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.349
-  configChecksum: 3316de00711b93e91ae7c3b51c62dbaf
+  releaseVersion: 1.3.350
+  configChecksum: 3fe727fd3dc526cf74f4a4c4a2843b87
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: f6c00cb9-7968-46ed-ae93-f991636a412f
-  pristine_commit_hash: 13678e1c38349e479a0121e6afc40a40af4a5885
-  pristine_tree_hash: c2ef79390007d09557c282b163fa9138cdc9e787
+  generation_id: 6d3bdd36-f20e-4e7a-b726-532d831a35b9
+  pristine_commit_hash: 102e091f4a635aeeb43cc2014b69587c5749e9e2
+  pristine_tree_hash: 04a921158dc961c3ea8b6c130269dc06bb4d0706
 features:
   python:
     acceptHeaders: 3.0.0
@@ -9120,8 +9120,8 @@ trackedFiles:
     pristine_git_object: 80f51dc8e90b6642365ab8d409b6f100f07ccab0
   docs/components/rangecapability.mdx:
     id: 8c2d6524bd62
-    last_write_checksum: sha1:8df3f542c81952ec72f1765269988d1c72024c67
-    pristine_git_object: 82c50868404eb75f10328e6a49460d66d76c89d6
+    last_write_checksum: sha1:685dcc2c6f7eff1fbc2b1c7301e14a5337d45cce
+    pristine_git_object: d706f1a4c0e9aeff2b8bbff69a27a91b32467103
   docs/components/rangecapabilitytype.mdx:
     id: ed9a27bb5417
     last_write_checksum: sha1:357127ec16001090e00bfc05c17573fa9f271783
@@ -14376,8 +14376,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:b9f1c7956fc6997d17f3ae3f4b9c948705f196c3
-    pristine_git_object: 122e26681ee51e3b0a7de601a67cac1da0587227
+    last_write_checksum: sha1:a7c13e61bbfbfe0524ad9abbac997bf888edfbef
+    pristine_git_object: e4bc6c83751f950e798a1173a581c42f97c68c78
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -14404,8 +14404,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:f1ff03ede921e5a022690d0c3e6d27db4e723aaa
-    pristine_git_object: 77e3f4b6dbe31d110e9454008cd8fca9b6cdc2d8
+    last_write_checksum: sha1:4f9774353f728311f9fdba898861f786174ff774
+    pristine_git_object: 5ded8648449191335d3482657902f581420fcaaf
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:a88e00e06fe5d27c1ac7cf80e826fdf973118f66
@@ -17948,8 +17948,8 @@ trackedFiles:
     pristine_git_object: 2357bc53054b91764777e23dde3ea7d67693a17d
   src/openrouter/components/rangecapability.py:
     id: ac3aad570488
-    last_write_checksum: sha1:c580010fa9e08ac0b9dc8cd27938c9e6851c7908
-    pristine_git_object: c13fbf23ec4c4dce969462eea64d6c32a4be1ebf
+    last_write_checksum: sha1:fbd1da551e3bc9d86c0d579d74ca44a40058fd2d
+    pristine_git_object: 4f65cde3e71543ba75aade02a7ed7771bebfc63b
   src/openrouter/components/rankingsdailyitem.py:
     id: 9aab72b1d643
     last_write_checksum: sha1:356cb98c9d721ada4faab5a6e6e8e80088f81f2d
@@ -26203,12 +26203,5 @@ examples:
 examplesVersion: 1.0.2
 releaseNotes: |
   ## Python SDK Changes:
-  * `open_router.tts.list_models()`:  `response.data[].endpoints[].input_modalities[].union(text).max_characters` **Added**
-  * `open_router.tts.get_model()`:  `response.endpoints[].input_modalities[].union(text).max_characters` **Added**
-  * `open_router.stt.list_models()`:  `response.data[].endpoints[].input_modalities[].union(image).supported_inputs.max_pixels` **Added**
-  * `open_router.stt.get_model()`:  `response.endpoints[].input_modalities[].union(image).supported_inputs.max_pixels` **Added**
-  * `open_router.embeddings.list_models()`:  `response.data[].input_modalities[].union(image).supported_inputs.max_pixels` **Added**
-  * `open_router.images.list_models()`:  `response.data[].input_modalities[].union(image).supported_inputs.max_pixels` **Added**
-  * `open_router.images.list_model_endpoints()`:  `response.endpoints[].input_modalities[].union(image).supported_inputs.max_pixels` **Added**
-  * `open_router.rerank.list_models()`:  `response.data[].input_modalities[].union(image).supported_inputs.max_pixels` **Added**
-  * `open_router.video_generation.list_videos_models()`:  `response.data[].input_modalities[].union(image).supported_inputs.max_pixels` **Added**
+  * `open_router.images.list_models()`:  `response.data[].supported_parameters.Map<CapabilityDescriptor>.union(range).max_edge` **Added**
+  * `open_router.images.list_model_endpoints()`:  `response.endpoints[].supported_parameters.Map<CapabilityDescriptor>.union(range).max_edge` **Added**

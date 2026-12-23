@@ -16,6 +16,8 @@ class RangeCapabilityTypedDict(TypedDict):
     max: float
     min: float
     type: RangeCapabilityType
+    max_edge: NotRequired[int]
+    r"""`input_references` only: largest accepted longer side of each reference image, in pixels. Absent when none is declared."""
     max_pixels: NotRequired[int]
     r"""`input_references` only: largest accepted pixel count (width x height) of each reference image. Absent when none is declared."""
     min_edge: NotRequired[int]
@@ -31,6 +33,9 @@ class RangeCapability(BaseModel):
 
     type: RangeCapabilityType
 
+    max_edge: Optional[int] = None
+    r"""`input_references` only: largest accepted longer side of each reference image, in pixels. Absent when none is declared."""
+
     max_pixels: Optional[int] = None
     r"""`input_references` only: largest accepted pixel count (width x height) of each reference image. Absent when none is declared."""
 
@@ -39,7 +44,7 @@ class RangeCapability(BaseModel):
 
     @model_serializer(mode="wrap")
     def serialize_model(self, handler):
-        optional_fields = set(["max_pixels", "min_edge"])
+        optional_fields = set(["max_edge", "max_pixels", "min_edge"])
         serialized = handler(self)
         m = {}
 
