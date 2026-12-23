@@ -32,7 +32,7 @@ class ImageModelListItemTypedDict(TypedDict):
     supports_streaming: bool
     r"""Whether any endpoint of this model supports native SSE streaming on the dedicated Image API (i.e. `stream: true` in the request). OR across endpoints."""
     input_modalities: NotRequired[List[ModelInputModalityV2TypedDict]]
-    r"""Typed inputs the model accepts, following the Models API V2 document."""
+    r"""Typed inputs the model accepts, following the Models API V2 document. Input limits cover every endpoint of the model: each is the widest any endpoint accepts, and is absent when an endpoint declares none. One endpoint may accept less; its own limits are behind the endpoints URL."""
     output_modalities: NotRequired[List[ModelOutputModalityV2TypedDict]]
     r"""Typed outputs with the request fields each accepts, following the Models API V2 document."""
 
@@ -63,7 +63,7 @@ class ImageModelListItem(BaseModel):
     r"""Whether any endpoint of this model supports native SSE streaming on the dedicated Image API (i.e. `stream: true` in the request). OR across endpoints."""
 
     input_modalities: Optional[List[ModelInputModalityV2]] = None
-    r"""Typed inputs the model accepts, following the Models API V2 document."""
+    r"""Typed inputs the model accepts, following the Models API V2 document. Input limits cover every endpoint of the model: each is the widest any endpoint accepts, and is absent when an endpoint declares none. One endpoint may accept less; its own limits are behind the endpoints URL."""
 
     output_modalities: Optional[List[ModelOutputModalityV2]] = None
     r"""Typed outputs with the request fields each accepts, following the Models API V2 document."""

@@ -816,6 +816,49 @@ class MaxContentSizeBytes1(BaseModel):
         return m
 
 
+MaxPixelsUnit = Union[
+    Literal[
+        "second",
+        "pixel",
+        "byte",
+        "token",
+        "character",
+    ],
+    UnrecognizedStr,
+]
+
+
+class MaxPixelsTypedDict(TypedDict):
+    r"""Largest accepted pixel count (width x height) of each image"""
+
+    value: int
+    unit: NotRequired[MaxPixelsUnit]
+
+
+class MaxPixels(BaseModel):
+    r"""Largest accepted pixel count (width x height) of each image"""
+
+    value: int
+
+    unit: Optional[MaxPixelsUnit] = None
+
+    @model_serializer(mode="wrap")
+    def serialize_model(self, handler):
+        optional_fields = set(["unit"])
+        serialized = handler(self)
+        m = {}
+
+        for n, f in type(self).model_fields.items():
+            k = f.alias or n
+            val = serialized.get(k, serialized.get(n))
+
+            if val != UNSET_SENTINEL:
+                if val is not None or k not in optional_fields:
+                    m[k] = val
+
+        return m
+
+
 MaxTotalContentSizeBytesUnit = Union[
     Literal[
         "second",
@@ -990,6 +1033,8 @@ class ModelInputModalityV2SupportedInputs2TypedDict(TypedDict):
     formats: NotRequired[ModelInputModalityV2Formats1TypedDict]
     max_content_size_bytes: NotRequired[MaxContentSizeBytes1TypedDict]
     r"""Largest accepted size of each decoded image"""
+    max_pixels: NotRequired[MaxPixelsTypedDict]
+    r"""Largest accepted pixel count (width x height) of each image"""
     max_total_content_size_bytes: NotRequired[MaxTotalContentSizeBytesTypedDict]
     r"""Largest accepted combined size of all decoded images in one request"""
     references: NotRequired[ModelInputModalityV2References1TypedDict]
@@ -1006,6 +1051,9 @@ class ModelInputModalityV2SupportedInputs2(BaseModel):
 
     max_content_size_bytes: Optional[MaxContentSizeBytes1] = None
     r"""Largest accepted size of each decoded image"""
+
+    max_pixels: Optional[MaxPixels] = None
+    r"""Largest accepted pixel count (width x height) of each image"""
 
     max_total_content_size_bytes: Optional[MaxTotalContentSizeBytes] = None
     r"""Largest accepted combined size of all decoded images in one request"""
@@ -1026,6 +1074,7 @@ class ModelInputModalityV2SupportedInputs2(BaseModel):
                 "detail_levels",
                 "formats",
                 "max_content_size_bytes",
+                "max_pixels",
                 "max_total_content_size_bytes",
                 "references",
                 "role",

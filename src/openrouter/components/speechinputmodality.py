@@ -137,6 +137,8 @@ class SpeechInputModalityTextTypedDict(TypedDict):
     r"""The `input` text."""
 
     type: SpeechInputModalityTypeText
+    max_characters: NotRequired[int]
+    r"""The most characters `input` may hold by the limit the provider states, summed over turns. A longer request is rejected before it reaches the provider, except that ElevenLabs accepts up to 10% more. On the model, the highest limit of its endpoints. Absent: no character limit is published, which does not mean the input is unlimited."""
     turns: NotRequired[Turns]
     r"""`optional`: `input` may also be a multi-speaker turn array, which cannot be combined with `input_references`. `required`: `input` must be a turn array with at least two distinct voices. Absent: `input` is a string."""
 
@@ -146,12 +148,15 @@ class SpeechInputModalityText(BaseModel):
 
     type: SpeechInputModalityTypeText
 
+    max_characters: Optional[int] = None
+    r"""The most characters `input` may hold by the limit the provider states, summed over turns. A longer request is rejected before it reaches the provider, except that ElevenLabs accepts up to 10% more. On the model, the highest limit of its endpoints. Absent: no character limit is published, which does not mean the input is unlimited."""
+
     turns: Optional[Turns] = None
     r"""`optional`: `input` may also be a multi-speaker turn array, which cannot be combined with `input_references`. `required`: `input` must be a turn array with at least two distinct voices. Absent: `input` is a string."""
 
     @model_serializer(mode="wrap")
     def serialize_model(self, handler):
-        optional_fields = set(["turns"])
+        optional_fields = set(["max_characters", "turns"])
         serialized = handler(self)
         m = {}
 
@@ -169,10 +174,10 @@ class SpeechInputModalityText(BaseModel):
 SpeechInputModalityTypedDict = TypeAliasType(
     "SpeechInputModalityTypedDict",
     Union[
-        SpeechInputModalityTextTypedDict,
         SpeechInputModalityAudioTypedDict,
         SpeechInputModalityImageTypedDict,
         SpeechInputModalityVideoTypedDict,
+        SpeechInputModalityTextTypedDict,
     ],
 )
 r"""An input the model accepts. `audio` and `image` are `input_references` for voice cloning and voice design, and `audio` is also the clip `separate_tracks` splits; `video` is a reference video the generated audio is made for."""
