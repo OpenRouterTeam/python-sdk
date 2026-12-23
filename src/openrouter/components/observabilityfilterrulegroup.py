@@ -25,6 +25,8 @@ FieldT = Union[
         "api_key_name",
         "finish_reason",
         "zdr_enforced",
+        "storage_restricted",
+        "storage_restriction_reasons",
         "input",
         "output",
         "total_cost",
