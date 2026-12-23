@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: e33559828f434797d8459fc94e206a06
+  docChecksum: 893c139d2d3225cb99d2c3bd20db4aa5
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.351
-  configChecksum: 09d8c7505b1e6a26aa1d518acbc57d7b
+  releaseVersion: 1.3.352
+  configChecksum: ad1bdc3b548a149924b6e834a5f75306
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: 2608abb1-7941-44dc-a462-be179a29b227
-  pristine_commit_hash: 6739423fbab02eb99a64681ed3ab97d5167f78c9
-  pristine_tree_hash: 7c73f8021744233f023b2398a1840203c49bb2d6
+  generation_id: 5f14a141-cfc9-4536-ab6f-15ae4f16b34c
+  pristine_commit_hash: b8549d9b2a15380b94b3e75a48914964e30d7c09
+  pristine_tree_hash: 2d537f8b82557cd2e098432adc1f4792c8e0daa9
 features:
   python:
     acceptHeaders: 3.0.0
@@ -11964,8 +11964,8 @@ trackedFiles:
     pristine_git_object: 8445acfbfdb1f7ca08c133f6fde0287b4ca77b2d
   docs/operations/createaudiotranscriptionsmultipartrequestbody.mdx:
     id: 0550cc56c73a
-    last_write_checksum: sha1:65429fc23d879ba9d0541306ead947c6237180eb
-    pristine_git_object: 67ec63ac55263eea457d41b73b4b8ec13820b6a5
+    last_write_checksum: sha1:279775574ea79e97e0a130a2fe3184daaa200cab
+    pristine_git_object: d95d42c88e7766ad8ea5efa57ce4693a08074fd7
   docs/operations/createaudiotranscriptionsrequest.mdx:
     id: 68a813383936
     last_write_checksum: sha1:22960be5d9477f0e1c0c1e701f7873c7442bbc81
@@ -14344,8 +14344,8 @@ trackedFiles:
     pristine_git_object: e6ae3581b3802af16276d985658d36e7960b1f9f
   docs/sdks/stt/README.mdx:
     id: 190b0dc9a5d1
-    last_write_checksum: sha1:855bbe02b8316c063023eaa71ff87bdae037f684
-    pristine_git_object: 49183f46605dad431ec84f2e89f7183281027b31
+    last_write_checksum: sha1:e9010ab75a28dda93991fed94536177cb3da50a4
+    pristine_git_object: 93ce6a4356b1a29cd98066265e9aa26b3f16b7c3
   docs/sdks/systemone/README.mdx:
     id: 55c317c71f3d
     last_write_checksum: sha1:50cd99de5f56054e17afba130a068f3ce7b27cc4
@@ -14376,8 +14376,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:2a4c0add0b0666c31e8e03f5f9c95b3a1505fa3e
-    pristine_git_object: 171c8b6c1d2f569ad77d15c30a13a19888fbc529
+    last_write_checksum: sha1:a0ee2d2b3f87fec22e964a9940f4f0a11d3edc18
+    pristine_git_object: 6336e152e16cf3f38bfb021655abe46df1c26ac1
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -14404,8 +14404,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:5a6c35e2bb7a4fb52848d245a278b2825308d3c7
-    pristine_git_object: 1c6de401e0bfb2d244a669f510609890eab55369
+    last_write_checksum: sha1:d08c63aa3231ed8e0d33111fc7239b1456ab1ce4
+    pristine_git_object: 5a92f6a0c8e52d4fac263572aa97a88bf4e99841
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:a88e00e06fe5d27c1ac7cf80e826fdf973118f66
@@ -19268,8 +19268,8 @@ trackedFiles:
     pristine_git_object: 4e8414f223370bff1e4f060919f36f70da6ec40c
   src/openrouter/operations/createaudiotranscriptions_multipart.py:
     id: da07d463225a
-    last_write_checksum: sha1:5b3777d9bf1170ed765c71d1a6281e4a7094fa10
-    pristine_git_object: 2acdd403559a9ffbde62a0badfce393bfa0c466b
+    last_write_checksum: sha1:9446b71f87b13fef72aff25f98b10b7a9c86c40f
+    pristine_git_object: 23d258404d4e68d7a75fd558f4e918d2fa90d027
   src/openrouter/operations/createauthkeyscode.py:
     id: 4253a437de22
     last_write_checksum: sha1:69075ec4cb208d6eb6f6085b48a301d38708d388
@@ -20108,8 +20108,8 @@ trackedFiles:
     pristine_git_object: b9b145885900e92ac8c72740afbdbd49787349fc
   src/openrouter/stt.py:
     id: fc0c2f669423
-    last_write_checksum: sha1:0b0c6b3a133c67fd9d72abbfb20024561b9c8e40
-    pristine_git_object: 9716c23619c1ada6ed03baf4a62033aa04df877f
+    last_write_checksum: sha1:f41201f9a861ce7a35f57332e22d382704ae94e7
+    pristine_git_object: 2050404cfd8f59c3ccb8a033f0e87cbf857c5b9b
   src/openrouter/systemone.py:
     id: 7e0a0e237bb1
     last_write_checksum: sha1:eead87852e07ac411180a9c713c46342c72f2343
@@ -26201,4 +26201,3 @@ examples:
         "503":
           application/json: {"error": {"code": 503, "message": "Service temporarily unavailable"}}
 examplesVersion: 1.0.2
-releaseNotes: "## Python SDK Changes:\n* `open_router.observability.list()`:  `response.data[].union(braintrust).filter_rules.groups[].rules[].field` **Changed**\n* `open_router.observability.create()`: \n  *  `request.filter_rules.groups[].rules[].field` **Changed**\n  *  `response.data.union(arize).filter_rules.groups[].rules[].field` **Changed**\n* `open_router.observability.get()`:  `response.data.union(otel-collector).filter_rules.groups[].rules[].field` **Changed**\n* `open_router.observability.update()`: \n  *  `request.filter_rules.groups[].rules[].field` **Changed**\n  *  `response.data.union(braintrust).filter_rules.groups[].rules[].field` **Changed**\n"
