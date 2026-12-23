@@ -40,7 +40,7 @@ class ImageEndpointTypedDict(TypedDict):
     input_image_role: NotRequired[InputImageRole]
     r"""How this endpoint uses input_references: edit transforms the input image; reference guides a new generation."""
     input_modalities: NotRequired[List[ModelInputModalityV2TypedDict]]
-    r"""Typed inputs the model accepts, following the Models API V2 document."""
+    r"""Typed inputs this endpoint accepts, following the Models API V2 document. Input limits apply to this endpoint only."""
     output_modalities: NotRequired[List[ModelOutputModalityV2TypedDict]]
     r"""Typed outputs with the request fields each accepts, following the Models API V2 document."""
 
@@ -72,7 +72,7 @@ class ImageEndpoint(BaseModel):
     r"""How this endpoint uses input_references: edit transforms the input image; reference guides a new generation."""
 
     input_modalities: Optional[List[ModelInputModalityV2]] = None
-    r"""Typed inputs the model accepts, following the Models API V2 document."""
+    r"""Typed inputs this endpoint accepts, following the Models API V2 document. Input limits apply to this endpoint only."""
 
     output_modalities: Optional[List[ModelOutputModalityV2]] = None
     r"""Typed outputs with the request fields each accepts, following the Models API V2 document."""
