@@ -16,6 +16,8 @@ from typing_extensions import NotRequired, TypedDict
 
 
 class WebSearchConfigTypedDict(TypedDict):
+    allow_uncapped_native: NotRequired[bool]
+    r"""Set to true to let the provider's own search run on an API key with a spend limit even when OpenRouter can't cap how many searches the provider runs, as with Google Search on Gemini. Takes effect only when a workspace admin has turned on uncapped native search for `openrouter:web_search` on the workspace's Server Tools page. Without both, such a request uses Exa instead. A request can then go over the key's remaining limit by the cost of the provider's searches; the overage is billed to your credits. Ignored on keys without a spend limit and when the provider accepts a search cap."""
     allowed_domains: NotRequired[List[str]]
     r"""Limit search results to these domains. Supported by Exa, Firecrawl, Parallel, Perplexity, and most native providers (Anthropic, OpenAI, SpaceXSI). Cannot be used with excluded_domains."""
     engine: NotRequired[WebSearchEngineEnum]
@@ -45,6 +47,9 @@ class WebSearchConfigTypedDict(TypedDict):
 
 
 class WebSearchConfig(BaseModel):
+    allow_uncapped_native: Optional[bool] = None
+    r"""Set to true to let the provider's own search run on an API key with a spend limit even when OpenRouter can't cap how many searches the provider runs, as with Google Search on Gemini. Takes effect only when a workspace admin has turned on uncapped native search for `openrouter:web_search` on the workspace's Server Tools page. Without both, such a request uses Exa instead. A request can then go over the key's remaining limit by the cost of the provider's searches; the overage is billed to your credits. Ignored on keys without a spend limit and when the provider accepts a search cap."""
+
     allowed_domains: Optional[List[str]] = None
     r"""Limit search results to these domains. Supported by Exa, Firecrawl, Parallel, Perplexity, and most native providers (Anthropic, OpenAI, SpaceXSI). Cannot be used with excluded_domains."""
 
@@ -88,6 +93,7 @@ class WebSearchConfig(BaseModel):
     def serialize_model(self, handler):
         optional_fields = set(
             [
+                "allow_uncapped_native",
                 "allowed_domains",
                 "engine",
                 "exclude_domains",
