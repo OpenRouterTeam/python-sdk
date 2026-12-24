@@ -22,7 +22,7 @@ UtcDay = Union[
 
 
 class PricingOverrideTypedDict(TypedDict):
-    r"""A conditional override of the base pricing. An entry applies only when all of its condition fields (e.g. min_prompt_tokens, or the utc_start/utc_end time window) match the request; applicable entries without min_prompt_tokens apply in order, then only the applicable entry with the highest min_prompt_tokens; price keys absent from an entry inherit the base price."""
+    r"""A conditional override of the base pricing. An entry applies only when all of its condition fields (e.g. min_prompt_tokens, or the utc_start/utc_end time window) match the request; applicable entries without min_prompt_tokens apply in order, then only the applicable entry with the highest min_prompt_tokens; an entry with min_unit_index reprices only the units from that position on, beside the base price; price keys absent from an entry inherit the base price."""
 
     audio: NotRequired[str]
     r"""Overridden price in USD per audio input token"""
@@ -38,6 +38,8 @@ class PricingOverrideTypedDict(TypedDict):
     r"""Overridden price in USD per 1-hour cache-write token"""
     min_prompt_tokens: NotRequired[float]
     r"""Condition: the entry applies when the total prompt tokens of a request are strictly greater than this threshold"""
+    min_unit_index: NotRequired[float]
+    r"""Condition: the prices in this entry apply only to the units from this position on, counted from 0 within the request. Earlier units keep the base price. For example, `min_unit_index: 200000` with a `prompt` price charges the first 200,000 prompt tokens at the base price and the rest at this price."""
     prompt: NotRequired[str]
     r"""Overridden price in USD per token for prompt (input) processing"""
     utc_days: NotRequired[List[UtcDay]]
@@ -49,7 +51,7 @@ class PricingOverrideTypedDict(TypedDict):
 
 
 class PricingOverride(BaseModel):
-    r"""A conditional override of the base pricing. An entry applies only when all of its condition fields (e.g. min_prompt_tokens, or the utc_start/utc_end time window) match the request; applicable entries without min_prompt_tokens apply in order, then only the applicable entry with the highest min_prompt_tokens; price keys absent from an entry inherit the base price."""
+    r"""A conditional override of the base pricing. An entry applies only when all of its condition fields (e.g. min_prompt_tokens, or the utc_start/utc_end time window) match the request; applicable entries without min_prompt_tokens apply in order, then only the applicable entry with the highest min_prompt_tokens; an entry with min_unit_index reprices only the units from that position on, beside the base price; price keys absent from an entry inherit the base price."""
 
     audio: Optional[str] = None
     r"""Overridden price in USD per audio input token"""
@@ -71,6 +73,9 @@ class PricingOverride(BaseModel):
 
     min_prompt_tokens: Optional[float] = None
     r"""Condition: the entry applies when the total prompt tokens of a request are strictly greater than this threshold"""
+
+    min_unit_index: Optional[float] = None
+    r"""Condition: the prices in this entry apply only to the units from this position on, counted from 0 within the request. Earlier units keep the base price. For example, `min_unit_index: 200000` with a `prompt` price charges the first 200,000 prompt tokens at the base price and the rest at this price."""
 
     prompt: Optional[str] = None
     r"""Overridden price in USD per token for prompt (input) processing"""
@@ -95,6 +100,7 @@ class PricingOverride(BaseModel):
                 "input_cache_write",
                 "input_cache_write_1h",
                 "min_prompt_tokens",
+                "min_unit_index",
                 "prompt",
                 "utc_days",
                 "utc_end",

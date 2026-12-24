@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: ecc7fe949a52759a7a80c98d481f5622
+  docChecksum: 91fb5b0319d0467b53591ae021cfb0d4
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.353
-  configChecksum: 539ff975c85b8cd6100ab4bea3c11750
+  releaseVersion: 1.3.354
+  configChecksum: b95c3a0c0784ab5b577c9c8007db119a
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: 3b9f3a4c-eb12-4e0c-8502-2bd591d36899
-  pristine_commit_hash: 4d019ec840e62d43df9b492f7e7e3f23a2d39188
-  pristine_tree_hash: 12033555b1c35ef7ea9bacbca134353aacab9c40
+  generation_id: 773053ca-71fb-4ce1-a590-185c183cfe6b
+  pristine_commit_hash: 4dc8ac01887a2b37ccbd22bedd4dc7c10f9b9ab5
+  pristine_tree_hash: 9e069d4bcab4a85441157f48c5034f6cf90dafed
 features:
   python:
     acceptHeaders: 3.0.0
@@ -8644,12 +8644,12 @@ trackedFiles:
     pristine_git_object: ccd8dc6bc983f75070daea91335d647dad6b3e0c
   docs/components/pricing.mdx:
     id: 6816d700f8b1
-    last_write_checksum: sha1:608eacaed823c6334dff3e7f99c6072ed6fd3477
-    pristine_git_object: f66ca5e697481a93b0beccbf6a57098fad6b2b8c
+    last_write_checksum: sha1:62fa87decfbadb0203559d281fb5ae6afae769a5
+    pristine_git_object: 813a6a30d5a886c28034b2d7d5f2cfbef170bd63
   docs/components/pricingoverride.mdx:
     id: 74675f38c1c6
-    last_write_checksum: sha1:a28a50fc3045393a6211f49514e2df802b7d157e
-    pristine_git_object: 4e9e76d5a97f51f8e2e2dbccf9714d8df63574fd
+    last_write_checksum: sha1:3070ee397829be2560fdd3c75f1d2da70af7808e
+    pristine_git_object: a83895fe146f40997998b5b39013825cf9cb67f8
   docs/components/pricingsource.mdx:
     id: 280f12cf1171
     last_write_checksum: sha1:b33bf671a24f15ec15ccd0ee843c6cbf6607117d
@@ -9100,8 +9100,8 @@ trackedFiles:
     pristine_git_object: 0f59a4e20937737a4a73811855ca86d3d056e400
   docs/components/publicpricing.mdx:
     id: 61fb18b7ff94
-    last_write_checksum: sha1:9dc6328b35f564123050be64a0b156752b420403
-    pristine_git_object: 114160ef7d0158d6d955b1b5b11db89af9883f3f
+    last_write_checksum: sha1:c4d023faad31b665a849aa1d59e34107f76458d6
+    pristine_git_object: d5c170f5468d22bdad84560a11dc458fa1f143b2
   docs/components/publicservicetier.mdx:
     id: ffd85d9fcc2c
     last_write_checksum: sha1:78e406250f9bb607250b74952d4ac7c816bbf7ac
@@ -14376,8 +14376,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:d8886fb02ae3304c2cb2f5316c9dac4b82347829
-    pristine_git_object: cf27b40df20786c8dccf11bf057dec5bc6e403fb
+    last_write_checksum: sha1:a7bee57ce9cbe6b6f665dd75250d03657d4086be
+    pristine_git_object: 51f90446125eba846a0406f953bbe3a505359d98
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -14404,8 +14404,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:7e87066b40c4752c7c2f27bd130a3978661d0da2
-    pristine_git_object: 6f21204740de7dd321e07ce62a72dc62c99bbf50
+    last_write_checksum: sha1:9069907a23d9b46e5496651f8fc42a7716530a52
+    pristine_git_object: 599970c71dc345c332361ff08142a3b0b510eaa3
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:a88e00e06fe5d27c1ac7cf80e826fdf973118f66
@@ -17768,12 +17768,12 @@ trackedFiles:
     pristine_git_object: 90bdb267893360608210843a5da0d5d68e80d41e
   src/openrouter/components/pricing.py:
     id: 33122e4b4dda
-    last_write_checksum: sha1:15d48d91b9e7c21e3fe26fff397349a48c30d500
-    pristine_git_object: 21315ebd90021d999b10796c0fce8fe620f219db
+    last_write_checksum: sha1:c82caec2c9dc9df39c72077cb8851a65de7d9b99
+    pristine_git_object: c1b6e605c3eb6685ebae03371c216e68e0eea797
   src/openrouter/components/pricingoverride.py:
     id: 8984e4cc7422
-    last_write_checksum: sha1:d4388ea5fddc5adcfe1f1e4efb916fad8b90beb1
-    pristine_git_object: f0649412d9b70279181283df7d27ff0693eb511d
+    last_write_checksum: sha1:11590569a27274dc9ebef3f66dee9edb06c80cf5
+    pristine_git_object: d51f21dfc116ba400980f5bf47901bbffc739e6c
   src/openrouter/components/privateendpoint.py:
     id: 29da7e1d796a
     last_write_checksum: sha1:abbac0feafd773d77f8820618fd76b0264ae658e
@@ -17932,8 +17932,8 @@ trackedFiles:
     pristine_git_object: 6305580213ffc80a528ea2b41fb60a29cc4b82bf
   src/openrouter/components/publicpricing.py:
     id: 96d115d83cc5
-    last_write_checksum: sha1:6d1a5dd7e932cecec08ca01198f012cbb2c51456
-    pristine_git_object: d2560791b3aa368be83f24e8279c5bd42e748861
+    last_write_checksum: sha1:0b2cb97646705799756a253c2ea1f6fe6b9dc07b
+    pristine_git_object: 61b3c2e3bc14b4049024be09e276548632bd6ec0
   src/openrouter/components/publicservicetier.py:
     id: fc0a585024d6
     last_write_checksum: sha1:a9d1074d4ce5c1fcb4cd2fb1ba593458d9174e5e
@@ -26201,4 +26201,12 @@ examples:
         "503":
           application/json: {"error": {"code": 503, "message": "Service temporarily unavailable"}}
 examplesVersion: 1.0.2
-releaseNotes: "## Python SDK Changes:\n* `open_router.batch.list()`:  `response.data[].usage.server_tool_use.web_fetch_requests` **Added**\n* `open_router.batch.create_batches()`:  `response` **Changed**\n* `open_router.batch.get_batches()`: \n  *  `response` **Changed**\n  *  `error.usage.server_tool_use.web_fetch_requests` **Added**\n* `open_router.batch.cancel()`:  `response` **Changed**\n* `open_router.batch.get_results()`: \n  *  `response.data[].response.body` **Changed**\n  *  `error.usage.server_tool_use.web_fetch_requests` **Added**\n* `open_router.images.create_job()`:  `response.usage.server_tool_use.web_fetch_requests` **Added**\n* `open_router.images.get_job()`:  `response.usage.server_tool_use.web_fetch_requests` **Added**\n"
+releaseNotes: |
+  ## Python SDK Changes:
+  * `open_router.embeddings.list_models()`:  `response.data[].pricing.overrides[].min_unit_index` **Added**
+  * `open_router.endpoints.list_zdr_endpoints()`:  `response.data[].pricing.overrides[].min_unit_index` **Added**
+  * `open_router.endpoints.list()`:  `response.data.endpoints[].pricing.overrides[].min_unit_index` **Added**
+  * `open_router.models.get()`:  `response.data.pricing.overrides[].min_unit_index` **Added**
+  * `open_router.models.list()`:  `response.data[].pricing.overrides[].min_unit_index` **Added**
+  * `open_router.models.list_for_user()`:  `response.data[].pricing.overrides[].min_unit_index` **Added**
+  * `open_router.rerank.list_models()`:  `response.data[].pricing.overrides[].min_unit_index` **Added**
