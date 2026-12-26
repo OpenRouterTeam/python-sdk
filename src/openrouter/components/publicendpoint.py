@@ -50,6 +50,8 @@ class PublicEndpointTypedDict(TypedDict):
     uptime_last_30m: Nullable[float]
     uptime_last_5m: Nullable[float]
     r"""Uptime percentage over the last 5 minutes: the share of minutes in which at least 80% of provider attempts succeeded, counting only minutes with 10 or more attempts. Rate-limited and caller-caused failures are excluded. Null when no minute had enough traffic."""
+    allowed_passthrough_parameters: NotRequired[List[str]]
+    r"""Provider-specific options this STT endpoint accepts under `provider.options`, keyed by the endpoint's `tag`. Only present on transcription endpoints. Some providers also receive options that are not listed here."""
     perf_last_30m_by_workload: NotRequired[PerfLast30mByWorkloadTypedDict]
     r"""Endpoint performance over the last 30 minutes, keyed by the kind of request served (e.g. `text_generation`, `image_generation`). Additive to the legacy singular latency and throughput fields. Image and video report end-to-end generation time. 3D measures time from job admission to artifact storage, excluding download. Only visible when authenticated with an API key or cookie."""
     status: NotRequired[EndpointStatus]
@@ -115,6 +117,9 @@ class PublicEndpoint(BaseModel):
     uptime_last_5m: Nullable[float]
     r"""Uptime percentage over the last 5 minutes: the share of minutes in which at least 80% of provider attempts succeeded, counting only minutes with 10 or more attempts. Rate-limited and caller-caused failures are excluded. Null when no minute had enough traffic."""
 
+    allowed_passthrough_parameters: Optional[List[str]] = None
+    r"""Provider-specific options this STT endpoint accepts under `provider.options`, keyed by the endpoint's `tag`. Only present on transcription endpoints. Some providers also receive options that are not listed here."""
+
     perf_last_30m_by_workload: Optional[PerfLast30mByWorkload] = None
     r"""Endpoint performance over the last 30 minutes, keyed by the kind of request served (e.g. `text_generation`, `image_generation`). Additive to the legacy singular latency and throughput fields. Image and video report end-to-end generation time. 3D measures time from job admission to artifact storage, excluding download. Only visible when authenticated with an API key or cookie."""
 
@@ -133,6 +138,7 @@ class PublicEndpoint(BaseModel):
     def serialize_model(self, handler):
         optional_fields = set(
             [
+                "allowed_passthrough_parameters",
                 "perf_last_30m_by_workload",
                 "status",
                 "supports_image_reference",
