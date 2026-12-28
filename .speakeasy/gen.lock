@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: 6ebb7aa4a0d5cf04469945a2f0a6ab77
+  docChecksum: 6f99cdd20477dff0ddf95bb576c1c371
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.356
-  configChecksum: 30a852ffe25fc59cd92f2417950c61b5
+  releaseVersion: 1.3.357
+  configChecksum: d801e577e736aa3c8426979c0facc711
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: 1109b209-967b-4aa6-aee8-e73bdc85de2d
-  pristine_commit_hash: 108998c51c5b6762fa3216e58b923e45d71205e5
-  pristine_tree_hash: e497569498c00d2cfc5a338f5271ad7045132f75
+  generation_id: 852df406-fee6-4fc3-92e6-866ebf1fb20b
+  pristine_commit_hash: 0ac43b4d5974a137edeb854f4acb1ab9bb0cd017
+  pristine_tree_hash: a3e2514fd656832aabb24fe7911e43c5e503b8f8
 features:
   python:
     acceptHeaders: 3.0.0
@@ -3912,8 +3912,8 @@ trackedFiles:
     pristine_git_object: 76cd56d59848fef0ebfd6b493968fd5a6696c285
   docs/components/deferredbm25search.mdx:
     id: 28b5539be31d
-    last_write_checksum: sha1:ccd7ad596354d8e93a31ae9ad0d10b7671e030a0
-    pristine_git_object: 8ddc1ff9d98774d1a3fca11c51d1ccac86306e7e
+    last_write_checksum: sha1:382191632041ac71a65104f4c789ebc8521d6c6b
+    pristine_git_object: 0fb874cfd34c8cf4cc9a7fd4b12365652065a82a
   docs/components/deferredbm25searchtype.mdx:
     id: 7c08005a05ac
     last_write_checksum: sha1:4c12129e0ab52db31056314a17628cbfedb600b8
@@ -3928,8 +3928,8 @@ trackedFiles:
     pristine_git_object: 8accaf302940a8ab39f159badc6daccad7fddd75
   docs/components/deferredregexsearch.mdx:
     id: 8b88be545243
-    last_write_checksum: sha1:f63cdbc1da0481f3a1578af55799f4901137d8f7
-    pristine_git_object: 54b082bc0e5e5f58bce738e11d31153beafab469
+    last_write_checksum: sha1:70ebf6cb0faf68b4d3f81806c6243807353ec80b
+    pristine_git_object: ba493ccffa6d0f857726c69d0ce03fb24f20e59b
   docs/components/deferredregexsearchtype.mdx:
     id: bcec87810dd1
     last_write_checksum: sha1:59b772e53fc1109c2cc4f42f4cf21405c35830a6
@@ -14376,8 +14376,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:04ed3df2b2a1a3a68196f501d558e430b4f1e250
-    pristine_git_object: 982297598a0fd86251553786d39cf213c01eeb67
+    last_write_checksum: sha1:661eba78b9eb6788653098156c4f161d7ded28f6
+    pristine_git_object: cd8ef93df793eba09daf528952cfab2b19500ad1
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -14404,8 +14404,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:b584b3df65f5c2353a8a114bebe09d0f6a6184be
-    pristine_git_object: 1bc921d348ad2557753ed5b7ea25d2d9ef5e5194
+    last_write_checksum: sha1:c53697d28b31ae44db24c697ea0888f44574c89e
+    pristine_git_object: 64bb8ab07c80611925e8867918389da7fc5f61a5
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:a88e00e06fe5d27c1ac7cf80e826fdf973118f66
@@ -16056,16 +16056,16 @@ trackedFiles:
     pristine_git_object: dccefb2123d06d6d9920e7035f21a8ab5e7b86a8
   src/openrouter/components/deferredbm25search.py:
     id: b988bf147d9f
-    last_write_checksum: sha1:7404a7adf6715afb808d32cce175fb5fbbe7ff48
-    pristine_git_object: 8c3427aca4dfbd7e51d77d2e26b07fa5912b37ff
+    last_write_checksum: sha1:d4eb4316badcb66a332d58a2a4543663e6308a06
+    pristine_git_object: 00d6afe073fe9332e9895bfa349c491d8b1c5ae3
   src/openrouter/components/deferredcustomsearch.py:
     id: 71d9d33ba373
     last_write_checksum: sha1:1b308d057e8b27d8a7da76b1edf47734ab11dd0c
     pristine_git_object: b47ed4f8a5b51b416f3105bb22b93dddf23e7aa6
   src/openrouter/components/deferredregexsearch.py:
     id: 64f28f2cc1af
-    last_write_checksum: sha1:e25e6d7d18bdabba7869ead01e88d70a9204a545
-    pristine_git_object: c988c33eaf849d75f25cd3076c427ebd4bc3c2b7
+    last_write_checksum: sha1:e95d8b501a31782bf30d5ef141356120a4329ace
+    pristine_git_object: 3b86c73938cc91198255a4d27c270daa6e7a9141
   src/openrouter/components/deferredtoolscontrol.py:
     id: b8b6ceef6f86
     last_write_checksum: sha1:3086521d0e94b65f79add7691733598fb54bf512
@@ -26201,7 +26201,3 @@ examples:
         "503":
           application/json: {"error": {"code": 503, "message": "Service temporarily unavailable"}}
 examplesVersion: 1.0.2
-releaseNotes: |
-  ## Python SDK Changes:
-  * `open_router.endpoints.list_zdr_endpoints()`:  `response.data[].allowed_passthrough_parameters` **Added**
-  * `open_router.endpoints.list()`:  `response.data.endpoints[].allowed_passthrough_parameters` **Added**
