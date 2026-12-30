@@ -6,7 +6,7 @@ from openrouter._hooks import HookContext
 from openrouter.types import OptionalNullable, UNSET
 from openrouter.utils import get_security_from_env
 from openrouter.utils.unmarshal_json_response import unmarshal_json_response
-from typing import Any, Mapping, Optional
+from typing import Any, Dict, Mapping, Optional
 
 
 class PrivateProviders(BaseSDK):
@@ -275,6 +275,7 @@ class PrivateProviders(BaseSDK):
         x_open_router_categories: Optional[str] = None,
         base_url: Optional[str] = None,
         display_name: Optional[str] = None,
+        extra_upstream_headers: Optional[Mapping[str, str]] = None,
         slug: Optional[str] = None,
         retries: OptionalNullable[utils.RetryConfig] = UNSET,
         server_url: Optional[str] = None,
@@ -295,6 +296,7 @@ class PrivateProviders(BaseSDK):
 
         :param base_url: HTTPS base URL of an OpenAI-compatible API, used by private endpoints under this provider that set no URL of their own. Without it, each endpoint must set its own. Private, internal, metadata and OpenRouter hosts are rejected.
         :param display_name: Defaults to `name`.
+        :param extra_upstream_headers: Fixed headers sent on every request to this provider, including endpoint validation, such as an integration or tenant ID. Values are not treated as secrets, so never put a credential or personal data here. An update replaces the whole set, and an empty object clears it. Changing the set clears the validation of the endpoints under this provider. Credential, transport and OpenRouter headers are rejected. Responses never return this field.
         :param slug: 2-64 lowercase letters and numbers, separated by single hyphens. Cannot be changed later. Defaults to the name lowercased, with every run of other characters replaced by a hyphen (`Acme Inference` becomes `acme-inference`).
         :param retries: Override the default retry configuration for this method
         :param server_url: Override the default server URL for this method
@@ -318,6 +320,9 @@ class PrivateProviders(BaseSDK):
             create_private_provider_request=components.CreatePrivateProviderRequest(
                 base_url=base_url,
                 display_name=display_name,
+                extra_upstream_headers=utils.unmarshal(
+                    extra_upstream_headers, Optional[Dict[str, str]]
+                ),
                 name=name,
                 slug=slug,
             ),
@@ -458,6 +463,7 @@ class PrivateProviders(BaseSDK):
         x_open_router_categories: Optional[str] = None,
         base_url: Optional[str] = None,
         display_name: Optional[str] = None,
+        extra_upstream_headers: Optional[Mapping[str, str]] = None,
         slug: Optional[str] = None,
         retries: OptionalNullable[utils.RetryConfig] = UNSET,
         server_url: Optional[str] = None,
@@ -478,6 +484,7 @@ class PrivateProviders(BaseSDK):
 
         :param base_url: HTTPS base URL of an OpenAI-compatible API, used by private endpoints under this provider that set no URL of their own. Without it, each endpoint must set its own. Private, internal, metadata and OpenRouter hosts are rejected.
         :param display_name: Defaults to `name`.
+        :param extra_upstream_headers: Fixed headers sent on every request to this provider, including endpoint validation, such as an integration or tenant ID. Values are not treated as secrets, so never put a credential or personal data here. An update replaces the whole set, and an empty object clears it. Changing the set clears the validation of the endpoints under this provider. Credential, transport and OpenRouter headers are rejected. Responses never return this field.
         :param slug: 2-64 lowercase letters and numbers, separated by single hyphens. Cannot be changed later. Defaults to the name lowercased, with every run of other characters replaced by a hyphen (`Acme Inference` becomes `acme-inference`).
         :param retries: Override the default retry configuration for this method
         :param server_url: Override the default server URL for this method
@@ -501,6 +508,9 @@ class PrivateProviders(BaseSDK):
             create_private_provider_request=components.CreatePrivateProviderRequest(
                 base_url=base_url,
                 display_name=display_name,
+                extra_upstream_headers=utils.unmarshal(
+                    extra_upstream_headers, Optional[Dict[str, str]]
+                ),
                 name=name,
                 slug=slug,
             ),
@@ -1241,6 +1251,7 @@ class PrivateProviders(BaseSDK):
         x_open_router_categories: Optional[str] = None,
         base_url: Optional[str] = None,
         display_name: Optional[str] = None,
+        extra_upstream_headers: Optional[Mapping[str, str]] = None,
         retries: OptionalNullable[utils.RetryConfig] = UNSET,
         server_url: Optional[str] = None,
         timeout_ms: Optional[int] = None,
@@ -1260,6 +1271,7 @@ class PrivateProviders(BaseSDK):
 
         :param base_url: HTTPS base URL of an OpenAI-compatible API, used by private endpoints under this provider that set no URL of their own. Without it, each endpoint must set its own. Private, internal, metadata and OpenRouter hosts are rejected.
         :param display_name:
+        :param extra_upstream_headers: Fixed headers sent on every request to this provider, including endpoint validation, such as an integration or tenant ID. Values are not treated as secrets, so never put a credential or personal data here. An update replaces the whole set, and an empty object clears it. Changing the set clears the validation of the endpoints under this provider. Credential, transport and OpenRouter headers are rejected. Responses never return this field.
         :param retries: Override the default retry configuration for this method
         :param server_url: Override the default server URL for this method
         :param timeout_ms: Override the default request timeout configuration for this method in milliseconds
@@ -1283,6 +1295,9 @@ class PrivateProviders(BaseSDK):
             update_private_provider_request=components.UpdatePrivateProviderRequest(
                 base_url=base_url,
                 display_name=display_name,
+                extra_upstream_headers=utils.unmarshal(
+                    extra_upstream_headers, Optional[Dict[str, str]]
+                ),
             ),
         )
 
@@ -1421,6 +1436,7 @@ class PrivateProviders(BaseSDK):
         x_open_router_categories: Optional[str] = None,
         base_url: Optional[str] = None,
         display_name: Optional[str] = None,
+        extra_upstream_headers: Optional[Mapping[str, str]] = None,
         retries: OptionalNullable[utils.RetryConfig] = UNSET,
         server_url: Optional[str] = None,
         timeout_ms: Optional[int] = None,
@@ -1440,6 +1456,7 @@ class PrivateProviders(BaseSDK):
 
         :param base_url: HTTPS base URL of an OpenAI-compatible API, used by private endpoints under this provider that set no URL of their own. Without it, each endpoint must set its own. Private, internal, metadata and OpenRouter hosts are rejected.
         :param display_name:
+        :param extra_upstream_headers: Fixed headers sent on every request to this provider, including endpoint validation, such as an integration or tenant ID. Values are not treated as secrets, so never put a credential or personal data here. An update replaces the whole set, and an empty object clears it. Changing the set clears the validation of the endpoints under this provider. Credential, transport and OpenRouter headers are rejected. Responses never return this field.
         :param retries: Override the default retry configuration for this method
         :param server_url: Override the default server URL for this method
         :param timeout_ms: Override the default request timeout configuration for this method in milliseconds
@@ -1463,6 +1480,9 @@ class PrivateProviders(BaseSDK):
             update_private_provider_request=components.UpdatePrivateProviderRequest(
                 base_url=base_url,
                 display_name=display_name,
+                extra_upstream_headers=utils.unmarshal(
+                    extra_upstream_headers, Optional[Dict[str, str]]
+                ),
             ),
         )
 

@@ -3,7 +3,7 @@
 from __future__ import annotations
 from openrouter.types import BaseModel, UNSET_SENTINEL
 from pydantic import model_serializer
-from typing import Optional
+from typing import Dict, Optional
 from typing_extensions import NotRequired, TypedDict
 
 
@@ -16,6 +16,8 @@ class CreatePrivateProviderRequestTypedDict(TypedDict):
     r"""HTTPS base URL of an OpenAI-compatible API, used by private endpoints under this provider that set no URL of their own. Without it, each endpoint must set its own. Private, internal, metadata and OpenRouter hosts are rejected."""
     display_name: NotRequired[str]
     r"""Defaults to `name`."""
+    extra_upstream_headers: NotRequired[Dict[str, str]]
+    r"""Fixed headers sent on every request to this provider, including endpoint validation, such as an integration or tenant ID. Values are not treated as secrets, so never put a credential or personal data here. An update replaces the whole set, and an empty object clears it. Changing the set clears the validation of the endpoints under this provider. Credential, transport and OpenRouter headers are rejected. Responses never return this field."""
     slug: NotRequired[str]
     r"""2-64 lowercase letters and numbers, separated by single hyphens. Cannot be changed later. Defaults to the name lowercased, with every run of other characters replaced by a hyphen (`Acme Inference` becomes `acme-inference`)."""
 
@@ -32,12 +34,17 @@ class CreatePrivateProviderRequest(BaseModel):
     display_name: Optional[str] = None
     r"""Defaults to `name`."""
 
+    extra_upstream_headers: Optional[Dict[str, str]] = None
+    r"""Fixed headers sent on every request to this provider, including endpoint validation, such as an integration or tenant ID. Values are not treated as secrets, so never put a credential or personal data here. An update replaces the whole set, and an empty object clears it. Changing the set clears the validation of the endpoints under this provider. Credential, transport and OpenRouter headers are rejected. Responses never return this field."""
+
     slug: Optional[str] = None
     r"""2-64 lowercase letters and numbers, separated by single hyphens. Cannot be changed later. Defaults to the name lowercased, with every run of other characters replaced by a hyphen (`Acme Inference` becomes `acme-inference`)."""
 
     @model_serializer(mode="wrap")
     def serialize_model(self, handler):
-        optional_fields = set(["base_url", "display_name", "slug"])
+        optional_fields = set(
+            ["base_url", "display_name", "extra_upstream_headers", "slug"]
+        )
         serialized = handler(self)
         m = {}
 
