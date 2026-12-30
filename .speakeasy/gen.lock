@@ -1,19 +1,19 @@
 lockVersion: 2.0.0
 id: c48cf606-fb42-4a45-9c23-8f0555307828
 management:
-  docChecksum: 6f99cdd20477dff0ddf95bb576c1c371
+  docChecksum: f4a8e55aa2d4bf2deec9ecf482ae97bc
   docVersion: 1.0.0
   speakeasyVersion: 1.803.2
   generationVersion: 2.950.13
-  releaseVersion: 1.3.357
-  configChecksum: d801e577e736aa3c8426979c0facc711
+  releaseVersion: 1.3.358
+  configChecksum: 0a6fb4c3282c1581fa76bab1da59da6b
   repoURL: https://github.com/OpenRouterTeam/python-sdk.git
   installationURL: https://github.com/OpenRouterTeam/python-sdk.git
   published: true
 persistentEdits:
-  generation_id: 852df406-fee6-4fc3-92e6-866ebf1fb20b
-  pristine_commit_hash: 0ac43b4d5974a137edeb854f4acb1ab9bb0cd017
-  pristine_tree_hash: a3e2514fd656832aabb24fe7911e43c5e503b8f8
+  generation_id: 801ac456-382a-48b1-a00a-59e18a62fea3
+  pristine_commit_hash: 9895020cd0635c84fbf03e348f1de8d8b37db141
+  pristine_tree_hash: 1ccfa1c5477f7411ea28bf7286de0326f556e9bd
 features:
   python:
     acceptHeaders: 3.0.0
@@ -3084,8 +3084,8 @@ trackedFiles:
     pristine_git_object: 9029c97640e540a981dd3cf7ab6810045016da3b
   docs/components/createprivateproviderrequest.mdx:
     id: a3bd4b4c18b8
-    last_write_checksum: sha1:cfe8dafcff34dbeef2379ef1743b4d52d888ddeb
-    pristine_git_object: b9240ca7ac6835f581bbcd141251394208672b46
+    last_write_checksum: sha1:9b2e57be0032d837caa081a14c2f286af76db54a
+    pristine_git_object: f595e97f54c6b1cc314e31f5e9a9a2724a24252f
   docs/components/createscimgroupmappingrequest.mdx:
     id: 652e24fba424
     last_write_checksum: sha1:19f7ab5e4bbb57aec82f96c2c1e71bdc32914529
@@ -11024,8 +11024,8 @@ trackedFiles:
     pristine_git_object: 22b45d12df9995c529f424dae56dd0b754dece10
   docs/components/updateprivateproviderrequest.mdx:
     id: c92cb845b7bd
-    last_write_checksum: sha1:875fca5ed0fa7a2d1ac434a4d761bbbddbe92350
-    pristine_git_object: 7663d54e11f6207bcff504a1b954a3367d5952be
+    last_write_checksum: sha1:e833e2c73ac9cb6143eb2c344fa65009da5434f0
+    pristine_git_object: 010226d7023e5d1a2fc9a97555b049b795089c10
   docs/components/updateproviderroutingconfigrequest.mdx:
     id: 5838495215b2
     last_write_checksum: sha1:d5c148a2de8ba51b2bef515793df7430d98ad888
@@ -14316,8 +14316,8 @@ trackedFiles:
     pristine_git_object: ef8b33e4458f7c5860340cbb22280ae04af4a5fe
   docs/sdks/privateproviders/README.mdx:
     id: 517c31195442
-    last_write_checksum: sha1:69cd8bc9ffad703ca458c861510c201be38f283b
-    pristine_git_object: 800024b7fce0349bda2b87c5035a4a464304d330
+    last_write_checksum: sha1:a3415c4839543416722fdbc6d0842540c32bf0f2
+    pristine_git_object: 3108906d759aa8359a8829f2c4497dd8d8454cd3
   docs/sdks/providerrouting/README.mdx:
     id: b56ef6622f6e
     last_write_checksum: sha1:3207d2bf34857692b42e8b213c8c60fd6a2fbd46
@@ -14376,8 +14376,8 @@ trackedFiles:
     pristine_git_object: 3e38f1a929f7d6b1d6de74604aa87e3d8f010544
   pyproject.toml:
     id: 5d07e7d72637
-    last_write_checksum: sha1:661eba78b9eb6788653098156c4f161d7ded28f6
-    pristine_git_object: cd8ef93df793eba09daf528952cfab2b19500ad1
+    last_write_checksum: sha1:0e288fa60e6368ae31ff74d6084b65fb1124bdb0
+    pristine_git_object: ef1cfb245945c577191240c4f7ddc9c9a82bad7d
   scripts/prepare_readme.py:
     id: e0c5957a6035
     last_write_checksum: sha1:77f44b60b98bc126557ec27391f91dfba764bb54
@@ -14404,8 +14404,8 @@ trackedFiles:
     pristine_git_object: 86713cfea633e09d33b3d4e65281071fe20e6137
   src/openrouter/_version.py:
     id: d8d15ad6c586
-    last_write_checksum: sha1:c53697d28b31ae44db24c697ea0888f44574c89e
-    pristine_git_object: 64bb8ab07c80611925e8867918389da7fc5f61a5
+    last_write_checksum: sha1:2c87199be2a892ec58d21d960ce39dfcc9e7069e
+    pristine_git_object: f5956dc14d1c6136311acbd3622bc129962c19c3
   src/openrouter/alpha.py:
     id: 306c4d93308d
     last_write_checksum: sha1:a88e00e06fe5d27c1ac7cf80e826fdf973118f66
@@ -15780,8 +15780,8 @@ trackedFiles:
     pristine_git_object: 2648161b1a975eaa62fcaaec7d011dabc15b6b79
   src/openrouter/components/createprivateproviderrequest.py:
     id: 3ed3903ac816
-    last_write_checksum: sha1:bda5ac4176e65ec4e8ddb3821649d03211b5b854
-    pristine_git_object: 01322409c7a9668379cbdf802a87b9121ac5ec0e
+    last_write_checksum: sha1:749f1dd35a682257db49ba74190d430094942005
+    pristine_git_object: 4c19f87d62a4ad0c073e59db132654b82b6a48d7
   src/openrouter/components/createscimgroupmappingrequest.py:
     id: 57d83beb2d2d
     last_write_checksum: sha1:9909439e7525e4698383f7548c3a17aa49cb337e
@@ -18736,8 +18736,8 @@ trackedFiles:
     pristine_git_object: 4dc0fe78d70a24db2d2453f87b5576e2c09b97dd
   src/openrouter/components/updateprivateproviderrequest.py:
     id: 62230b3a1857
-    last_write_checksum: sha1:6519b721854aaec8576b50255f67b955f292169b
-    pristine_git_object: 0af4fdd60e40aa517d5391dd5c89a0891aca4b97
+    last_write_checksum: sha1:609ad4e9c755b4bfbdecdad17130dcb7b6fef711
+    pristine_git_object: 693d6ac9c3b99fb6c1710a1051ffa4c0836a7cad
   src/openrouter/components/updateproviderroutingconfigrequest.py:
     id: f56f16a8cb7f
     last_write_checksum: sha1:bc4ac85c5ce15bd5bcc746d35c4b90ed655f597d
@@ -20068,8 +20068,8 @@ trackedFiles:
     pristine_git_object: d97de6f1855e36ba7ff5642bd1d1af443c19f8bf
   src/openrouter/private_providers.py:
     id: d2b888527155
-    last_write_checksum: sha1:73483e415ea971a08d9d76b2ed55dc164ae3953a
-    pristine_git_object: 1a1d32977e3758252ed28048211567054d0a7001
+    last_write_checksum: sha1:35522a61e06dd07132da0376d1ee5450379a98ad
+    pristine_git_object: 46c734a6789f0a83e437a6abb448f98b960c78b9
   src/openrouter/provider_routing.py:
     id: 8f43bf4700e4
     last_write_checksum: sha1:a253d1c77099000d88a2534f9795d3ea85d39982
@@ -26201,3 +26201,7 @@ examples:
         "503":
           application/json: {"error": {"code": 503, "message": "Service temporarily unavailable"}}
 examplesVersion: 1.0.2
+releaseNotes: |
+  ## Python SDK Changes:
+  * `open_router.private_providers.create()`:  `request.extra_upstream_headers` **Added**
+  * `open_router.private_providers.update()`:  `request.extra_upstream_headers` **Added**
