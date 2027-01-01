@@ -24,7 +24,7 @@ class OutputWebFetchServerToolItemTypedDict(TypedDict):
     r"""The HTTP status code returned by the upstream URL fetch."""
     id: NotRequired[str]
     retrieved_at: NotRequired[str]
-    r"""The time the content was fetched, as an ISO 8601 timestamp."""
+    r"""The time the content was fetched from the page, as an ISO 8601 timestamp. Absent when the engine returns a page without saying when it fetched it. The `parallel` engine reports only the start of the UTC day."""
     title: NotRequired[str]
     url: NotRequired[str]
 
@@ -47,7 +47,7 @@ class OutputWebFetchServerToolItem(BaseModel):
     id: Optional[str] = None
 
     retrieved_at: Optional[str] = None
-    r"""The time the content was fetched, as an ISO 8601 timestamp."""
+    r"""The time the content was fetched from the page, as an ISO 8601 timestamp. Absent when the engine returns a page without saying when it fetched it. The `parallel` engine reports only the start of the UTC day."""
 
     title: Optional[str] = None
 
