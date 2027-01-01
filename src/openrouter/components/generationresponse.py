@@ -148,7 +148,7 @@ class GenerationResponseDataTypedDict(TypedDict):
     upstream_inference_prompt_cost: NotRequired[Nullable[float]]
     r"""Billed cost of the prompt tokens in USD, after any discount, or null if not recorded. Not a breakdown of upstream_inference_cost"""
     upstream_inference_request_cost: NotRequired[Nullable[float]]
-    r"""Flat per-request fee the endpoint charged for this generation in USD, or null if the endpoint has no per-request fee or the fee was not recorded (generations stored before this field existed). Never discounted. Not a breakdown of upstream_inference_cost"""
+    r"""Flat per-request fee the endpoint charged for this generation in USD, or null if the endpoint has no per-request fee or the fee was not recorded (generations stored before this field existed). After any discount. Not a breakdown of upstream_inference_cost"""
 
 
 class GenerationResponseData(BaseModel):
@@ -302,7 +302,7 @@ class GenerationResponseData(BaseModel):
     r"""Billed cost of the prompt tokens in USD, after any discount, or null if not recorded. Not a breakdown of upstream_inference_cost"""
 
     upstream_inference_request_cost: OptionalNullable[float] = UNSET
-    r"""Flat per-request fee the endpoint charged for this generation in USD, or null if the endpoint has no per-request fee or the fee was not recorded (generations stored before this field existed). Never discounted. Not a breakdown of upstream_inference_cost"""
+    r"""Flat per-request fee the endpoint charged for this generation in USD, or null if the endpoint has no per-request fee or the fee was not recorded (generations stored before this field existed). After any discount. Not a breakdown of upstream_inference_cost"""
 
     @model_serializer(mode="wrap")
     def serialize_model(self, handler):
